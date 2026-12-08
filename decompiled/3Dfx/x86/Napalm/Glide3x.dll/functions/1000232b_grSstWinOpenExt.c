@@ -13,7 +13,7 @@ void grSstWinOpenExt(undefined4 param_1,uint param_2,uint param_3,undefined4 par
 
 {
                     /* 0x232b  78  _grSstWinOpenExt@32 */
-  FUN_1002ddd5(param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8);
+  FUN_1002df77(param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8);
   return;
 }
 

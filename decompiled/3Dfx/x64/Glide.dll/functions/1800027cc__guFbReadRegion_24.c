@@ -13,8 +13,8 @@ void _guFbReadRegion_24(uint param_1,uint param_2,int param_3,int param_4,undefi
   
                     /* 0x27cc  118  _guFbReadRegion@24
                        0x27cc  279  guFbReadRegion */
-  puVar1 = FUN_180015384();
-  FUN_180016a00((longlong)puVar1,DAT_18006c8e0,param_1,param_2,param_3,param_4,param_6,param_5);
+  puVar1 = FUN_1800153c4();
+  FUN_180016a38((longlong)puVar1,DAT_18006c8e0,param_1,param_2,param_3,param_4,param_6,param_5);
   return;
 }
 

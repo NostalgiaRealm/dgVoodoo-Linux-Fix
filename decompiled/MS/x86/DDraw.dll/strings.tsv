@@ -317,7 +317,7 @@ address	length	type	value
 10067253	16	TerminatedCString	DllCanUnloadNow
 10067263	18	TerminatedCString	DllGetClassObject
 10067275	20	TerminatedCString	ReleaseDDThreadLock
-100672bc	44	string	D:\Dev\Stuffs\Bin\Win32\Release\DDraw.pdb
+100672bc	44	string	d:\Dev\Stuffs\Bin\Win32\Release\DDraw.pdb
 10067368	8	string	.rdata
 10067378	8	string	.edata
 10067388	16	string	.rdata$voltmd
@@ -520,7 +520,7 @@ address	length	type	value
 100daa36	24	TerminatedUnicode	CompanyName
 100daa50	10	TerminatedUnicode	Dégé
 100daa62	32	TerminatedUnicode	FileDescription
-100daa84	58	TerminatedUnicode	dgVoodoo 2.87.5 - DirectDraw
+100daa84	58	TerminatedUnicode	dgVoodoo 2.87.6 - DirectDraw
 100daac6	24	TerminatedUnicode	FileVersion
 100daae0	22	TerminatedUnicode	4.7.1.3000
 100daafe	26	TerminatedUnicode	InternalName
@@ -532,7 +532,7 @@ address	length	type	value
 100dabc2	24	TerminatedUnicode	ProductName
 100dabdc	18	TerminatedUnicode	dgVoodoo
 100dabf6	30	TerminatedUnicode	ProductVersion
-100dac14	16	TerminatedUnicode	2.8.7.5
+100dac14	16	TerminatedUnicode	2.8.7.6
 100dac2a	24	TerminatedUnicode	VarFileInfo
 100dac4a	24	TerminatedUnicode	Translation
 100e0a78	382	TerminatedCString	<?xml version='1.0' encoding='UTF-8' standalone='yes'?>  <assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>    <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">      <security>        <requestedPrivileges>          <requestedExecutionLevel level='asInvoker' uiAccess='false' />        </requestedPrivileges>      </security>    </trustInfo>  </assembly>  

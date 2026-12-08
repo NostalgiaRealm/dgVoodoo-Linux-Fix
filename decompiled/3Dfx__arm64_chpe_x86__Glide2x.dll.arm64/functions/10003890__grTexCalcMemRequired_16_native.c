@@ -13,11 +13,11 @@ uint _grTexCalcMemRequired_16_native
   ulonglong extraout_x1;
   ulonglong extraout_x11;
   
-  FUN_1001ba50();
+  FUN_1001baf0();
   if (0xf < param_4) {
     param_4 = 8;
   }
-  iVar1 = FUN_1001ef08(3,extraout_x11 & 0xffffffff,extraout_x1 & 0xffffffff,param_3 & 0xffffffff,
+  iVar1 = FUN_1001efa8(3,extraout_x11 & 0xffffffff,extraout_x1 & 0xffffffff,param_3 & 0xffffffff,
                        param_4);
   return iVar1 + 7U & 0xfffffff8;
 }

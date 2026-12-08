@@ -8,7 +8,7 @@
 void GetD3DVersion(void)
 
 {
-  func_0x1004bd80();
+  func_0x1004be00();
   return;
 }
 

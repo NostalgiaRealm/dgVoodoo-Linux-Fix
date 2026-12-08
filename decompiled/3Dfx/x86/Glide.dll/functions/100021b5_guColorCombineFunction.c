@@ -12,7 +12,7 @@ void guColorCombineFunction(uint param_1)
 
 {
                     /* 0x21b5  110  _guColorCombineFunction@4 */
-  FUN_10004758(param_1);
+  FUN_1000479b(param_1);
   return;
 }
 

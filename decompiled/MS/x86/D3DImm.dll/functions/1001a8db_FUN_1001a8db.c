@@ -41,7 +41,7 @@ uint __fastcall FUN_1001a8db(int param_1)
   uint local_c;
   uint local_8;
   
-  uVar2 = FUN_100518fa(*(void **)(*(int *)(param_1 + 0xd4) + 0x15d8),3);
+  uVar2 = FUN_100519f9(*(void **)(*(int *)(param_1 + 0xd4) + 0x1618),3);
   *(uint *)(param_1 + 200) = uVar2;
   uVar6 = 0;
   if (uVar2 != 0xffffffff) {
@@ -84,7 +84,7 @@ uint __fastcall FUN_1001a8db(int param_1)
       local_74 = 0x1c;
       local_7c = local_84;
       local_70 = local_84;
-      iVar4 = FUN_10051e9c((void *)(*(int *)(param_1 + 0xcc) + 0x520),*(int *)(param_1 + 0xd0),
+      iVar4 = FUN_10051fcc((void *)(*(int *)(param_1 + 0xcc) + 0x520),*(int *)(param_1 + 0xd0),
                            local_94);
       *(int *)(param_1 + 0xbc + uVar2 * 4) = iVar4;
       if (iVar4 == 0) goto joined_r0x1001aa97;
@@ -96,12 +96,12 @@ uint __fastcall FUN_1001a8db(int param_1)
       local_44 = local_c;
       local_40 = local_c;
       do {
-        FUN_10052e4b(*(int **)(param_1 + 0xbc + uVar2 * 4),uVar6,
-                     (void *)(*(int *)(param_1 + 0xd4) + 0x1430),&local_54,
-                     (undefined4 *)&DAT_1006125c,0);
+        FUN_10052f7b(*(int **)(param_1 + 0xbc + uVar2 * 4),uVar6,
+                     (void *)(*(int *)(param_1 + 0xd4) + 0x1470),&local_54,
+                     (undefined4 *)&DAT_1006225c,0);
         uVar6 = uVar6 + 1;
       } while (uVar6 < local_8);
-      piVar3 = FUN_10051c18(*(void **)(*(int *)(param_1 + 0xd4) + 0x15d8),&local_58,
+      piVar3 = FUN_10051d48(*(void **)(*(int *)(param_1 + 0xd4) + 0x1618),&local_58,
                             *(uint *)(param_1 + 200),uVar2);
       piVar1 = *(int **)(*(int *)(param_1 + 0xcc) + 0x520 + *(int *)(param_1 + 0xd0) * 0x18);
       (**(code **)(*piVar1 + 0x48))
@@ -111,14 +111,14 @@ uint __fastcall FUN_1001a8db(int param_1)
     } while (uVar2 < 3);
   }
 LAB_1001aad3:
-  uVar2 = FUN_10052215((void *)(*(int *)(*(int *)(param_1 + 0xd4) + 0x130c) + 4),'\0');
+  uVar2 = FUN_10052345((void *)(*(int *)(*(int *)(param_1 + 0xd4) + 0x134c) + 4),'\0');
   return CONCAT31((int3)(uVar2 >> 8),(char)uVar6);
 joined_r0x1001aa97:
   for (; uVar2 != 0; uVar2 = uVar2 - 1) {
     piVar1 = *(int **)(param_1 + 0xb8 + uVar2 * 4);
     (**(code **)(*piVar1 + 8))(piVar1);
   }
-  FUN_10051a23(*(void **)(*(int *)(param_1 + 0xd4) + 0x15d8),*(uint *)(param_1 + 200),3,(int *)0x0,0
+  FUN_10051b3c(*(void **)(*(int *)(param_1 + 0xd4) + 0x1618),*(uint *)(param_1 + 200),3,(int *)0x0,0
                ,0);
   *(undefined4 *)(param_1 + 200) = 0xffffffff;
   uVar6 = 0;

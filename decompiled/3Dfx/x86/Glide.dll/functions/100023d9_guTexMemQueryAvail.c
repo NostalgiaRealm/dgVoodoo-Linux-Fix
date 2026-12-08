@@ -17,7 +17,7 @@ int guTexMemQueryAvail(int param_1)
   int iVar3;
   
                     /* 0x23d9  137  _guTexMemQueryAvail@4 */
-  this = FUN_10012ab2();
+  this = FUN_10012af0();
   iVar3 = 0;
   if (this[0x3c] != '\0') {
     piVar1 = (int *)(this + 0x38);
@@ -26,7 +26,7 @@ int guTexMemQueryAvail(int param_1)
     UNLOCK();
     if (param_1 < *(int *)(*(int *)(this + 0x1c) + 0x797)) {
       iVar2 = *(int *)(this + param_1 * 4 + 100);
-      iVar3 = FUN_10014298(this,param_1);
+      iVar3 = FUN_100142d6(this,param_1);
       iVar3 = iVar3 - iVar2;
     }
     LOCK();

@@ -12,8 +12,8 @@ void _grTexDownloadMipMap_16(int param_1,uint param_2,uint param_3,int *param_4)
   
                     /* 0x2774  75  _grTexDownloadMipMap@16
                        0x2774  175  grTexDownloadMipMap */
-  puVar1 = FUN_1800069ac();
-  FUN_1800086bc((longlong)puVar1,param_1,param_2,param_3,*param_4,param_4[1],param_4[2],param_4[3],
+  puVar1 = FUN_1800069e8();
+  FUN_1800086f0((longlong)puVar1,param_1,param_2,param_3,*param_4,param_4[1],param_4[2],param_4[3],
                 *(undefined8 **)(param_4 + 4));
   return;
 }

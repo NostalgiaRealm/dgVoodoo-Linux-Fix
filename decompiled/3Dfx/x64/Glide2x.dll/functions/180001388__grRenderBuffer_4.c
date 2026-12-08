@@ -12,8 +12,8 @@ void _grRenderBuffer_4(undefined1 param_1)
   
                     /* 0x1388  60  _grRenderBuffer@4
                        0x1388  217  grRenderBuffer */
-  puVar1 = FUN_180015044();
-  FUN_1800162a4((longlong)puVar1,param_1);
+  puVar1 = FUN_180015084();
+  FUN_1800162e4((longlong)puVar1,param_1);
   return;
 }
 

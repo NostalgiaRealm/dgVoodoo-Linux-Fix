@@ -12,7 +12,7 @@ FUN_1006a8b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_1005bf60(*(undefined4 *)(param_1 + 4),param_2,param_3,param_4,param_5,param_6);
+  uVar1 = FUN_1005bbd0(*(undefined4 *)(param_1 + 4),param_2,param_3,param_4,param_5,param_6);
   return uVar1;
 }
 

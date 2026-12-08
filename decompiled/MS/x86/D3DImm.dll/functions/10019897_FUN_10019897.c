@@ -9,7 +9,7 @@ void __fastcall FUN_10019897(int param_1)
 
 {
   if (*(int *)(param_1 + 0xc) != 0) {
-    FUN_1004fa1b(*(void **)(param_1 + 4),*(int *)(param_1 + 0x10),*(int **)(param_1 + 0xc));
+    FUN_1004fb1a(*(void **)(param_1 + 4),*(int *)(param_1 + 0x10),*(int **)(param_1 + 0xc));
     *(undefined4 *)(param_1 + 0xc) = 0;
   }
   return;

@@ -58,12 +58,12 @@ bool FUN_10002510(undefined8 param_1,int param_2)
   
   puVar11 = &DAT_100be350 + param_2 * 0x45;
   local_50 = &DAT_100be35c + param_2 * 0x45;
-  FUN_100914d0(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
+  FUN_10091620(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
   puVar1 = &DAT_100be358 + param_2 * 0x8a;
   (&DAT_100be350)[param_2 * 0x45] = 0;
   *puVar1 = 0;
   puVar30 = (uint *)((int)&DAT_100be350 + param_2 * 0x228 + 4);
-  FUN_100914d0(*(undefined4 *)(&DAT_100be35c + param_2 * 0x45));
+  FUN_10091620(*(undefined4 *)(&DAT_100be35c + param_2 * 0x45));
   local_60 = (uint *)((int)&DAT_100be35c + param_2 * 0x228 + 4);
   (&DAT_100be35c)[param_2 * 0x45] = 0;
   local_4c = &DAT_100be364 + param_2 * 0x8a;
@@ -87,7 +87,7 @@ bool FUN_10002510(undefined8 param_1,int param_2)
           if ((((int)local_90 != 0) && (local_90._4_4_ != 0)) &&
              (uVar16 = FUN_10004100(puVar11,&local_90), (uVar16 & 1) == 0)) {
             puVar30 = (uint *)local_68;
-            FUN_100914d0(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
+            FUN_10091620(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
             *(undefined4 *)(&DAT_100be350 + param_2 * 0x45) = 0;
             *puVar30 = 0;
             *local_70 = 0;
@@ -100,7 +100,7 @@ bool FUN_10002510(undefined8 param_1,int param_2)
 LAB_10002678:
       if (*puVar30 != 0) {
         if (local_58 == 1) {
-          FUN_100914d0(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
+          FUN_10091620(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
           *(undefined4 *)(&DAT_100be350 + param_2 * 0x45) = 0;
           *puVar30 = 0;
           iVar29 = 0;
@@ -172,7 +172,7 @@ LAB_100027f8:
             if (uVar6 != 0x101) goto LAB_100028a0;
             local_68 = 0x900000010;
           }
-          uVar17 = FUN_1008e158(&local_68,&local_58,0);
+          uVar17 = FUN_1008e208(&local_68,&local_58,0);
           uVar24 = (uint)uVar17;
           uVar26 = (uint)((ulonglong)uVar17 >> 0x20);
         }
@@ -336,11 +336,11 @@ LAB_10002984:
         local_80 = CONCAT44(local_80._4_4_,uVar18);
         uVar16 = FUN_10004100(puVar11,&local_90);
         if ((uVar16 & 1) == 0) {
-          FUN_100914d0(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
+          FUN_10091620(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
           *(undefined4 *)(&DAT_100be350 + param_2 * 0x45) = 0;
           *puVar30 = 0;
           *local_70 = 0;
-          FUN_100914d0(*(undefined4 *)(&DAT_100be35c + param_2 * 0x45));
+          FUN_10091620(*(undefined4 *)(&DAT_100be35c + param_2 * 0x45));
           *(undefined4 *)(&DAT_100be35c + param_2 * 0x45) = 0;
           *local_60 = 0;
           *local_4c = 0;

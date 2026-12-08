@@ -13,12 +13,12 @@ uint _grTexCalcMemRequired_16(int param_1,uint param_2,int param_3,uint param_4)
   
                     /* 0x1fc8  83  _grTexCalcMemRequired@16
                        0x1fc8  240  grTexCalcMemRequired */
-  FUN_180015044();
+  FUN_180015084();
   uVar2 = 8;
   if ((int)param_4 < 0x10) {
     uVar2 = param_4;
   }
-  iVar1 = FUN_1800178d8(3,param_1,param_2,param_3,uVar2);
+  iVar1 = FUN_180017910(3,param_1,param_2,param_3,uVar2);
   return iVar1 + 7U & 0xfffffff8;
 }
 

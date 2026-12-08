@@ -1,25 +1,22 @@
 /*
  * FUN_180015f04 at 180015f04
- * undefined8 __fastcall FUN_180015f04(longlong param_1, HWND param_2, int param_3, undefined8 param_4, undefined8 param_5, undefined4 * param_6)
- * Address ranges: 180015f04-180015f50
+ * ulonglong __fastcall FUN_180015f04(longlong param_1, undefined8 param_2, HDC param_3, int * param_4)
+ * Address ranges: 180015f04-180015f52
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8
-FUN_180015f04(longlong param_1,HWND param_2,int param_3,undefined8 param_4,undefined8 param_5,
-             undefined4 *param_6)
+ulonglong FUN_180015f04(longlong param_1,undefined8 param_2,HDC param_3,int *param_4)
 
 {
-  ULONG_PTR UVar1;
+  uint uVar1;
+  bool bVar2;
+  undefined7 extraout_var;
   
-  *param_6 = 0;
-  if (param_3 == 0x20) {
-    UVar1 = GetClassLongPtrA(param_2,-0xc);
-    if (UVar1 != 0) {
-      *(ULONG_PTR *)(param_1 + -0x20) = UVar1;
-      *param_6 = 1;
-    }
+  uVar1 = *(uint *)(param_1 + 0xa0);
+  bVar2 = FUN_18002f2a8((ulonglong)uVar1,param_2,param_3,param_4);
+  if (*param_4 == 1) {
+    FUN_18002ffe0(*(longlong *)(&DAT_180113ad0 + (ulonglong)uVar1 * 600));
   }
-  return 1;
+  return CONCAT71(extraout_var,bVar2) & 0xffffffff;
 }
 

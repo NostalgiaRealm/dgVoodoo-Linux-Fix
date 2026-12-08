@@ -13,8 +13,8 @@ void _grTexDownloadMipMapLevelPartial_40_native
   ulonglong extraout_x11;
   undefined1 auVar1 [16];
   
-  auVar1 = FUN_1001beb0();
-  FUN_1001e7d8(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
+  auVar1 = FUN_1001bf40();
+  FUN_1001e868(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
                param_3 & 0xffffffff,param_4 & 0xffffffff,param_5 & 0xffffffff,param_6 & 0xffffffff,
                param_7 & 0xffffffff,param_8);
   return;

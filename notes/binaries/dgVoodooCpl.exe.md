@@ -5,9 +5,9 @@ Control-panel executable. Start with the entry function, then use the imported d
 ## Identity
 
 - Machine/format: x64, PE32+.
-- Preferred image base: `0x140000000`; entry RVA: `0x23ec0`.
-- Supplied SHA-256: `87fb878166dcaef3e75ff170de030527c73f5c9b164c5943da13f8a97b0b75c6`.
-- Prepared SHA-256: `87fb878166dcaef3e75ff170de030527c73f5c9b164c5943da13f8a97b0b75c6`.
+- Preferred image base: `0x140000000`; entry RVA: `0x240f0`.
+- Supplied SHA-256: `db43fd68878de5a088897cc2dbabc4b2254cfc32bb29a3d2c2dc60e5512eb9a1`.
+- Prepared SHA-256: `db43fd68878de5a088897cc2dbabc4b2254cfc32bb29a3d2c2dc60e5512eb9a1`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../inventory/metadata/dgVoodooCpl.exe.json).
 
@@ -17,7 +17,7 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [x64](../../decompiled/dgVoodooCpl.exe/full_decompilation.c) | 331 | 331 | 0 | 1,289 | 2,025 |
+| [x64](../../decompiled/dgVoodooCpl.exe/full_decompilation.c) | 334 | 334 | 0 | 1,289 | 1,868 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
 

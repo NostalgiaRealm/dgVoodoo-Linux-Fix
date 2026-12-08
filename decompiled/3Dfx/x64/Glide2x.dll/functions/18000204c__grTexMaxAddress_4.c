@@ -12,8 +12,8 @@ void _grTexMaxAddress_4(int param_1)
   
                     /* 0x204c  95  _grTexMaxAddress@4
                        0x204c  252  grTexMaxAddress */
-  puVar1 = FUN_180015044();
-  FUN_180016bcc((longlong)puVar1,param_1);
+  puVar1 = FUN_180015084();
+  FUN_180016c04((longlong)puVar1,param_1);
   return;
 }
 

@@ -12,7 +12,7 @@ void _grBufferNumPending_0(void)
   
                     /* 0x1338  16  _grBufferNumPending@0
                        0x1338  173  grBufferNumPending */
-  puVar1 = FUN_180015044();
+  puVar1 = FUN_180015084();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

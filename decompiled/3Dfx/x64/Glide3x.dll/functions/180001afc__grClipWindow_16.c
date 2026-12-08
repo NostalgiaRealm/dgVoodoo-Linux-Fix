@@ -12,8 +12,8 @@ void _grClipWindow_16(int param_1,int param_2,int param_3,int param_4)
   
                     /* 0x1afc  14  _grClipWindow@16
                        0x1afc  114  grClipWindow */
-  puVar1 = FUN_1800069ac();
-  FUN_1800085b8((longlong)puVar1,param_1,param_2,param_3,param_4);
+  puVar1 = FUN_1800069e8();
+  FUN_1800085ec((longlong)puVar1,param_1,param_2,param_3,param_4);
   return;
 }
 

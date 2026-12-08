@@ -13,7 +13,7 @@ void _grAlphaTestReferenceValue_4(char param_1)
   
                     /* 0x17f8  6  _grAlphaTestReferenceValue@4
                        0x17f8  106  grAlphaTestReferenceValue */
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

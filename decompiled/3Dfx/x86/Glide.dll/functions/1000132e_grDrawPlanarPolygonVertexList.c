@@ -17,7 +17,7 @@ void grDrawPlanarPolygonVertexList(int param_1,undefined4 param_2)
   
                     /* 0x132e  33  _grDrawPlanarPolygonVertexList@8
                        0x132e  36  _grDrawPolygonVertexList@8 */
-  puVar2 = FUN_10012ab2();
+  puVar2 = FUN_10012af0();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

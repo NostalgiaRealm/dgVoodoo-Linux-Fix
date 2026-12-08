@@ -14,7 +14,7 @@ void grGlideShamelessPlug(int param_1)
   undefined *puVar1;
   
                     /* 0x2137  47  _grGlideShamelessPlug@4 */
-  puVar1 = FUN_10012760();
+  puVar1 = FUN_100127a0();
   puVar1[0x58] = param_1 != 0;
   return;
 }

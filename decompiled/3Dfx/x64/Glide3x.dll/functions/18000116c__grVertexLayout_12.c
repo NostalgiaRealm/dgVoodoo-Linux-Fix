@@ -12,8 +12,8 @@ void _grVertexLayout_12(uint param_1,undefined4 param_2,undefined4 param_3)
   
                     /* 0x116c  92  _grVertexLayout@12
                        0x116c  192  grVertexLayout */
-  puVar1 = FUN_1800069ac();
-  FUN_1800059e4((longlong)puVar1,param_1,param_2,param_3);
+  puVar1 = FUN_1800069e8();
+  FUN_180005a20((longlong)puVar1,param_1,param_2,param_3);
   return;
 }
 

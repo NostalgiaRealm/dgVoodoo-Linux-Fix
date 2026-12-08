@@ -15,8 +15,8 @@ void grLfbReadRegion(int param_1,uint param_2,uint param_3,int param_4,int param
   undefined *this;
   
                     /* 0x20b0  53  _grLfbReadRegion@28 */
-  this = FUN_10012760();
-  FUN_1001388d(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
+  this = FUN_100127a0();
+  FUN_100138cd(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
   return;
 }
 

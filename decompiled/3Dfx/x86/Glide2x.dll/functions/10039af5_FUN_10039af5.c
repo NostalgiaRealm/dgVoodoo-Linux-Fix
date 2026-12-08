@@ -1,0 +1,33 @@
+/*
+ * FUN_10039af5 at 10039af5
+ * undefined4 __fastcall FUN_10039af5(void * param_1)
+ * Address ranges: 10039af5-10039b5f
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined4 __fastcall FUN_10039af5(void *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint local_c [2];
+  
+  uVar3 = 0;
+  local_c[0] = 0;
+  EnterCriticalSection((LPCRITICAL_SECTION)((int)param_1 + 0x1c));
+  iVar1 = FUN_10039d56(param_1,(uint *)&stack0x00000004);
+  if (iVar1 != 0) {
+    iVar2 = FUN_10039de0((void *)(iVar1 + 4),local_c);
+    if (iVar2 == 0) {
+      local_c[0] = 0xffffffff;
+      iVar2 = FUN_10039de0((void *)(iVar1 + 4),local_c);
+      if (iVar2 == 0) goto LAB_10039b4e;
+    }
+    uVar3 = *(undefined4 *)(iVar2 + 0xc);
+  }
+LAB_10039b4e:
+  LeaveCriticalSection((LPCRITICAL_SECTION)((int)param_1 + 0x1c));
+  return uVar3;
+}
+

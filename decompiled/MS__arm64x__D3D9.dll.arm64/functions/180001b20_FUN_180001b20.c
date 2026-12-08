@@ -16,8 +16,8 @@ void FUN_180001b20(longlong param_1,undefined8 *param_2)
   longlong *plVar6;
   uint uVar7;
   
-  plVar3 = DAT_18024de60;
-  uVar4 = (**(code **)(*DAT_18024de60 + 0x50))(DAT_18024de60,&DAT_180229468);
+  plVar3 = DAT_18024de80;
+  uVar4 = (**(code **)(*DAT_18024de80 + 0x50))(DAT_18024de80,&DAT_180229468);
   if (uVar4 != 0) {
     iVar5 = (**(code **)*param_2)(param_2);
     if (iVar5 == 0) {

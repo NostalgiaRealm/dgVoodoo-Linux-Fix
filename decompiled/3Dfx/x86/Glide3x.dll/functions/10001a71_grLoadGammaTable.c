@@ -15,8 +15,8 @@ void grLoadGammaTable(undefined4 param_1,int param_2,int param_3,int param_4)
   undefined4 extraout_var;
   
                     /* 0x1a71  58  _grLoadGammaTable@16 */
-  this = FUN_1000504c();
-  FUN_10004c9b(this,extraout_var,param_2,param_3,param_4);
+  this = FUN_1000508f();
+  FUN_10004cde(this,extraout_var,param_2,param_3,param_4);
   return;
 }
 

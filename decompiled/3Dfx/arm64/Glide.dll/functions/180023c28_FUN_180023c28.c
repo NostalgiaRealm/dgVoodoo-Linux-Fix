@@ -1,40 +1,57 @@
 /*
  * FUN_180023c28 at 180023c28
- * float __cdecl FUN_180023c28(longlong param_1, uint param_2, byte param_3, uint param_4)
- * Address ranges: 180023c28-180023ccb
+ * undefined __cdecl FUN_180023c28(longlong param_1, undefined8 param_2, int * param_3)
+ * Address ranges: 180023c28-180023d23
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-float FUN_180023c28(longlong param_1,uint param_2,byte param_3,uint param_4)
+void FUN_180023c28(longlong param_1,undefined8 param_2,int *param_3)
 
 {
   uint uVar1;
-  float fVar2;
+  int iVar2;
+  undefined8 uVar3;
+  longlong lVar4;
+  longlong lVar5;
+  undefined4 *extraout_x8;
+  int extraout_w9;
   
-  if ((*(int *)(param_1 + 0x29a0) - 2U & 0xfffffffd) == 0) {
-    fVar2 = 1.0000153 -
-            1.0000153 /
-            ((float)(1 << (ulonglong)(ushort)((ushort)param_4 >> 0xc)) *
-            (float)(param_4 & 0xfff | 0x1000) * 0.00024414062);
+  uVar3 = FUN_180023bf0(param_1,*(int *)(param_1 + 0x2984));
+  iVar2 = *(int *)(param_1 + 0x2988);
+  *extraout_x8 = (int)uVar3;
+  uVar3 = FUN_180023bf0(uVar3,iVar2);
+  *param_3 = (int)uVar3;
+  if (extraout_w9 == -1) {
+    lVar4 = 0;
   }
   else {
-    fVar2 = (float)(param_4 & 0xffff) / 65535.0;
+    lVar4 = (**(code **)(**(longlong **)(param_1 + 0x3180) + 0x58))
+                      (*(longlong **)(param_1 + 0x3180),extraout_w9);
   }
-  if (*(char *)(param_1 + 0x113) == '\0') {
-    uVar1 = 0xf8fcf8ff;
+  if (*param_3 == -1) {
+    lVar5 = 0;
   }
   else {
-    if (*(char *)(param_1 + 0x113) != '\x01') goto LAB_180023c9c;
-    uVar1 = 0xfcfef8fc;
+    lVar5 = (**(code **)(**(longlong **)(param_1 + 0x3180) + 0x58))();
   }
-  param_2 = param_2 & uVar1;
-LAB_180023c9c:
-  *(uint *)(param_1 + 0x2c24) = param_2 >> 0x10 & 0xff;
-  *(uint *)(param_1 + 0x2c28) = param_2 >> 8 & 0xff;
-  *(uint *)(param_1 + 0x2c2c) = (uint)param_3;
-  *(uint *)(param_1 + 0x2c1c) = param_4;
-  *(uint *)(param_1 + 0x2c20) = param_2 >> 0x18;
-  *(undefined1 *)(param_1 + 0x3170) = 1;
-  return fVar2;
+  if (lVar4 != 0) {
+    *(byte *)(lVar4 + 0x4a) = *(byte *)(lVar4 + 0x4a) | 2;
+  }
+  if (lVar5 != 0) {
+    *(byte *)(lVar5 + 0x4a) = *(byte *)(lVar5 + 0x4a) | 2;
+  }
+  if (lVar4 == 0) {
+    lVar4 = lVar5;
+  }
+  if (lVar4 != 0) {
+    uVar1 = *(uint *)(lVar4 + 0x24);
+    if ((*(float *)(param_1 + 0x2bf0) != (float)*(uint *)(lVar4 + 0x20)) ||
+       (*(float *)(param_1 + 0x2bf4) != (float)uVar1)) {
+      *(float *)(param_1 + 0x2bf0) = (float)*(uint *)(lVar4 + 0x20);
+      *(float *)(param_1 + 0x2bf4) = (float)uVar1;
+      *(undefined1 *)(param_1 + 0x3170) = 1;
+    }
+  }
+  return;
 }
 

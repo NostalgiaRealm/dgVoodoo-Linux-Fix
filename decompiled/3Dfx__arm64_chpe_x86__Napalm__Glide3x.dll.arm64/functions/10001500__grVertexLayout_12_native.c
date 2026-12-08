@@ -17,7 +17,7 @@ void _grVertexLayout_12_native(undefined8 param_1,undefined4 param_2,undefined4 
   code *extraout_w11_00;
   int iVar6;
   
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   switch(extraout_w11) {
   case 1:
     iVar6 = 0;

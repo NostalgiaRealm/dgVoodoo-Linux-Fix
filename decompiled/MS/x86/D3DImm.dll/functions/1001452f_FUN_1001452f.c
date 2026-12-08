@@ -14,18 +14,18 @@ void __fastcall FUN_1001452f(int param_1)
   uint uVar1;
   
   if (*(void **)(param_1 + 0x130) != (void *)0x0) {
-    FUN_1004f9b0(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),*(int **)(param_1 + 300));
-    FUN_1004f9b0(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),*(int **)(param_1 + 0x128));
-    FUN_1004f9b0(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),*(int **)(param_1 + 0x124));
-    FUN_1004f7df(extraout_ECX,extraout_ECX,(int *)(param_1 + 0x120),(int *)(param_1 + 0x11c));
-    FUN_1004f8d0(extraout_ECX_00,extraout_ECX_00,param_1 + 0xe4);
-    FUN_1004f6ee(extraout_ECX_01,extraout_ECX_01,param_1 + 0x6c);
+    FUN_1004faaf(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),*(int **)(param_1 + 300));
+    FUN_1004faaf(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),*(int **)(param_1 + 0x128));
+    FUN_1004faaf(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),*(int **)(param_1 + 0x124));
+    FUN_1004f8de(extraout_ECX,extraout_ECX,(int *)(param_1 + 0x120),(int *)(param_1 + 0x11c));
+    FUN_1004f9cf(extraout_ECX_00,extraout_ECX_00,param_1 + 0xe4);
+    FUN_1004f7ed(extraout_ECX_01,extraout_ECX_01,param_1 + 0x6c);
     uVar1 = 0;
     do {
-      thunk_FUN_1005c76c(*(LPVOID *)(param_1 + 4 + uVar1 * 4));
+      thunk_FUN_1005c92c(*(LPVOID *)(param_1 + 4 + uVar1 * 4));
       uVar1 = uVar1 + 1;
     } while (uVar1 < 0xd);
-    FUN_1004f60d(*(int **)(param_1 + 0x130));
+    FUN_1004f70c(*(int **)(param_1 + 0x130));
     *(undefined4 *)(param_1 + 0x130) = 0;
     *(undefined4 *)(param_1 + 0x138) = 0;
   }

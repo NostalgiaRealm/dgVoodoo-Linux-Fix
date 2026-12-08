@@ -1,17 +1,33 @@
 /*
  * FUN_180199000 at 180199000
  * undefined FUN_180199000(void)
- * Address ranges: 180199000-180199037
+ * Address ranges: 180199000-180199047
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ * Analysis note: Recovered candidate function at an already-decoded orphan instruction range referenced by aligned pointer(s) in non-executable PE data. Exact pointer locations are in inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences; instruction bytes unchanged.
  */
 
-undefined8 FUN_180199000(undefined8 param_1,ulonglong param_2)
+/* Recovered candidate function at an already-decoded orphan instruction range referenced by aligned
+   pointer(s) in non-executable PE data. Exact pointer locations are in
+   inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences;
+   instruction bytes unchanged. */
+
+void FUN_180199000(longlong param_1,int param_2,int param_3,uint param_4)
 
 {
-  FUN_180199040();
-  if ((param_2 & 1) != 0) {
-    FUN_1802229d8(param_1,0x170);
+  uint uVar1;
+  byte bVar2;
+  ulonglong uVar3;
+  
+  uVar1 = param_2 + param_3 * 0x10;
+  param_1 = param_1 + ((ulonglong)(uVar1 >> 6) + 2) * 8;
+  uVar3 = (ulonglong)(uVar1 >> 3) & 7;
+  if ((param_4 & 1) == 0) {
+    bVar2 = *(byte *)(param_1 + uVar3) & ((byte)(1 << ((ulonglong)uVar1 & 7)) ^ 0xff);
   }
-  return param_1;
+  else {
+    bVar2 = *(byte *)(param_1 + uVar3) | (byte)(1 << ((ulonglong)uVar1 & 7));
+  }
+  *(byte *)(param_1 + uVar3) = bVar2;
+  return;
 }
 

@@ -13,8 +13,8 @@ void _grLfbReadRegion_28(int param_1,uint param_2,uint param_3,int param_4,int p
   
                     /* 0x29c8  60  _grLfbReadRegion@28
                        0x29c8  221  grLfbReadRegion */
-  puVar1 = FUN_180015384();
-  FUN_180016a00((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
+  puVar1 = FUN_1800153c4();
+  FUN_180016a38((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
   return;
 }
 

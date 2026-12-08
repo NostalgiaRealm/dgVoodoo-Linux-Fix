@@ -32,7 +32,7 @@ FUN_100190b0(void *this,uint param_1,undefined4 param_2,undefined4 param_3,int *
     if ((int)((ulonglong)uVar13 * 0x18 >> 0x20) != 0) {
       SVar9 = 0xffffffff;
     }
-    iVar10 = FUN_1005c789(SVar9);
+    iVar10 = FUN_1005c949(SVar9);
     iVar3 = iVar10;
     if (iVar10 != 0) {
       for (; uVar13 != 0; uVar13 = uVar13 - 1) {
@@ -60,7 +60,7 @@ FUN_100190b0(void *this,uint param_1,undefined4 param_2,undefined4 param_3,int *
           uVar13 = uVar12;
         } while (uVar12 < *(uint *)((int)this + 4));
       }
-      thunk_FUN_1005c76c(*(LPVOID *)this);
+      thunk_FUN_1005c92c(*(LPVOID *)this);
       *(int *)this = iVar10;
       *(int *)((int)this + 4) = *(int *)((int)this + 4) << 1;
     }
@@ -86,7 +86,7 @@ FUN_100190b0(void *this,uint param_1,undefined4 param_2,undefined4 param_3,int *
   puVar11 = (undefined8 *)(*(int *)this + 8 + iVar10);
   *puVar11 = *(undefined8 *)param_4;
   *(int *)(puVar11 + 1) = param_4[2];
-  uVar13 = FUN_1003072b(*param_4,(int)local_1ec);
+  uVar13 = FUN_1003082b(*param_4,(int)local_1ec);
   param_1 = 0;
   piVar4 = *(int **)(local_8[4] * 0x1510 + 0x510 + local_8[3]);
   (**(code **)(*piVar4 + 0x2c))

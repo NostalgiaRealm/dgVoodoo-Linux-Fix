@@ -8,9 +8,9 @@
 void __fastcall FUN_1000175c(undefined4 *param_1)
 
 {
-  param_1[0x30] = &PTR_LAB_100d4840;
-  *param_1 = &PTR_D3DPERF_SetOptions_100d4d20;
-  FUN_10013bff(param_1);
+  param_1[0x30] = &PTR_LAB_100d5840;
+  *param_1 = &PTR_D3DPERF_SetOptions_100d5d20;
+  FUN_10013cdc(param_1);
   return;
 }
 

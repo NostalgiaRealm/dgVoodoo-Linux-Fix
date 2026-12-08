@@ -30,7 +30,7 @@ uint _guTexAllocateMemory_60_native
   uint uVar15;
   undefined4 in_stack_00000028;
   
-  uVar12 = FUN_1001beb0();
+  uVar12 = FUN_1001bf40();
   uVar13 = uVar12 & 0xffffffff;
   iVar10 = (int)uVar12;
   uVar15 = 0xffffffff;
@@ -52,9 +52,9 @@ uint _guTexAllocateMemory_60_native
       if (uVar6 < 0x400) {
         puVar3 = (uint *)(iVar10 + (param_2 + 0x19) * 4);
         puVar14 = puVar3;
-        iVar10 = FUN_1001f388(extraout_w11,param_8,param_9,param_10,param_6);
+        iVar10 = FUN_1001f418(extraout_w11,param_8,param_9,param_10,param_6);
         uVar4 = iVar10 + *puVar14 + 7 & 0xfffffff8;
-        uVar11 = FUN_1001e690(uVar13 & 0xffffffff,param_2);
+        uVar11 = FUN_1001e720(uVar13 & 0xffffffff,param_2);
         if (uVar4 <= uVar11) {
           puVar7 = (undefined8 *)(iVar5 + uVar6 * 0xc4);
           *puVar7 = 0x100000000;

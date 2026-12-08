@@ -1,0 +1,18 @@
+/*
+ * FUN_10029410 at 10029410
+ * undefined FUN_10029410(void)
+ * Address ranges: 10029410-1002944f
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_10029410(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  code *extraout_w11;
+  
+  uVar1 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)(param_1,param_2);
+  (*extraout_w11)(uVar1);
+  return;
+}
+

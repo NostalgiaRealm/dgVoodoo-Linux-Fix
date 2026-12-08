@@ -27,7 +27,7 @@ FUN_10008459(void *this,uint param_1,undefined4 param_2,undefined4 param_3,undef
     else {
       iVar5 = iVar5 * 2;
     }
-    iVar1 = FUN_1005c789(iVar5 * 0xa0 + 0xf);
+    iVar1 = FUN_1005c949(iVar5 * 0xa0 + 0xf);
     if (iVar1 != 0) {
       uVar6 = 0;
       uVar3 = iVar1 + 0xfU & 0xfffffff0;
@@ -44,7 +44,7 @@ FUN_10008459(void *this,uint param_1,undefined4 param_2,undefined4 param_3,undef
           }
         } while (uVar6 < *(uint *)((int)this + 8));
       }
-      thunk_FUN_1005c76c(*(LPVOID *)this);
+      thunk_FUN_1005c92c(*(LPVOID *)this);
       *(int *)this = iVar1;
       *(uint *)((int)this + 4) = uVar3;
       *(int *)((int)this + 0xc) = iVar5;

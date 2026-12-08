@@ -1,7 +1,7 @@
 dialog_id	language	control_id	class	title_json	template_offset
 103	1033	1	BUTTON	"OK"	0x5c
 103	1033	4294967295	STATIC	"dgVoodoo Graphics API Layer by Dege, (c) 2013-2026"	0x80
-103	1033	4294967295	STATIC	"v2.87.5"	0x104
+103	1033	4294967295	STATIC	"v2.87.6"	0x104
 103	1033	4294967295	STATIC	"Further credits:"	0x134
 103	1033	4294967295	STATIC	"Mini crt by Chris Benshoof"	0x174
 103	1033	4294967295	STATIC	"http://www.benshoof.org/blog/minicrt"	0x1c8

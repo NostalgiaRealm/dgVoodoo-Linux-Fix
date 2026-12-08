@@ -14,12 +14,12 @@ void _grTexChromaModeExt_8(int param_1,int param_2)
   
                     /* 0x19b4  70  _grTexChromaModeExt@8
                        0x19b4  170  grTexChromaModeExt */
-  pWVar3 = (WNDPROC)FUN_1800069ac();
+  pWVar3 = (WNDPROC)FUN_1800069e8();
   if (pWVar3[100] != (WNDPROC)0x0) {
     LOCK();
     *(int *)(pWVar3 + 0x60) = *(int *)(pWVar3 + 0x60) + 1;
     UNLOCK();
-    bVar2 = FUN_180006754(pWVar3,2);
+    bVar2 = FUN_180006790(pWVar3,2);
     if (bVar2) {
       plVar1 = *(longlong **)(pWVar3 + 0x18);
       if (param_2 != *(int *)((longlong)param_1 * 0x55 + 0x1c6 + (longlong)plVar1)) {

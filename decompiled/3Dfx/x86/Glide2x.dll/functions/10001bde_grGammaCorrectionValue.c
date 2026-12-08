@@ -15,13 +15,13 @@ void grGammaCorrectionValue(void)
   undefined *puVar2;
   
                     /* 0x1bde  42  _grGammaCorrectionValue@4 */
-  puVar2 = FUN_10012760();
+  puVar2 = FUN_100127a0();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();
-    FUN_10019df7((undefined4 *)(*(int *)(puVar2 + 0xc) + 0x1158));
+    FUN_10019e53((undefined4 *)(*(int *)(puVar2 + 0xc) + 0x1158));
     (**(code **)(**(int **)(puVar2 + 0xc) + 0x30))(*(int **)(puVar2 + 0xc) + 0x456);
     LOCK();
     *piVar1 = *piVar1 + -1;

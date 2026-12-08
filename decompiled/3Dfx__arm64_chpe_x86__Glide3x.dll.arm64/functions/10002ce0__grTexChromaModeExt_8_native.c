@@ -17,7 +17,7 @@ void _grTexChromaModeExt_8_native(int param_1,int param_2)
   ulonglong uVar7;
   code *extraout_w11;
   
-  iVar4 = FUN_100093b8();
+  iVar4 = FUN_10009450();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -29,8 +29,8 @@ void _grTexChromaModeExt_8_native(int param_1,int param_2)
       }
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
-    uVar7 = FUN_10009ae0(iVar4);
-    if (((uVar7 & 1) != 0) && (iVar5 = FUN_1000ae88(iVar4), (&DAT_100a23f4)[iVar5 * 0x18] != '\0'))
+    uVar7 = FUN_10009b78(iVar4);
+    if (((uVar7 & 1) != 0) && (iVar5 = FUN_1000af20(iVar4), (&DAT_100a23f4)[iVar5 * 0x18] != '\0'))
     {
       if (param_2 != *(int *)(*(int *)(iVar4 + 0xc) + param_1 * 0x55 + 0x1b6)) {
         uVar6 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();

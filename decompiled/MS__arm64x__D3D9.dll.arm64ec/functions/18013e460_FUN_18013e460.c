@@ -26,21 +26,21 @@ undefined8 FUN_18013e460(longlong param_1,ulonglong param_2,ulonglong param_3,un
   if (*(int *)(param_1 + 0x30) == 1) {
     if ((param_2 & 1) == 0) {
       if ((param_3 & 1) == 0) {
-        uVar3 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+        uVar3 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
         (*extraout_x11_00)(uVar3,*(undefined8 *)(param_1 + 0x20));
-        uVar3 = (*(code *)puVar1)(0x180224000);
+        uVar3 = (*(code *)puVar1)(0x180225000);
         iVar2 = (*extraout_x11_01)(uVar3,*(undefined8 *)(param_1 + 0x20),0,0,0);
         while (iVar2 == 1) {
           uVar3 = (*(code *)puVar1)();
           iVar2 = (*extraout_x11_02)(uVar3,*(undefined8 *)(param_1 + 0x20),0,0,0);
         }
       }
-      uVar3 = (*(code *)puVar1)(0x180224000);
+      uVar3 = (*(code *)puVar1)(0x180225000);
       uVar4 = 5;
       pcVar5 = extraout_x11_03;
     }
     else {
-      uVar3 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+      uVar3 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
       uVar4 = 4;
       pcVar5 = extraout_x11;
     }

@@ -1,16 +1,17 @@
 /*
  * FUN_180060b98 at 180060b98
- * uint __cdecl FUN_180060b98(byte * param_1, undefined8 * param_2, uint param_3)
- * Address ranges: 180060b98-180060b9f
+ * LPCSTR __cdecl FUN_180060b98(LPCSTR param_1)
+ * Address ranges: 180060b98-180060bd7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-uint FUN_180060b98(byte *param_1,undefined8 *param_2,uint param_3)
+LPCSTR FUN_180060b98(LPCSTR param_1)
 
 {
-  uint uVar1;
+  DWORD cchLength;
   
-  uVar1 = FUN_180060ba8(param_1,param_2,param_3,0);
-  return uVar1;
+  cchLength = lstrlenA(param_1);
+  CharLowerBuffA(param_1,cchLength);
+  return param_1;
 }
 

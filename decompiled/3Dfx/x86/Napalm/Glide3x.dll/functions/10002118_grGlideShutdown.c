@@ -14,8 +14,8 @@ void grGlideShutdown(void)
   undefined *puVar1;
   
                     /* 0x2118  57  _grGlideShutdown@0 */
-  puVar1 = FUN_10005411();
-  FUN_100060ef(puVar1);
+  puVar1 = FUN_10005454();
+  FUN_10006132(puVar1);
   return;
 }
 

@@ -13,8 +13,8 @@ void _grTexDownloadTablePartial_20
   
                     /* 0x23bc  96  _grTexDownloadTablePartial@20
                        0x23bc  257  grTexDownloadTablePartial */
-  puVar1 = FUN_180015384();
-  FUN_180017a10((longlong)puVar1,param_1,param_2,param_3,param_4,param_5);
+  puVar1 = FUN_1800153c4();
+  FUN_180017a48((longlong)puVar1,param_1,param_2,param_3,param_4,param_5);
   return;
 }
 

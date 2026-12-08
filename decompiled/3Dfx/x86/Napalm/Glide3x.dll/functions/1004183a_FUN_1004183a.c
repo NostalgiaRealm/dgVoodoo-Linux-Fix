@@ -1,18 +1,54 @@
 /*
  * FUN_1004183a at 1004183a
- * undefined __thiscall FUN_1004183a(void * this, int param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4)
- * Address ranges: 1004183a-10041856
+ * bool __stdcall FUN_1004183a(HMODULE param_1, uint param_2, int param_3, int param_4)
+ * Address ranges: 1004183a-100418e6
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall
-FUN_1004183a(void *this,int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+bool FUN_1004183a(HMODULE param_1,uint param_2,int param_3,int param_4)
 
 {
-  int *piVar1;
+  ushort uVar1;
+  bool bVar2;
+  DWORD DVar3;
+  undefined4 *puVar4;
+  int *piVar5;
+  uint uVar6;
   
-  piVar1 = *(int **)(param_1 * 0x18 + (int)this);
-  (**(code **)(*piVar1 + 0x48))(piVar1,param_2,param_3,param_4);
-  return;
+  uVar6 = 0;
+  bVar2 = true;
+  if (param_2 != 0) {
+    do {
+      if (!bVar2) goto LAB_100418c2;
+      *(undefined4 *)(param_4 + uVar6 * 4) = 0;
+      uVar1 = *(ushort *)(param_3 + uVar6 * 2);
+      if (uVar1 != 0) {
+        DVar3 = FUN_100556d0(param_1,(LPCWSTR)(uint)uVar1,L"RT_CUSTOM");
+        puVar4 = FUN_10055760(param_1,(LPCWSTR)(uint)*(ushort *)(param_3 + uVar6 * 2),L"RT_CUSTOM");
+        if (puVar4 != (undefined4 *)0x0) {
+          piVar5 = FUN_1004d173(DVar3,puVar4);
+          *(int **)(param_4 + uVar6 * 4) = piVar5;
+          thunk_FUN_10055966(puVar4);
+          if (*(int *)(param_4 + uVar6 * 4) != 0) goto LAB_100418b8;
+        }
+        bVar2 = false;
+      }
+LAB_100418b8:
+      uVar6 = uVar6 + 1;
+    } while (uVar6 < param_2);
+    if (bVar2 == false) {
+LAB_100418c2:
+      uVar6 = 0;
+      do {
+        piVar5 = *(int **)(param_4 + uVar6 * 4);
+        if (piVar5 != (int *)0x0) {
+          (**(code **)(*piVar5 + 8))(piVar5);
+          *(undefined4 *)(param_4 + uVar6 * 4) = 0;
+        }
+        uVar6 = uVar6 + 1;
+      } while (uVar6 < param_2);
+    }
+  }
+  return bVar2;
 }
 

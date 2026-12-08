@@ -21,9 +21,9 @@ byte FUN_180001390(longlong param_1)
   ulonglong uVar11;
   uint uVar12;
   
-  plVar2 = DAT_180111f20;
+  plVar2 = DAT_180112f20;
   uVar9 = -(ulonglong)(param_1 != 0) & param_1 + 0x6820U;
-  uVar5 = (**(code **)(*DAT_180111f20 + 0x50))(DAT_180111f20,&DAT_1800fd580);
+  uVar5 = (**(code **)(*DAT_180112f20 + 0x50))(DAT_180112f20,&DAT_1800fe580);
   uVar12 = 0;
   while( true ) {
     if (uVar5 <= uVar12) {
@@ -44,12 +44,12 @@ byte FUN_180001390(longlong param_1)
         plVar2 = *(longlong **)(*(longlong *)(param_1 + 0x6828) + uVar11 * 8);
         (**(code **)(*plVar2 + 8))(plVar2,uVar9);
       }
-      FUN_1800fbcf0(*(LPVOID *)(param_1 + 0x6828));
+      FUN_1800fc3d0(*(LPVOID *)(param_1 + 0x6828));
       *(undefined8 *)(param_1 + 0x6828) = 0;
       *(undefined8 *)(param_1 + 0x6830) = 0;
       return 0;
     }
-    lVar6 = (**(code **)(*plVar2 + 0x58))(plVar2,&DAT_1800fd580,uVar12);
+    lVar6 = (**(code **)(*plVar2 + 0x58))(plVar2,&DAT_1800fe580,uVar12);
     if (lVar6 == 0) break;
     iVar1 = *(int *)(param_1 + 0x6834);
     if (*(int *)(param_1 + 0x6830) == iVar1) {
@@ -63,13 +63,13 @@ byte FUN_180001390(longlong param_1)
       if (SUB168(ZEXT816(8) * auVar3,8) != 0) {
         uVar7 = 0xffffffffffffffff;
       }
-      puVar8 = (undefined8 *)thunk_FUN_1800fbccc(uVar7);
+      puVar8 = (undefined8 *)thunk_FUN_1800fc3ac(uVar7);
       if (puVar8 == (undefined8 *)0x0) {
         return 0;
       }
-      FUN_1800fbec0(puVar8,*(undefined8 **)(param_1 + 0x6828),
+      FUN_1800fc5a0(puVar8,*(undefined8 **)(param_1 + 0x6828),
                     (ulonglong)*(uint *)(param_1 + 0x6834) << 3);
-      FUN_1800fbcf0(*(LPVOID *)(param_1 + 0x6828));
+      FUN_1800fc3d0(*(LPVOID *)(param_1 + 0x6828));
       *(undefined8 **)(param_1 + 0x6828) = puVar8;
       *(int *)(param_1 + 0x6834) = (int)uVar11;
     }

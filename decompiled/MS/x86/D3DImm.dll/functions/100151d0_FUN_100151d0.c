@@ -156,7 +156,7 @@ undefined4 __fastcall FUN_100151d0(PRTL_CRITICAL_SECTION_DEBUG param_1)
           auStack_64[0] = 0;
           (**(code **)(*(int *)param_1[0xf4].ContentionCount + 0x68))
                     (&uStack_70,(int)&uStack_70 + 4,&uStack_68,auStack_64);
-          FUN_1004fd37((void *)param_1[0xea].EntryCount,param_1->EntryCount,0x1a,4,(int)&uStack_70);
+          FUN_1004fe36((void *)param_1[0xea].EntryCount,param_1->EntryCount,0x1a,4,(int)&uStack_70);
           uStack_a0._0_3_ = CONCAT12(1,(ushort)uStack_a0);
         }
         else {
@@ -306,7 +306,7 @@ LAB_1001566d:
         if (((*(char *)((int)&p_Var37[200].Flags + 1) == '\0') ||
             (*(char *)((int)&p_Var37[200].ProcessLocksList.Flink + 1) == '\0')) ||
            (p_Var28 != (PRTL_CRITICAL_SECTION_DEBUG)0x1)) {
-          pDVar42 = (DWORD *)(DVar23 + (*(int *)(&DAT_1005e848 + (int)p_Var28 * 4) + 0x1b + iVar35)
+          pDVar42 = (DWORD *)(DVar23 + (*(int *)(&DAT_1005f848 + (int)p_Var28 * 4) + 0x1b + iVar35)
                                        * 4);
         }
         else {
@@ -454,11 +454,11 @@ LAB_10015707:
   }
   if ((*(char *)((int)&param_1[0xe9].Flags + 1) != '\0') || (local_74 != param_1)) {
     if (*(char *)((int)&param_1[200].CriticalSection + 1) == '\0') {
-      FUN_1004fd37((void *)param_1[0xea].EntryCount,param_1->EntryCount,0x18,1,
+      FUN_1004fe36((void *)param_1[0xea].EntryCount,param_1->EntryCount,0x18,1,
                    (int)&param_1[0xee].ContentionCount);
-      FUN_1004fd37((void *)param_1[0xea].EntryCount,param_1->EntryCount,0,8,
+      FUN_1004fe36((void *)param_1[0xea].EntryCount,param_1->EntryCount,0,8,
                    (int)&param_1[0xef].ContentionCount);
-      FUN_1004fd37((void *)param_1[0xea].EntryCount,param_1->EntryCount,8,8,
+      FUN_1004fe36((void *)param_1[0xea].EntryCount,param_1->EntryCount,8,8,
                    (int)&param_1[0xf0].ContentionCount);
       pDVar42 = &param_1[0xf1].ContentionCount;
       iVar35 = 0x10;
@@ -480,12 +480,12 @@ LAB_10015707:
       uStack_1c = 0;
       uStack_18 = 0;
       uStack_14 = 0;
-      FUN_1004fd37((void *)param_1[0xea].EntryCount,param_1->EntryCount,8,8,(int)&DStack_50);
+      FUN_1004fe36((void *)param_1[0xea].EntryCount,param_1->EntryCount,8,8,(int)&DStack_50);
       DStack_50 = param_1[0xf2].ContentionCount;
       pDVar42 = &DStack_50;
       iVar35 = 0;
     }
-    FUN_1004fd37((void *)param_1[0xea].EntryCount,param_1->EntryCount,iVar35,8,(int)pDVar42);
+    FUN_1004fe36((void *)param_1[0xea].EntryCount,param_1->EntryCount,iVar35,8,(int)pDVar42);
     *(undefined1 *)((int)&param_1[0xe9].Flags + 1) = 0;
   }
   p_Var37 = local_7c;
@@ -625,7 +625,7 @@ LAB_10015707:
           if ((int)((ulonglong)lVar6 >> 0x20) != 0) {
             SVar29 = 0xffffffff;
           }
-          p_Stack_84 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c789(SVar29);
+          p_Stack_84 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c949(SVar29);
           if (p_Stack_84 != (PRTL_CRITICAL_SECTION_DEBUG)0x0) {
             p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)0x0;
             if (*(int *)((int)&p_Var28[0x41].CriticalSection + DStack_94) != 0) {
@@ -674,7 +674,7 @@ LAB_10015707:
               } while (p_Var37 < *(PRTL_CRITICAL_SECTION_DEBUG *)
                                   ((int)&p_Var28[0x41].CriticalSection + DStack_94));
             }
-            thunk_FUN_1005c76c(*(LPVOID *)((int)&p_Var28[0x41].Type + DStack_94));
+            thunk_FUN_1005c92c(*(LPVOID *)((int)&p_Var28[0x41].Type + DStack_94));
             piVar30 = (int *)((int)&p_Var28[0x41].CriticalSection + DStack_94);
             *piVar30 = *piVar30 << 1;
             *(PRTL_CRITICAL_SECTION_DEBUG *)((int)&p_Var28[0x41].Type + DStack_94) = p_Stack_84;
@@ -879,7 +879,7 @@ LAB_10015707:
           if ((int)((ulonglong)lVar6 >> 0x20) != 0) {
             SVar29 = 0xffffffff;
           }
-          p_Stack_84 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c789(SVar29);
+          p_Stack_84 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c949(SVar29);
           if (p_Stack_84 != (PRTL_CRITICAL_SECTION_DEBUG)0x0) {
             p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)0x0;
             if (*(int *)((int)&p_Var28[0x41].CriticalSection + DStack_94) != 0) {
@@ -928,7 +928,7 @@ LAB_10015707:
               } while (p_Var47 < *(PRTL_CRITICAL_SECTION_DEBUG *)
                                   ((int)&p_Var28[0x41].CriticalSection + DStack_94));
             }
-            thunk_FUN_1005c76c(*(LPVOID *)((int)&p_Var28[0x41].Type + DStack_94));
+            thunk_FUN_1005c92c(*(LPVOID *)((int)&p_Var28[0x41].Type + DStack_94));
             piVar30 = (int *)((int)&p_Var28[0x41].CriticalSection + DStack_94);
             *piVar30 = *piVar30 << 1;
             *(PRTL_CRITICAL_SECTION_DEBUG *)((int)&p_Var28[0x41].Type + DStack_94) = p_Stack_84;
@@ -1127,7 +1127,7 @@ LAB_100163ca:
         if ((int)((ulonglong)lVar6 >> 0x20) != 0) {
           SVar29 = 0xffffffff;
         }
-        p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c789(SVar29);
+        p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c949(SVar29);
         if (p_Stack_a4 != (PRTL_CRITICAL_SECTION_DEBUG)0x0) {
           uVar24 = 0;
           if (*(int *)(DVar23 + 0x838 + (int)p_Var28) != 0) {
@@ -1148,7 +1148,7 @@ LAB_100163ca:
               p_Var28 = p_Stack_9c;
             } while (uVar24 < *(uint *)((int)&p_Stack_9c[0x41].Flags + DStack_94));
           }
-          thunk_FUN_1005c76c(*(LPVOID *)((int)&p_Var47[0x41].ContentionCount + DVar34));
+          thunk_FUN_1005c92c(*(LPVOID *)((int)&p_Var47[0x41].ContentionCount + DVar34));
           piVar30 = (int *)((int)&p_Var47[0x41].Flags + DVar34);
           *piVar30 = *piVar30 << 1;
           *(PRTL_CRITICAL_SECTION_DEBUG *)((int)&p_Var47[0x41].ContentionCount + DVar34) =
@@ -1216,7 +1216,7 @@ LAB_100163ca:
   }
   if ((*(char *)((int)&param_1[0xe9].CreatorBackTraceIndexHigh + 1) != '\0') ||
      (local_74 != param_1)) {
-    pWVar43 = (WORD *)&DAT_10061260;
+    pWVar43 = (WORD *)&DAT_10062260;
     if (*(char *)((int)&param_1[200].CriticalSection + 1) == '\0') {
       pWVar43 = &param_1[0x1a].CreatorBackTraceIndexHigh;
     }
@@ -1240,10 +1240,10 @@ LAB_100163ca:
     piVar30 = (int *)(DStack_94 + 0x85c + (int)p_Stack_9c);
     if ((PRTL_CRITICAL_SECTION_DEBUG)0xff < local_8c) {
       p_Stack_84 = (PRTL_CRITICAL_SECTION_DEBUG)(*piVar30 + -0x30 + (int)local_8c * 0x38);
-      uVar55 = FUN_10050596((uint *)p_Stack_84);
+      uVar55 = FUN_10050695((uint *)p_Stack_84);
       p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)((ulonglong)uVar55 >> 0x20);
       local_90 = (PRTL_CRITICAL_SECTION_DEBUG)uVar55;
-      local_88 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005097d(piVar30,(uint)local_90,(uint)p_Stack_a4);
+      local_88 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_10050a7c(piVar30,(uint)local_90,(uint)p_Stack_a4);
       p_Var37 = local_7c;
       local_8c = (PRTL_CRITICAL_SECTION_DEBUG)piVar30[2];
       if (local_88 != local_8c) {
@@ -1252,7 +1252,7 @@ LAB_100163ca:
         param_1 = p_Var37;
         if (((*(PRTL_CRITICAL_SECTION_DEBUG *)(iVar35 + (int)local_88 * 0x38) == local_90) &&
             (*(PRTL_CRITICAL_SECTION_DEBUG *)(iVar35 + 4 + (int)local_88 * 0x38) == p_Stack_a4)) &&
-           (uVar24 = FUN_10050535((uint *)p_Stack_84,(uint *)(iVar35 + 8 + (int)local_88 * 0x38)),
+           (uVar24 = FUN_10050634((uint *)p_Stack_84,(uint *)(iVar35 + 8 + (int)local_88 * 0x38)),
            (char)uVar24 == '\0')) {
           p_Stack_a4 = *(PRTL_CRITICAL_SECTION_DEBUG *)(*piVar30 + 0x30 + (int)local_98 * 8);
           local_90 = (PRTL_CRITICAL_SECTION_DEBUG)(piVar30[4] * 0x1510 + piVar30[3]);
@@ -1308,10 +1308,10 @@ LAB_100163ca:
         }
       }
     }
-    uVar55 = FUN_10050596((uint *)&param_1[0x112].ProcessLocksList);
+    uVar55 = FUN_10050695((uint *)&param_1[0x112].ProcessLocksList);
     local_80 = (PRTL_CRITICAL_SECTION_DEBUG)((ulonglong)uVar55 >> 0x20);
     local_88 = (PRTL_CRITICAL_SECTION_DEBUG)uVar55;
-    p_Stack_84 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005097d(piVar30,(uint)local_88,(uint)local_80);
+    p_Stack_84 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_10050a7c(piVar30,(uint)local_88,(uint)local_80);
     param_1 = local_7c;
     p_Var37 = (PRTL_CRITICAL_SECTION_DEBUG)((int)p_Stack_84 * 0x38);
     if (((p_Stack_84 == local_8c) ||
@@ -1328,7 +1328,7 @@ LAB_100163ca:
         if ((int)((ulonglong)lVar6 >> 0x20) != 0) {
           SVar29 = 0xffffffff;
         }
-        local_98 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c789(SVar29);
+        local_98 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c949(SVar29);
         if (local_98 != (PRTL_CRITICAL_SECTION_DEBUG)0x0) {
           if (*(int *)((int)&p_Stack_9c[0x43].Type + DStack_94) != 0) {
             uVar24 = 0;
@@ -1365,7 +1365,7 @@ LAB_100163ca:
               p_Var37 = local_90;
             } while (uVar24 < *(uint *)((int)&p_Stack_9c[0x43].Type + DStack_94));
           }
-          thunk_FUN_1005c76c(*(LPVOID *)
+          thunk_FUN_1005c92c(*(LPVOID *)
                               ((int)&p_Stack_9c[0x42].CreatorBackTraceIndexHigh + DStack_94));
           piVar30 = (int *)((int)&p_Stack_9c[0x43].Type + DStack_94);
           *piVar30 = *piVar30 << 1;
@@ -1446,7 +1446,7 @@ LAB_100163ca:
       *piVar30 = *piVar30 + 1;
     }
     else {
-      uVar24 = FUN_10050535((uint *)&local_7c[0x112].ProcessLocksList,
+      uVar24 = FUN_10050634((uint *)&local_7c[0x112].ProcessLocksList,
                             (uint *)((int)local_90 + (int)p_Stack_84 * 0x38 + 8));
       if ((char)uVar24 != '\0') {
         p_Stack_a4 = *(PRTL_CRITICAL_SECTION_DEBUG *)
@@ -1567,7 +1567,7 @@ LAB_100163ca:
     *(undefined1 *)&param_1[0xe9].SpareWORD = 0;
   }
   if (((char)param_1[0x113].EntryCount != '\0') || (local_74 != param_1)) {
-    FUN_1004fe9f((void *)param_1[0xea].EntryCount,param_1->EntryCount,
+    FUN_1004ff9e((void *)param_1[0xea].EntryCount,param_1->EntryCount,
                  (int)param_1[0xfa].ProcessLocksList.Blink,(int)param_1[0xf7].ProcessLocksList.Flink
                  ,(int)param_1[0xf7].ProcessLocksList.Blink,param_1[0xf7].EntryCount,
                  param_1[0xf7].ContentionCount);
@@ -1594,7 +1594,7 @@ LAB_100163ca:
           fVar54 = (float)(int)p_Var40;
         }
         else {
-          fVar54 = (float)((double)(int)p_Var45 + (double)(&DAT_100601f0)[-((int)p_Var45 >> 0x1f)]);
+          fVar54 = (float)((double)(int)p_Var45 + (double)(&DAT_100611f0)[-((int)p_Var45 >> 0x1f)]);
         }
         iVar35 = (int)p_Var37 * 0x34;
         *(float *)((int)param_1 + iVar35 + 0xac) = fVar54;
@@ -1616,7 +1616,7 @@ LAB_100163ca:
         }
         else {
           uVar32 = *(undefined4 *)
-                    (&DAT_1005daa8 +
+                    (&DAT_1005eaa8 +
                     (((uint)bStack_55 * 2 | (uint)bVar21) * 2 | (uint)p_Stack_a4) * 4);
         }
         *(undefined4 *)((int)param_1 + iVar35 + 0x80) = uVar32;
@@ -1649,7 +1649,7 @@ LAB_100163ca:
         puVar41[0xc] = uVar24;
         local_90 = p_Var37;
         p_Stack_78 = (PRTL_CRITICAL_SECTION_DEBUG)
-                     FUN_1005064f((void *)(param_1[0xea].ContentionCount + 0x39c),puVar41);
+                     FUN_1005074e((void *)(param_1[0xea].ContentionCount + 0x39c),puVar41);
         p_Var28 = (PRTL_CRITICAL_SECTION_DEBUG)(&param_1[0xf6].CriticalSection)[(int)p_Var37];
         uStack_70 = CONCAT44(uStack_70._4_4_,p_Var28);
         if (p_Stack_78 != p_Var28) {
@@ -1699,7 +1699,7 @@ LAB_100163ca:
                 if ((int)((ulonglong)lVar6 >> 0x20) != 0) {
                   SVar29 = 0xffffffff;
                 }
-                p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c789(SVar29);
+                p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c949(SVar29);
                 if (p_Stack_a4 != (PRTL_CRITICAL_SECTION_DEBUG)0x0) {
                   p_Stack_84 = (PRTL_CRITICAL_SECTION_DEBUG)0x0;
                   if (*(int *)(DStack_94 + 0x3a0) != 0) {
@@ -1748,7 +1748,7 @@ LAB_100163ca:
                       param_1 = local_7c;
                     } while (uVar46 < *(uint *)(DStack_94 + 0x3a0));
                   }
-                  thunk_FUN_1005c76c(*(LPVOID *)p_Stack_9c);
+                  thunk_FUN_1005c92c(*(LPVOID *)p_Stack_9c);
                   *(PRTL_CRITICAL_SECTION_DEBUG *)p_Stack_9c = p_Stack_a4;
                   *(int *)(DStack_94 + 0x3a0) = *(int *)(DStack_94 + 0x3a0) << 1;
                 }
@@ -1821,9 +1821,9 @@ LAB_100163ca:
               puVar33[2] = uStack_28;
               puVar33[3] = uStack_24;
               *(undefined4 *)((int)&p_Var47[1].Flags + iVar35) = uStack_20;
-              p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c755(0x2d0);
+              p_Stack_a4 = (PRTL_CRITICAL_SECTION_DEBUG)FUN_1005c915(0x2d0);
               if (p_Stack_a4 != (PRTL_CRITICAL_SECTION_DEBUG)0x0) {
-                FUN_1005c9cc((int *)p_Stack_a4,0,0x2d0);
+                FUN_1005cb8c((int *)p_Stack_a4,0,0x2d0);
               }
               *(PRTL_CRITICAL_SECTION_DEBUG *)
                ((int)&p_Var47[1].CreatorBackTraceIndexHigh + *(int *)p_Stack_9c) = p_Stack_a4;
@@ -1855,11 +1855,11 @@ LAB_100163ca:
           }
         }
       }
-      FUN_1004fcad((void *)param_1[0xea].EntryCount,param_1->EntryCount,0,8,
+      FUN_1004fdac((void *)param_1[0xea].EntryCount,param_1->EntryCount,0,8,
                    (int)&param_1[0xf6].CriticalSection);
     }
     else if (param_1[0xf2].ContentionCount != 0) {
-      FUN_1004fcad((void *)param_1[0xea].EntryCount,param_1->EntryCount,0,1,
+      FUN_1004fdac((void *)param_1[0xea].EntryCount,param_1->EntryCount,0,1,
                    (int)&param_1[0xeb].Flags);
       param_1[0xe9].ContentionCount = param_1[0xe9].ContentionCount & 0xfffffffe;
     }

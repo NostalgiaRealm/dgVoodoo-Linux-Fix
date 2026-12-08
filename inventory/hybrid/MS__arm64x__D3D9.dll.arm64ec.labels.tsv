@@ -185,5 +185,5 @@
 180229028	__hybrid_GetX64InformationFunctionPointer
 180229030	__hybrid_SetX64InformationFunctionPointer
 180229038	__hybrid_os_arm64x_dispatch_fptr
-180243b10	__hybrid_AuxiliaryIATCopy
+180243b20	__hybrid_AuxiliaryIATCopy
 180245000	__hybrid_AuxiliaryIAT

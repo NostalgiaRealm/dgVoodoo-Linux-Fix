@@ -37,7 +37,7 @@ undefined8 FUN_18013e2f0(longlong param_1)
     uStack_1c = 0;
   }
   local_20 = 1;
-  uVar4 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+  uVar4 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
   iVar3 = (*extraout_x11)(uVar4,&local_28,0,param_1 + 0x18);
   if (iVar3 < 0) {
 LAB_18013e3d8:
@@ -46,10 +46,10 @@ LAB_18013e3d8:
   else {
     if (*(int *)(param_1 + 0x30) == 1) {
       local_30 = 0;
-      uVar4 = (*(code *)puVar1)(0x180224000);
+      uVar4 = (*(code *)puVar1)(0x180225000);
       iVar3 = (*extraout_x11_00)(uVar4,&local_30,param_1 + 0x20);
       if (iVar3 < 0) {
-        (*(code *)puVar1)(0x180224000);
+        (*(code *)puVar1)(0x180225000);
         (*extraout_x11_01)();
         *(undefined8 *)(param_1 + 0x18) = 0;
         goto LAB_18013e3d8;

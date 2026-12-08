@@ -14,8 +14,8 @@ void grLfbConstantAlpha(undefined4 param_1)
   undefined *this;
   
                     /* 0x208e  50  _grLfbConstantAlpha@4 */
-  this = FUN_1000504c();
-  FUN_1000614b(this,param_1);
+  this = FUN_1000508f();
+  FUN_1000618e(this,param_1);
   return;
 }
 

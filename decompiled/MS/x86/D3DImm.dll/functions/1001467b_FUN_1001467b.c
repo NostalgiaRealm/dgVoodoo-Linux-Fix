@@ -8,9 +8,9 @@
 undefined4 * __thiscall FUN_1001467b(void *this,byte param_1)
 
 {
-  *(undefined ***)this = &PTR_FUN_1005e914;
+  *(undefined ***)this = &PTR_FUN_1005f914;
   if ((param_1 & 1) != 0) {
-    FUN_1005c76c(this);
+    FUN_1005c92c(this);
   }
   return this;
 }

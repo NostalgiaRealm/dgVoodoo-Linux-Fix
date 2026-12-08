@@ -28,7 +28,7 @@ Calling conventions matter. On x86, decorated exports such as `_grDrawTriangle@1
 
 ## Scope and evidence
 
-This run performs static analysis and unpacking. It does not run the target DLLs, launch the control panel, render a game, or validate behavior under Windows or Wine. The copied `provenance/Wine-fix/` material describes a previous fix and previous tests; those tests are historical input evidence, not tests repeated by this decompilation run.
+The decompilation itself is static analysis and unpacking. It does not run the target DLLs, launch the control panel or render a game. The copied `provenance/Wine-fix/` material describes how the fixed input was produced and how the fix was tested under Wine (emulated predicate code and small render probes for the x86/x64 DLLs); read its report for the exact scope. Those tests say nothing about the correctness of the recovered pseudocode.
 
 The prepared binary hashes tie the output to the input distribution. UPX preparation is documented independently, and no source input is edited. A function marked failed is accompanied by its diagnostic and assembly fallback rather than a fabricated C implementation. Unrecognized executable bytes, embedded data, compiler thunks, indirect targets and decompiler warnings require inspection; a complete batch pass does not establish a mathematical proof of whole-program recovery.
 

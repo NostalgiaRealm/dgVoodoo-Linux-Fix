@@ -8,7 +8,7 @@
 void FUN_18002ef38(undefined8 *param_1)
 
 {
-  FUN_180024080((longlong *)*param_1,*(byte *)(param_1 + 1));
+  FUN_180024070((longlong *)*param_1,*(int *)(param_1 + 1));
   return;
 }
 

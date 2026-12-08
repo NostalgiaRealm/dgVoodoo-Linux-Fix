@@ -18,7 +18,7 @@ void _grTriStats_8_native(undefined4 *param_1,undefined4 *param_2)
   undefined4 local_48;
   undefined4 local_28;
   
-  iVar4 = FUN_1001ba50();
+  iVar4 = FUN_1001baf0();
   *param_1 = 0;
   *param_2 = 0;
   if (*(char *)(iVar4 + 0x3c) != '\0') {

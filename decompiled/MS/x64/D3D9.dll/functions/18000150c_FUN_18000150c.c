@@ -18,9 +18,9 @@ byte FUN_18000150c(longlong param_1,undefined8 *param_2)
   byte bVar8;
   uint uVar9;
   
-  plVar1 = DAT_180111f20;
+  plVar1 = DAT_180112f20;
   bVar8 = 1;
-  uVar3 = (**(code **)(*DAT_180111f20 + 0x50))(DAT_180111f20,&DAT_1800fd590);
+  uVar3 = (**(code **)(*DAT_180112f20 + 0x50))(DAT_180112f20,&DAT_1800fe590);
   if (uVar3 != 0) {
     iVar4 = (**(code **)*param_2)(param_2);
     if (iVar4 == 0) {
@@ -30,7 +30,7 @@ byte FUN_18000150c(longlong param_1,undefined8 *param_2)
       }
       if (((*puVar5 & 0x203) == 0) && (uVar9 = 0, uVar3 != 0)) {
         do {
-          puVar7 = (undefined8 *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fd590,uVar9);
+          puVar7 = (undefined8 *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fe590,uVar9);
           if (puVar7 != (undefined8 *)0x0) {
             bVar2 = (**(code **)*puVar7)
                               (puVar7,-(ulonglong)(*(longlong *)(param_1 + 0xe28) != 0) &
@@ -48,7 +48,7 @@ byte FUN_18000150c(longlong param_1,undefined8 *param_2)
       }
       if (((*puVar5 & 0x203) == 0) && (uVar9 = 0, uVar3 != 0)) {
         do {
-          plVar6 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fd590,uVar9);
+          plVar6 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fe590,uVar9);
           if (plVar6 != (longlong *)0x0) {
             bVar2 = (**(code **)(*plVar6 + 8))
                               (plVar6,-(ulonglong)(*(longlong *)(param_1 + 0xe28) != 0) &
@@ -66,7 +66,7 @@ byte FUN_18000150c(longlong param_1,undefined8 *param_2)
       }
       if (((*puVar5 & 0x200) == 0) && (uVar9 = 0, uVar3 != 0)) {
         do {
-          plVar6 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fd590,uVar9);
+          plVar6 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fe590,uVar9);
           if (plVar6 != (longlong *)0x0) {
             bVar2 = (**(code **)(*plVar6 + 0x10))
                               (plVar6,-(ulonglong)(*(longlong *)(param_1 + 0xe28) != 0) &

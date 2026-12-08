@@ -14,8 +14,8 @@ void grTexLodBiasValue(int param_1)
   undefined *this;
   
                     /* 0x1de0  92  _grTexLodBiasValue@8 */
-  this = FUN_10012760();
-  FUN_100145ec(this,param_1);
+  this = FUN_100127a0();
+  FUN_1001462c(this,param_1);
   return;
 }
 

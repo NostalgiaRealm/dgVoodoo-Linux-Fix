@@ -1,25 +1,27 @@
 /*
  * FUN_10095f0c at 10095f0c
  * undefined FUN_10095f0c(void)
- * Address ranges: 10095f0c-10095f43
+ * Address ranges: 10095f0c-10095f3b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 void FUN_10095f0c(void)
 
 {
-  undefined1 *puVar1;
-  int iVar2;
-  undefined1 uVar3;
+  short *psVar1;
+  short sVar2;
+  short *psVar3;
   int unaff_w28;
   
-  puVar1 = *(undefined1 **)(unaff_w28 + 4);
-  uVar3 = *(undefined1 *)(unaff_w28 + 8);
-  for (iVar2 = *(int *)(unaff_w28 + 0xc); iVar2 != 0; iVar2 = iVar2 + -1) {
-    *puVar1 = uVar3;
-    puVar1 = puVar1 + 1;
-  }
-                    /* WARNING: Could not recover jumptable at 0x10095f40. Too many branches */
+  psVar1 = *(short **)(unaff_w28 + 4);
+  psVar3 = *(short **)(unaff_w28 + 8);
+  do {
+    sVar2 = *psVar3;
+    psVar3 = psVar3 + 1;
+    *psVar1 = sVar2;
+    psVar1 = psVar1 + 1;
+  } while (sVar2 != 0);
+                    /* WARNING: Could not recover jumptable at 0x10095f38. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*__hybrid_WowA64DispatchRetLeafFunctionPointer)(4);
   return;

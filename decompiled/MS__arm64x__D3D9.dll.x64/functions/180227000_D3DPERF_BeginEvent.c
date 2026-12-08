@@ -8,7 +8,7 @@
 void D3DPERF_BeginEvent(void)
 
 {
-  func_0x0001801c12b0();
+  func_0x0001801c1278();
   return;
 }
 

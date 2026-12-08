@@ -15,7 +15,7 @@ undefined4 _guTexGetCurrentMipMap_4(int param_1)
                     /* 0x2e98  133  _guTexGetCurrentMipMap@4
                        0x2e98  290  guTexGetCurrentMipMap */
   lVar3 = (longlong)param_1;
-  puVar1 = FUN_180015044();
+  puVar1 = FUN_180015084();
   uVar2 = 0xffffffff;
   if (puVar1[100] != '\0') {
     LOCK();

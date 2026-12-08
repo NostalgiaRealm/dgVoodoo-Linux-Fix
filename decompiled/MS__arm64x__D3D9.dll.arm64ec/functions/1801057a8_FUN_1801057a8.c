@@ -14,7 +14,7 @@
 void FUN_1801057a8(void)
 
 {
-  FUN_1801ed0b8(&DAT_180258350);
+  FUN_1801ed198(&DAT_180258370);
   return;
 }
 

@@ -26,7 +26,7 @@ void FUN_140009800(ulonglong param_1)
     *(uint *)(*(longlong *)(param_1 + 0x80) + 0x47) = local_a8[3];
   }
   uVar3 = param_1;
-  FUN_14000e1c0(param_1,0x3f2,(LPARAM)local_88,0x80);
+  FUN_14000e3f0(param_1,0x3f2,(LPARAM)local_88,0x80);
   lVar2 = FUN_140009b58(uVar3,local_88);
   if (lVar2 != 0) {
     *(int *)(*(longlong *)(param_1 + 0x80) + 0x2f) = (int)lVar2;

@@ -12,7 +12,7 @@ void grTexClampMode(undefined4 param_1,uint param_2,uint param_3)
 
 {
                     /* 0x1dac  72  _grTexClampMode@12 */
-  FUN_1002a078(param_1,param_2,param_3);
+  FUN_1002a202(param_1,param_2,param_3);
   return;
 }
 

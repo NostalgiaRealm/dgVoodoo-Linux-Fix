@@ -14,8 +14,8 @@ void grChromakeyMode(int param_1)
   undefined *this;
   
                     /* 0x183e  17  _grChromakeyMode@4 */
-  this = FUN_10012ab2();
-  FUN_10013e33(this,param_1);
+  this = FUN_10012af0();
+  FUN_10013e71(this,param_1);
   return;
 }
 

@@ -1,40 +1,33 @@
 /*
  * FUN_1004f270 at 1004f270
- * undefined4 __stdcall FUN_1004f270(int * param_1, int * param_2, char param_3, char param_4)
- * Address ranges: 1004f270-1004f2fb
+ * byte __fastcall FUN_1004f270(int param_1)
+ * Address ranges: 1004f270-1004f2c8
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_1004f270(int *param_1,int *param_2,char param_3,char param_4)
+byte __fastcall FUN_1004f270(int param_1)
 
 {
-  int iVar1;
-  undefined1 uVar2;
-  int iVar3;
-  int iVar4;
+  uint uVar1;
+  uint uVar2;
+  byte bVar3;
   
-  iVar1 = -(uint)(param_3 != '\0');
-  iVar4 = 0x3f800000;
-  if (param_3 != '\0') {
-    iVar4 = 0;
+  bVar3 = 0;
+  uVar2 = 0;
+  uVar1 = 0;
+  if (*(uint *)(param_1 + 0xf50) != 0) {
+    for (; (*(uint *)(param_1 + 0xf50) >> uVar1 & 1) == 0; uVar1 = uVar1 + 1) {
+    }
   }
-  iVar3 = 0x3f800000;
-  if (param_4 != '\0') {
-    iVar3 = 0;
+  if (uVar1 != 0) {
+    do {
+      if (((*(byte *)(param_1 + 0xf38 + uVar2) | 0x80) & *(byte *)(param_1 + 0xf48 + uVar2)) != 0 ||
+          ((*(byte *)(param_1 + 0xf30 + uVar2) | 0x80) & *(byte *)(param_1 + 0xf40 + uVar2)) != 0) {
+        bVar3 = bVar3 | (&DAT_100d6a54)[uVar2];
+      }
+      uVar2 = uVar2 + 1;
+    } while (uVar2 < uVar1);
   }
-  if (((((iVar1 != *param_1) || (iVar1 != param_1[1])) || (iVar1 != param_1[2])) ||
-      ((-(uint)(param_4 != '\0') != param_1[3] || (iVar4 != *param_2)))) ||
-     ((iVar4 != param_2[1] || ((iVar4 != param_2[2] || (uVar2 = 0, iVar3 != param_2[3])))))) {
-    uVar2 = 1;
-  }
-  param_1[3] = -(uint)(param_4 != '\0');
-  param_1[2] = iVar1;
-  param_1[1] = iVar1;
-  *param_1 = iVar1;
-  param_2[2] = iVar4;
-  param_2[1] = iVar4;
-  *param_2 = iVar4;
-  param_2[3] = iVar3;
-  return CONCAT31((int3)((uint)iVar3 >> 8),uVar2);
+  return bVar3;
 }
 

@@ -48,7 +48,7 @@ undefined4 __fastcall FUN_10014750(void *param_1)
   
   lpwcx = &local_38;
   piStack_d0 = (int *)0x1001477d;
-  lpszClass = PTR_s_DGD3D11ROOT_10061c50;
+  lpszClass = PTR_s_DGD3D11ROOT_10062c50;
   pHVar5 = GetModuleHandleW((LPCWSTR)0x0);
   piStack_d0 = (int *)0x10014784;
   BVar6 = GetClassInfoExA(pHVar5,lpszClass,lpwcx);
@@ -57,7 +57,7 @@ undefined4 __fastcall FUN_10014750(void *param_1)
     pWVar7 = local_38.lpfnWndProc;
   }
   if (pWVar7 == (WNDPROC)0x0) {
-    pWVar7 = (WNDPROC)(*(code *)PTR_FUN_10061c54)();
+    pWVar7 = (WNDPROC)(*(code *)PTR_FUN_10062c54)();
     uVar9 = 0;
     if (pWVar7 == (WNDPROC)0x0) goto LAB_10014c57;
   }
@@ -65,10 +65,10 @@ undefined4 __fastcall FUN_10014750(void *param_1)
   *(int *)(pWVar7 + 8) = *(int *)(pWVar7 + 8) + 1;
   UNLOCK();
   *(WNDPROC *)((int)param_1 + 0x1d50) = pWVar7;
-  iVar8 = FUN_1005c789(0x20000);
+  iVar8 = FUN_1005c949(0x20000);
   *(int *)((int)param_1 + 0x18) = iVar8;
   if (iVar8 != 0) {
-    iVar8 = FUN_1005c789(0x2000);
+    iVar8 = FUN_1005c949(0x2000);
     *(int *)((int)param_1 + 0x1c) = iVar8;
     if (iVar8 != 0) {
       puVar11 = (undefined4 *)((int)param_1 + 0x20);
@@ -134,7 +134,7 @@ undefined4 __fastcall FUN_10014750(void *param_1)
               uStack_74 = 0;
               uStack_70 = 0;
               uStack_6c = 0x970;
-              piStack_e0 = &DAT_10061288;
+              piStack_e0 = &DAT_10062288;
               puStack_dc = (undefined1 *)0x0;
               uStack_d8 = 0;
               piStack_100 = (int *)**(undefined4 **)((int)param_1 + 0x1d54);
@@ -142,7 +142,7 @@ undefined4 __fastcall FUN_10014750(void *param_1)
               if (-1 < iVar8) {
                 puVar2 = (undefined4 *)((int)param_1 + 0x1d78);
                 iVar8 = (**(code **)(*(int *)**(undefined4 **)((int)param_1 + 0x1d54) + 0x5c))
-                                  ((int *)**(undefined4 **)((int)param_1 + 0x1d54),&DAT_10061124,
+                                  ((int *)**(undefined4 **)((int)param_1 + 0x1d54),&DAT_10062124,
                                    puVar2);
                 if (-1 < iVar8) {
                   *(undefined4 *)((int)param_1 + 0x1da0) = *(undefined4 *)((int)param_1 + 0x1d50);
@@ -167,8 +167,8 @@ undefined4 __fastcall FUN_10014750(void *param_1)
                            *(undefined4 *)
                             (*(int *)((int)param_1 + 0x10) * 0x1510 + 0x520 +
                             *(int *)((int)param_1 + 0x1d50));
-                      FUN_10028730((int)param_1);
-                      FUN_1005c9cc((int *)((int)param_1 + 0x1dd4),0,0x4a0);
+                      FUN_10028830((int)param_1);
+                      FUN_1005cb8c((int *)((int)param_1 + 0x1dd4),0,0x4a0);
                       *(undefined4 *)((int)param_1 + 0x1ef8) =
                            *(undefined4 *)((int)param_1 + 0x1d74);
                       iVar8 = *(int *)((int)param_1 + 0x1d50);
@@ -208,10 +208,10 @@ undefined4 __fastcall FUN_10014750(void *param_1)
         (**(code **)(*piStack_d4 + 8))();
         *(undefined4 *)((int)param_1 + 0x1d74) = 0;
       }
-      thunk_FUN_1005c76c(*(LPVOID *)((int)param_1 + 0x1c));
+      thunk_FUN_1005c92c(*(LPVOID *)((int)param_1 + 0x1c));
       *(undefined4 *)((int)param_1 + 0x1c) = 0;
     }
-    thunk_FUN_1005c76c(*(LPVOID *)((int)param_1 + 0x18));
+    thunk_FUN_1005c92c(*(LPVOID *)((int)param_1 + 0x18));
     *(undefined4 *)((int)param_1 + 0x18) = 0;
   }
   piVar10 = *(int **)((int)param_1 + 0x1d50);

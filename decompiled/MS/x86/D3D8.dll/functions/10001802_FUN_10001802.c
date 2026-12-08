@@ -14,7 +14,7 @@ FUN_10001802(void *this,undefined4 param_1,undefined4 param_2,int param_3,undefi
   undefined4 uVar1;
   undefined4 *extraout_ECX;
   
-  FUN_1000fd15(this,param_3,param_7,param_6);
+  FUN_1000fda0(this,param_3,param_7,param_6);
   extraout_ECX[0xe] = param_1;
   extraout_ECX[0xf] = param_2;
   extraout_ECX[0x10] = param_12;

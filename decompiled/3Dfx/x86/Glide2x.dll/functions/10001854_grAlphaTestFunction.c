@@ -14,8 +14,8 @@ void grAlphaTestFunction(uint param_1)
   undefined *this;
   
                     /* 0x1854  11  _grAlphaTestFunction@4 */
-  this = FUN_10012760();
-  FUN_10013a5c(this,param_1);
+  this = FUN_100127a0();
+  FUN_10013a9c(this,param_1);
   return;
 }
 

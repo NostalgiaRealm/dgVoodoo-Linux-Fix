@@ -20,7 +20,7 @@ void _grTexClampMode_12(int param_1,uint param_2,uint param_3)
   uVar6 = (ulonglong)param_1;
   uVar3 = param_2;
   uVar5 = param_3;
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

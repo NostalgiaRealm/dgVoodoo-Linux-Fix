@@ -17,7 +17,7 @@ void FUN_140008300(longlong param_1)
   undefined4 local_9c [3];
   byte local_90 [128];
   
-  iVar1 = FUN_14000ffb8(param_1,0x40e);
+  iVar1 = FUN_1400103b0(param_1,0x40e);
   if (iVar1 == -1) {
     local_90[8] = 0;
     local_90[9] = 0;
@@ -147,9 +147,9 @@ void FUN_140008300(longlong param_1)
     local_90[0x75] = 0;
     local_90[0x76] = 0;
     local_90[0x77] = 0;
-    FUN_14000fca8(param_1,0x40e,(LPARAM)local_90,0x80);
+    FUN_1400100a0(param_1,0x40e,(LPARAM)local_90,0x80);
     local_9c[0] = 0;
-    iVar1 = FUN_1400248b0(local_90,(byte *)" %d %c",local_9c,auStack_a0,in_x4,in_x5,in_x6,in_x7);
+    iVar1 = FUN_140024ca8(local_90,(byte *)" %d %c",local_9c,auStack_a0,in_x4,in_x5,in_x6,in_x7);
     if (iVar1 == 1) {
       *(undefined4 *)(*(longlong *)(param_1 + 0x78) + 0xef) = local_9c[0];
     }

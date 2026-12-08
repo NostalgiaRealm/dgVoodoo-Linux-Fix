@@ -21,7 +21,7 @@ undefined8 FUN_140007a60(longlong param_1,int param_2)
     uVar3 = 0;
     LVar2 = SendMessageW(pHVar1,0x400,0,0);
     *(int *)(*(longlong *)(param_1 + 8) + 0xc) = (int)LVar2;
-    FUN_140024290(local_88,"%d%%",(ulonglong)*(uint *)(*(longlong *)(param_1 + 8) + 0xc),uVar3);
+    FUN_140024540(local_88,"%d%%",(ulonglong)*(uint *)(*(longlong *)(param_1 + 8) + 0xc),uVar3);
     iVar4 = 0x3ff;
   }
   else {
@@ -40,10 +40,10 @@ undefined8 FUN_140007a60(longlong param_1,int param_2)
     uVar3 = 0;
     LVar2 = SendMessageW(pHVar1,0x400,0,0);
     *(int *)(*(longlong *)(param_1 + 8) + 0x14) = (int)LVar2;
-    FUN_140024290(local_88,"%d%%",(ulonglong)*(uint *)(*(longlong *)(param_1 + 8) + 0x14),uVar3);
+    FUN_140024540(local_88,"%d%%",(ulonglong)*(uint *)(*(longlong *)(param_1 + 8) + 0x14),uVar3);
     iVar4 = 0x405;
   }
-  FUN_14000e180(param_1 + -0x80,iVar4,local_88);
+  FUN_14000e3b0(param_1 + -0x80,iVar4,local_88);
 LAB_140007b57:
   uVar3 = (**(code **)(**(longlong **)(param_1 + 0x10) + 0x10))(*(longlong **)(param_1 + 0x10),1);
   return CONCAT71((int7)((ulonglong)uVar3 >> 8),1);

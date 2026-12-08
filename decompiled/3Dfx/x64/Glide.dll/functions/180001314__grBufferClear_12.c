@@ -14,8 +14,8 @@ void _grBufferClear_12(uint param_1,undefined1 param_2)
                     /* 0x1314  15  _grBufferClear@12
                        0x1314  176  grBufferClear */
   uVar2 = (ulonglong)param_1;
-  puVar1 = FUN_180015384();
-  FUN_1800165cc((longlong)puVar1,uVar2 & 0xffffffff,param_2);
+  puVar1 = FUN_1800153c4();
+  FUN_18001660c((longlong)puVar1,uVar2 & 0xffffffff,param_2);
   return;
 }
 

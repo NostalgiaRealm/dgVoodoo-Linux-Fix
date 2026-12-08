@@ -8,10 +8,10 @@
 void __fastcall FUN_10001d5e(undefined4 *param_1)
 
 {
-  *param_1 = &PTR_FUN_100d4b88;
-  thunk_FUN_100cfd6c((LPVOID)param_1[0x15]);
-  thunk_FUN_100cfd6c((LPVOID)param_1[0x12]);
-  FUN_10029a4e(param_1 + 1);
+  *param_1 = &PTR_FUN_100d5b88;
+  thunk_FUN_100d019c((LPVOID)param_1[0x15]);
+  thunk_FUN_100d019c((LPVOID)param_1[0x12]);
+  FUN_10029a85(param_1 + 1);
   return;
 }
 

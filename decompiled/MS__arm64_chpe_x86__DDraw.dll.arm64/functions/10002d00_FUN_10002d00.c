@@ -11,10 +11,10 @@ void FUN_10002d00(void)
 
 {
   if (DAT_100be0c4 == '\0') {
-    FUN_100914d0(_DAT_100be138 & 0xffffffff);
+    FUN_10091620(_DAT_100be138 & 0xffffffff);
     _DAT_100be138 = 0;
     DAT_100be140 = 0;
-    FUN_100914d0(0);
+    FUN_10091620(0);
     DAT_100be0c4 = '\x01';
   }
   return;

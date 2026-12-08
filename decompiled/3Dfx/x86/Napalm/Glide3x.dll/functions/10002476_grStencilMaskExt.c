@@ -16,13 +16,13 @@ void grStencilMaskExt(undefined4 param_1)
   undefined *this;
   
                     /* 0x2476  80  _grStencilMaskExt@4 */
-  this = FUN_10005411();
+  this = FUN_10005454();
   if (this[0x3c] != '\0') {
     piVar1 = (int *)(this + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();
-    bVar2 = FUN_100051b3(this,4);
+    bVar2 = FUN_100051f6(this,4);
     if (bVar2) {
       if ((char)param_1 != *(char *)((int)*(int **)(this + 0xc) + 0xf7)) {
         (**(code **)(**(int **)(this + 0xc) + 0x18c))(param_1);

@@ -33,7 +33,7 @@ FUN_10019ea8(void *this,undefined4 *param_1,uint param_2,uint param_3,undefined4
     if (((uVar4 == *(uint *)((int)this + 0x10)) ||
         (uVar4 = FUN_10019cdc((void *)(uVar4 * 0x40 + *(int *)((int)this + 0xc)),local_44),
         (char)uVar4 == '\0')) || ((undefined4 *)(extraout_ECX + 0x38) == (undefined4 *)0x0)) {
-      this_00 = (undefined4 *)FUN_1005c755(0x78);
+      this_00 = (undefined4 *)FUN_1005c915(0x78);
       if (this_00 == (undefined4 *)0x0) {
         return 0;
       }
@@ -41,7 +41,7 @@ FUN_10019ea8(void *this,undefined4 *param_1,uint param_2,uint param_3,undefined4
       iVar1 = *(int *)((int)this + 4);
       this_00[2] = 0;
       this_00[3] = 0;
-      *this_00 = &PTR_LAB_1005e9e0;
+      *this_00 = &PTR_LAB_1005f9e0;
       this_00[9] = iVar1;
       this_00[8] = iVar5;
       this_00[4] = 0;
@@ -58,11 +58,11 @@ FUN_10019ea8(void *this,undefined4 *param_1,uint param_2,uint param_3,undefined4
         puVar7 = puVar7 + 1;
       }
       *(undefined1 *)(this_00 + 0x1c) = 0;
-      *this_00 = &PTR_FUN_1005e9e8;
+      *this_00 = &PTR_FUN_1005f9e8;
       uVar6 = 0xff000000;
       param_4 = this_00;
       local_8 = this_00;
-      uVar4 = FUN_100308ab((int)(this_00 + 0xe));
+      uVar4 = FUN_100309ab((int)(this_00 + 0xe));
       param_5 = uVar4 & 0xff;
       uVar4 = 0;
       if (param_5 != 0) {

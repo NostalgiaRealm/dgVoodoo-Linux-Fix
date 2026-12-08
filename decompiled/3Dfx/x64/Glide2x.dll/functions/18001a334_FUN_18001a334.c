@@ -1,0 +1,22 @@
+/*
+ * FUN_18001a334 at 18001a334
+ * undefined __fastcall FUN_18001a334(longlong param_1)
+ * Address ranges: 18001a334-18001a36c
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_18001a334(longlong param_1)
+
+{
+  int *piVar1;
+  longlong lVar2;
+  
+  lVar2 = *(longlong *)(*(longlong *)(param_1 + 0x31c0) + 0x1548);
+  piVar1 = (int *)(lVar2 + 0x684);
+  *piVar1 = *piVar1 + -1;
+  if ((*piVar1 == 0) && (*(int *)(lVar2 + 0x680) <= *(int *)(lVar2 + 0x678))) {
+    FUN_1800478b4(lVar2 + 8,'\0');
+  }
+  return;
+}
+

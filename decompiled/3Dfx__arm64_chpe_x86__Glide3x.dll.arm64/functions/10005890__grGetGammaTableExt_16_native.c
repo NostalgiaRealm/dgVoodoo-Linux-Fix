@@ -17,7 +17,7 @@ void _grGetGammaTableExt_16_native(uint param_1,undefined8 param_2,int param_3,i
   int extraout_w1;
   uint uVar7;
   
-  iVar6 = FUN_100093b8();
+  iVar6 = FUN_10009450();
   if (*(char *)(iVar6 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar6 + 0x38);
     do {

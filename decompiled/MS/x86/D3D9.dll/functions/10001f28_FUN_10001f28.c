@@ -13,7 +13,7 @@ undefined4 __thiscall FUN_10001f28(void *this,int param_1,int param_2,int param_
   undefined4 uVar3;
   
   uVar3 = 0x8876086a;
-  puVar1 = FUN_100035d8(this,param_1);
+  puVar1 = FUN_100036cc(this,param_1);
   uVar2 = FUN_100020ae(param_2);
   uVar2 = FUN_1000285a(*(byte **)(puVar1 + 0x144),uVar2);
   if ((char)uVar2 != '\0') {

@@ -1,56 +1,70 @@
 /*
  * FUN_1005cd3f at 1005cd3f
- * undefined8 * __thiscall FUN_1005cd3f(void * this, undefined8 * param_1, int param_2)
- * Address ranges: 1005cd3f-1005cdee
+ * undefined __fastcall FUN_1005cd3f(int param_1, int param_2, undefined4 * param_3)
+ * Address ranges: 1005cd3f-1005ce59
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-/* WARNING: Type propagation algorithm not settling */
-
-undefined8 * __thiscall FUN_1005cd3f(void *this,undefined8 *param_1,int param_2)
+void __fastcall FUN_1005cd3f(int param_1,int param_2,undefined4 *param_3)
 
 {
-  LPCRITICAL_SECTION lpCriticalSection;
-  int *piVar1;
-  int iVar2;
+  int iVar1;
+  uint uVar2;
   uint uVar3;
-  undefined8 uVar4;
-  uint local_14 [4];
+  uint *puVar4;
+  undefined1 *puVar5;
+  uint *puVar6;
+  uint local_b0 [15];
+  uint local_74;
+  uint local_70 [21];
+  uint local_1c;
+  uint local_14;
+  uint local_10;
+  uint local_c;
   
-  if (param_2 != 1) {
-    piVar1 = *(int **)((int)this + -0x28);
-    if (piVar1 != (int *)0x0) {
-      uVar4 = (**(code **)(*piVar1 + 0x20))(piVar1);
-      uVar3 = (uint)((ulonglong)uVar4 >> 0x20);
-      if ((*(uint *)((int)this + -0x1c) < uVar3) ||
-         ((*(uint *)((int)this + -0x1c) <= uVar3 && (*(uint *)((int)this + -0x20) <= (uint)uVar4))))
-      goto LAB_1005cd9f;
+  local_c = param_2 - 0x14;
+  local_70[1] = 0;
+  local_70[0] = 0;
+  local_70[2] = 0x67452301;
+  local_70[3] = 0xefcdab89;
+  uVar3 = local_c & 0xffffffc0;
+  uVar2 = local_c * 8;
+  local_70[4] = 0x98badcfe;
+  local_70[5] = 0x10325476;
+  local_14 = uVar2;
+  FUN_1005ccb3(local_70,(undefined1 *)(param_1 + 0x14),uVar3);
+  puVar5 = (undefined1 *)(param_1 + 0x14) + uVar3;
+  local_c = local_c - uVar3;
+  local_10 = 0x40 - local_c;
+  if (local_c < 0x38) {
+    FUN_1005ccb3(local_70,(undefined1 *)&local_14,4);
+    uVar3 = local_c;
+    if (local_c != 0) {
+      FUN_1005ccb3(local_70,puVar5,local_c);
     }
-    iVar2 = *(int *)((int)this + 0xc);
-    local_14[0] = (int)this - 0x38;
-    lpCriticalSection = (LPCRITICAL_SECTION)(iVar2 + 0x1c);
-    EnterCriticalSection(lpCriticalSection);
-    piVar1 = (int *)FUN_100506b8((void *)(iVar2 + 0xc),local_14);
-    if (piVar1 != (int *)0x0) {
-      FUN_1004fc29(piVar1);
+    FUN_10061090((undefined4 *)((int)local_70 + uVar3 + 0x1c),(undefined4 *)&DAT_1006bff0,
+                 local_10 - 4);
+    local_1c = (uVar2 | 4) >> 2;
+    puVar4 = local_70 + 6;
+    puVar6 = local_b0;
+    for (iVar1 = 0x10; iVar1 != 0; iVar1 = iVar1 + -1) {
+      *puVar6 = *puVar4;
+      puVar4 = puVar4 + 1;
+      puVar6 = puVar6 + 1;
     }
-    LeaveCriticalSection(lpCriticalSection);
   }
-LAB_1005cd9f:
-  local_14[1] = 0;
-  local_14[2] = 0;
-  *(undefined4 *)param_1 = 0;
-  *(undefined4 *)(param_1 + 1) = 0;
-  *(undefined4 *)((int)param_1 + 4) = 0;
-  *(undefined4 *)((int)param_1 + 0xc) = 0;
-  iVar2 = (**(code **)(**(int **)((int)this + 8) + 0x20))
-                    (*(int **)((int)this + 8),0,local_14 + 1,param_1 + 1);
-  if (-1 < iVar2) {
-    uVar4 = (**(code **)(**(int **)((int)this + 8) + 0x2c))(*(int **)((int)this + 8));
-    *param_1 = uVar4;
-    *(undefined4 *)((int)param_1 + 0xc) = *(undefined4 *)((int)this + 8);
-    *(int *)((int)this + -0xc) = *(int *)((int)this + -0xc) + 1;
+  else {
+    FUN_1005ccb3(local_70,puVar5,local_c);
+    FUN_1005ccb3(local_70,&DAT_1006bff0,local_10);
+    FUN_10061055((int *)local_b0,0,0x40);
+    local_74 = (uVar2 | 4) >> 2;
+    local_b0[0] = uVar2;
   }
-  return param_1;
+  FUN_1005c57a((int *)(local_70 + 2),(int *)local_b0);
+  *param_3 = local_70[2];
+  param_3[1] = local_70[3];
+  param_3[2] = local_70[4];
+  param_3[3] = local_70[5];
+  return;
 }
 

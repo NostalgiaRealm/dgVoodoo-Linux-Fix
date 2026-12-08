@@ -205,7 +205,7 @@ def main():
             if not path.is_file() or digest(path) != expected_hash:
                 errors.append({'stale_hybrid_audit': result['id'], 'path': name})
     patch_count = 0
-    for row in load(ROOT / 'provenance/Wine-fix/patch-manifest.json'):
+    for row in load(ROOT / 'provenance/Wine-fix/patch-manifest.json')['files']:
         pe = pefile.PE(str(local(by_source[row['path']]['analysis_path'])))
         for patch in row.get('patches', []):
             expected = bytes.fromhex(patch['after'])

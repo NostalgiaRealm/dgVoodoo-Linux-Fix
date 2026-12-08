@@ -18,7 +18,7 @@ void __fastcall FUN_1000381d(undefined4 *param_1)
     DAT_1006c22c = (HCURSOR)0x0;
   }
   if (param_1[8] != 0) {
-    FUN_10060be1((LPVOID)param_1[8]);
+    FUN_10060ef1((LPVOID)param_1[8]);
   }
   return;
 }

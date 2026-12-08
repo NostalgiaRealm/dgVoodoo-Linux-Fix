@@ -14,9 +14,9 @@ void grSstQueryBoards(undefined4 *param_1)
   undefined *puVar1;
   
                     /* 0x162b  69  _grSstQueryBoards@4 */
-  puVar1 = FUN_10012760();
-  FUN_10012926((int)puVar1);
-  FUN_100501d1(param_1 + 1,0,0x90);
+  puVar1 = FUN_100127a0();
+  FUN_10012966((int)puVar1);
+  FUN_100504a1(param_1 + 1,0,0x90);
   *param_1 = 1;
   return;
 }

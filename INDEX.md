@@ -18,15 +18,15 @@ Each row identifies one supplied file. A hybrid file has multiple analysis views
 | `3Dfx/x86/Glide2x.dll` | x86 | 1/1 | 1,594 | [Notes and exports](notes/binaries/3Dfx/x86/Glide2x.dll.md) |
 | `3Dfx/x86/Glide3x.dll` | x86 | 1/1 | 1,619 | [Notes and exports](notes/binaries/3Dfx/x86/Glide3x.dll.md) |
 | `3Dfx/x86/Napalm/Glide3x.dll` | x86 | 1/1 | 1,689 | [Notes and exports](notes/binaries/3Dfx/x86/Napalm/Glide3x.dll.md) |
-| `Cpl/arm64/dgVoodooCpl.exe` | ARM64 | 1/1 | 361 | [Notes and exports](notes/binaries/Cpl/arm64/dgVoodooCpl.exe.md) |
-| `MS/arm64_chpe_x86/D3D8.dll` | CHPE x86/ARM64 hybrid | 2/2 | 3,998 | [Notes and exports](notes/binaries/MS/arm64_chpe_x86/D3D8.dll.md) |
-| `MS/arm64_chpe_x86/D3D9.dll` | CHPE x86/ARM64 hybrid | 2/2 | 4,480 | [Notes and exports](notes/binaries/MS/arm64_chpe_x86/D3D9.dll.md) |
-| `MS/arm64_chpe_x86/D3DImm.dll` | CHPE x86/ARM64 hybrid | 2/2 | 2,310 | [Notes and exports](notes/binaries/MS/arm64_chpe_x86/D3DImm.dll.md) |
+| `Cpl/arm64/dgVoodooCpl.exe` | ARM64 | 1/1 | 364 | [Notes and exports](notes/binaries/Cpl/arm64/dgVoodooCpl.exe.md) |
+| `MS/arm64_chpe_x86/D3D8.dll` | CHPE x86/ARM64 hybrid | 2/2 | 4,005 | [Notes and exports](notes/binaries/MS/arm64_chpe_x86/D3D8.dll.md) |
+| `MS/arm64_chpe_x86/D3D9.dll` | CHPE x86/ARM64 hybrid | 2/2 | 4,483 | [Notes and exports](notes/binaries/MS/arm64_chpe_x86/D3D9.dll.md) |
+| `MS/arm64_chpe_x86/D3DImm.dll` | CHPE x86/ARM64 hybrid | 2/2 | 2,308 | [Notes and exports](notes/binaries/MS/arm64_chpe_x86/D3DImm.dll.md) |
 | `MS/arm64_chpe_x86/DDraw.dll` | CHPE x86/ARM64 hybrid | 2/2 | 2,878 | [Notes and exports](notes/binaries/MS/arm64_chpe_x86/DDraw.dll.md) |
-| `MS/arm64x/D3D9.dll` | ARM64X hybrid | 3/3 | 4,897 | [Notes and exports](notes/binaries/MS/arm64x/D3D9.dll.md) |
-| `MS/x64/D3D9.dll` | x64 | 1/1 | 2,303 | [Notes and exports](notes/binaries/MS/x64/D3D9.dll.md) |
-| `MS/x86/D3D8.dll` | x86 | 1/1 | 2,680 | [Notes and exports](notes/binaries/MS/x86/D3D8.dll.md) |
-| `MS/x86/D3D9.dll` | x86 | 1/1 | 3,053 | [Notes and exports](notes/binaries/MS/x86/D3D9.dll.md) |
+| `MS/arm64x/D3D9.dll` | ARM64X hybrid | 3/3 | 4,901 | [Notes and exports](notes/binaries/MS/arm64x/D3D9.dll.md) |
+| `MS/x64/D3D9.dll` | x64 | 1/1 | 2,309 | [Notes and exports](notes/binaries/MS/x64/D3D9.dll.md) |
+| `MS/x86/D3D8.dll` | x86 | 1/1 | 2,688 | [Notes and exports](notes/binaries/MS/x86/D3D8.dll.md) |
+| `MS/x86/D3D9.dll` | x86 | 1/1 | 3,061 | [Notes and exports](notes/binaries/MS/x86/D3D9.dll.md) |
 | `MS/x86/D3DImm.dll` | x86 | 1/1 | 1,394 | [Notes and exports](notes/binaries/MS/x86/D3DImm.dll.md) |
-| `MS/x86/DDraw.dll` | x86 | 1/1 | 1,936 | [Notes and exports](notes/binaries/MS/x86/DDraw.dll.md) |
-| `dgVoodooCpl.exe` | x64 | 1/1 | 331 | [Notes and exports](notes/binaries/dgVoodooCpl.exe.md) |
+| `MS/x86/DDraw.dll` | x86 | 1/1 | 1,941 | [Notes and exports](notes/binaries/MS/x86/DDraw.dll.md) |
+| `dgVoodooCpl.exe` | x64 | 1/1 | 334 | [Notes and exports](notes/binaries/dgVoodooCpl.exe.md) |

@@ -8,7 +8,7 @@
 void D3DPERF_SetMarker(void)
 
 {
-  func_0x0001801184f0();
+  func_0x0001801184f8();
   return;
 }
 

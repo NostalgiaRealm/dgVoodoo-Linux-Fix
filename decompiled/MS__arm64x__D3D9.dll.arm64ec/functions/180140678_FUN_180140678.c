@@ -34,7 +34,7 @@ undefined8 FUN_180140678(longlong param_1)
       lVar8 = uVar5 << 5;
       lVar6 = param_1 + (ulonglong)*(byte *)(lVar2 + uVar5) * 8;
       bVar3 = *(byte *)(lVar6 + 0x19);
-      auVar10 = FUN_18018e3e8(bVar3);
+      auVar10 = FUN_18018e4b8(bVar3);
       cVar4 = *(char *)(lVar6 + 0x14);
       *(uint *)((longlong)local_838 + lVar8) = bVar3 & 0xf;
       bVar3 = *(byte *)(lVar6 + 0x18);
@@ -55,7 +55,7 @@ undefined8 FUN_180140678(longlong param_1)
       *(int *)(extraout_x11 + lVar8) = iVar9;
     } while (uVar1 < (uint)uVar7);
   }
-  (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+  (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
   (*extraout_x11_00)(in_x4,&local_840);
   return 0;
 }

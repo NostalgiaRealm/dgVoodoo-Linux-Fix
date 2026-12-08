@@ -23,7 +23,7 @@ void _grTexDetailControl_16_native(int param_1)
   float fVar9;
   float fVar10;
   
-  iVar5 = FUN_1000ae60();
+  iVar5 = FUN_1000aef8();
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);
     do {

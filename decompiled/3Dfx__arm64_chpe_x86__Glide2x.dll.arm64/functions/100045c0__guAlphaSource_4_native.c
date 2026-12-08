@@ -16,27 +16,27 @@ void _guAlphaSource_4_native(undefined4 param_1)
   
   switch(param_1) {
   case 0:
-    uVar1 = FUN_1001ba50();
+    uVar1 = FUN_1001baf0();
     uVar5 = 2;
     uVar4 = 1;
     uVar3 = 0;
     uVar2 = 2;
     break;
   case 1:
-    uVar1 = FUN_1001ba50();
+    uVar1 = FUN_1001baf0();
     uVar5 = 2;
     uVar3 = 0;
     uVar2 = 2;
     goto LAB_10004638;
   case 2:
-    uVar1 = FUN_1001ba50();
+    uVar1 = FUN_1001baf0();
     uVar5 = 1;
     uVar4 = 1;
     uVar3 = 8;
     uVar2 = 3;
     break;
   case 3:
-    uVar1 = FUN_1001ba50();
+    uVar1 = FUN_1001baf0();
     uVar5 = 1;
     uVar3 = 1;
     uVar2 = 3;
@@ -46,7 +46,7 @@ LAB_10004638:
   default:
     goto switchD_100045e0_default;
   }
-  FUN_1001dd18(uVar1,uVar2,uVar3,uVar4,uVar5,0);
+  FUN_1001ddb8(uVar1,uVar2,uVar3,uVar4,uVar5,0);
 switchD_100045e0_default:
   return;
 }

@@ -14,8 +14,8 @@ void _grLfbWriteRegion_32
   
                     /* 0x26b8  59  _grLfbWriteRegion@32
                        0x26b8  216  grLfbWriteRegion */
-  puVar1 = FUN_180015044();
-  FUN_1800164f0((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,0,0
+  puVar1 = FUN_180015084();
+  FUN_180016528((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,0,0
                );
   return;
 }

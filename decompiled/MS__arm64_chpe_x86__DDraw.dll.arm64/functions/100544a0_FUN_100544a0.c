@@ -1,27 +1,18 @@
 /*
  * FUN_100544a0 at 100544a0
  * undefined FUN_100544a0(void)
- * Address ranges: 100544a0-100544c7
+ * Address ranges: 100544a0-100544cf
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_100544a0(int param_1)
+undefined4
+FUN_100544a0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
+            )
 
 {
-  int *piVar1;
-  char cVar2;
-  bool bVar3;
+  undefined4 uVar1;
   
-  piVar1 = (int *)(*(int *)(param_1 + 4) + 0x1dc);
-  do {
-    cVar2 = '\x01';
-    bVar3 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
-    if (bVar3) {
-      *piVar1 = *piVar1 + 1;
-      cVar2 = ExclusiveMonitorsStatus();
-    }
-  } while (cVar2 != '\0');
-  DataMemoryBarrier(2,3);
-  return 0;
+  uVar1 = FUN_10045060(*(undefined4 *)(param_1 + 4),param_2,param_3,param_4,param_5);
+  return uVar1;
 }
 

@@ -5,7 +5,7 @@
   "image_base": "180000000",
   "mapped_memory_start": "180000000",
   "architecture_origin_restriction": false,
-  "pcode_unique_function_origins": 62110,
+  "pcode_unique_function_origins": 62222,
   "functions_with_outside_pcode_origins": 0,
   "ghidra_version": "12.1.4",
   "functions": 1245,
@@ -13,8 +13,8 @@
   "assembly_fallback": 0,
   "retried": 0,
   "strings": 781,
-  "instructions": 96193,
-  "executable_bytes": 387072,
-  "executable_bytes_without_instructions": 2981,
+  "instructions": 96261,
+  "executable_bytes": 387584,
+  "executable_bytes_without_instructions": 3182,
   "instruction_bytes_outside_functions": 3102
 }

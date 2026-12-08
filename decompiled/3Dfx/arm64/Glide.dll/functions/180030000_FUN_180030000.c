@@ -1,0 +1,48 @@
+/*
+ * FUN_180030000 at 180030000
+ * undefined __cdecl FUN_180030000(longlong param_1, undefined4 param_2)
+ * Address ranges: 180030000-18003000b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_180030000(longlong param_1,undefined4 param_2)
+
+{
+  undefined8 *puVar1;
+  longlong *plVar2;
+  undefined8 *puVar3;
+  longlong lVar4;
+  
+  lVar4 = *(longlong *)(param_1 + 0x31c0);
+  FUN_180043910((uint *)(lVar4 + 0x12c0));
+  if (*(char *)(lVar4 + 0x1500) != '\0') {
+    puVar1 = (undefined8 *)FUN_1800437e0(lVar4 + 0x12c0,0x10);
+    if (puVar1 != (undefined8 *)0x0) {
+      FUN_180061830((uint *)(lVar4 + 0x1300));
+      puVar1[1] = 0x10;
+      puVar1[2] = param_1;
+      puVar3 = (undefined8 *)((longlong)puVar1 + 0x23U & 0xfffffffffffffff8);
+      *(undefined4 *)(puVar1 + 3) = param_2;
+      *puVar3 = 0;
+      *puVar1 = FUN_1800300f0;
+      *(undefined8 **)(lVar4 + (ulonglong)*(uint *)(lVar4 + 0x14fc) * 0x28 + 0x1390) = puVar3;
+      if (*(char *)(lVar4 + 0x1501) != '\0') {
+        *(undefined4 *)(lVar4 + 0x12c0) = 0;
+        SetEvent(*(HANDLE *)(lVar4 + 0x1380));
+        return;
+      }
+      goto LAB_1800300d8;
+    }
+    *(undefined4 *)(lVar4 + 0x12c0) = 0;
+    Sleep(100);
+    FUN_180043910((uint *)(lVar4 + 0x12c0));
+  }
+  plVar2 = *(longlong **)(lVar4 + 0x14e0);
+  *plVar2 = param_1;
+  *(undefined4 *)(plVar2 + 1) = param_2;
+  FUN_1800300f0(plVar2);
+LAB_1800300d8:
+  *(undefined4 *)(lVar4 + 0x12c0) = 0;
+  return;
+}
+

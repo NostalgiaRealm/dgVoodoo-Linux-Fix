@@ -8,7 +8,7 @@
 void entry(void)
 
 {
-  func_0x000180222b90();
+  func_0x000180222e70();
   return;
 }
 

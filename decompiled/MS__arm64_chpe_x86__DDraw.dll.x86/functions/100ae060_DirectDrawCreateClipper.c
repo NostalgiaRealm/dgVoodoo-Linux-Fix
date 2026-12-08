@@ -8,7 +8,7 @@
 void DirectDrawCreateClipper(void)
 
 {
-  func_0x1003fb00();
+  func_0x1003fbd0();
   return;
 }
 

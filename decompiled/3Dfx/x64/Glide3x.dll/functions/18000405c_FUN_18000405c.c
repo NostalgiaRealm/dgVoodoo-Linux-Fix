@@ -8,10 +8,10 @@
 void FUN_18000405c(undefined8 *param_1)
 
 {
-  FUN_180060ac0((LPVOID)*param_1);
+  FUN_180060c00((LPVOID)*param_1);
   *param_1 = 0;
   param_1[1] = 0;
-  FUN_180060ac0((LPVOID)0x0);
+  FUN_180060c00((LPVOID)0x0);
   return;
 }
 

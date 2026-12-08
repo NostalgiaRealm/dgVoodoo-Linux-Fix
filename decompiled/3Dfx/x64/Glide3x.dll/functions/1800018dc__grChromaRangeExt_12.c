@@ -20,17 +20,17 @@ void _grChromaRangeExt_12(uint param_1,uint param_2)
   
                     /* 0x18dc  10  _grChromaRangeExt@12
                        0x18dc  110  grChromaRangeExt */
-  pWVar2 = (WNDPROC)FUN_1800069ac();
+  pWVar2 = (WNDPROC)FUN_1800069e8();
   if (pWVar2[100] != (WNDPROC)0x0) {
     LOCK();
     *(int *)(pWVar2 + 0x60) = *(int *)(pWVar2 + 0x60) + 1;
     UNLOCK();
-    bVar1 = FUN_180006754(pWVar2,1);
+    bVar1 = FUN_180006790(pWVar2,1);
     if (bVar1) {
       plVar7 = *(longlong **)(pWVar2 + 0x18);
-      uVar3 = FUN_18000acc4((longlong)plVar7,(ulonglong)param_1);
+      uVar3 = FUN_18000acf8((longlong)plVar7,(ulonglong)param_1);
       uVar3 = uVar3 & 0xffffffff;
-      uVar4 = FUN_18000acc4((longlong)plVar7,(ulonglong)param_2);
+      uVar4 = FUN_18000acf8((longlong)plVar7,(ulonglong)param_2);
       uVar4 = uVar4 & 0xffffffff;
       uVar5 = 0xff000000;
       iVar9 = 3;

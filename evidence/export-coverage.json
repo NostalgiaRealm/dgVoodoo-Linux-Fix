@@ -3,28 +3,28 @@
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 1,
     "name": "ConvertAndDownloadRLE",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 2,
     "name": "ConvertAndDownloadRle",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 3,
     "name": "_ConvertAndDownLoadRLE@64",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 4,
     "name": "_ConvertAndDownloadRle@64",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
@@ -66,35 +66,35 @@
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 10,
     "name": "_grAlphaBlendFunction@16",
-    "rva": 9680,
+    "rva": 9688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 11,
     "name": "_grAlphaCombine@20",
-    "rva": 9896,
+    "rva": 9904,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 12,
     "name": "_grAlphaControlsITRGBLighting@4",
-    "rva": 9944,
+    "rva": 9952,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 13,
     "name": "_grAlphaTestFunction@4",
-    "rva": 10056,
+    "rva": 10064,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 14,
     "name": "_grAlphaTestReferenceValue@4",
-    "rva": 10168,
+    "rva": 10176,
     "status": "linked"
   },
   {
@@ -122,105 +122,105 @@
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 18,
     "name": "_grCheckForRoom@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 19,
     "name": "_grChromakeyMode@4",
-    "rva": 10272,
+    "rva": 10280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 20,
     "name": "_grChromakeyValue@4",
-    "rva": 10384,
+    "rva": 10392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 21,
     "name": "_grClipWindow@16",
-    "rva": 10512,
+    "rva": 10520,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 22,
     "name": "_grColorCombine@20",
-    "rva": 10776,
+    "rva": 10784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 23,
     "name": "_grColorMask@8",
-    "rva": 10832,
+    "rva": 10840,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 24,
     "name": "_grConstantColorValue4@16",
-    "rva": 11248,
+    "rva": 11256,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 25,
     "name": "_grConstantColorValue@4",
-    "rva": 11128,
+    "rva": 11136,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 26,
     "name": "_grCullMode@4",
-    "rva": 10992,
+    "rva": 11000,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 27,
     "name": "_grDepthBiasLevel@4",
-    "rva": 11480,
+    "rva": 11488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 28,
     "name": "_grDepthBufferFunction@4",
-    "rva": 11592,
+    "rva": 11600,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 29,
     "name": "_grDepthBufferMode@4",
-    "rva": 11696,
+    "rva": 11704,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 30,
     "name": "_grDepthMask@4",
-    "rva": 11728,
+    "rva": 11736,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 31,
     "name": "_grDisableAllEffects@0",
-    "rva": 11840,
+    "rva": 11848,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 32,
     "name": "_grDitherMode@4",
-    "rva": 12248,
+    "rva": 12256,
     "status": "linked"
   },
   {
@@ -276,882 +276,882 @@
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 40,
     "name": "_grErrorSetCallback@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 41,
     "name": "_grFogColorValue@4",
-    "rva": 12352,
+    "rva": 12360,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 42,
     "name": "_grFogMode@4",
-    "rva": 12480,
+    "rva": 12488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 43,
     "name": "_grFogTable@4",
-    "rva": 12592,
+    "rva": 12600,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 44,
     "name": "_grGammaCorrectionValue@4",
-    "rva": 12696,
+    "rva": 12704,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 45,
     "name": "_grGlideGetState@4",
-    "rva": 20400,
+    "rva": 20424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 46,
     "name": "_grGlideGetVersion@4",
-    "rva": 20368,
+    "rva": 20392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 47,
     "name": "_grGlideInit@0",
-    "rva": 19024,
+    "rva": 19032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 48,
     "name": "_grGlideSetState@4",
-    "rva": 20504,
+    "rva": 20528,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 49,
     "name": "_grGlideShamelessPlug@4",
-    "rva": 20712,
+    "rva": 20736,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 50,
     "name": "_grGlideShutdown@0",
-    "rva": 19048,
+    "rva": 19056,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 51,
     "name": "_grHints@8",
-    "rva": 20744,
+    "rva": 20768,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 52,
     "name": "_grLfbBegin@0",
-    "rva": 16920,
+    "rva": 16928,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 53,
     "name": "_grLfbBypassMode@4",
-    "rva": 16192,
+    "rva": 16200,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 54,
     "name": "_grLfbConstantAlpha@4",
-    "rva": 18120,
+    "rva": 18128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 55,
     "name": "_grLfbConstantDepth@4",
-    "rva": 18224,
+    "rva": 18232,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 56,
     "name": "_grLfbEnd@0",
-    "rva": 17104,
+    "rva": 17112,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 57,
     "name": "_grLfbGetReadPtr@4",
-    "rva": 17256,
+    "rva": 17264,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 58,
     "name": "_grLfbGetWritePtr@4",
-    "rva": 17408,
+    "rva": 17416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 59,
     "name": "_grLfbOrigin@4",
-    "rva": 16440,
+    "rva": 16448,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 60,
     "name": "_grLfbReadRegion@28",
-    "rva": 18776,
+    "rva": 18784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 61,
     "name": "_grLfbWriteColorFormat@4",
-    "rva": 18336,
+    "rva": 18344,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 62,
     "name": "_grLfbWriteColorSwizzle@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 63,
     "name": "_grLfbWriteMode@4",
-    "rva": 16680,
+    "rva": 16688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 64,
     "name": "_grLfbWriteRegion@32",
-    "rva": 18440,
+    "rva": 18448,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 65,
     "name": "_grRenderBuffer@4",
-    "rva": 7776,
+    "rva": 7784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 66,
     "name": "_grResetTriStats@0",
-    "rva": 9488,
+    "rva": 9496,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 67,
     "name": "_grSplash@20",
-    "rva": 12960,
+    "rva": 12968,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 68,
     "name": "_grSstConfigPipeLine@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 69,
     "name": "_grSstConfigPipeline@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 70,
     "name": "_grSstDetectResources@0",
-    "rva": 26416,
+    "rva": 26440,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 71,
     "name": "_grSstIdle@0",
-    "rva": 7816,
+    "rva": 7824,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 72,
     "name": "_grSstIsBusy@0",
-    "rva": 8064,
+    "rva": 8072,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 73,
     "name": "_grSstOpen@24",
-    "rva": 8152,
+    "rva": 8160,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 74,
     "name": "_grSstOrigin@4",
-    "rva": 8904,
+    "rva": 8912,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 75,
     "name": "_grSstPassthruMode@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 76,
     "name": "_grSstPerfStats@4",
-    "rva": 9272,
+    "rva": 9280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 77,
     "name": "_grSstQueryBoards@4",
-    "rva": 8824,
+    "rva": 8832,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 78,
     "name": "_grSstQueryHardware@4",
-    "rva": 8408,
+    "rva": 8416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 79,
     "name": "_grSstResetPerfStats@0",
-    "rva": 9416,
+    "rva": 9424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 80,
     "name": "_grSstScreenHeight@0",
-    "rva": 9072,
+    "rva": 9080,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 81,
     "name": "_grSstScreenWidth@0",
-    "rva": 9128,
+    "rva": 9136,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 82,
     "name": "_grSstSelect@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 83,
     "name": "_grSstStatus@0",
-    "rva": 9184,
+    "rva": 9192,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 84,
     "name": "_grSstVRetraceOn@0",
-    "rva": 7976,
+    "rva": 7984,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 85,
     "name": "_grSstVidMode@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 86,
     "name": "_grSstVideoLine@0",
-    "rva": 7888,
+    "rva": 7896,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 87,
     "name": "_grTexCalcMemRequired@16",
-    "rva": 13016,
+    "rva": 13024,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 88,
     "name": "_grTexClampMode@12",
-    "rva": 13720,
+    "rva": 13728,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 89,
     "name": "_grTexCombine@28",
-    "rva": 13912,
+    "rva": 13920,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 90,
     "name": "_grTexCombineFunction@8",
-    "rva": 22992,
+    "rva": 23016,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 91,
     "name": "_grTexDetailControl@16",
-    "rva": 13968,
+    "rva": 13976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 92,
     "name": "_grTexDownloadMipMap@16",
-    "rva": 14632,
+    "rva": 14640,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 93,
     "name": "_grTexDownloadMipMapLevel@32",
-    "rva": 15152,
+    "rva": 15160,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 94,
     "name": "_grTexDownloadMipMapLevelPartial@40",
-    "rva": 15288,
+    "rva": 15296,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 95,
     "name": "_grTexDownloadTable@12",
-    "rva": 15376,
+    "rva": 15384,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 96,
     "name": "_grTexDownloadTablePartial@20",
-    "rva": 15480,
+    "rva": 15488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 97,
     "name": "_grTexFilterMode@12",
-    "rva": 14216,
+    "rva": 14224,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 98,
     "name": "_grTexLodBiasValue@8",
-    "rva": 14408,
+    "rva": 14416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 99,
     "name": "_grTexMaxAddress@4",
-    "rva": 13152,
+    "rva": 13160,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 100,
     "name": "_grTexMinAddress@4",
-    "rva": 13128,
+    "rva": 13136,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 101,
     "name": "_grTexMipMapMode@12",
-    "rva": 15528,
+    "rva": 15536,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 102,
     "name": "_grTexMultibase@8",
-    "rva": 15728,
+    "rva": 15736,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 103,
     "name": "_grTexMultibaseAddress@20",
-    "rva": 15880,
+    "rva": 15888,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 104,
     "name": "_grTexNCCTable@8",
-    "rva": 13296,
+    "rva": 13304,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 105,
     "name": "_grTexSource@16",
-    "rva": 13424,
+    "rva": 13432,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 106,
     "name": "_grTexTextureMemRequired@8",
-    "rva": 13080,
+    "rva": 13088,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 107,
     "name": "_grTriStats@8",
-    "rva": 9560,
+    "rva": 9568,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 108,
     "name": "_gu3dfGetInfo@8",
-    "rva": 26104,
+    "rva": 26128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 109,
     "name": "_gu3dfLoad@8",
-    "rva": 26176,
+    "rva": 26200,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 110,
     "name": "_guAADrawTriangleWithClip@12",
-    "rva": 25744,
+    "rva": 25768,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 111,
     "name": "_guAlphaSource@4",
-    "rva": 20880,
+    "rva": 20904,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 112,
     "name": "_guColorCombineFunction@4",
-    "rva": 21024,
+    "rva": 21048,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 113,
     "name": "_guDrawPolygonVertexListWithClip@8",
-    "rva": 25960,
+    "rva": 25984,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 114,
     "name": "_guDrawTriangleWithClip@12",
-    "rva": 25848,
+    "rva": 25872,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 115,
     "name": "_guEncodeRLE16@16",
-    "rva": 26432,
+    "rva": 26448,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 116,
     "name": "_guEndianSwapBytes@4",
-    "rva": 26088,
+    "rva": 26112,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 117,
     "name": "_guEndianSwapWords@4",
-    "rva": 26080,
+    "rva": 26104,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 118,
     "name": "_guFbReadRegion@24",
-    "rva": 17560,
+    "rva": 17568,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 119,
     "name": "_guFbWriteRegion@24",
-    "rva": 17792,
+    "rva": 17800,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 120,
     "name": "_guFogGenerateExp2@8",
-    "rva": 21640,
+    "rva": 21664,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 121,
     "name": "_guFogGenerateExp@8",
-    "rva": 21464,
+    "rva": 21488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 122,
     "name": "_guFogGenerateLinear@12",
-    "rva": 21832,
+    "rva": 21856,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 123,
     "name": "_guFogTableIndexToW@4",
-    "rva": 21392,
+    "rva": 21416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 124,
     "name": "_guMPDrawTriangle@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 125,
     "name": "_guMPInit@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 126,
     "name": "_guMPTexCombineFunction@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 127,
     "name": "_guMPTexSource@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 128,
     "name": "_guMovieSetName@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 129,
     "name": "_guMovieStart@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 130,
     "name": "_guMovieStop@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 131,
     "name": "_guTexAllocateMemory@60",
-    "rva": 21976,
+    "rva": 22000,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 132,
     "name": "_guTexChangeAttributes@48",
-    "rva": 22456,
+    "rva": 22480,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 133,
     "name": "_guTexCombineFunction@8",
-    "rva": 22992,
+    "rva": 23016,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 134,
     "name": "_guTexCreateColorMipMap@0",
-    "rva": 26440,
+    "rva": 26456,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 135,
     "name": "_guTexDownloadMipMap@12",
-    "rva": 23688,
+    "rva": 23712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 136,
     "name": "_guTexDownloadMipMapLevel@12",
-    "rva": 24456,
+    "rva": 24480,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 137,
     "name": "_guTexGetCurrentMipMap@4",
-    "rva": 23200,
+    "rva": 23224,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 138,
     "name": "_guTexGetMipMapInfo@4",
-    "rva": 23328,
+    "rva": 23352,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 139,
     "name": "_guTexMemQueryAvail@4",
-    "rva": 23440,
+    "rva": 23464,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 140,
     "name": "_guTexMemReset@0",
-    "rva": 23648,
+    "rva": 23672,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 141,
     "name": "_guTexSource@4",
-    "rva": 24840,
+    "rva": 24864,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 142,
     "name": "_pciClose@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 143,
     "name": "_pciDeviceExists@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 144,
     "name": "_pciFindCard@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 145,
     "name": "_pciFindCardMulti@16",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 146,
     "name": "_pciFindFreeMTRR@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 147,
     "name": "_pciFindFreeMTRRMatch@16",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 148,
     "name": "_pciFindMTRRMatch@16",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 149,
     "name": "_pciGetConfigData@20",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 150,
     "name": "_pciGetErrorCode@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 151,
     "name": "_pciGetErrorString@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 152,
     "name": "_pciMapCard@20",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 153,
     "name": "_pciMapCardMulti@24",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 154,
     "name": "_pciMapPhysicalToLinear@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 155,
     "name": "_pciOpen@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 156,
     "name": "_pciOpenEx@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 157,
     "name": "_pciSetConfigData@20",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 158,
     "name": "_pciSetMTRR@16",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 159,
     "name": "_pciUnmapPhysical@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 160,
     "name": "_pioInByte@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 161,
     "name": "_pioInLong@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 162,
     "name": "_pioInWord@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 163,
     "name": "_pioOutByte@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 164,
     "name": "_pioOutLong@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 165,
     "name": "_pioOutWord@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
@@ -1193,35 +1193,35 @@
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 171,
     "name": "grAlphaBlendFunction",
-    "rva": 9680,
+    "rva": 9688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 172,
     "name": "grAlphaCombine",
-    "rva": 9896,
+    "rva": 9904,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 173,
     "name": "grAlphaControlsITRGBLighting",
-    "rva": 9944,
+    "rva": 9952,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 174,
     "name": "grAlphaTestFunction",
-    "rva": 10056,
+    "rva": 10064,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 175,
     "name": "grAlphaTestReferenceValue",
-    "rva": 10168,
+    "rva": 10176,
     "status": "linked"
   },
   {
@@ -1249,105 +1249,105 @@
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 179,
     "name": "grCheckForRoom",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 180,
     "name": "grChromakeyMode",
-    "rva": 10272,
+    "rva": 10280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 181,
     "name": "grChromakeyValue",
-    "rva": 10384,
+    "rva": 10392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 182,
     "name": "grClipWindow",
-    "rva": 10512,
+    "rva": 10520,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 183,
     "name": "grColorCombine",
-    "rva": 10776,
+    "rva": 10784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 184,
     "name": "grColorMask",
-    "rva": 10832,
+    "rva": 10840,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 185,
     "name": "grConstantColorValue",
-    "rva": 11128,
+    "rva": 11136,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 186,
     "name": "grConstantColorValue4",
-    "rva": 11248,
+    "rva": 11256,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 187,
     "name": "grCullMode",
-    "rva": 10992,
+    "rva": 11000,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 188,
     "name": "grDepthBiasLevel",
-    "rva": 11480,
+    "rva": 11488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 189,
     "name": "grDepthBufferFunction",
-    "rva": 11592,
+    "rva": 11600,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 190,
     "name": "grDepthBufferMode",
-    "rva": 11696,
+    "rva": 11704,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 191,
     "name": "grDepthMask",
-    "rva": 11728,
+    "rva": 11736,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 192,
     "name": "grDisableAllEffects",
-    "rva": 11840,
+    "rva": 11848,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 193,
     "name": "grDitherMode",
-    "rva": 12248,
+    "rva": 12256,
     "status": "linked"
   },
   {
@@ -1403,910 +1403,910 @@
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 201,
     "name": "grErrorSetCallback",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 202,
     "name": "grFogColorValue",
-    "rva": 12352,
+    "rva": 12360,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 203,
     "name": "grFogMode",
-    "rva": 12480,
+    "rva": 12488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 204,
     "name": "grFogTable",
-    "rva": 12592,
+    "rva": 12600,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 205,
     "name": "grGammaCorrectionValue",
-    "rva": 12696,
+    "rva": 12704,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 206,
     "name": "grGlideGetState",
-    "rva": 20400,
+    "rva": 20424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 207,
     "name": "grGlideGetVersion",
-    "rva": 20368,
+    "rva": 20392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 208,
     "name": "grGlideInit",
-    "rva": 19024,
+    "rva": 19032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 209,
     "name": "grGlideSetState",
-    "rva": 20504,
+    "rva": 20528,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 210,
     "name": "grGlideShamelessPlug",
-    "rva": 20712,
+    "rva": 20736,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 211,
     "name": "grGlideShutdown",
-    "rva": 19048,
+    "rva": 19056,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 212,
     "name": "grHints",
-    "rva": 20744,
+    "rva": 20768,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 213,
     "name": "grLfbBegin",
-    "rva": 16920,
+    "rva": 16928,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 214,
     "name": "grLfbBypassMode",
-    "rva": 16192,
+    "rva": 16200,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 215,
     "name": "grLfbConstantAlpha",
-    "rva": 18120,
+    "rva": 18128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 216,
     "name": "grLfbConstantDepth",
-    "rva": 18224,
+    "rva": 18232,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 217,
     "name": "grLfbEnd",
-    "rva": 17104,
+    "rva": 17112,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 218,
     "name": "grLfbGetReadPtr",
-    "rva": 17256,
+    "rva": 17264,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 219,
     "name": "grLfbGetWritePtr",
-    "rva": 17408,
+    "rva": 17416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 220,
     "name": "grLfbOrigin",
-    "rva": 16440,
+    "rva": 16448,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 221,
     "name": "grLfbReadRegion",
-    "rva": 18776,
+    "rva": 18784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 222,
     "name": "grLfbWriteColorFormat",
-    "rva": 18336,
+    "rva": 18344,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 223,
     "name": "grLfbWriteColorSwizzle",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 224,
     "name": "grLfbWriteMode",
-    "rva": 16680,
+    "rva": 16688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 225,
     "name": "grLfbWriteRegion",
-    "rva": 18440,
+    "rva": 18448,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 226,
     "name": "grRenderBuffer",
-    "rva": 7776,
+    "rva": 7784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 227,
     "name": "grResetTriStats",
-    "rva": 9488,
+    "rva": 9496,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 228,
     "name": "grSplash",
-    "rva": 12960,
+    "rva": 12968,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 229,
     "name": "grSstConfigPipeLine",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 230,
     "name": "grSstConfigPipeline",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 231,
     "name": "grSstDetectResources",
-    "rva": 26416,
+    "rva": 26440,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 232,
     "name": "grSstIdle",
-    "rva": 7816,
+    "rva": 7824,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 233,
     "name": "grSstIsBusy",
-    "rva": 8064,
+    "rva": 8072,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 234,
     "name": "grSstOpen",
-    "rva": 8152,
+    "rva": 8160,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 235,
     "name": "grSstOrigin",
-    "rva": 8904,
+    "rva": 8912,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 236,
     "name": "grSstPassthruMode",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 237,
     "name": "grSstPerfStats",
-    "rva": 9272,
+    "rva": 9280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 238,
     "name": "grSstQueryBoards",
-    "rva": 8824,
+    "rva": 8832,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 239,
     "name": "grSstQueryHardware",
-    "rva": 8408,
+    "rva": 8416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 240,
     "name": "grSstResetPerfStats",
-    "rva": 9416,
+    "rva": 9424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 241,
     "name": "grSstScreenHeight",
-    "rva": 9072,
+    "rva": 9080,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 242,
     "name": "grSstScreenWidth",
-    "rva": 9128,
+    "rva": 9136,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 243,
     "name": "grSstSelect",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 244,
     "name": "grSstStatus",
-    "rva": 9184,
+    "rva": 9192,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 245,
     "name": "grSstVRetraceOn",
-    "rva": 7976,
+    "rva": 7984,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 246,
     "name": "grSstVidMode",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 247,
     "name": "grSstVideoLine",
-    "rva": 7888,
+    "rva": 7896,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 248,
     "name": "grTexCalcMemRequired",
-    "rva": 13016,
+    "rva": 13024,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 249,
     "name": "grTexClampMode",
-    "rva": 13720,
+    "rva": 13728,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 250,
     "name": "grTexCombine",
-    "rva": 13912,
+    "rva": 13920,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 251,
     "name": "grTexCombineFunction",
-    "rva": 22992,
+    "rva": 23016,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 252,
     "name": "grTexDetailControl",
-    "rva": 13968,
+    "rva": 13976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 253,
     "name": "grTexDownloadMipMap",
-    "rva": 14632,
+    "rva": 14640,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 254,
     "name": "grTexDownloadMipMapLevel",
-    "rva": 15152,
+    "rva": 15160,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 255,
     "name": "grTexDownloadMipMapLevelPartial",
-    "rva": 15288,
+    "rva": 15296,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 256,
     "name": "grTexDownloadTable",
-    "rva": 15376,
+    "rva": 15384,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 257,
     "name": "grTexDownloadTablePartial",
-    "rva": 15480,
+    "rva": 15488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 258,
     "name": "grTexFilterMode",
-    "rva": 14216,
+    "rva": 14224,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 259,
     "name": "grTexLodBiasValue",
-    "rva": 14408,
+    "rva": 14416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 260,
     "name": "grTexMaxAddress",
-    "rva": 13152,
+    "rva": 13160,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 261,
     "name": "grTexMinAddress",
-    "rva": 13128,
+    "rva": 13136,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 262,
     "name": "grTexMipMapMode",
-    "rva": 15528,
+    "rva": 15536,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 263,
     "name": "grTexMultibase",
-    "rva": 15728,
+    "rva": 15736,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 264,
     "name": "grTexMultibaseAddress",
-    "rva": 15880,
+    "rva": 15888,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 265,
     "name": "grTexNCCTable",
-    "rva": 13296,
+    "rva": 13304,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 266,
     "name": "grTexSource",
-    "rva": 13424,
+    "rva": 13432,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 267,
     "name": "grTexTextureMemRequired",
-    "rva": 13080,
+    "rva": 13088,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 268,
     "name": "grTriStats",
-    "rva": 9560,
+    "rva": 9568,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 269,
     "name": "gu3dfGetInfo",
-    "rva": 26104,
+    "rva": 26128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 270,
     "name": "gu3dfLoad",
-    "rva": 26176,
+    "rva": 26200,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 271,
     "name": "guAADrawTriangleWithClip",
-    "rva": 25744,
+    "rva": 25768,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 272,
     "name": "guAlphaSource",
-    "rva": 20880,
+    "rva": 20904,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 273,
     "name": "guColorCombineFunction",
-    "rva": 21024,
+    "rva": 21048,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 274,
     "name": "guDrawPolygonVertexListWithClip",
-    "rva": 25960,
+    "rva": 25984,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 275,
     "name": "guDrawTriangleWithClip",
-    "rva": 25848,
+    "rva": 25872,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 276,
     "name": "guEncodeRLE16",
-    "rva": 26432,
+    "rva": 26448,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 277,
     "name": "guEndianSwapBytes",
-    "rva": 26088,
+    "rva": 26112,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 278,
     "name": "guEndianSwapWords",
-    "rva": 26080,
+    "rva": 26104,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 279,
     "name": "guFbReadRegion",
-    "rva": 17560,
+    "rva": 17568,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 280,
     "name": "guFbWriteRegion",
-    "rva": 17792,
+    "rva": 17800,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 281,
     "name": "guFogGenerateExp",
-    "rva": 21464,
+    "rva": 21488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 282,
     "name": "guFogGenerateExp2",
-    "rva": 21640,
+    "rva": 21664,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 283,
     "name": "guFogGenerateLinear",
-    "rva": 21832,
+    "rva": 21856,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 284,
     "name": "guFogTableIndexToW",
-    "rva": 21392,
+    "rva": 21416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 285,
     "name": "guMPDrawTriangle",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 286,
     "name": "guMPInit",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 287,
     "name": "guMPTexCombineFunction",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 288,
     "name": "guMPTexSource",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 289,
     "name": "guMovieSetName",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 290,
     "name": "guMovieStart",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 291,
     "name": "guMovieStop",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 292,
     "name": "guTexAllocateMemory",
-    "rva": 21976,
+    "rva": 22000,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 293,
     "name": "guTexChangeAttributes",
-    "rva": 22456,
+    "rva": 22480,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 294,
     "name": "guTexCombineFunction",
-    "rva": 22992,
+    "rva": 23016,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 295,
     "name": "guTexCreateColorMipMap",
-    "rva": 26440,
+    "rva": 26456,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 296,
     "name": "guTexDownloadMipMap",
-    "rva": 23688,
+    "rva": 23712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 297,
     "name": "guTexDownloadMipMapLevel",
-    "rva": 24456,
+    "rva": 24480,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 298,
     "name": "guTexGetCurrentMipMap",
-    "rva": 23200,
+    "rva": 23224,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 299,
     "name": "guTexGetMipMapInfo",
-    "rva": 23328,
+    "rva": 23352,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 300,
     "name": "guTexMemQueryAvail",
-    "rva": 23440,
+    "rva": 23464,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 301,
     "name": "guTexMemReset",
-    "rva": 23648,
+    "rva": 23672,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 302,
     "name": "guTexSource",
-    "rva": 24840,
+    "rva": 24864,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 303,
     "name": "pciClose",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 304,
     "name": "pciDeviceExists",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 305,
     "name": "pciFindCard",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 306,
     "name": "pciFindCardMulti",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 307,
     "name": "pciFindFreeMTRR",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 308,
     "name": "pciFindFreeMTRRMatch",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 309,
     "name": "pciFindMTRRMatch",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 310,
     "name": "pciGetConfigData",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 311,
     "name": "pciGetErrorCode",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 312,
     "name": "pciGetErrorString",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 313,
     "name": "pciMapCard",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 314,
     "name": "pciMapCardMulti",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 315,
     "name": "pciMapPhysicalToLinear",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 316,
     "name": "pciOpen",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 317,
     "name": "pciOpenEx",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 318,
     "name": "pciSetConfigData",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 319,
     "name": "pciSetMTRR",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 320,
     "name": "pciUnmapPhysical",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 321,
     "name": "pioInByte",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 322,
     "name": "pioInLong",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 323,
     "name": "pioInWord",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 324,
     "name": "pioOutByte",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 325,
     "name": "pioOutLong",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide.dll",
     "ordinal": 326,
     "name": "pioOutWord",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 1,
     "name": "ConvertAndDownLoadRLE",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 2,
     "name": "ConvertAndDownloadRle",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 3,
     "name": "_ConvertAndDownLoadRLE@64",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 4,
     "name": "_ConvertAndDownloadRle@64",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
@@ -2348,35 +2348,35 @@
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 10,
     "name": "_grAlphaBlendFunction@16",
-    "rva": 9688,
+    "rva": 9696,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 11,
     "name": "_grAlphaCombine@20",
-    "rva": 9904,
+    "rva": 9912,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 12,
     "name": "_grAlphaControlsITRGBLighting@4",
-    "rva": 9952,
+    "rva": 9960,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 13,
     "name": "_grAlphaTestFunction@4",
-    "rva": 10064,
+    "rva": 10072,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 14,
     "name": "_grAlphaTestReferenceValue@4",
-    "rva": 10176,
+    "rva": 10184,
     "status": "linked"
   },
   {
@@ -2404,105 +2404,105 @@
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 18,
     "name": "_grCheckForRoom@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 19,
     "name": "_grChromakeyMode@4",
-    "rva": 10280,
+    "rva": 10288,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 20,
     "name": "_grChromakeyValue@4",
-    "rva": 10392,
+    "rva": 10400,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 21,
     "name": "_grClipWindow@16",
-    "rva": 10520,
+    "rva": 10528,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 22,
     "name": "_grColorCombine@20",
-    "rva": 10784,
+    "rva": 10792,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 23,
     "name": "_grColorMask@8",
-    "rva": 10840,
+    "rva": 10848,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 24,
     "name": "_grConstantColorValue4@16",
-    "rva": 11256,
+    "rva": 11264,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 25,
     "name": "_grConstantColorValue@4",
-    "rva": 11136,
+    "rva": 11144,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 26,
     "name": "_grCullMode@4",
-    "rva": 11000,
+    "rva": 11008,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 27,
     "name": "_grDepthBiasLevel@4",
-    "rva": 11488,
+    "rva": 11496,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 28,
     "name": "_grDepthBufferFunction@4",
-    "rva": 11600,
+    "rva": 11608,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 29,
     "name": "_grDepthBufferMode@4",
-    "rva": 11704,
+    "rva": 11712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 30,
     "name": "_grDepthMask@4",
-    "rva": 11736,
+    "rva": 11744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 31,
     "name": "_grDisableAllEffects@0",
-    "rva": 11848,
+    "rva": 11856,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 32,
     "name": "_grDitherMode@4",
-    "rva": 12256,
+    "rva": 12264,
     "status": "linked"
   },
   {
@@ -2558,854 +2558,854 @@
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 40,
     "name": "_grErrorSetCallback@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 41,
     "name": "_grFogColorValue@4",
-    "rva": 12360,
+    "rva": 12368,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 42,
     "name": "_grFogMode@4",
-    "rva": 12488,
+    "rva": 12496,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 43,
     "name": "_grFogTable@4",
-    "rva": 12600,
+    "rva": 12608,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 44,
     "name": "_grGammaCorrectionValue@4",
-    "rva": 12704,
+    "rva": 12712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 45,
     "name": "_grGlideGetState@4",
-    "rva": 17680,
+    "rva": 17688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 46,
     "name": "_grGlideGetVersion@4",
-    "rva": 17648,
+    "rva": 17656,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 47,
     "name": "_grGlideInit@0",
-    "rva": 17432,
+    "rva": 17440,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 48,
     "name": "_grGlideSetState@4",
-    "rva": 17784,
+    "rva": 17792,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 49,
     "name": "_grGlideShamelessPlug@4",
-    "rva": 17992,
+    "rva": 18000,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 50,
     "name": "_grGlideShutdown@0",
-    "rva": 17456,
+    "rva": 17464,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 51,
     "name": "_grHints@8",
-    "rva": 18024,
+    "rva": 18032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 52,
     "name": "_grLfbConstantAlpha@4",
-    "rva": 16528,
+    "rva": 16536,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 53,
     "name": "_grLfbConstantDepth@4",
-    "rva": 16632,
+    "rva": 16640,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 54,
     "name": "_grLfbLock@24",
-    "rva": 16200,
+    "rva": 16208,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 55,
     "name": "_grLfbReadRegion@28",
-    "rva": 17184,
+    "rva": 17192,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 56,
     "name": "_grLfbUnlock@8",
-    "rva": 16368,
+    "rva": 16376,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 57,
     "name": "_grLfbWriteColorFormat@4",
-    "rva": 16744,
+    "rva": 16752,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 58,
     "name": "_grLfbWriteColorSwizzle@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 59,
     "name": "_grLfbWriteRegion@32",
-    "rva": 16848,
+    "rva": 16856,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 60,
     "name": "_grRenderBuffer@4",
-    "rva": 7776,
+    "rva": 7784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 61,
     "name": "_grResetTriStats@0",
-    "rva": 9496,
+    "rva": 9504,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 62,
     "name": "_grSplash@20",
-    "rva": 12968,
+    "rva": 12976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 63,
     "name": "_grSstConfigPipeLine@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 64,
     "name": "_grSstConfigPipeline@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 65,
     "name": "_grSstControl@4",
-    "rva": 8408,
+    "rva": 8416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 66,
     "name": "_grSstDetectResources@0",
-    "rva": 8408,
+    "rva": 8416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 67,
     "name": "_grSstIdle@0",
-    "rva": 7816,
+    "rva": 7824,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 68,
     "name": "_grSstIsBusy@0",
-    "rva": 8064,
+    "rva": 8072,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 69,
     "name": "_grSstOrigin@4",
-    "rva": 8912,
+    "rva": 8920,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 70,
     "name": "_grSstPerfStats@4",
-    "rva": 9280,
+    "rva": 9288,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 71,
     "name": "_grSstQueryBoards@4",
-    "rva": 8832,
+    "rva": 8840,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 72,
     "name": "_grSstQueryHardware@4",
-    "rva": 8416,
+    "rva": 8424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 73,
     "name": "_grSstResetPerfStats@0",
-    "rva": 9424,
+    "rva": 9432,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 74,
     "name": "_grSstScreenHeight@0",
-    "rva": 9080,
+    "rva": 9088,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 75,
     "name": "_grSstScreenWidth@0",
-    "rva": 9136,
+    "rva": 9144,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 76,
     "name": "_grSstSelect@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 77,
     "name": "_grSstStatus@0",
-    "rva": 9192,
+    "rva": 9200,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 78,
     "name": "_grSstVRetraceOn@0",
-    "rva": 7976,
+    "rva": 7984,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 79,
     "name": "_grSstVidMode@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 80,
     "name": "_grSstVideoLine@0",
-    "rva": 7888,
+    "rva": 7896,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 81,
     "name": "_grSstWinClose@0",
-    "rva": 8384,
+    "rva": 8392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 82,
     "name": "_grSstWinOpen@28",
-    "rva": 8152,
+    "rva": 8160,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 83,
     "name": "_grTexCalcMemRequired@16",
-    "rva": 13024,
+    "rva": 13032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 84,
     "name": "_grTexClampMode@12",
-    "rva": 13728,
+    "rva": 13736,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 85,
     "name": "_grTexCombine@28",
-    "rva": 13920,
+    "rva": 13928,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 86,
     "name": "_grTexCombineFunction@8",
-    "rva": 20272,
+    "rva": 20280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 87,
     "name": "_grTexDetailControl@16",
-    "rva": 13976,
+    "rva": 13984,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 88,
     "name": "_grTexDownloadMipMap@16",
-    "rva": 14640,
+    "rva": 14648,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 89,
     "name": "_grTexDownloadMipMapLevel@32",
-    "rva": 15160,
+    "rva": 15168,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 90,
     "name": "_grTexDownloadMipMapLevelPartial@40",
-    "rva": 15296,
+    "rva": 15304,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 91,
     "name": "_grTexDownloadTable@12",
-    "rva": 15384,
+    "rva": 15392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 92,
     "name": "_grTexDownloadTablePartial@20",
-    "rva": 15488,
+    "rva": 15496,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 93,
     "name": "_grTexFilterMode@12",
-    "rva": 14224,
+    "rva": 14232,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 94,
     "name": "_grTexLodBiasValue@8",
-    "rva": 14416,
+    "rva": 14424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 95,
     "name": "_grTexMaxAddress@4",
-    "rva": 13160,
+    "rva": 13168,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 96,
     "name": "_grTexMinAddress@4",
-    "rva": 13136,
+    "rva": 13144,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 97,
     "name": "_grTexMipMapMode@12",
-    "rva": 15536,
+    "rva": 15544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 98,
     "name": "_grTexMultibase@8",
-    "rva": 15736,
+    "rva": 15744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 99,
     "name": "_grTexMultibaseAddress@20",
-    "rva": 15888,
+    "rva": 15896,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 100,
     "name": "_grTexNCCTable@8",
-    "rva": 13304,
+    "rva": 13312,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 101,
     "name": "_grTexSource@16",
-    "rva": 13432,
+    "rva": 13440,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 102,
     "name": "_grTexTextureMemRequired@8",
-    "rva": 13088,
+    "rva": 13096,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 103,
     "name": "_grTriStats@8",
-    "rva": 9568,
+    "rva": 9576,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 104,
     "name": "_gu3dfGetInfo@8",
-    "rva": 23384,
+    "rva": 23392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 105,
     "name": "_gu3dfLoad@8",
-    "rva": 23456,
+    "rva": 23464,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 106,
     "name": "_guAADrawTriangleWithClip@12",
-    "rva": 23024,
+    "rva": 23032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 107,
     "name": "_guAlphaSource@4",
-    "rva": 18160,
+    "rva": 18168,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 108,
     "name": "_guColorCombineFunction@4",
-    "rva": 18304,
+    "rva": 18312,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 109,
     "name": "_guDrawPolygonVertexListWithClip@8",
-    "rva": 23240,
+    "rva": 23248,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 110,
     "name": "_guDrawTriangleWithClip@12",
-    "rva": 23128,
+    "rva": 23136,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 111,
     "name": "_guEncodeRLE16@16",
-    "rva": 23696,
+    "rva": 23712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 112,
     "name": "_guEndianSwapBytes@4",
-    "rva": 23368,
+    "rva": 23376,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 113,
     "name": "_guEndianSwapWords@4",
-    "rva": 23360,
+    "rva": 23368,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 114,
     "name": "_guFbReadRegion@24",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 115,
     "name": "_guFbWriteRegion@24",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 116,
     "name": "_guFogGenerateExp2@8",
-    "rva": 18920,
+    "rva": 18928,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 117,
     "name": "_guFogGenerateExp@8",
-    "rva": 18744,
+    "rva": 18752,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 118,
     "name": "_guFogGenerateLinear@12",
-    "rva": 19112,
+    "rva": 19120,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 119,
     "name": "_guFogTableIndexToW@4",
-    "rva": 18672,
+    "rva": 18680,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 120,
     "name": "_guMPDrawTriangle@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 121,
     "name": "_guMPInit@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 122,
     "name": "_guMPTexCombineFunction@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 123,
     "name": "_guMPTexSource@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 124,
     "name": "_guMovieSetName@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 125,
     "name": "_guMovieStart@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 126,
     "name": "_guMovieStop@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 127,
     "name": "_guTexAllocateMemory@60",
-    "rva": 19256,
+    "rva": 19264,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 128,
     "name": "_guTexChangeAttributes@48",
-    "rva": 19736,
+    "rva": 19744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 129,
     "name": "_guTexCombineFunction@8",
-    "rva": 20272,
+    "rva": 20280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 130,
     "name": "_guTexCreateColorMipMap@0",
-    "rva": 23704,
+    "rva": 23720,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 131,
     "name": "_guTexDownloadMipMap@12",
-    "rva": 20968,
+    "rva": 20976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 132,
     "name": "_guTexDownloadMipMapLevel@12",
-    "rva": 21736,
+    "rva": 21744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 133,
     "name": "_guTexGetCurrentMipMap@4",
-    "rva": 20480,
+    "rva": 20488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 134,
     "name": "_guTexGetMipMapInfo@4",
-    "rva": 20608,
+    "rva": 20616,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 135,
     "name": "_guTexMemQueryAvail@4",
-    "rva": 20720,
+    "rva": 20728,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 136,
     "name": "_guTexMemReset@0",
-    "rva": 20928,
+    "rva": 20936,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 137,
     "name": "_guTexSource@4",
-    "rva": 22120,
+    "rva": 22128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 138,
     "name": "_pciClose@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 139,
     "name": "_pciDeviceExists@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 140,
     "name": "_pciFindCard@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 141,
     "name": "_pciFindCardMulti@16",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 142,
     "name": "_pciFindFreeMTRR@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 143,
     "name": "_pciFindFreeMTRRMatch@16",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 144,
     "name": "_pciFindMTRRMatch@16",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 145,
     "name": "_pciGetConfigData@20",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 146,
     "name": "_pciGetErrorCode@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 147,
     "name": "_pciGetErrorString@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 148,
     "name": "_pciMapCard@20",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 149,
     "name": "_pciMapCardMulti@24",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 150,
     "name": "_pciMapPhysicalToLinear@12",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 151,
     "name": "_pciOpen@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 152,
     "name": "_pciOpenEx@0",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 153,
     "name": "_pciSetConfigData@20",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 154,
     "name": "_pciSetMTRR@16",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 155,
     "name": "_pciUnmapPhysical@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 156,
     "name": "_pioInByte@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 157,
     "name": "_pioInLong@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 158,
     "name": "_pioInWord@4",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 159,
     "name": "_pioOutByte@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 160,
     "name": "_pioOutLong@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 161,
     "name": "_pioOutWord@8",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
@@ -3447,35 +3447,35 @@
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 167,
     "name": "grAlphaBlendFunction",
-    "rva": 9688,
+    "rva": 9696,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 168,
     "name": "grAlphaCombine",
-    "rva": 9904,
+    "rva": 9912,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 169,
     "name": "grAlphaControlsITRGBLighting",
-    "rva": 9952,
+    "rva": 9960,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 170,
     "name": "grAlphaTestFunction",
-    "rva": 10064,
+    "rva": 10072,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 171,
     "name": "grAlphaTestReferenceValue",
-    "rva": 10176,
+    "rva": 10184,
     "status": "linked"
   },
   {
@@ -3503,105 +3503,105 @@
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 175,
     "name": "grCheckForRoom",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 176,
     "name": "grChromakeyMode",
-    "rva": 10280,
+    "rva": 10288,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 177,
     "name": "grChromakeyValue",
-    "rva": 10392,
+    "rva": 10400,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 178,
     "name": "grClipWindow",
-    "rva": 10520,
+    "rva": 10528,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 179,
     "name": "grColorCombine",
-    "rva": 10784,
+    "rva": 10792,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 180,
     "name": "grColorMask",
-    "rva": 10840,
+    "rva": 10848,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 181,
     "name": "grConstantColorValue",
-    "rva": 11136,
+    "rva": 11144,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 182,
     "name": "grConstantColorValue4",
-    "rva": 11256,
+    "rva": 11264,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 183,
     "name": "grCullMode",
-    "rva": 11000,
+    "rva": 11008,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 184,
     "name": "grDepthBiasLevel",
-    "rva": 11488,
+    "rva": 11496,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 185,
     "name": "grDepthBufferFunction",
-    "rva": 11600,
+    "rva": 11608,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 186,
     "name": "grDepthBufferMode",
-    "rva": 11704,
+    "rva": 11712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 187,
     "name": "grDepthMask",
-    "rva": 11736,
+    "rva": 11744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 188,
     "name": "grDisableAllEffects",
-    "rva": 11848,
+    "rva": 11856,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 189,
     "name": "grDitherMode",
-    "rva": 12256,
+    "rva": 12264,
     "status": "linked"
   },
   {
@@ -3657,854 +3657,854 @@
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 197,
     "name": "grErrorSetCallback",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 198,
     "name": "grFogColorValue",
-    "rva": 12360,
+    "rva": 12368,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 199,
     "name": "grFogMode",
-    "rva": 12488,
+    "rva": 12496,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 200,
     "name": "grFogTable",
-    "rva": 12600,
+    "rva": 12608,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 201,
     "name": "grGammaCorrectionValue",
-    "rva": 12704,
+    "rva": 12712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 202,
     "name": "grGlideGetState",
-    "rva": 17680,
+    "rva": 17688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 203,
     "name": "grGlideGetVersion",
-    "rva": 17648,
+    "rva": 17656,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 204,
     "name": "grGlideInit",
-    "rva": 17432,
+    "rva": 17440,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 205,
     "name": "grGlideSetState",
-    "rva": 17784,
+    "rva": 17792,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 206,
     "name": "grGlideShamelessPlug",
-    "rva": 17992,
+    "rva": 18000,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 207,
     "name": "grGlideShutdown",
-    "rva": 17456,
+    "rva": 17464,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 208,
     "name": "grHints",
-    "rva": 18024,
+    "rva": 18032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 209,
     "name": "grLfbConstantAlpha",
-    "rva": 16528,
+    "rva": 16536,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 210,
     "name": "grLfbConstantDepth",
-    "rva": 16632,
+    "rva": 16640,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 211,
     "name": "grLfbLock",
-    "rva": 16200,
+    "rva": 16208,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 212,
     "name": "grLfbReadRegion",
-    "rva": 17184,
+    "rva": 17192,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 213,
     "name": "grLfbUnlock",
-    "rva": 16368,
+    "rva": 16376,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 214,
     "name": "grLfbWriteColorFormat",
-    "rva": 16744,
+    "rva": 16752,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 215,
     "name": "grLfbWriteColorSwizzle",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 216,
     "name": "grLfbWriteRegion",
-    "rva": 16848,
+    "rva": 16856,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 217,
     "name": "grRenderBuffer",
-    "rva": 7776,
+    "rva": 7784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 218,
     "name": "grResetTriStats",
-    "rva": 9496,
+    "rva": 9504,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 219,
     "name": "grSplash",
-    "rva": 12968,
+    "rva": 12976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 220,
     "name": "grSstConfigPipeLine",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 221,
     "name": "grSstConfigPipeline",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 222,
     "name": "grSstControl",
-    "rva": 8408,
+    "rva": 8416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 223,
     "name": "grSstDetectResources",
-    "rva": 8408,
+    "rva": 8416,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 224,
     "name": "grSstIdle",
-    "rva": 7816,
+    "rva": 7824,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 225,
     "name": "grSstIsBusy",
-    "rva": 8064,
+    "rva": 8072,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 226,
     "name": "grSstOrigin",
-    "rva": 8912,
+    "rva": 8920,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 227,
     "name": "grSstPerfStats",
-    "rva": 9280,
+    "rva": 9288,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 228,
     "name": "grSstQueryBoards",
-    "rva": 8832,
+    "rva": 8840,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 229,
     "name": "grSstQueryHardware",
-    "rva": 8416,
+    "rva": 8424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 230,
     "name": "grSstResetPerfStats",
-    "rva": 9424,
+    "rva": 9432,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 231,
     "name": "grSstScreenHeight",
-    "rva": 9080,
+    "rva": 9088,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 232,
     "name": "grSstScreenWidth",
-    "rva": 9136,
+    "rva": 9144,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 233,
     "name": "grSstSelect",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 234,
     "name": "grSstStatus",
-    "rva": 9192,
+    "rva": 9200,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 235,
     "name": "grSstVRetraceOn",
-    "rva": 7976,
+    "rva": 7984,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 236,
     "name": "grSstVidMode",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 237,
     "name": "grSstVideoLine",
-    "rva": 7888,
+    "rva": 7896,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 238,
     "name": "grSstWinClose",
-    "rva": 8384,
+    "rva": 8392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 239,
     "name": "grSstWinOpen",
-    "rva": 8152,
+    "rva": 8160,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 240,
     "name": "grTexCalcMemRequired",
-    "rva": 13024,
+    "rva": 13032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 241,
     "name": "grTexClampMode",
-    "rva": 13728,
+    "rva": 13736,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 242,
     "name": "grTexCombine",
-    "rva": 13920,
+    "rva": 13928,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 243,
     "name": "grTexCombineFunction",
-    "rva": 20272,
+    "rva": 20280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 244,
     "name": "grTexDetailControl",
-    "rva": 13976,
+    "rva": 13984,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 245,
     "name": "grTexDownloadMipMap",
-    "rva": 14640,
+    "rva": 14648,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 246,
     "name": "grTexDownloadMipMapLevel",
-    "rva": 15160,
+    "rva": 15168,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 247,
     "name": "grTexDownloadMipMapLevelPartial",
-    "rva": 15296,
+    "rva": 15304,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 248,
     "name": "grTexDownloadTable",
-    "rva": 15384,
+    "rva": 15392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 249,
     "name": "grTexDownloadTablePartial",
-    "rva": 15488,
+    "rva": 15496,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 250,
     "name": "grTexFilterMode",
-    "rva": 14224,
+    "rva": 14232,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 251,
     "name": "grTexLodBiasValue",
-    "rva": 14416,
+    "rva": 14424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 252,
     "name": "grTexMaxAddress",
-    "rva": 13160,
+    "rva": 13168,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 253,
     "name": "grTexMinAddress",
-    "rva": 13136,
+    "rva": 13144,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 254,
     "name": "grTexMipMapMode",
-    "rva": 15536,
+    "rva": 15544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 255,
     "name": "grTexMultibase",
-    "rva": 15736,
+    "rva": 15744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 256,
     "name": "grTexMultibaseAddress",
-    "rva": 15888,
+    "rva": 15896,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 257,
     "name": "grTexNCCTable",
-    "rva": 13304,
+    "rva": 13312,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 258,
     "name": "grTexSource",
-    "rva": 13432,
+    "rva": 13440,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 259,
     "name": "grTexTextureMemRequired",
-    "rva": 13088,
+    "rva": 13096,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 260,
     "name": "grTriStats",
-    "rva": 9568,
+    "rva": 9576,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 261,
     "name": "gu3dfGetInfo",
-    "rva": 23384,
+    "rva": 23392,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 262,
     "name": "gu3dfLoad",
-    "rva": 23456,
+    "rva": 23464,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 263,
     "name": "guAADrawTriangleWithClip",
-    "rva": 23024,
+    "rva": 23032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 264,
     "name": "guAlphaSource",
-    "rva": 18160,
+    "rva": 18168,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 265,
     "name": "guColorCombineFunction",
-    "rva": 18304,
+    "rva": 18312,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 266,
     "name": "guDrawPolygonVertexListWithClip",
-    "rva": 23240,
+    "rva": 23248,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 267,
     "name": "guDrawTriangleWithClip",
-    "rva": 23128,
+    "rva": 23136,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 268,
     "name": "guEncodeRLE16",
-    "rva": 23696,
+    "rva": 23712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 269,
     "name": "guEndianSwapBytes",
-    "rva": 23368,
+    "rva": 23376,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 270,
     "name": "guEndianSwapWords",
-    "rva": 23360,
+    "rva": 23368,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 271,
     "name": "guFbReadRegion",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 272,
     "name": "guFbWriteRegion",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 273,
     "name": "guFogGenerateExp",
-    "rva": 18744,
+    "rva": 18752,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 274,
     "name": "guFogGenerateExp2",
-    "rva": 18920,
+    "rva": 18928,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 275,
     "name": "guFogGenerateLinear",
-    "rva": 19112,
+    "rva": 19120,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 276,
     "name": "guFogTableIndexToW",
-    "rva": 18672,
+    "rva": 18680,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 277,
     "name": "guMPDrawTriangle",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 278,
     "name": "guMPInit",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 279,
     "name": "guMPTexCombineFunction",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 280,
     "name": "guMPTexSource",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 281,
     "name": "guMovieSetName",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 282,
     "name": "guMovieStart",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 283,
     "name": "guMovieStop",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 284,
     "name": "guTexAllocateMemory",
-    "rva": 19256,
+    "rva": 19264,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 285,
     "name": "guTexChangeAttributes",
-    "rva": 19736,
+    "rva": 19744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 286,
     "name": "guTexCombineFunction",
-    "rva": 20272,
+    "rva": 20280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 287,
     "name": "guTexCreateColorMipMap",
-    "rva": 23704,
+    "rva": 23720,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 288,
     "name": "guTexDownloadMipMap",
-    "rva": 20968,
+    "rva": 20976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 289,
     "name": "guTexDownloadMipMapLevel",
-    "rva": 21736,
+    "rva": 21744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 290,
     "name": "guTexGetCurrentMipMap",
-    "rva": 20480,
+    "rva": 20488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 291,
     "name": "guTexGetMipMapInfo",
-    "rva": 20608,
+    "rva": 20616,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 292,
     "name": "guTexMemQueryAvail",
-    "rva": 20720,
+    "rva": 20728,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 293,
     "name": "guTexMemReset",
-    "rva": 20928,
+    "rva": 20936,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 294,
     "name": "guTexSource",
-    "rva": 22120,
+    "rva": 22128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 295,
     "name": "pciClose",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 296,
     "name": "pciDeviceExists",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 297,
     "name": "pciFindCard",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 298,
     "name": "pciFindCardMulti",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 299,
     "name": "pciFindFreeMTRR",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 300,
     "name": "pciFindFreeMTRRMatch",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 301,
     "name": "pciFindMTRRMatch",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 302,
     "name": "pciGetConfigData",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 303,
     "name": "pciGetErrorCode",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 304,
     "name": "pciGetErrorString",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 305,
     "name": "pciMapCard",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 306,
     "name": "pciMapCardMulti",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 307,
     "name": "pciMapPhysicalToLinear",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 308,
     "name": "pciOpen",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 309,
     "name": "pciOpenEx",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 310,
     "name": "pciSetConfigData",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 311,
     "name": "pciSetMTRR",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 312,
     "name": "pciUnmapPhysical",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 313,
     "name": "pioInByte",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 314,
     "name": "pioInLong",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 315,
     "name": "pioInWord",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 316,
     "name": "pioOutByte",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 317,
     "name": "pioOutLong",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide2x.dll",
     "ordinal": 318,
     "name": "pioOutWord",
-    "rva": 7808,
+    "rva": 7816,
     "status": "linked"
   },
   {
@@ -4518,42 +4518,42 @@
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 2,
     "name": "_grAlphaBlendFunction@16",
-    "rva": 9264,
+    "rva": 9272,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 3,
     "name": "_grAlphaCombine@20",
-    "rva": 9480,
+    "rva": 9488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 4,
     "name": "_grAlphaControlsITRGBLighting@4",
-    "rva": 9736,
+    "rva": 9744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 5,
     "name": "_grAlphaTestFunction@4",
-    "rva": 9848,
+    "rva": 9856,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 6,
     "name": "_grAlphaTestReferenceValue@4",
-    "rva": 9960,
+    "rva": 9968,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 7,
     "name": "_grAuxBufferExt@4",
-    "rva": 7576,
+    "rva": 7584,
     "status": "linked"
   },
   {
@@ -4574,126 +4574,126 @@
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 10,
     "name": "_grChromaRangeExt@12",
-    "rva": 10456,
+    "rva": 10464,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 11,
     "name": "_grChromaRangeModeExt@4",
-    "rva": 10304,
+    "rva": 10312,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 12,
     "name": "_grChromakeyMode@4",
-    "rva": 10064,
+    "rva": 10072,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 13,
     "name": "_grChromakeyValue@4",
-    "rva": 10176,
+    "rva": 10184,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 14,
     "name": "_grClipWindow@16",
-    "rva": 11240,
+    "rva": 11248,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 15,
     "name": "_grColorCombine@20",
-    "rva": 11504,
+    "rva": 11512,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 16,
     "name": "_grColorMask@8",
-    "rva": 11784,
+    "rva": 11792,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 17,
     "name": "_grConstantColorValue@4",
-    "rva": 12080,
+    "rva": 12088,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 18,
     "name": "_grCoordinateSpace@4",
-    "rva": 15520,
+    "rva": 15528,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 19,
     "name": "_grCullMode@4",
-    "rva": 11944,
+    "rva": 11952,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 20,
     "name": "_grDepthBiasLevel@4",
-    "rva": 12200,
+    "rva": 12208,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 21,
     "name": "_grDepthBufferFunction@4",
-    "rva": 12312,
+    "rva": 12320,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 22,
     "name": "_grDepthBufferMode@4",
-    "rva": 12416,
+    "rva": 12424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 23,
     "name": "_grDepthMask@4",
-    "rva": 12448,
+    "rva": 12456,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 24,
     "name": "_grDepthRange@8",
-    "rva": 15608,
+    "rva": 15616,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 25,
     "name": "_grDisable@4",
-    "rva": 15296,
+    "rva": 15304,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 26,
     "name": "_grDisableAllEffects@0",
-    "rva": 12560,
+    "rva": 12568,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 27,
     "name": "_grDitherMode@4",
-    "rva": 12968,
+    "rva": 12976,
     "status": "linked"
   },
   {
@@ -4735,413 +4735,413 @@
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 33,
     "name": "_grEnable@4",
-    "rva": 15072,
+    "rva": 15080,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 34,
     "name": "_grErrorSetCallback@4",
-    "rva": 7536,
+    "rva": 7544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 35,
     "name": "_grFinish@0",
-    "rva": 8608,
+    "rva": 8616,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 36,
     "name": "_grFlush@0",
-    "rva": 8696,
+    "rva": 8704,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 37,
     "name": "_grFogColorValue@4",
-    "rva": 13072,
+    "rva": 13080,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 38,
     "name": "_grFogMode@4",
-    "rva": 13200,
+    "rva": 13208,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 39,
     "name": "_grFogTable@4",
-    "rva": 13312,
+    "rva": 13320,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 40,
     "name": "_grGet@12",
-    "rva": 13680,
+    "rva": 13688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 41,
     "name": "_grGetGammaTableExt@16",
-    "rva": 23584,
+    "rva": 23592,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 42,
     "name": "_grGetProcAddress@4",
-    "rva": 24096,
+    "rva": 24104,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 43,
     "name": "_grGetString@4",
-    "rva": 13720,
+    "rva": 13728,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 44,
     "name": "_grGlideGetState@4",
-    "rva": 22120,
+    "rva": 22128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 45,
     "name": "_grGlideGetVertexLayout@4",
-    "rva": 22520,
+    "rva": 22528,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 46,
     "name": "_grGlideInit@0",
-    "rva": 21904,
+    "rva": 21912,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 47,
     "name": "_grGlideSetState@4",
-    "rva": 22272,
+    "rva": 22280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 48,
     "name": "_grGlideSetVertexLayout@4",
-    "rva": 22584,
+    "rva": 22592,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 49,
     "name": "_grGlideShutdown@0",
-    "rva": 21928,
+    "rva": 21936,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 50,
     "name": "_grLfbConstantAlpha@4",
-    "rva": 20896,
+    "rva": 20904,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 51,
     "name": "_grLfbConstantDepth@4",
-    "rva": 21000,
+    "rva": 21008,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 52,
     "name": "_grLfbLock@24",
-    "rva": 20512,
+    "rva": 20520,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 53,
     "name": "_grLfbReadRegion@28",
-    "rva": 21608,
+    "rva": 21616,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 54,
     "name": "_grLfbUnlock@8",
-    "rva": 20680,
+    "rva": 20688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 55,
     "name": "_grLfbWriteColorFormat@4",
-    "rva": 21112,
+    "rva": 21120,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 56,
     "name": "_grLfbWriteColorSwizzle@8",
-    "rva": 7536,
+    "rva": 7544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 57,
     "name": "_grLfbWriteRegion@36",
-    "rva": 21216,
+    "rva": 21224,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 58,
     "name": "_grLoadGammaTable@16",
-    "rva": 13416,
+    "rva": 13424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 59,
     "name": "_grQueryResolutions@8",
-    "rva": 13952,
+    "rva": 13960,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 60,
     "name": "_grRenderBuffer@4",
-    "rva": 7544,
+    "rva": 7552,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 61,
     "name": "_grReset@4",
-    "rva": 14968,
+    "rva": 14976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 62,
     "name": "_grSelectContext@4",
-    "rva": 9056,
+    "rva": 9064,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 63,
     "name": "_grSetNumPendingBuffers@4",
-    "rva": 7536,
+    "rva": 7544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 64,
     "name": "_grSplash@20",
-    "rva": 13624,
+    "rva": 13632,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 65,
     "name": "_grSstOrigin@4",
-    "rva": 9096,
+    "rva": 9104,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 66,
     "name": "_grSstSelect@4",
-    "rva": 7536,
+    "rva": 7544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 67,
     "name": "_grSstWinClose@4",
-    "rva": 9024,
+    "rva": 9032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 68,
     "name": "_grSstWinOpen@28",
-    "rva": 8768,
+    "rva": 8776,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 69,
     "name": "_grTexCalcMemRequired@16",
-    "rva": 15824,
+    "rva": 15832,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 70,
     "name": "_grTexChromaModeExt@8",
-    "rva": 10736,
+    "rva": 10744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 71,
     "name": "_grTexChromaRangeExt@16",
-    "rva": 10920,
+    "rva": 10928,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 72,
     "name": "_grTexClampMode@12",
-    "rva": 16592,
+    "rva": 16600,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 73,
     "name": "_grTexCombine@28",
-    "rva": 16792,
+    "rva": 16800,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 74,
     "name": "_grTexDetailControl@16",
-    "rva": 17168,
+    "rva": 17176,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 75,
     "name": "_grTexDownloadMipMap@16",
-    "rva": 17840,
+    "rva": 17848,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 76,
     "name": "_grTexDownloadMipMapLevel@32",
-    "rva": 18344,
+    "rva": 18352,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 77,
     "name": "_grTexDownloadMipMapLevelPartial@40",
-    "rva": 18816,
+    "rva": 18824,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 78,
     "name": "_grTexDownloadTable@8",
-    "rva": 19256,
+    "rva": 19264,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 79,
     "name": "_grTexDownloadTablePartial@16",
-    "rva": 19400,
+    "rva": 19408,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 80,
     "name": "_grTexFilterMode@12",
-    "rva": 17424,
+    "rva": 17432,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 81,
     "name": "_grTexLodBiasValue@8",
-    "rva": 17624,
+    "rva": 17632,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 82,
     "name": "_grTexMaxAddress@4",
-    "rva": 15952,
+    "rva": 15960,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 83,
     "name": "_grTexMinAddress@4",
-    "rva": 15928,
+    "rva": 15936,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 84,
     "name": "_grTexMipMapMode@12",
-    "rva": 19768,
+    "rva": 19776,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 85,
     "name": "_grTexMultibase@8",
-    "rva": 19968,
+    "rva": 19976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 86,
     "name": "_grTexMultibaseAddress@20",
-    "rva": 20120,
+    "rva": 20128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 87,
     "name": "_grTexNCCTable@4",
-    "rva": 16096,
+    "rva": 16104,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 88,
     "name": "_grTexSource@16",
-    "rva": 16248,
+    "rva": 16256,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 89,
     "name": "_grTexTextureMemRequired@8",
-    "rva": 15880,
+    "rva": 15888,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 90,
     "name": "_grTextureAuxBufferExt@28",
-    "rva": 8200,
+    "rva": 8208,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 91,
     "name": "_grTextureBufferExt@28",
-    "rva": 7704,
+    "rva": 7712,
     "status": "linked"
   },
   {
@@ -5155,56 +5155,56 @@
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 93,
     "name": "_grViewport@16",
-    "rva": 15704,
+    "rva": 15712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 94,
     "name": "_gu3dfGetInfo@8",
-    "rva": 23784,
+    "rva": 23792,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 95,
     "name": "_gu3dfLoad@8",
-    "rva": 23856,
+    "rva": 23864,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 96,
     "name": "_guFogGenerateExp2@8",
-    "rva": 22952,
+    "rva": 22960,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 97,
     "name": "_guFogGenerateExp@8",
-    "rva": 22776,
+    "rva": 22784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 98,
     "name": "_guFogGenerateLinear@12",
-    "rva": 23144,
+    "rva": 23152,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 99,
     "name": "_guFogTableIndexToW@4",
-    "rva": 22704,
+    "rva": 22712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 100,
     "name": "_guGammaCorrectionRGB@12",
-    "rva": 23288,
+    "rva": 23296,
     "status": "linked"
   },
   {
@@ -5218,42 +5218,42 @@
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 102,
     "name": "grAlphaBlendFunction",
-    "rva": 9264,
+    "rva": 9272,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 103,
     "name": "grAlphaCombine",
-    "rva": 9480,
+    "rva": 9488,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 104,
     "name": "grAlphaControlsITRGBLighting",
-    "rva": 9736,
+    "rva": 9744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 105,
     "name": "grAlphaTestFunction",
-    "rva": 9848,
+    "rva": 9856,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 106,
     "name": "grAlphaTestReferenceValue",
-    "rva": 9960,
+    "rva": 9968,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 107,
     "name": "grAuxBufferExt",
-    "rva": 7576,
+    "rva": 7584,
     "status": "linked"
   },
   {
@@ -5274,126 +5274,126 @@
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 110,
     "name": "grChromaRangeExt",
-    "rva": 10456,
+    "rva": 10464,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 111,
     "name": "grChromaRangeModeExt",
-    "rva": 10304,
+    "rva": 10312,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 112,
     "name": "grChromakeyMode",
-    "rva": 10064,
+    "rva": 10072,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 113,
     "name": "grChromakeyValue",
-    "rva": 10176,
+    "rva": 10184,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 114,
     "name": "grClipWindow",
-    "rva": 11240,
+    "rva": 11248,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 115,
     "name": "grColorCombine",
-    "rva": 11504,
+    "rva": 11512,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 116,
     "name": "grColorMask",
-    "rva": 11784,
+    "rva": 11792,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 117,
     "name": "grConstantColorValue",
-    "rva": 12080,
+    "rva": 12088,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 118,
     "name": "grCoordinateSpace",
-    "rva": 15520,
+    "rva": 15528,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 119,
     "name": "grCullMode",
-    "rva": 11944,
+    "rva": 11952,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 120,
     "name": "grDepthBiasLevel",
-    "rva": 12200,
+    "rva": 12208,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 121,
     "name": "grDepthBufferFunction",
-    "rva": 12312,
+    "rva": 12320,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 122,
     "name": "grDepthBufferMode",
-    "rva": 12416,
+    "rva": 12424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 123,
     "name": "grDepthMask",
-    "rva": 12448,
+    "rva": 12456,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 124,
     "name": "grDepthRange",
-    "rva": 15608,
+    "rva": 15616,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 125,
     "name": "grDisable",
-    "rva": 15296,
+    "rva": 15304,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 126,
     "name": "grDisableAllEffects",
-    "rva": 12560,
+    "rva": 12568,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 127,
     "name": "grDitherMode",
-    "rva": 12968,
+    "rva": 12976,
     "status": "linked"
   },
   {
@@ -5435,413 +5435,413 @@
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 133,
     "name": "grEnable",
-    "rva": 15072,
+    "rva": 15080,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 134,
     "name": "grErrorSetCallback",
-    "rva": 7536,
+    "rva": 7544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 135,
     "name": "grFinish",
-    "rva": 8608,
+    "rva": 8616,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 136,
     "name": "grFlush",
-    "rva": 8696,
+    "rva": 8704,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 137,
     "name": "grFogColorValue",
-    "rva": 13072,
+    "rva": 13080,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 138,
     "name": "grFogMode",
-    "rva": 13200,
+    "rva": 13208,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 139,
     "name": "grFogTable",
-    "rva": 13312,
+    "rva": 13320,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 140,
     "name": "grGet",
-    "rva": 13680,
+    "rva": 13688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 141,
     "name": "grGetGammaTableExt",
-    "rva": 23584,
+    "rva": 23592,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 142,
     "name": "grGetProcAddress",
-    "rva": 24096,
+    "rva": 24104,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 143,
     "name": "grGetString",
-    "rva": 13720,
+    "rva": 13728,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 144,
     "name": "grGlideGetState",
-    "rva": 22120,
+    "rva": 22128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 145,
     "name": "grGlideGetVertexLayout",
-    "rva": 22520,
+    "rva": 22528,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 146,
     "name": "grGlideInit",
-    "rva": 21904,
+    "rva": 21912,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 147,
     "name": "grGlideSetState",
-    "rva": 22272,
+    "rva": 22280,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 148,
     "name": "grGlideSetVertexLayout",
-    "rva": 22584,
+    "rva": 22592,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 149,
     "name": "grGlideShutdown",
-    "rva": 21928,
+    "rva": 21936,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 150,
     "name": "grLfbConstantAlpha",
-    "rva": 20896,
+    "rva": 20904,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 151,
     "name": "grLfbConstantDepth",
-    "rva": 21000,
+    "rva": 21008,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 152,
     "name": "grLfbLock",
-    "rva": 20512,
+    "rva": 20520,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 153,
     "name": "grLfbReadRegion",
-    "rva": 21608,
+    "rva": 21616,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 154,
     "name": "grLfbUnlock",
-    "rva": 20680,
+    "rva": 20688,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 155,
     "name": "grLfbWriteColorFormat",
-    "rva": 21112,
+    "rva": 21120,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 156,
     "name": "grLfbWriteColorSwizzle",
-    "rva": 7536,
+    "rva": 7544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 157,
     "name": "grLfbWriteRegion",
-    "rva": 21216,
+    "rva": 21224,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 158,
     "name": "grLoadGammaTable",
-    "rva": 13416,
+    "rva": 13424,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 159,
     "name": "grQueryResolutions",
-    "rva": 13952,
+    "rva": 13960,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 160,
     "name": "grRenderBuffer",
-    "rva": 7544,
+    "rva": 7552,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 161,
     "name": "grReset",
-    "rva": 14968,
+    "rva": 14976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 162,
     "name": "grSelectContext",
-    "rva": 9056,
+    "rva": 9064,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 163,
     "name": "grSetNumPendingBuffers",
-    "rva": 7536,
+    "rva": 7544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 164,
     "name": "grSplash",
-    "rva": 13624,
+    "rva": 13632,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 165,
     "name": "grSstOrigin",
-    "rva": 9096,
+    "rva": 9104,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 166,
     "name": "grSstSelect",
-    "rva": 7536,
+    "rva": 7544,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 167,
     "name": "grSstWinClose",
-    "rva": 9024,
+    "rva": 9032,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 168,
     "name": "grSstWinOpen",
-    "rva": 8768,
+    "rva": 8776,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 169,
     "name": "grTexCalcMemRequired",
-    "rva": 15824,
+    "rva": 15832,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 170,
     "name": "grTexChromaModeExt",
-    "rva": 10736,
+    "rva": 10744,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 171,
     "name": "grTexChromaRangeExt",
-    "rva": 10920,
+    "rva": 10928,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 172,
     "name": "grTexClampMode",
-    "rva": 16592,
+    "rva": 16600,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 173,
     "name": "grTexCombine",
-    "rva": 16792,
+    "rva": 16800,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 174,
     "name": "grTexDetailControl",
-    "rva": 17168,
+    "rva": 17176,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 175,
     "name": "grTexDownloadMipMap",
-    "rva": 17840,
+    "rva": 17848,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 176,
     "name": "grTexDownloadMipMapLevel",
-    "rva": 18344,
+    "rva": 18352,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 177,
     "name": "grTexDownloadMipMapLevelPartial",
-    "rva": 18816,
+    "rva": 18824,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 178,
     "name": "grTexDownloadTable",
-    "rva": 19256,
+    "rva": 19264,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 179,
     "name": "grTexDownloadTablePartial",
-    "rva": 19400,
+    "rva": 19408,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 180,
     "name": "grTexFilterMode",
-    "rva": 17424,
+    "rva": 17432,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 181,
     "name": "grTexLodBiasValue",
-    "rva": 17624,
+    "rva": 17632,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 182,
     "name": "grTexMaxAddress",
-    "rva": 15952,
+    "rva": 15960,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 183,
     "name": "grTexMinAddress",
-    "rva": 15928,
+    "rva": 15936,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 184,
     "name": "grTexMipMapMode",
-    "rva": 19768,
+    "rva": 19776,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 185,
     "name": "grTexMultibase",
-    "rva": 19968,
+    "rva": 19976,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 186,
     "name": "grTexMultibaseAddress",
-    "rva": 20120,
+    "rva": 20128,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 187,
     "name": "grTexNCCTable",
-    "rva": 16096,
+    "rva": 16104,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 188,
     "name": "grTexSource",
-    "rva": 16248,
+    "rva": 16256,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 189,
     "name": "grTexTextureMemRequired",
-    "rva": 15880,
+    "rva": 15888,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 190,
     "name": "grTextureAuxBufferExt",
-    "rva": 8200,
+    "rva": 8208,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 191,
     "name": "grTextureBufferExt",
-    "rva": 7704,
+    "rva": 7712,
     "status": "linked"
   },
   {
@@ -5855,56 +5855,56 @@
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 193,
     "name": "grViewport",
-    "rva": 15704,
+    "rva": 15712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 194,
     "name": "gu3dfGetInfo",
-    "rva": 23784,
+    "rva": 23792,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 195,
     "name": "gu3dfLoad",
-    "rva": 23856,
+    "rva": 23864,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 196,
     "name": "guFogGenerateExp",
-    "rva": 22776,
+    "rva": 22784,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 197,
     "name": "guFogGenerateExp2",
-    "rva": 22952,
+    "rva": 22960,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 198,
     "name": "guFogGenerateLinear",
-    "rva": 23144,
+    "rva": 23152,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 199,
     "name": "guFogTableIndexToW",
-    "rva": 22704,
+    "rva": 22712,
     "status": "linked"
   },
   {
     "binary": "3Dfx/arm64/Glide3x.dll",
     "ordinal": 200,
     "name": "guGammaCorrectionRGB",
-    "rva": 23288,
+    "rva": 23296,
     "status": "linked"
   },
   {
@@ -20163,77 +20163,77 @@
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 1,
     "name": "D3DPERF_BeginEvent",
-    "rva": 1417216,
+    "rva": 1421312,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 2,
     "name": "D3DPERF_EndEvent",
-    "rva": 1417232,
+    "rva": 1421328,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 3,
     "name": "D3DPERF_GetStatus",
-    "rva": 1417248,
+    "rva": 1421344,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 4,
     "name": "D3DPERF_QueryRepeatFrame",
-    "rva": 1417264,
+    "rva": 1421360,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 5,
     "name": "D3DPERF_SetMarker",
-    "rva": 1417280,
+    "rva": 1421376,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 6,
     "name": "D3DPERF_SetOptions",
-    "rva": 1417296,
+    "rva": 1421392,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 7,
     "name": "D3DPERF_SetRegion",
-    "rva": 1417312,
+    "rva": 1421408,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 8,
     "name": "DebugSetMute",
-    "rva": 1417328,
+    "rva": 1421424,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 9,
     "name": "Direct3DCreate9",
-    "rva": 1417344,
+    "rva": 1421440,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 10,
     "name": "Direct3DCreate9Ex",
-    "rva": 1417360,
+    "rva": 1421456,
     "status": "linked"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
     "ordinal": 11,
     "name": "Direct3DShaderValidatorCreate9",
-    "rva": 1417376,
+    "rva": 1421472,
     "status": "linked"
   },
   {
@@ -20359,77 +20359,77 @@
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 1,
     "name": "D3DPERF_BeginEvent",
-    "rva": 688632,
+    "rva": 688864,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 2,
     "name": "D3DPERF_EndEvent",
-    "rva": 688656,
+    "rva": 688888,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 3,
     "name": "D3DPERF_GetStatus",
-    "rva": 1158096,
+    "rva": 1158160,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 4,
     "name": "D3DPERF_QueryRepeatFrame",
-    "rva": 1158096,
+    "rva": 1158160,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 5,
     "name": "D3DPERF_SetMarker",
-    "rva": 1148144,
+    "rva": 1148152,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 6,
     "name": "D3DPERF_SetOptions",
-    "rva": 1148144,
+    "rva": 1148152,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 7,
     "name": "D3DPERF_SetRegion",
-    "rva": 1148144,
+    "rva": 1148152,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 8,
     "name": "DebugSetMute",
-    "rva": 688352,
+    "rva": 688584,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 9,
     "name": "Direct3DCreate9",
-    "rva": 677400,
+    "rva": 677632,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 10,
     "name": "Direct3DCreate9Ex",
-    "rva": 682872,
+    "rva": 683104,
     "status": "linked"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
     "ordinal": 11,
     "name": "Direct3DShaderValidatorCreate9",
-    "rva": 688416,
+    "rva": 688648,
     "status": "linked"
   },
   {
@@ -20524,301 +20524,301 @@
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 1,
     "name": "D3DPERF_BeginEvent",
-    "rva": 717292,
+    "rva": 718788,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 2,
     "name": "D3DPERF_EndEvent",
-    "rva": 717308,
+    "rva": 718804,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 3,
     "name": "D3DPERF_GetStatus",
-    "rva": 89408,
+    "rva": 89856,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 4,
     "name": "D3DPERF_QueryRepeatFrame",
-    "rva": 89408,
+    "rva": 89856,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 5,
     "name": "D3DPERF_SetMarker",
-    "rva": 88876,
+    "rva": 89336,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 6,
     "name": "D3DPERF_SetOptions",
-    "rva": 88876,
+    "rva": 89336,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 7,
     "name": "D3DPERF_SetRegion",
-    "rva": 88876,
+    "rva": 89336,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 8,
     "name": "DebugSetMute",
-    "rva": 717080,
+    "rva": 718576,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 9,
     "name": "Direct3DCreate9",
-    "rva": 716396,
+    "rva": 717892,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 10,
     "name": "Direct3DCreate9Ex",
-    "rva": 716760,
+    "rva": 718256,
     "status": "linked"
   },
   {
     "binary": "MS/x64/D3D9.dll",
     "ordinal": 11,
     "name": "Direct3DShaderValidatorCreate9",
-    "rva": 717128,
+    "rva": 718624,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D8.dll",
     "ordinal": 1,
     "name": "DebugSetMute",
-    "rva": 501311,
+    "rva": 501781,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D8.dll",
     "ordinal": 2,
     "name": "Direct3DCreate8",
-    "rva": 501296,
+    "rva": 501766,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D8.dll",
     "ordinal": 3,
     "name": "ValidatePixelShader",
-    "rva": 501342,
+    "rva": 501812,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D8.dll",
     "ordinal": 4,
     "name": "ValidateVertexShader",
-    "rva": 501368,
+    "rva": 501838,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 1,
     "name": "D3DPERF_BeginEvent",
-    "rva": 594344,
+    "rva": 595041,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 2,
     "name": "D3DPERF_EndEvent",
-    "rva": 594361,
+    "rva": 595058,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 3,
     "name": "D3DPERF_GetStatus",
-    "rva": 483152,
+    "rva": 483776,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 4,
     "name": "D3DPERF_QueryRepeatFrame",
-    "rva": 483152,
+    "rva": 483776,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 5,
     "name": "D3DPERF_SetMarker",
-    "rva": 297416,
+    "rva": 297958,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 6,
     "name": "D3DPERF_SetOptions",
-    "rva": 77614,
+    "rva": 77869,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 7,
     "name": "D3DPERF_SetRegion",
-    "rva": 297416,
+    "rva": 297958,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 8,
     "name": "DebugSetMute",
-    "rva": 594308,
+    "rva": 595005,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 9,
     "name": "Direct3DCreate9",
-    "rva": 594275,
+    "rva": 594972,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 10,
     "name": "Direct3DCreate9Ex",
-    "rva": 594290,
+    "rva": 594987,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3D9.dll",
     "ordinal": 11,
     "name": "Direct3DShaderValidatorCreate9",
-    "rva": 594339,
+    "rva": 595036,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3DImm.dll",
     "ordinal": 1,
     "name": "GetD3DInterface",
-    "rva": 247370,
+    "rva": 247626,
     "status": "linked"
   },
   {
     "binary": "MS/x86/D3DImm.dll",
     "ordinal": 2,
     "name": "GetD3DVersion",
-    "rva": 247364,
+    "rva": 247620,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 1,
     "name": "AcquireDDThreadLock",
-    "rva": 167309,
+    "rva": 167687,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 2,
     "name": "CompleteCreateSysmemSurface",
-    "rva": 167447,
+    "rva": 167825,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 3,
     "name": "D3DParseUnknownCommand",
-    "rva": 167485,
+    "rva": 167863,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 4,
     "name": "DDInternalLock",
-    "rva": 167371,
+    "rva": 167749,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 5,
     "name": "DDInternalUnlock",
-    "rva": 167409,
+    "rva": 167787,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 6,
     "name": "DirectDrawCreate",
-    "rva": 166873,
+    "rva": 167251,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 7,
     "name": "DirectDrawCreateClipper",
-    "rva": 166995,
+    "rva": 167373,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 8,
     "name": "DirectDrawCreateEx",
-    "rva": 166920,
+    "rva": 167298,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 9,
     "name": "DirectDrawEnumerateA",
-    "rva": 167173,
+    "rva": 167551,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 10,
     "name": "DirectDrawEnumerateExA",
-    "rva": 167191,
+    "rva": 167569,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 11,
     "name": "DirectDrawEnumerateExW",
-    "rva": 167254,
+    "rva": 167632,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 12,
     "name": "DirectDrawEnumerateW",
-    "rva": 167213,
+    "rva": 167591,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 13,
     "name": "DllCanUnloadNow",
-    "rva": 167562,
+    "rva": 167940,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 14,
     "name": "DllGetClassObject",
-    "rva": 167523,
+    "rva": 167901,
     "status": "linked"
   },
   {
     "binary": "MS/x86/DDraw.dll",
     "ordinal": 15,
     "name": "ReleaseDDThreadLock",
-    "rva": 167340,
+    "rva": 167718,
     "status": "linked"
   }
 ]

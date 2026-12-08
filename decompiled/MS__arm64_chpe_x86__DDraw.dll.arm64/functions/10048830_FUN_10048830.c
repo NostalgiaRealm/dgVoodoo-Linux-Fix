@@ -22,25 +22,25 @@ void FUN_10048830(undefined8 param_1,int *param_2,undefined8 param_3,undefined8 
   if (iVar6 < param_2[3]) {
     do {
       uVar5 = 0;
-      if (uVar3 >> 2 != 0) {
+      if (uVar3 >> 3 != 0) {
         do {
           iVar1 = uVar5 * -0x10;
           puVar2 = (undefined8 *)(param_8 + uVar5 * 0x10);
           uVar5 = uVar5 + 1;
-          auVar7 = NEON_rev64(*(undefined1 (*) [16])(param_6 + iVar1 + -0x10),4);
+          auVar7 = NEON_rev64(*(undefined1 (*) [16])(param_6 + iVar1 + -0x10),2);
           puVar2[1] = auVar7._0_8_;
           *puVar2 = auVar7._8_8_;
-        } while (uVar5 < uVar3 >> 2);
+        } while (uVar5 < uVar3 >> 3);
       }
       uVar5 = 0;
-      if ((uVar3 & 3) != 0) {
+      if ((uVar3 & 7) != 0) {
         do {
-          iVar4 = uVar5 * -4;
-          iVar1 = uVar5 * 4;
+          iVar4 = uVar5 * -2;
+          iVar1 = uVar5 * 2;
           uVar5 = uVar5 + 1;
-          *(undefined4 *)(param_8 + (uVar3 & 0xfffffffc) * 4 + iVar1) =
-               *(undefined4 *)(param_6 + (uVar3 & 0xfffffffc) * -4 + iVar4 + -4);
-        } while (uVar5 < (uVar3 & 3));
+          *(undefined2 *)(param_8 + (uVar3 & 0xfffffff8) * 2 + iVar1) =
+               *(undefined2 *)(param_6 + (uVar3 & 0xfffffff8) * -2 + iVar4 + -2);
+        } while (uVar5 < (uVar3 & 7));
       }
       iVar6 = iVar6 + 1;
       param_6 = param_6 + param_7;

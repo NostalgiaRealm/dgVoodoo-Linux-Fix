@@ -8,7 +8,7 @@
 void D3DParseUnknownCommand(void)
 
 {
-  func_0x10040410();
+  func_0x100404e0();
   return;
 }
 

@@ -18,7 +18,7 @@ void FUN_10004550(undefined4 *param_1)
     DAT_100be0dc = 0;
   }
   if (param_1[8] != 0) {
-    FUN_10091460(param_1[8],8);
+    FUN_100915b0(param_1[8],8);
   }
   return;
 }

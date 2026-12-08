@@ -24,7 +24,7 @@ bool FUN_10002d30(int param_1,int param_2)
   
   pcVar1 = (char *)(param_2 + param_1 + 0x26);
   if (*pcVar1 != '\0') goto LAB_10002fec;
-  piVar2 = &DAT_1017138c + param_2 * 0x8a;
+  piVar2 = &DAT_1017238c + param_2 * 0x8a;
   do {
     cVar7 = '\x01';
     bVar5 = (bool)ExclusiveMonitorPass(ZEXT48(piVar2),0x10);
@@ -35,19 +35,19 @@ bool FUN_10002d30(int param_1,int param_2)
     pcVar6 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
   } while (cVar7 != '\0');
   DataMemoryBarrier(2,3);
-  piVar3 = &DAT_10171388 + param_2 * 0x8a;
+  piVar3 = &DAT_10172388 + param_2 * 0x8a;
   if (*piVar3 == 0) {
     uVar8 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
     iVar9 = (*extraout_w11)(uVar8);
     if (iVar9 == 0) {
-      uVar8 = (&DAT_10171390)[param_2 * 0x8a];
-      puVar10 = (undefined4 *)FUN_101321c0(0x154);
+      uVar8 = (&DAT_10172390)[param_2 * 0x8a];
+      puVar10 = (undefined4 *)FUN_10132630(0x154);
       if (puVar10 == (undefined4 *)0x0) {
 LAB_10002f54:
         puVar10 = (undefined4 *)0x0;
       }
       else {
-        *puVar10 = &PTR_FUN_1015e8b4;
+        *puVar10 = &PTR_FUN_1015f8c4;
         *(undefined8 *)(puVar10 + 0x4f) = 0;
         *(undefined8 *)(puVar10 + 0x51) = 0;
         puVar10[0x53] = uVar8;
@@ -99,11 +99,11 @@ LAB_10002f58:
       *piVar3 = (int)puVar10;
     }
     else if (iVar9 == 1) {
-      uVar4 = *(undefined1 *)(DAT_10170ad0 + 0x95d);
-      uVar8 = (&DAT_10171390)[param_2 * 0x8a];
-      puVar10 = (undefined4 *)FUN_101321c0(0xf0);
+      uVar4 = *(undefined1 *)(DAT_10171ad0 + 0x95d);
+      uVar8 = (&DAT_10172390)[param_2 * 0x8a];
+      puVar10 = (undefined4 *)FUN_10132630(0xf0);
       if (puVar10 == (undefined4 *)0x0) goto LAB_10002f54;
-      *puVar10 = &PTR_FUN_1015eb7c;
+      *puVar10 = &PTR_FUN_1015fb8c;
       *(undefined8 *)(puVar10 + 0x30) = 0xffffffff;
       puVar10[0x32] = uVar8;
       *(undefined8 *)(puVar10 + 0x33) = 0;
@@ -164,6 +164,6 @@ LAB_10002f58:
     *pcVar1 = '\x01';
   }
 LAB_10002fec:
-  return (&DAT_10171388)[param_2 * 0x8a] != 0;
+  return (&DAT_10172388)[param_2 * 0x8a] != 0;
 }
 

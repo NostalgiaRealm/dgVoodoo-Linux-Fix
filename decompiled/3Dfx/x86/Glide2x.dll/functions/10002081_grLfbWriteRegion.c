@@ -19,8 +19,8 @@ void grLfbWriteRegion(int param_1,uint param_2,uint param_3,undefined4 param_4,i
                     /* 0x2081  57  _grLfbWriteRegion@32 */
   uVar2 = 0;
   uVar1 = 0;
-  this = FUN_10012760();
-  FUN_100137d4(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,uVar1,uVar2);
+  this = FUN_100127a0();
+  FUN_10013814(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,uVar1,uVar2);
   return;
 }
 

@@ -15,7 +15,7 @@ void grDepthRange(undefined4 param_1,undefined4 param_2)
   undefined *puVar2;
   
                     /* 0x1b9d  30  _grDepthRange@8 */
-  puVar2 = FUN_10005411();
+  puVar2 = FUN_10005454();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

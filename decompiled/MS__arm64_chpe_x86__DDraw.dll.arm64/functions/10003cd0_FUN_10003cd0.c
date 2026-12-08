@@ -27,7 +27,7 @@ void FUN_10003cd0(void)
     iVar1 = DAT_100be0b4;
     if (DAT_100be0b4 != 0) {
       FUN_100014b0(DAT_100be0b4);
-      FUN_10091460(iVar1,0x5c);
+      FUN_100915b0(iVar1,0x5c);
     }
     DAT_100be0b4 = 0;
   }

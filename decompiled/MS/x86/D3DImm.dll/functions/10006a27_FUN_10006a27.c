@@ -13,7 +13,7 @@ void __fastcall FUN_10006a27(void *param_1)
   uint uVar3;
   uint uVar4;
   
-  FUN_1005c9cc((int *)((int)param_1 + 0x4f4),0,800);
+  FUN_1005cb8c((int *)((int)param_1 + 0x4f4),0,800);
   if (*(int *)((int)param_1 + 8) != 0) {
     uVar3 = 0;
     do {

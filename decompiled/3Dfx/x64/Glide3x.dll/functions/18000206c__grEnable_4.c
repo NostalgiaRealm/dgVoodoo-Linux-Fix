@@ -16,14 +16,14 @@ void _grEnable_4(int param_1)
   
                     /* 0x206c  33  _grEnable@4
                        0x206c  133  grEnable */
-  pWVar3 = (WNDPROC)FUN_1800069ac();
-  bVar1 = FUN_180006a64((longlong)pWVar3);
+  pWVar3 = (WNDPROC)FUN_1800069e8();
+  bVar1 = FUN_180006aa0((longlong)pWVar3);
   if (bVar1) {
     if (param_1 == 4) {
       pWVar3[0x98] = (code)0x1;
     }
     else if ((((param_1 == 6) &&
-              (uVar2 = FUN_1800079d4(pWVar3), (&DAT_18006d299)[(ulonglong)uVar2 * 0x20] != '\0')) &&
+              (uVar2 = FUN_180007a10(pWVar3), (&DAT_18006d299)[(ulonglong)uVar2 * 0x20] != '\0')) &&
              (*(longlong *)(pWVar3 + 0x18) != 0)) &&
             (iVar5 = 0, 0 < *(int *)(*(longlong *)(pWVar3 + 0x30) + 0x833))) {
       do {

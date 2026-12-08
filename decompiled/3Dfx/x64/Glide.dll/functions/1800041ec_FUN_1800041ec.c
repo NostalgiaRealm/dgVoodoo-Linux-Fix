@@ -18,7 +18,7 @@ WNDPROC FUN_1800041ec(void)
   hInstance = GetModuleHandleW((LPCWSTR)0x0);
   BVar1 = GetClassInfoExA(hInstance,"DGDRIVERROOT",&local_58);
   if ((BVar1 == 0) || (local_58.lpfnWndProc == (WNDPROC)0x0)) {
-    pWVar3 = (WNDPROC)FUN_18005db9c(0xa10);
+    pWVar3 = (WNDPROC)FUN_18005dc5c(0xa10);
     if (pWVar3 == (WNDPROC)0x0) {
       return (WNDPROC)0x0;
     }
@@ -67,13 +67,13 @@ WNDPROC FUN_1800041ec(void)
     FUN_180003834((undefined8 *)(pWVar3 + 0x5dc));
     FUN_180003834((undefined8 *)(pWVar3 + 0x800));
     *(undefined2 *)(pWVar3 + 0xa0c) = 0x101;
-    FUN_18005f814(pWVar3 + 0x164,0,0x20c);
+    FUN_18005f964(pWVar3 + 0x164,0,0x20c);
     *(undefined8 *)(pWVar3 + 0x7f0) = 0;
     *(undefined8 *)(pWVar3 + 0x7f8) = 0;
     uVar4 = FUN_180003e6c((ulonglong)pWVar3);
     if ((char)uVar4 == '\0') {
       FUN_180004190((undefined8 *)pWVar3);
-      FUN_18005dbc0(pWVar3);
+      FUN_18005dc80(pWVar3);
       return (WNDPROC)0x0;
     }
   }

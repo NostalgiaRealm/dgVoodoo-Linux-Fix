@@ -17,7 +17,7 @@ bool _grLfbUnlock_8(undefined8 param_1,int param_2)
   
                     /* 0x2b00  54  _grLfbUnlock@8
                        0x2b00  154  grLfbUnlock */
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   bVar4 = false;
   if (puVar2[100] != '\0') {
     LOCK();
@@ -26,7 +26,7 @@ bool _grLfbUnlock_8(undefined8 param_1,int param_2)
     plVar3 = *(longlong **)(puVar2 + 0x18);
     local_res20[0] = 0;
     local_res18[0] = 0;
-    FUN_18000ad08((longlong)plVar3,param_2,local_res20,local_res18);
+    FUN_18000ad3c((longlong)plVar3,param_2,local_res20,local_res18);
     cVar1 = (**(code **)(*plVar3 + 0x110))();
     bVar4 = cVar1 != '\0';
     LOCK();

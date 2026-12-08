@@ -32,25 +32,25 @@ void FUN_180141d50(longlong param_1,longlong param_2,uint param_3)
 LAB_180141db4:
       lVar5 = *plVar4;
       if (lVar5 != 0) {
-        thunk_FUN_1802236f8(param_2 + 0x620);
+        thunk_FUN_1802239d8(param_2 + 0x620);
         lVar3 = param_2 + (ulonglong)param_3 * 0x18c0;
         if (lVar5 == *(longlong *)(lVar3 + 0xba8)) {
           *(undefined8 *)(lVar3 + 0xba8) = 0;
         }
-        (*(code *)puVar2)(0x180224000);
+        (*(code *)puVar2)(0x180225000);
         (*extraout_x11)(lVar5);
-        thunk_FUN_18022370c(param_2 + 0x620);
+        thunk_FUN_1802239ec(param_2 + 0x620);
       }
       lVar5 = *plVar7;
       if (lVar5 != 0) {
-        thunk_FUN_1802236f8(param_2 + 0x620);
+        thunk_FUN_1802239d8(param_2 + 0x620);
         lVar3 = param_2 + (ulonglong)param_3 * 0x18c0;
         if (lVar5 == *(longlong *)(lVar3 + 3000)) {
           *(undefined8 *)(lVar3 + 3000) = 0;
         }
-        (*(code *)puVar2)(0x180224000);
+        (*(code *)puVar2)(0x180225000);
         (*extraout_x11_00)(lVar5);
-        thunk_FUN_18022370c(param_2 + 0x620);
+        thunk_FUN_1802239ec(param_2 + 0x620);
       }
       uVar1 = (int)uVar6 + 1;
       uVar6 = (ulonglong)uVar1;

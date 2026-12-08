@@ -14,8 +14,8 @@ void grLfbWriteColorFormat(uint param_1)
   undefined *this;
   
                     /* 0x2031  59  _grLfbWriteColorFormat@4 */
-  this = FUN_10012ab2();
-  FUN_10013a89(this,param_1);
+  this = FUN_10012af0();
+  FUN_10013ac7(this,param_1);
   return;
 }
 

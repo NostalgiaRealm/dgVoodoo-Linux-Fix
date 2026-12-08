@@ -35,7 +35,7 @@ void __thiscall FUN_1001a59b(void *this,byte param_1,uint *param_2)
   }
   _param_1 = (uint)param_1;
   uVar9 = (int)uVar7 >> 0x1f;
-  uVar1 = (&DAT_1006b7d0)[_param_1];
+  uVar1 = (&DAT_1006c7d0)[_param_1];
   uVar10 = uVar1 | _param_1 << 0x18;
   *(uint *)((int)this + 0x1c) = uVar10;
   uVar4 = 0;
@@ -61,7 +61,7 @@ void __thiscall FUN_1001a59b(void *this,byte param_1,uint *param_2)
       (&param_1)[(int)uVar4 >> 3] = (&param_1)[(int)uVar4 >> 3] & ~('\x01' << (uVar4 & 7));
     }
   }
-  uVar4 = (&DAT_1006b7d0)[local_10];
+  uVar4 = (&DAT_1006c7d0)[local_10];
   *(uint *)((int)this + 0x18) = uVar4;
   uVar7 = (local_10 << 3 | 0xfffff807U) & uVar7;
   *(uint *)((int)this + 0x44) = uVar7;

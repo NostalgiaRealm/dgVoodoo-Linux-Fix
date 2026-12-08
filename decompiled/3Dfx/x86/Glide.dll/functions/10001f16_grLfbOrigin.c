@@ -14,7 +14,7 @@ void grLfbOrigin(int param_1)
                     /* 0x1f16  57  _grLfbOrigin@4 */
   if (DAT_1005976c != param_1) {
     DAT_1005976c = param_1;
-    FUN_10004276();
+    FUN_100042b9();
   }
   return;
 }

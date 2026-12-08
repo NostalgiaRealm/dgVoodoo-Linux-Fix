@@ -1,53 +1,43 @@
 /*
  * FUN_1800de850 at 1800de850
  * undefined FUN_1800de850(void)
- * Address ranges: 1800de850-1800de95f
+ * Address ranges: 1800de850-1800de8c7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-ulonglong FUN_1800de850(longlong param_1,ulonglong param_2)
+void FUN_1800de850(undefined4 *param_1,int *param_2)
 
 {
-  longlong lVar1;
-  int iVar2;
-  ulonglong uVar3;
-  longlong *plVar4;
-  ulonglong extraout_x12;
-  uint uVar5;
-  longlong lVar6;
-  undefined1 auVar7 [16];
-  int local_40 [4];
+  int iVar1;
+  undefined4 uVar2;
+  undefined *puVar3;
+  undefined4 uVar4;
   
-  auVar7 = func_0x0001801faba0();
-  uVar3 = extraout_x12;
-  if (auVar7._0_4_ != -1) {
-    lVar1 = param_1 + (auVar7._0_8_ & 0xffffffff) * 4;
-    if (*(int *)(lVar1 + 0x434) == -1) {
-      *(undefined4 *)(lVar1 + 0x434) = 0;
-      uVar3 = FUN_1800e2e40(*(undefined8 *)(param_1 + 0x480),auVar7._8_8_,
-                            *(undefined4 *)(param_1 + 0x488),*(undefined8 *)(param_1 + 0x490),
-                            *(undefined4 *)(param_1 + 0x48c),*(undefined1 *)(param_1 + 0x498));
-      if ((uVar3 & 1) != 0) {
-        uVar5 = 2;
-        lVar6 = *(longlong *)(param_1 + 0x480) + (param_2 & 0xffffffff) * 0x18c0;
-        do {
-          plVar4 = *(longlong **)(lVar6 + 0x6b0);
-          iVar2 = (**(code **)(*plVar4 + 0xf0))(plVar4,0x1c,uVar5,local_40);
-          if ((((iVar2 == 0) && (local_40[0] != 0)) &&
-              (plVar4 = *(longlong **)(lVar6 + 0x6b0),
-              iVar2 = (**(code **)(*plVar4 + 0xf0))(plVar4,0x39,uVar5,local_40), iVar2 == 0)) &&
-             (local_40[0] != 0)) {
-            *(char *)(param_1 + (auVar7._0_8_ & 0xffffffff) +
-                      (ulonglong)*(uint *)(lVar1 + 0x434) * 0x10 + 0x334) = (char)uVar5;
-            *(int *)(lVar1 + 0x434) = *(int *)(lVar1 + 0x434) + 1;
-          }
-          uVar5 = uVar5 + 1;
-        } while (uVar5 < 0x21);
-        FUN_1800e32e0(*(undefined8 *)(param_1 + 0x480),param_2 & 0xffffffff);
-      }
-    }
-    uVar3 = (ulonglong)*(uint *)(lVar1 + 0x434);
+  iVar1 = *param_2;
+  uVar2 = 5;
+  if (iVar1 != 3) {
+    uVar2 = 0;
   }
-  return uVar3 & 0xffffffff;
+  if (iVar1 - 2U < 2) {
+    puVar3 = &DAT_18023b0fc;
+  }
+  else if (iVar1 == 1) {
+    puVar3 = &DAT_18023b100;
+  }
+  else {
+    if (iVar1 != 4) {
+      puVar3 = &DAT_18023b1b8;
+      uVar4 = 3;
+      goto LAB_1800de8b0;
+    }
+    puVar3 = &DAT_18023b104;
+  }
+  uVar4 = 1;
+LAB_1800de8b0:
+  *(undefined **)(param_1 + 2) = puVar3;
+  *(bool *)(param_1 + 4) = iVar1 == 0;
+  *param_1 = uVar2;
+  param_1[1] = uVar4;
+  return;
 }
 

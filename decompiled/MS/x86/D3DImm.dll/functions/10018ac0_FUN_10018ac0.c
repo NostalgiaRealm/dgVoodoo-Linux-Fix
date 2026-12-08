@@ -145,8 +145,8 @@ void __thiscall FUN_10018ac0(void *this,uint param_1,undefined4 param_2,int *par
   if (local_2c[4] != (int *)0x0) {
     piVar8 = local_2c[4];
   }
-  FUN_1002c5b0(this,piVar8);
-  FUN_1002c740(this,piVar8);
+  FUN_1002c6b0(this,piVar8);
+  FUN_1002c840(this,piVar8);
   *(undefined1 *)((int)this + 0x1d3a) = 1;
   return;
 }

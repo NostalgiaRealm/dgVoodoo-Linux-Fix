@@ -26,13 +26,13 @@ int _grQueryResolutions_8_native(int *param_1,uint *param_2)
   int iStack_54;
   int local_48;
   
-  iVar2 = FUN_100093b8();
+  iVar2 = FUN_10009450();
   iVar8 = 0;
-  uVar7 = FUN_10009ae0(iVar2);
+  uVar7 = FUN_10009b78(iVar2);
   if ((uVar7 & 1) != 0) {
     if (((*param_1 == 0x7fff7fff) && (param_1[1] == 0x7fff7fff)) &&
-       (iVar3 = FUN_1000ae88(iVar2), iVar3 == 4)) {
-      uVar7 = FUN_10009ba0(iVar2);
+       (iVar3 = FUN_1000af20(iVar2), iVar3 == 4)) {
+      uVar7 = FUN_10009c38(iVar2);
       pcVar1 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
       if ((uVar7 & 1) != 0) {
         uVar4 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();

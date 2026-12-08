@@ -18,10 +18,10 @@ void FUN_10082f54(void)
   if (-1 < in_w5) {
     (*DAT_10097020)();
   }
-  _guFogGenerateLinear_12_native(unaff_w28[2],unaff_w28[3],unaff_w28[1]);
+  _guFogTableIndexToW_4_native(unaff_w28[1]);
                     /* WARNING: Could not recover jumptable at 0x10082f88. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(0x10);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(9);
   return;
 }
 

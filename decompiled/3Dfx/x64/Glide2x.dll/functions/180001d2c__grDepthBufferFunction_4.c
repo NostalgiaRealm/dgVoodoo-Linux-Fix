@@ -13,7 +13,7 @@ void _grDepthBufferFunction_4(uint param_1)
   
                     /* 0x1d2c  28  _grDepthBufferFunction@4
                        0x1d2c  185  grDepthBufferFunction */
-  puVar2 = FUN_180015044();
+  puVar2 = FUN_180015084();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

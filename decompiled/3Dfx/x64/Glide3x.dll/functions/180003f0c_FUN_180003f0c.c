@@ -9,11 +9,11 @@ void FUN_180003f0c(undefined8 *param_1)
 
 {
   *param_1 = &PTR_LAB_180062788;
-  FUN_180060ac0((LPVOID)param_1[0x28]);
-  FUN_180060ac0((LPVOID)param_1[0x26]);
-  FUN_1800339d8(param_1);
-  FUN_180060ac0((LPVOID)param_1[0x13]);
-  FUN_180060ac0((LPVOID)param_1[0x11]);
+  FUN_180060c00((LPVOID)param_1[0x28]);
+  FUN_180060c00((LPVOID)param_1[0x26]);
+  FUN_180033a58(param_1);
+  FUN_180060c00((LPVOID)param_1[0x13]);
+  FUN_180060c00((LPVOID)param_1[0x11]);
   FUN_18000405c(param_1 + 0xf);
   return;
 }

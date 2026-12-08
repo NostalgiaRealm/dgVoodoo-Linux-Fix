@@ -17,7 +17,7 @@ void _grTexMipMapMode_12_native(ulonglong param_1,uint param_2,int param_3)
   code *extraout_w11;
   
   param_1 = param_1 & 0xffffffff;
-  iVar5 = FUN_100093b8();
+  iVar5 = FUN_10009450();
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);
     do {

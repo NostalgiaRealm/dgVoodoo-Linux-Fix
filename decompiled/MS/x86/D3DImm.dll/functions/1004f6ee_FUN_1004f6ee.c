@@ -1,25 +1,17 @@
 /*
  * FUN_1004f6ee at 1004f6ee
- * undefined __stdcall FUN_1004f6ee(undefined4 param_1, undefined4 param_2, int param_3)
- * Address ranges: 1004f6ee-1004f717
+ * undefined __thiscall FUN_1004f6ee(void * this, int param_1)
+ * Address ranges: 1004f6ee-1004f70b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1004f6ee(undefined4 param_1,undefined4 param_2,int param_3)
+void __thiscall FUN_1004f6ee(void *this,int param_1)
 
 {
   int *piVar1;
-  uint uVar2;
   
-  uVar2 = 0;
-  do {
-    piVar1 = *(int **)(param_3 + uVar2 * 4);
-    if (piVar1 != (int *)0x0) {
-      (**(code **)(*piVar1 + 8))(piVar1);
-      *(undefined4 *)(param_3 + uVar2 * 4) = 0;
-    }
-    uVar2 = uVar2 + 1;
-  } while (uVar2 < 0x1e);
+  piVar1 = *(int **)(param_1 * 0x1510 + 0x510 + (int)this);
+  (**(code **)(*piVar1 + 0x9c))(piVar1);
   return;
 }
 

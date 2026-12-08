@@ -12,12 +12,12 @@ void _grAADrawLine_8(undefined8 param_1,undefined8 param_2)
   
                     /* 0x1750  5  _grAADrawLine@8
                        0x1750  166  grAADrawLine */
-  lVar1 = FUN_180017788();
+  lVar1 = FUN_180017858();
   if (*(char *)(lVar1 + 100) != '\0') {
-    FUN_180061700((uint *)(lVar1 + 0x60));
+    FUN_180061830((uint *)(lVar1 + 0x60));
     (**(code **)(**(longlong **)(lVar1 + 0x18) + 0x228))
               (*(longlong **)(lVar1 + 0x18),param_1,param_2);
-    FUN_1800616f0((uint *)(lVar1 + 0x60));
+    FUN_180061820((uint *)(lVar1 + 0x60));
   }
   return;
 }

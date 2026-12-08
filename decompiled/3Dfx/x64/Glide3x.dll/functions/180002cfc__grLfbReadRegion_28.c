@@ -21,7 +21,7 @@ bool _grLfbReadRegion_28(int param_1,uint param_2,uint param_3,int param_4,int p
   iVar4 = param_1;
                     /* 0x2cfc  53  _grLfbReadRegion@28
                        0x2cfc  153  grLfbReadRegion */
-  puVar3 = FUN_1800069ac();
+  puVar3 = FUN_1800069e8();
   cVar2 = '\0';
   if (puVar3[100] != '\0') {
     LOCK();
@@ -31,7 +31,7 @@ bool _grLfbReadRegion_28(int param_1,uint param_2,uint param_3,int param_4,int p
     local_38 = 0;
     local_34[0] = 0;
     cVar2 = '\0';
-    FUN_18000ad08((longlong)plVar1,iVar4,&local_38,local_34);
+    FUN_18000ad3c((longlong)plVar1,iVar4,&local_38,local_34);
     if (((param_2 < local_38) && (param_3 < local_34[0])) &&
        (uVar5 = param_2 + param_4, param_2 < uVar5)) {
       if (local_38 < uVar5) {

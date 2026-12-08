@@ -51,7 +51,7 @@ longlong FUN_180141ec0(longlong param_1,ulonglong param_2)
       }
     }
   }
-  (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+  (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
   (*extraout_x11)(param_1,&local_50,param_2);
   plVar12 = *(longlong **)(param_1 + 0x18);
   uVar6 = 0;
@@ -81,7 +81,7 @@ longlong FUN_180141ec0(longlong param_1,ulonglong param_2)
       if (uVar9 != 0) {
         uVar4 = uVar9 << 1;
       }
-      lVar11 = FUN_1802229a8((ulonglong)uVar4 << 5);
+      lVar11 = FUN_180222c88((ulonglong)uVar4 << 5);
       if (lVar11 != 0) {
         uVar8 = 0;
         if ((int)plVar12[2] != 0) {
@@ -99,7 +99,7 @@ longlong FUN_180141ec0(longlong param_1,ulonglong param_2)
             uVar8 = (ulonglong)uVar9;
           } while (uVar9 < *(uint *)(plVar12 + 2));
         }
-        FUN_1802229d8(*plVar12);
+        FUN_180222cb8(*plVar12);
         *plVar12 = lVar11;
         plVar12[1] = lVar11;
         *(uint *)((longlong)plVar12 + 0x14) = uVar4;

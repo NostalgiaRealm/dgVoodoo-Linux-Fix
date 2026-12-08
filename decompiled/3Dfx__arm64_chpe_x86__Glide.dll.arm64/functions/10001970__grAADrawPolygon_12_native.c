@@ -18,7 +18,7 @@ void _grAADrawPolygon_12_native(undefined8 param_1,ulonglong param_2,ulonglong p
   undefined1 auVar6 [16];
   
   param_2 = param_2 & 0xffffffff;
-  iVar4 = FUN_1001beb0();
+  iVar4 = FUN_1001bf40();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

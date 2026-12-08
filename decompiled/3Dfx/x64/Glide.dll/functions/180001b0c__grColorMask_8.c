@@ -12,8 +12,8 @@ void _grColorMask_8(int param_1,int param_2)
   
                     /* 0x1b0c  23  _grColorMask@8
                        0x1b0c  184  grColorMask */
-  puVar1 = FUN_180015384();
-  FUN_180016ef4((longlong)puVar1,param_1,param_2);
+  puVar1 = FUN_1800153c4();
+  FUN_180016f2c((longlong)puVar1,param_1,param_2);
   return;
 }
 

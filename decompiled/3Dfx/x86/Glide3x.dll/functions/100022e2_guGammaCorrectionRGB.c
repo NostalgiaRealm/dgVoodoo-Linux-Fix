@@ -14,8 +14,8 @@ void guGammaCorrectionRGB(void)
   undefined *puVar1;
   
                     /* 0x22e2  100  _guGammaCorrectionRGB@12 */
-  puVar1 = FUN_1000504c();
-  FUN_1000686d((int)puVar1);
+  puVar1 = FUN_1000508f();
+  FUN_100068b0((int)puVar1);
   return;
 }
 

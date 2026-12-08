@@ -8,7 +8,7 @@
 void DebugSetMute(void)
 
 {
-  func_0x0001801c1168();
+  func_0x0001801c1130();
   return;
 }
 

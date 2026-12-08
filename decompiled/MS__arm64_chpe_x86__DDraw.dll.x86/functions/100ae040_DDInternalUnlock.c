@@ -8,7 +8,7 @@
 void DDInternalUnlock(void)
 
 {
-  func_0x10040310();
+  func_0x100403e0();
   return;
 }
 

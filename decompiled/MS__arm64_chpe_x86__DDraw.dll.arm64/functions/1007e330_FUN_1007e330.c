@@ -1,13 +1,19 @@
 /*
  * FUN_1007e330 at 1007e330
  * undefined FUN_1007e330(void)
- * Address ranges: 1007e330-1007e337
+ * Address ranges: 1007e330-1007e37f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_1007e330(void)
+undefined4 FUN_1007e330(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  return 0x80004005;
+  undefined4 uVar1;
+  code *extraout_w11;
+  
+  uVar1 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)
+                    (*(undefined4 *)(param_1 + 0x638),param_2,param_3,param_4);
+  uVar1 = (*extraout_w11)(uVar1);
+  return uVar1;
 }
 

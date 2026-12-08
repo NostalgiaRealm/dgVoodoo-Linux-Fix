@@ -18,12 +18,12 @@ undefined8 _grSstQueryHardware_4(undefined4 *param_1)
   
                     /* 0x1558  72  _grSstQueryHardware@4
                        0x1558  229  grSstQueryHardware */
-  puVar4 = FUN_180015044();
-  FUN_180015224((longlong)puVar4);
-  puVar4 = FUN_180015044();
-  uVar3 = FUN_1800160a4((longlong)puVar4);
-  puVar4 = FUN_180015044();
-  cVar2 = FUN_180015224((longlong)puVar4);
+  puVar4 = FUN_180015084();
+  FUN_180015264((longlong)puVar4);
+  puVar4 = FUN_180015084();
+  uVar3 = FUN_1800160e4((longlong)puVar4);
+  puVar4 = FUN_180015084();
+  cVar2 = FUN_180015264((longlong)puVar4);
   if (cVar2 == '\0') {
     uVar7 = 0;
   }
@@ -36,8 +36,8 @@ undefined8 _grSstQueryHardware_4(undefined4 *param_1)
   param_1[1] = (uint)bVar1;
   if (bVar1 != 0) {
     if (bVar1 == 1) {
-      puVar4 = FUN_180015044();
-      cVar2 = FUN_180015224((longlong)puVar4);
+      puVar4 = FUN_180015084();
+      cVar2 = FUN_180015264((longlong)puVar4);
       if (cVar2 == '\0') {
         uVar3 = 0;
       }
@@ -47,8 +47,8 @@ undefined8 _grSstQueryHardware_4(undefined4 *param_1)
       param_1[2] = uVar3 >> 0x14;
       param_1[3] = 1;
       param_1[4] = *(undefined4 *)(&DAT_18006b164 + lVar6);
-      puVar4 = FUN_180015044();
-      cVar2 = FUN_180015224((longlong)puVar4);
+      puVar4 = FUN_180015084();
+      cVar2 = FUN_180015264((longlong)puVar4);
       if (cVar2 == '\0') {
         uVar3 = 0;
       }
@@ -62,8 +62,8 @@ undefined8 _grSstQueryHardware_4(undefined4 *param_1)
       return 0;
     }
   }
-  puVar4 = FUN_180015044();
-  cVar2 = FUN_180015224((longlong)puVar4);
+  puVar4 = FUN_180015084();
+  cVar2 = FUN_180015264((longlong)puVar4);
   if (cVar2 == '\0') {
     uVar3 = 0;
   }
@@ -78,8 +78,8 @@ undefined8 _grSstQueryHardware_4(undefined4 *param_1)
   if (uVar7 != 0) {
     do {
       param_1[uVar5 * 2 + 6] = *(undefined4 *)(&DAT_18006b164 + lVar6);
-      puVar4 = FUN_180015044();
-      cVar2 = FUN_180015224((longlong)puVar4);
+      puVar4 = FUN_180015084();
+      cVar2 = FUN_180015264((longlong)puVar4);
       if (cVar2 == '\0') {
         uVar3 = 0;
       }

@@ -17,12 +17,12 @@ undefined8 _grSstQueryHardware_4_native(undefined4 *param_1)
   uint uVar7;
   uint uVar8;
   
-  uVar2 = FUN_1001beb0();
-  FUN_1001c150(uVar2);
-  uVar2 = FUN_1001beb0();
-  iVar3 = FUN_1001d188(uVar2);
-  iVar4 = FUN_1001beb0();
-  uVar5 = FUN_1001c150(iVar4);
+  uVar2 = FUN_1001bf40();
+  FUN_1001c1e0(uVar2);
+  uVar2 = FUN_1001bf40();
+  iVar3 = FUN_1001d218(uVar2);
+  iVar4 = FUN_1001bf40();
+  uVar5 = FUN_1001c1e0(iVar4);
   if ((uVar5 & 1) == 0) {
     uVar8 = 0;
   }
@@ -38,8 +38,8 @@ undefined8 _grSstQueryHardware_4_native(undefined4 *param_1)
   case 3:
   case 4:
   case 5:
-    iVar4 = FUN_1001beb0();
-    uVar5 = FUN_1001c150(iVar4);
+    iVar4 = FUN_1001bf40();
+    uVar5 = FUN_1001c1e0(iVar4);
     if ((uVar5 & 1) == 0) {
       uVar6 = 0;
     }
@@ -54,8 +54,8 @@ undefined8 _grSstQueryHardware_4_native(undefined4 *param_1)
     if (uVar8 != 0) {
       do {
         param_1[uVar6 * 2 + 6] = *(undefined4 *)(&DAT_1009e18c + iVar3);
-        iVar4 = FUN_1001beb0();
-        uVar5 = FUN_1001c150(iVar4);
+        iVar4 = FUN_1001bf40();
+        uVar5 = FUN_1001c1e0(iVar4);
         if ((uVar5 & 1) == 0) {
           uVar7 = 0;
         }
@@ -69,8 +69,8 @@ undefined8 _grSstQueryHardware_4_native(undefined4 *param_1)
     }
     break;
   case 1:
-    iVar4 = FUN_1001beb0();
-    uVar5 = FUN_1001c150(iVar4);
+    iVar4 = FUN_1001bf40();
+    uVar5 = FUN_1001c1e0(iVar4);
     if ((uVar5 & 1) == 0) {
       uVar8 = 0;
     }
@@ -80,8 +80,8 @@ undefined8 _grSstQueryHardware_4_native(undefined4 *param_1)
     param_1[2] = uVar8 >> 0x14;
     param_1[3] = 1;
     param_1[4] = *(undefined4 *)(&DAT_1009e18c + iVar3);
-    iVar3 = FUN_1001beb0();
-    uVar5 = FUN_1001c150(iVar3);
+    iVar3 = FUN_1001bf40();
+    uVar5 = FUN_1001c1e0(iVar3);
     if ((uVar5 & 1) == 0) {
       uVar8 = 0;
     }

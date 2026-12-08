@@ -13,12 +13,12 @@ void _grAuxBufferExt_4(undefined4 param_1)
   
                     /* 0x1328  7  _grAuxBufferExt@4
                        0x1328  107  grAuxBufferExt */
-  pWVar2 = (WNDPROC)FUN_1800069ac();
+  pWVar2 = (WNDPROC)FUN_1800069e8();
   if (pWVar2[100] != (WNDPROC)0x0) {
     LOCK();
     *(int *)(pWVar2 + 0x60) = *(int *)(pWVar2 + 0x60) + 1;
     UNLOCK();
-    bVar1 = FUN_180006754(pWVar2,3);
+    bVar1 = FUN_180006790(pWVar2,3);
     if (bVar1) {
       (**(code **)(**(longlong **)(pWVar2 + 0x18) + 0xc0))(*(longlong **)(pWVar2 + 0x18),param_1);
       *(char *)(*(longlong *)(pWVar2 + 0x18) + 0xf1) = (char)param_1;

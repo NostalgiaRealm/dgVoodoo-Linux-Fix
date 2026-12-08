@@ -24,7 +24,7 @@ FUN_10001810(undefined4 *param_1,undefined4 param_2,undefined4 *param_3,undefine
   *(undefined8 *)(param_1 + 0x55) = 0;
   *(undefined8 *)(param_1 + 0x57) = 0;
   *(undefined8 *)(param_1 + 0x59) = 0;
-  uVar1 = FUN_10081da0(0xc00);
+  uVar1 = FUN_10081e20(0xc00);
   param_1[0x5b] = uVar1;
   *(undefined8 *)(param_1 + 0x5c) = 0x10;
   *(undefined8 *)(param_1 + 0x5e) = 0;
@@ -44,7 +44,7 @@ FUN_10001810(undefined4 *param_1,undefined4 param_2,undefined4 *param_3,undefine
   *(undefined1 *)((int)param_1 + 0x932) = 1;
   *(undefined8 *)(param_1 + 0x24d) = 0xff000000ff;
   param_1[0x24f] = 0;
-  FUN_1004b850(param_1 + 0x250,param_8);
+  FUN_1004b8d0(param_1 + 0x250,param_8);
   *(undefined8 *)(param_1 + 0x25b) = 0;
   *(undefined8 *)(param_1 + 0x259) = 0;
   *(undefined8 *)(param_1 + 0x25f) = 0;
@@ -68,7 +68,7 @@ FUN_10001810(undefined4 *param_1,undefined4 param_2,undefined4 *param_3,undefine
   *(undefined2 *)((int)param_1 + 0x9d9) = 0;
   *(undefined1 *)((int)param_1 + 0x9db) = 0;
   *(undefined1 *)(param_1 + 4) = 0;
-  FUN_1004b3f0(param_1 + 0x11);
+  FUN_1004b470(param_1 + 0x11);
   *(undefined8 *)(param_1 + 0x23d) = 0;
   *(undefined8 *)(param_1 + 0x23f) = 0;
   param_1[6] = param_4;

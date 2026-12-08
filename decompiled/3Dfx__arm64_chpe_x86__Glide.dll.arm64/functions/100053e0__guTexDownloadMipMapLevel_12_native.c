@@ -20,7 +20,7 @@ void _guTexDownloadMipMapLevel_12_native(undefined8 param_1,undefined4 param_2,i
   ulonglong uVar10;
   uint extraout_w11;
   
-  iVar6 = FUN_1001beb0();
+  iVar6 = FUN_1001bf40();
   if (*(char *)(iVar6 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar6 + 0x38);
     do {
@@ -39,13 +39,13 @@ void _guTexDownloadMipMapLevel_12_native(undefined8 param_1,undefined4 param_2,i
       if (iVar2 < *(int *)(*(int *)(iVar6 + 0x1c) + 0x797)) {
         if (((extraout_w11 == *(uint *)(iVar6 + 0x70)) || (extraout_w11 == *(uint *)(iVar6 + 0x74)))
            || (extraout_w11 == *(uint *)(iVar6 + 0x78))) {
-          FUN_1001c0c0(iVar6);
+          FUN_1001c150(iVar6);
         }
         uVar8 = (ulonglong)*(uint *)(iVar3 + 0x18);
         uVar9 = (ulonglong)*(uint *)(iVar3 + 0x10);
         uVar10 = (ulonglong)*(uint *)(iVar3 + 0x48);
-        iVar7 = FUN_1001f388(uVar10,param_2,param_2,uVar9,uVar8);
-        FUN_1001e748(iVar6,iVar2,*(undefined4 *)(iVar3 + 0x4c),param_2,*(undefined4 *)(iVar3 + 0x40)
+        iVar7 = FUN_1001f418(uVar10,param_2,param_2,uVar9,uVar8);
+        FUN_1001e7d8(iVar6,iVar2,*(undefined4 *)(iVar3 + 0x4c),param_2,*(undefined4 *)(iVar3 + 0x40)
                      ,uVar9 & 0xffffffff,uVar8 & 0xffffffff,uVar10 & 0xffffffff,*param_3);
         *param_3 = iVar7 + *param_3;
       }

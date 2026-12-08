@@ -1,42 +1,46 @@
 /*
  * FUN_1001ee50 at 1001ee50
  * undefined FUN_1001ee50(void)
- * Address ranges: 1001ee50-1001efb7
+ * Address ranges: 1001ee50-1001eef3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1001ee50(int param_1,uint param_2)
+void FUN_1001ee50(int param_1,int param_2)
 
 {
-  bool bVar1;
-  code *pcVar2;
+  int iVar1;
+  int iVar2;
   int iVar3;
-  code *extraout_w11;
-  code *extraout_w11_00;
-  undefined1 auVar4 [16];
+  undefined4 uVar4;
+  int iVar5;
+  undefined8 uVar6;
+  uint uVar7;
+  longlong lVar8;
+  longlong local_20 [2];
   
-  FUN_1001c570(*(undefined4 *)(param_1 + 0x365c));
-  pcVar2 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
-  (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-  (*extraout_w11)(param_1);
-  iVar3 = FUN_1001cae0(*(undefined4 *)(param_1 + 0x365c),*(undefined4 *)(param_1 + 0x2b1c));
-  bVar1 = false;
-  if (iVar3 != -1) {
-    auVar4 = (*pcVar2)();
-    iVar3 = (*extraout_w11_00)(auVar4._0_8_ & 0xffffffff,auVar4._8_8_ & 0xffffffff);
-    bVar1 = *(int *)(iVar3 + 0x10) != 5 && *(int *)(iVar3 + 0x10) != 8;
+  iVar3 = *(int *)(param_1 + 0x365c);
+  (*(code *)PTR_FUN_100a80b0)(local_20);
+  FUN_1001a728(iVar3,local_20);
+  lVar8 = *(longlong *)(iVar3 + 0x10);
+  if (lVar8 == 0) {
+                    /* WARNING: Does not return */
+    uVar6 = SoftwareBreakpoint(0xf004,0x1001eeac);
+    (*(code *)uVar6)();
   }
-  if ((bool)((*(int *)(param_1 + 0x2b38) - 2U & 0xfffffffd) == 0 | bVar1)) {
-    param_2 = param_2 << 8 | 0xff;
+  uVar4 = 0;
+  if (lVar8 != 0) {
+    uVar4 = (undefined4)((local_20[0] - *(longlong *)(iVar3 + 0x18)) / lVar8);
   }
-  *(int *)(param_1 + 0x2e50) = (int)(param_2 << 8) >> 8;
-  *(float *)(param_1 + 0x2e58) = (float)((double)(param_2 & 0xffffff) / 16777215.0);
-  *(float *)(param_1 + 0x2e5c) =
-       1.0000153 -
-       1.0000153 /
-       ((float)(1 << (ulonglong)(param_2 >> 0x14 & 0xf)) *
-       (float)((double)(param_2 & 0xfffff | 0x100000) * 9.5367431640625e-07));
-  *(undefined1 *)(param_1 + 0x3650) = 1;
+  *(undefined4 *)(iVar3 + 0xb8) = uVar4;
+  uVar7 = 1;
+  do {
+    iVar1 = uVar7 * 0x10;
+    iVar5 = uVar7 * 4;
+    iVar2 = uVar7 * 4;
+    uVar7 = uVar7 + 1;
+    *(int *)(param_2 + -4 + iVar2) =
+         *(int *)(iVar3 + 0xa8 + iVar1) - ((undefined4 *)(iVar3 + 0xb8))[iVar5];
+  } while (uVar7 < 7);
   return;
 }
 

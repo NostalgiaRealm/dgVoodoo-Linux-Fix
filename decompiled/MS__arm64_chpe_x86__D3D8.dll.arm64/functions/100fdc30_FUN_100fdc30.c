@@ -8,7 +8,7 @@
 void FUN_100fdc30(undefined4 *param_1)
 
 {
-  *param_1 = &PTR_FUN_1012ad50;
+  *param_1 = &PTR_FUN_1012ad60;
   if ((param_1[1] != 0) && (*(char *)(param_1 + 2) != '\0')) {
                     /* WARNING: Could not recover jumptable at 0x100fdc64. Too many branches */
                     /* WARNING: Treating indirect jump as call */

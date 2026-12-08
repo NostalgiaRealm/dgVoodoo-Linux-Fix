@@ -17,7 +17,7 @@ void __thiscall FUN_1000172c(void *this,undefined4 *param_1)
   iVar2 = *(int *)((int)this + -0x14);
   param_1[2] = 1;
   param_1[3] = (uint)uVar1;
-  param_1[4] = *(undefined4 *)(&DAT_100d15a0 + iVar2 * 4);
+  param_1[4] = *(undefined4 *)(&DAT_100d25a0 + iVar2 * 4);
   return;
 }
 

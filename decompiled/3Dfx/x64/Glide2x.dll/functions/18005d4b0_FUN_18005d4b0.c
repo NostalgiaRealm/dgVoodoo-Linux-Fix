@@ -1,20 +1,24 @@
 /*
  * FUN_18005d4b0 at 18005d4b0
- * undefined8 * __fastcall FUN_18005d4b0(undefined8 * param_1, ulonglong param_2)
- * Address ranges: 18005d4b0-18005d4fe
+ * undefined8 * __fastcall FUN_18005d4b0(undefined8 * param_1, LPCWSTR param_2, char param_3)
+ * Address ranges: 18005d4b0-18005d52b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 * FUN_18005d4b0(undefined8 *param_1,ulonglong param_2)
+undefined8 * FUN_18005d4b0(undefined8 *param_1,LPCWSTR param_2,char param_3)
 
 {
+  HANDLE pvVar1;
+  
   *param_1 = &PTR_FUN_180060440;
-  if (((HANDLE)param_1[1] != (HANDLE)0x0) && (*(char *)(param_1 + 2) != '\0')) {
-    CloseHandle((HANDLE)param_1[1]);
+  *(undefined1 *)(param_1 + 2) = 1;
+  if (param_3 != '\0') {
+    pvVar1 = CreateFileW(param_2,0x40000000,1,(LPSECURITY_ATTRIBUTES)0x0,2,0x80,(HANDLE)0x0);
+    param_1[1] = pvVar1;
+    return param_1;
   }
-  if ((param_2 & 1) != 0) {
-    FUN_18005d720(param_1);
-  }
+  pvVar1 = CreateFileW(param_2,0x80000000,1,(LPSECURITY_ATTRIBUTES)0x0,3,0x80,(HANDLE)0x0);
+  param_1[1] = pvVar1;
   return param_1;
 }
 

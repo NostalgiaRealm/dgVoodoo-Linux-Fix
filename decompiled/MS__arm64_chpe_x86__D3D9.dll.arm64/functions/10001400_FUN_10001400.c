@@ -12,8 +12,8 @@ void FUN_10001400(void)
   undefined8 *puVar2;
   int iVar3;
   
-  puVar1 = &DAT_10170f78;
-  puVar2 = &DAT_10170f84;
+  puVar1 = &DAT_10171f78;
+  puVar2 = &DAT_10171f84;
   iVar3 = 0x20;
   do {
     *puVar1 = 0;
@@ -24,7 +24,7 @@ void FUN_10001400(void)
     puVar1 = puVar1 + 4;
     puVar2 = puVar2 + 4;
   } while (iVar3 != 0);
-  FUN_101322f0(FUN_101365e0);
+  FUN_10132760(FUN_10136a50);
   return;
 }
 

@@ -1,0 +1,222 @@
+[
+  {
+    "dll": "MS/x86/DDraw.dll",
+    "kind": "original",
+    "probe": "probe_ddraw_x86.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 6.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\MS_x86_DDraw.dll\\DDraw.dll (32-bit process)\nDirectDrawCreateEx = 00000000\nGetDeviceIdentifier = 00000000\nAdapter: dgVoodoo / dgVoodoo DX API Layer\nSetCooperativeLevel = 00000000\n",
+    "stderr": ""
+  },
+  {
+    "dll": "MS/x86/DDraw.dll",
+    "kind": "fixed",
+    "probe": "probe_ddraw_x86.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 7.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\MS_x86_DDraw.dll\\DDraw.dll (32-bit process)\nDirectDrawCreateEx = 00000000\nGetDeviceIdentifier = 00000000\nAdapter: dgVoodoo / dgVoodoo DX API Layer\nSetCooperativeLevel = 00000000\nCreate primary = 00000000\nCreate render target = 00000000\nCreateClipper = 00000000\nSetHWnd = 00000000\nSetClipper = 00000000\nLock target = 00000000\nPixel after color fill: 00204080 (RGB bits 32)\nUnlock target = 00000000\nPASS: 120 frames, readback and teardown\n",
+    "stderr": ""
+  },
+  {
+    "dll": "MS/x86/D3D8.dll",
+    "kind": "original",
+    "probe": "probe_d3d8_x86.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 5.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\MS_x86_D3D8.dll\\D3D8.dll (32-bit process)\nDirect3DCreate ok\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\n",
+    "stderr": ""
+  },
+  {
+    "dll": "MS/x86/D3D8.dll",
+    "kind": "fixed",
+    "probe": "probe_d3d8_x86.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 7.2,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\MS_x86_D3D8.dll\\D3D8.dll (32-bit process)\nDirect3DCreate ok\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nCreateDevice = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nPixel after clear: 00204080\nUnlockRect = 00000000\nDevice Release -> 0, Direct3D Release -> 0\nPASS: 120 frames, readback and teardown\n",
+    "stderr": ""
+  },
+  {
+    "dll": "MS/x86/D3D9.dll",
+    "kind": "original",
+    "probe": "probe_d3d9_x86.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 6.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\MS_x86_D3D9.dll\\D3D9.dll (32-bit process)\nDirect3DCreate ok\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\n",
+    "stderr": ""
+  },
+  {
+    "dll": "MS/x86/D3D9.dll",
+    "kind": "fixed",
+    "probe": "probe_d3d9_x86.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 7.1,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\MS_x86_D3D9.dll\\D3D9.dll (32-bit process)\nDirect3DCreate ok\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nCreateDevice = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nPixel after clear: 00204080\nUnlockRect = 00000000\nDevice Release -> 0, Direct3D Release -> 0\nPASS: 120 frames, readback and teardown\n",
+    "stderr": ""
+  },
+  {
+    "dll": "3Dfx/x86/Glide.dll",
+    "kind": "original",
+    "probe": "probe_glide1_x86.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 6.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\3Dfx_x86_Glide.dll\\Glide.dll (32-bit process)\ngrGlideInit ok\ngrSstSelect ok\n",
+    "stderr": ""
+  },
+  {
+    "dll": "3Dfx/x86/Glide.dll",
+    "kind": "fixed",
+    "probe": "probe_glide1_x86.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 7.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\3Dfx_x86_Glide.dll\\Glide.dll (32-bit process)\ngrGlideInit ok\ngrSstSelect ok\ngrSstOpen = 1\nclears/swaps ok\ngrGlideShutdown ok\nPASS: 120 frames, readback and teardown\n",
+    "stderr": ""
+  },
+  {
+    "dll": "3Dfx/x86/Glide2x.dll",
+    "kind": "original",
+    "probe": "probe_glide_x86.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 6.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\3Dfx_x86_Glide2x.dll\\Glide2x.dll (32-bit process)\ngrGlideInit ok\ngrSstSelect ok\n",
+    "stderr": ""
+  },
+  {
+    "dll": "3Dfx/x86/Glide2x.dll",
+    "kind": "fixed",
+    "probe": "probe_glide_x86.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 8.1,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\3Dfx_x86_Glide2x.dll\\Glide2x.dll (32-bit process)\ngrGlideInit ok\ngrSstSelect ok\ngrSstWinOpen = 1\ngrLfbLock = 1 stride 2048 writeMode 0\nPixel after clear (RGB565): 2210\ngrGlideShutdown ok\nPASS: 120 frames, readback and teardown\n",
+    "stderr": ""
+  },
+  {
+    "dll": "3Dfx/x86/Glide3x.dll",
+    "kind": "original",
+    "probe": "probe_glide_x86.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 5.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\3Dfx_x86_Glide3x.dll\\Glide3x.dll (32-bit process)\ngrGlideInit ok\ngrSstSelect ok\n",
+    "stderr": ""
+  },
+  {
+    "dll": "3Dfx/x86/Glide3x.dll",
+    "kind": "fixed",
+    "probe": "probe_glide_x86.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 7.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\3Dfx_x86_Glide3x.dll\\Glide3x.dll (32-bit process)\ngrGlideInit ok\ngrSstSelect ok\ngrSstWinOpen = 65537\ngrLfbLock = 1 stride 2048 writeMode 0\nPixel after clear (RGB565): 2210\ngrGlideShutdown ok\nPASS: 120 frames, readback and teardown\n",
+    "stderr": ""
+  },
+  {
+    "dll": "3Dfx/x86/Napalm/Glide3x.dll",
+    "kind": "original",
+    "probe": "probe_glide_x86.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 6.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\3Dfx_x86_Napalm_Glide3x.dll\\Glide3x.dll (32-bit process)\ngrGlideInit ok\ngrSstSelect ok\n",
+    "stderr": ""
+  },
+  {
+    "dll": "3Dfx/x86/Napalm/Glide3x.dll",
+    "kind": "fixed",
+    "probe": "probe_glide_x86.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 7.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\3Dfx_x86_Napalm_Glide3x.dll\\Glide3x.dll (32-bit process)\ngrGlideInit ok\ngrSstSelect ok\ngrSstWinOpen = 65537\ngrLfbLock = 1 stride 2048 writeMode 0\nPixel after clear (RGB565): 2210\ngrGlideShutdown ok\nPASS: 120 frames, readback and teardown\n",
+    "stderr": ""
+  },
+  {
+    "dll": "MS/x64/D3D9.dll",
+    "kind": "original",
+    "probe": "probe_d3d9_x86_64.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 5.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\MS_x64_D3D9.dll\\D3D9.dll (64-bit process)\nDirect3DCreate ok\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\n",
+    "stderr": "xternalMemoryWin32         : 1\ninfo:  VK_KHR_external_semaphore_win32:\ninfo:    khrExternalSemaphoreWin32      : 1\ninfo:  VK_KHR_load_store_op_none:\ninfo:    khrLoadStoreOpNone             : 1\ninfo:  VK_KHR_maintenance5:\ninfo:    maintenance5                   : 1\ninfo:  VK_KHR_maintenance6:\ninfo:    maintenance6                   : 1\ninfo:  VK_KHR_maintenance7:\ninfo:    maintenance7                   : 1\ninfo:  VK_KHR_pipeline_library:\ninfo:    khrPipelineLibrary             : 1\ninfo:  VK_KHR_present_id:\ninfo:    presentId                      : 1\ninfo:  VK_KHR_present_wait:\ninfo:    presentWait                    : 1\ninfo:  VK_KHR_swapchain:\ninfo:    khrSwapchain                   : 1\ninfo:  VK_KHR_swapchain_mutable_format:\ninfo:    khrSwapchainMutableFormat      : 1\ninfo:  VK_KHR_win32_keyed_mutex:\ninfo:    khrWin32KeyedMutex             : 1\ninfo:  VK_NV_descriptor_pool_overallocation:\ninfo:    descriptorPoolOverallocation   : 0\ninfo:  VK_NV_low_latency2:\ninfo:    nvLowLatency2                  : 0\ninfo:  VK_NV_raw_access_chains:\ninfo:    shaderRawAccessChains          : 0\ninfo:  VK_NVX_binary_import:\ninfo:    nvxBinaryImport                : 0\ninfo:  VK_NVX_image_view_handle:\ninfo:    nvxImageViewHandle             : 0\ninfo:  Descriptor sizes (set alignment: 64)\ninfo:    Sampler              : 16\ninfo:    Uniform buffer       : 16\ninfo:    Storage buffer       : 16\ninfo:    Uniform texel buffer : 16\ninfo:    Storage texel buffer : 16\ninfo:    Sampled image        : 64\ninfo:    Storage image        : 32\ninfo:  Memory type mask for sparse resources: 0x7ad\ninfo:  Memory type mask for buffer resources: 0x7ad, usage: 0x219ff\ninfo:  Creating sampler descriptor heap (32 kB)\ninfo:  DXVK: Graphics pipeline libraries supported\ninfo:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT\ninfo:  Creating resource descriptor heap (8192 kB)\ninfo:  DXVK: Using 32 compiler threads\nwarn:  DxgiOutput::WaitForVBlank: Inaccurate\ninfo:  Setting timer interval to 1000 us\n"
+  },
+  {
+    "dll": "MS/x64/D3D9.dll",
+    "kind": "fixed",
+    "probe": "probe_d3d9_x86_64.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 6.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\MS_x64_D3D9.dll\\D3D9.dll (64-bit process)\nDirect3DCreate ok\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nCreateDevice = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nPixel after clear: 00204080\nUnlockRect = 00000000\nDevice Release -> 0, Direct3D Release -> 0\nPASS: 120 frames, readback and teardown\n",
+    "stderr": "nfo:  VK_KHR_present_id:\ninfo:    presentId                      : 1\ninfo:  VK_KHR_present_wait:\ninfo:    presentWait                    : 1\ninfo:  VK_KHR_swapchain:\ninfo:    khrSwapchain                   : 1\ninfo:  VK_KHR_swapchain_mutable_format:\ninfo:    khrSwapchainMutableFormat      : 1\ninfo:  VK_KHR_win32_keyed_mutex:\ninfo:    khrWin32KeyedMutex             : 1\ninfo:  VK_NV_descriptor_pool_overallocation:\ninfo:    descriptorPoolOverallocation   : 0\ninfo:  VK_NV_low_latency2:\ninfo:    nvLowLatency2                  : 0\ninfo:  VK_NV_raw_access_chains:\ninfo:    shaderRawAccessChains          : 0\ninfo:  VK_NVX_binary_import:\ninfo:    nvxBinaryImport                : 0\ninfo:  VK_NVX_image_view_handle:\ninfo:    nvxImageViewHandle             : 0\ninfo:  Descriptor sizes (set alignment: 64)\ninfo:    Sampler              : 16\ninfo:    Uniform buffer       : 16\ninfo:    Storage buffer       : 16\ninfo:    Uniform texel buffer : 16\ninfo:    Storage texel buffer : 16\ninfo:    Sampled image        : 64\ninfo:    Storage image        : 32\ninfo:  Memory type mask for sparse resources: 0x7ad\ninfo:  Memory type mask for buffer resources: 0x7ad, usage: 0x219ff\ninfo:  Creating sampler descriptor heap (32 kB)\ninfo:  DXVK: Graphics pipeline libraries supported\ninfo:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT\ninfo:  Creating resource descriptor heap (8192 kB)\ninfo:  DXVK: Using 32 compiler threads\nwarn:  DxgiOutput::WaitForVBlank: Inaccurate\ninfo:  Setting timer interval to 1000 us\nwarn:  D3D11DXGIDevice::QueryInterface: Unknown interface query\nwarn:  0ec870a6-5d7e-4c22-8cfc-5baae07616ed\nwarn:  DXGI: MakeWindowAssociation: Ignoring flags\nwarn:  DXGI: MakeWindowAssociation: Ignoring flags\ninfo:  Presenter: Actual swapchain properties:\ninfo:    Format:       VK_FORMAT_B8G8R8A8_UNORM\ninfo:    Color space:  VK_COLOR_SPACE_SRGB_NONLINEAR_KHR\ninfo:    Present mode: VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)\ninfo:    Buffer size:  652x486\ninfo:    Image count:  4\n"
+  },
+  {
+    "dll": "3Dfx/x64/Glide.dll",
+    "kind": "original",
+    "probe": "probe_glide1_x86_64.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 6.1,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\3Dfx_x64_Glide.dll\\Glide.dll (64-bit process)\ngrGlideInit ok\ngrSstSelect ok\n",
+    "stderr": "ce5                   : 1\ninfo:  VK_KHR_maintenance6:\ninfo:    maintenance6                   : 1\ninfo:  VK_KHR_maintenance7:\ninfo:    maintenance7                   : 1\ninfo:  VK_KHR_pipeline_library:\ninfo:    khrPipelineLibrary             : 1\ninfo:  VK_KHR_present_id:\ninfo:    presentId                      : 1\ninfo:  VK_KHR_present_wait:\ninfo:    presentWait                    : 1\ninfo:  VK_KHR_swapchain:\ninfo:    khrSwapchain                   : 1\ninfo:  VK_KHR_swapchain_mutable_format:\ninfo:    khrSwapchainMutableFormat      : 1\ninfo:  VK_KHR_win32_keyed_mutex:\ninfo:    khrWin32KeyedMutex             : 1\ninfo:  VK_NV_descriptor_pool_overallocation:\ninfo:    descriptorPoolOverallocation   : 0\ninfo:  VK_NV_low_latency2:\ninfo:    nvLowLatency2                  : 0\ninfo:  VK_NV_raw_access_chains:\ninfo:    shaderRawAccessChains          : 0\ninfo:  VK_NVX_binary_import:\ninfo:    nvxBinaryImport                : 0\ninfo:  VK_NVX_image_view_handle:\ninfo:    nvxImageViewHandle             : 0\ninfo:  Descriptor sizes (set alignment: 64)\ninfo:    Sampler              : 16\ninfo:    Uniform buffer       : 16\ninfo:    Storage buffer       : 16\ninfo:    Uniform texel buffer : 16\ninfo:    Storage texel buffer : 16\ninfo:    Sampled image        : 64\ninfo:    Storage image        : 32\ninfo:  Memory type mask for sparse resources: 0x7ad\ninfo:  Memory type mask for buffer resources: 0x7ad, usage: 0x219ff\ninfo:  Creating sampler descriptor heap (32 kB)\ninfo:  DXVK: Graphics pipeline libraries supported\ninfo:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT\ninfo:  Creating resource descriptor heap (8192 kB)\ninfo:  DXVK: Using 32 compiler threads\nwarn:  D3D11DXGIDevice::QueryInterface: Unknown interface query\nwarn:  0ec870a6-5d7e-4c22-8cfc-5baae07616ed\nwarn:  DXGI: MakeWindowAssociation: Ignoring flags\nwarn:  DxgiOutput::WaitForVBlank: Inaccurate\ninfo:  Setting timer interval to 1000 us\ninfo:  Setting display mode: 640x480@60\ninfo:  Setting display mode: 640x480@60\n"
+  },
+  {
+    "dll": "3Dfx/x64/Glide.dll",
+    "kind": "fixed",
+    "probe": "probe_glide1_x86_64.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 7.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\3Dfx_x64_Glide.dll\\Glide.dll (64-bit process)\ngrGlideInit ok\ngrSstSelect ok\ngrSstOpen = 1\nclears/swaps ok\ngrGlideShutdown ok\nPASS: 120 frames, readback and teardown\n",
+    "stderr": "inMutableFormat      : 1\ninfo:  VK_KHR_win32_keyed_mutex:\ninfo:    khrWin32KeyedMutex             : 1\ninfo:  VK_NV_descriptor_pool_overallocation:\ninfo:    descriptorPoolOverallocation   : 0\ninfo:  VK_NV_low_latency2:\ninfo:    nvLowLatency2                  : 0\ninfo:  VK_NV_raw_access_chains:\ninfo:    shaderRawAccessChains          : 0\ninfo:  VK_NVX_binary_import:\ninfo:    nvxBinaryImport                : 0\ninfo:  VK_NVX_image_view_handle:\ninfo:    nvxImageViewHandle             : 0\ninfo:  Descriptor sizes (set alignment: 64)\ninfo:    Sampler              : 16\ninfo:    Uniform buffer       : 16\ninfo:    Storage buffer       : 16\ninfo:    Uniform texel buffer : 16\ninfo:    Storage texel buffer : 16\ninfo:    Sampled image        : 64\ninfo:    Storage image        : 32\ninfo:  Memory type mask for sparse resources: 0x7ad\ninfo:  Memory type mask for buffer resources: 0x7ad, usage: 0x219ff\ninfo:  Creating sampler descriptor heap (32 kB)\ninfo:  DXVK: Graphics pipeline libraries supported\ninfo:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT\ninfo:  Creating resource descriptor heap (8192 kB)\ninfo:  DXVK: Using 32 compiler threads\nwarn:  D3D11DXGIDevice::QueryInterface: Unknown interface query\nwarn:  0ec870a6-5d7e-4c22-8cfc-5baae07616ed\nwarn:  DXGI: MakeWindowAssociation: Ignoring flags\nwarn:  DxgiOutput::WaitForVBlank: Inaccurate\ninfo:  Setting timer interval to 1000 us\ninfo:  Setting display mode: 640x480@60\ninfo:  Setting display mode: 640x480@60\ninfo:  Presenter: Actual swapchain properties:\ninfo:    Format:       VK_FORMAT_B8G8R8A8_UNORM\ninfo:    Color space:  VK_COLOR_SPACE_SRGB_NONLINEAR_KHR\ninfo:    Present mode: VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)\ninfo:    Buffer size:  640x480\ninfo:    Image count:  4\ninfo:  Detected frame rate (~129) higher than selected refresh rate of ~60 Hz.\ninfo:  Engaging frame rate limiter.\ninfo:  Setting timer interval to 1000 us\ninfo:  Restoring display mode: 800x600@165\ninfo:  Setting display mode: 800x600@165\n"
+  },
+  {
+    "dll": "3Dfx/x64/Glide2x.dll",
+    "kind": "original",
+    "probe": "probe_glide_x86_64.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 6.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\3Dfx_x64_Glide2x.dll\\Glide2x.dll (64-bit process)\ngrGlideInit ok\ngrSstSelect ok\n",
+    "stderr": "ce5                   : 1\ninfo:  VK_KHR_maintenance6:\ninfo:    maintenance6                   : 1\ninfo:  VK_KHR_maintenance7:\ninfo:    maintenance7                   : 1\ninfo:  VK_KHR_pipeline_library:\ninfo:    khrPipelineLibrary             : 1\ninfo:  VK_KHR_present_id:\ninfo:    presentId                      : 1\ninfo:  VK_KHR_present_wait:\ninfo:    presentWait                    : 1\ninfo:  VK_KHR_swapchain:\ninfo:    khrSwapchain                   : 1\ninfo:  VK_KHR_swapchain_mutable_format:\ninfo:    khrSwapchainMutableFormat      : 1\ninfo:  VK_KHR_win32_keyed_mutex:\ninfo:    khrWin32KeyedMutex             : 1\ninfo:  VK_NV_descriptor_pool_overallocation:\ninfo:    descriptorPoolOverallocation   : 0\ninfo:  VK_NV_low_latency2:\ninfo:    nvLowLatency2                  : 0\ninfo:  VK_NV_raw_access_chains:\ninfo:    shaderRawAccessChains          : 0\ninfo:  VK_NVX_binary_import:\ninfo:    nvxBinaryImport                : 0\ninfo:  VK_NVX_image_view_handle:\ninfo:    nvxImageViewHandle             : 0\ninfo:  Descriptor sizes (set alignment: 64)\ninfo:    Sampler              : 16\ninfo:    Uniform buffer       : 16\ninfo:    Storage buffer       : 16\ninfo:    Uniform texel buffer : 16\ninfo:    Storage texel buffer : 16\ninfo:    Sampled image        : 64\ninfo:    Storage image        : 32\ninfo:  Memory type mask for sparse resources: 0x7ad\ninfo:  Memory type mask for buffer resources: 0x7ad, usage: 0x219ff\ninfo:  Creating sampler descriptor heap (32 kB)\ninfo:  DXVK: Graphics pipeline libraries supported\ninfo:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT\ninfo:  Creating resource descriptor heap (8192 kB)\ninfo:  DXVK: Using 32 compiler threads\nwarn:  D3D11DXGIDevice::QueryInterface: Unknown interface query\nwarn:  0ec870a6-5d7e-4c22-8cfc-5baae07616ed\nwarn:  DXGI: MakeWindowAssociation: Ignoring flags\nwarn:  DxgiOutput::WaitForVBlank: Inaccurate\ninfo:  Setting timer interval to 1000 us\ninfo:  Setting display mode: 640x480@60\ninfo:  Setting display mode: 640x480@60\n"
+  },
+  {
+    "dll": "3Dfx/x64/Glide2x.dll",
+    "kind": "fixed",
+    "probe": "probe_glide_x86_64.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 8.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\3Dfx_x64_Glide2x.dll\\Glide2x.dll (64-bit process)\ngrGlideInit ok\ngrSstSelect ok\ngrSstWinOpen = 1\ngrLfbLock = 1 stride 2048 writeMode 0\nPixel after clear (RGB565): 2210\ngrGlideShutdown ok\nPASS: 120 frames, readback and teardown\n",
+    "stderr": "inMutableFormat      : 1\ninfo:  VK_KHR_win32_keyed_mutex:\ninfo:    khrWin32KeyedMutex             : 1\ninfo:  VK_NV_descriptor_pool_overallocation:\ninfo:    descriptorPoolOverallocation   : 0\ninfo:  VK_NV_low_latency2:\ninfo:    nvLowLatency2                  : 0\ninfo:  VK_NV_raw_access_chains:\ninfo:    shaderRawAccessChains          : 0\ninfo:  VK_NVX_binary_import:\ninfo:    nvxBinaryImport                : 0\ninfo:  VK_NVX_image_view_handle:\ninfo:    nvxImageViewHandle             : 0\ninfo:  Descriptor sizes (set alignment: 64)\ninfo:    Sampler              : 16\ninfo:    Uniform buffer       : 16\ninfo:    Storage buffer       : 16\ninfo:    Uniform texel buffer : 16\ninfo:    Storage texel buffer : 16\ninfo:    Sampled image        : 64\ninfo:    Storage image        : 32\ninfo:  Memory type mask for sparse resources: 0x7ad\ninfo:  Memory type mask for buffer resources: 0x7ad, usage: 0x219ff\ninfo:  Creating sampler descriptor heap (32 kB)\ninfo:  DXVK: Graphics pipeline libraries supported\ninfo:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT\ninfo:  Creating resource descriptor heap (8192 kB)\ninfo:  DXVK: Using 32 compiler threads\nwarn:  D3D11DXGIDevice::QueryInterface: Unknown interface query\nwarn:  0ec870a6-5d7e-4c22-8cfc-5baae07616ed\nwarn:  DXGI: MakeWindowAssociation: Ignoring flags\nwarn:  DxgiOutput::WaitForVBlank: Inaccurate\ninfo:  Setting timer interval to 1000 us\ninfo:  Setting display mode: 640x480@60\ninfo:  Setting display mode: 640x480@60\ninfo:  Presenter: Actual swapchain properties:\ninfo:    Format:       VK_FORMAT_B8G8R8A8_UNORM\ninfo:    Color space:  VK_COLOR_SPACE_SRGB_NONLINEAR_KHR\ninfo:    Present mode: VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)\ninfo:    Buffer size:  640x480\ninfo:    Image count:  4\ninfo:  Detected frame rate (~131) higher than selected refresh rate of ~60 Hz.\ninfo:  Engaging frame rate limiter.\ninfo:  Setting timer interval to 1000 us\ninfo:  Restoring display mode: 800x600@165\ninfo:  Setting display mode: 800x600@165\n"
+  },
+  {
+    "dll": "3Dfx/x64/Glide3x.dll",
+    "kind": "original",
+    "probe": "probe_glide_x86_64.exe",
+    "passed": false,
+    "launcher_exit": 0,
+    "seconds": 6.0,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\original\\3Dfx_x64_Glide3x.dll\\Glide3x.dll (64-bit process)\ngrGlideInit ok\ngrSstSelect ok\n",
+    "stderr": "ce5                   : 1\ninfo:  VK_KHR_maintenance6:\ninfo:    maintenance6                   : 1\ninfo:  VK_KHR_maintenance7:\ninfo:    maintenance7                   : 1\ninfo:  VK_KHR_pipeline_library:\ninfo:    khrPipelineLibrary             : 1\ninfo:  VK_KHR_present_id:\ninfo:    presentId                      : 1\ninfo:  VK_KHR_present_wait:\ninfo:    presentWait                    : 1\ninfo:  VK_KHR_swapchain:\ninfo:    khrSwapchain                   : 1\ninfo:  VK_KHR_swapchain_mutable_format:\ninfo:    khrSwapchainMutableFormat      : 1\ninfo:  VK_KHR_win32_keyed_mutex:\ninfo:    khrWin32KeyedMutex             : 1\ninfo:  VK_NV_descriptor_pool_overallocation:\ninfo:    descriptorPoolOverallocation   : 0\ninfo:  VK_NV_low_latency2:\ninfo:    nvLowLatency2                  : 0\ninfo:  VK_NV_raw_access_chains:\ninfo:    shaderRawAccessChains          : 0\ninfo:  VK_NVX_binary_import:\ninfo:    nvxBinaryImport                : 0\ninfo:  VK_NVX_image_view_handle:\ninfo:    nvxImageViewHandle             : 0\ninfo:  Descriptor sizes (set alignment: 64)\ninfo:    Sampler              : 16\ninfo:    Uniform buffer       : 16\ninfo:    Storage buffer       : 16\ninfo:    Uniform texel buffer : 16\ninfo:    Storage texel buffer : 16\ninfo:    Sampled image        : 64\ninfo:    Storage image        : 32\ninfo:  Memory type mask for sparse resources: 0x7ad\ninfo:  Memory type mask for buffer resources: 0x7ad, usage: 0x219ff\ninfo:  Creating sampler descriptor heap (32 kB)\ninfo:  DXVK: Graphics pipeline libraries supported\ninfo:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT\ninfo:  Creating resource descriptor heap (8192 kB)\ninfo:  DXVK: Using 32 compiler threads\nwarn:  D3D11DXGIDevice::QueryInterface: Unknown interface query\nwarn:  0ec870a6-5d7e-4c22-8cfc-5baae07616ed\nwarn:  DXGI: MakeWindowAssociation: Ignoring flags\nwarn:  DxgiOutput::WaitForVBlank: Inaccurate\ninfo:  Setting timer interval to 1000 us\ninfo:  Setting display mode: 640x480@60\ninfo:  Setting display mode: 640x480@60\n"
+  },
+  {
+    "dll": "3Dfx/x64/Glide3x.dll",
+    "kind": "fixed",
+    "probe": "probe_glide_x86_64.exe",
+    "passed": true,
+    "launcher_exit": 0,
+    "seconds": 7.9,
+    "stdout": "Loaded Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\work\\runs\\fixed\\3Dfx_x64_Glide3x.dll\\Glide3x.dll (64-bit process)\ngrGlideInit ok\ngrSstSelect ok\ngrSstWinOpen = 65537\ngrLfbLock = 1 stride 2048 writeMode 0\nPixel after clear (RGB565): 2210\ngrGlideShutdown ok\nPASS: 120 frames, readback and teardown\n",
+    "stderr": "inMutableFormat      : 1\ninfo:  VK_KHR_win32_keyed_mutex:\ninfo:    khrWin32KeyedMutex             : 1\ninfo:  VK_NV_descriptor_pool_overallocation:\ninfo:    descriptorPoolOverallocation   : 0\ninfo:  VK_NV_low_latency2:\ninfo:    nvLowLatency2                  : 0\ninfo:  VK_NV_raw_access_chains:\ninfo:    shaderRawAccessChains          : 0\ninfo:  VK_NVX_binary_import:\ninfo:    nvxBinaryImport                : 0\ninfo:  VK_NVX_image_view_handle:\ninfo:    nvxImageViewHandle             : 0\ninfo:  Descriptor sizes (set alignment: 64)\ninfo:    Sampler              : 16\ninfo:    Uniform buffer       : 16\ninfo:    Storage buffer       : 16\ninfo:    Uniform texel buffer : 16\ninfo:    Storage texel buffer : 16\ninfo:    Sampled image        : 64\ninfo:    Storage image        : 32\ninfo:  Memory type mask for sparse resources: 0x7ad\ninfo:  Memory type mask for buffer resources: 0x7ad, usage: 0x219ff\ninfo:  Creating sampler descriptor heap (32 kB)\ninfo:  DXVK: Graphics pipeline libraries supported\ninfo:  DXGI: VK_FORMAT_D24_UNORM_S8_UINT -> VK_FORMAT_D32_SFLOAT_S8_UINT\ninfo:  Creating resource descriptor heap (8192 kB)\ninfo:  DXVK: Using 32 compiler threads\nwarn:  D3D11DXGIDevice::QueryInterface: Unknown interface query\nwarn:  0ec870a6-5d7e-4c22-8cfc-5baae07616ed\nwarn:  DXGI: MakeWindowAssociation: Ignoring flags\nwarn:  DxgiOutput::WaitForVBlank: Inaccurate\ninfo:  Setting timer interval to 1000 us\ninfo:  Setting display mode: 640x480@60\ninfo:  Setting display mode: 640x480@60\ninfo:  Presenter: Actual swapchain properties:\ninfo:    Format:       VK_FORMAT_B8G8R8A8_UNORM\ninfo:    Color space:  VK_COLOR_SPACE_SRGB_NONLINEAR_KHR\ninfo:    Present mode: VK_PRESENT_MODE_IMMEDIATE_KHR (dynamic: yes)\ninfo:    Buffer size:  640x480\ninfo:    Image count:  4\ninfo:  Detected frame rate (~127) higher than selected refresh rate of ~60 Hz.\ninfo:  Engaging frame rate limiter.\ninfo:  Setting timer interval to 1000 us\ninfo:  Restoring display mode: 800x600@165\ninfo:  Setting display mode: 800x600@165\n"
+  }
+]

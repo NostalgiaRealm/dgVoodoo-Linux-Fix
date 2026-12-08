@@ -27,15 +27,15 @@ byte FUN_1801058c8(longlong param_1)
   longlong local_58;
   longlong lStack_50;
   
-  uVar6 = DAT_18024d928;
+  uVar6 = DAT_18024d948;
   puVar2 = __hybrid_os_arm64x_dispatch_icall;
   lVar1 = 0;
   if (param_1 != 0) {
     lVar1 = param_1 + 0x6820;
   }
-  (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+  (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
   uVar5 = (*extraout_x11)(uVar6,&DAT_1802290d0);
-  uVar7 = 0x180224000;
+  uVar7 = 0x180225000;
   uVar9 = 0;
   local_58 = param_1 + 0x4000;
   lStack_50 = lVar1;
@@ -61,7 +61,7 @@ byte FUN_1801058c8(longlong param_1)
         uVar6 = (*(code *)puVar2)();
         (*extraout_x11_02)(uVar6,lVar3);
       }
-      FUN_1802229d8(*(undefined8 *)(param_1 + 0x6828));
+      FUN_180222cb8(*(undefined8 *)(param_1 + 0x6828));
       *(undefined8 *)(param_1 + 0x6828) = 0;
       *(undefined8 *)(lVar1 + 0x2830) = 0;
       return 0;
@@ -69,7 +69,7 @@ byte FUN_1801058c8(longlong param_1)
     (*(code *)puVar2)();
     local_60 = (*extraout_x11_00)(uVar6,&DAT_1802290d0,uVar9);
     if (local_60 == 0) break;
-    auVar10 = FUN_18010be98(param_1 + 0x6828,&local_60);
+    auVar10 = FUN_18010be68(param_1 + 0x6828,&local_60);
     uVar7 = auVar10._8_8_;
     if ((auVar10._0_8_ & 1) == 0) {
       return 0;

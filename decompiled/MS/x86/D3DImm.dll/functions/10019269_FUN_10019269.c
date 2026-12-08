@@ -18,7 +18,7 @@ FUN_10019269(void *this,uint param_1,int param_2,int param_3,uint param_4,undefi
     (**(code **)(**(int **)((int)this + 0x1e68) + 4))
               (*(undefined4 *)((int)this + 0x1e8c),*(undefined4 *)((int)this + 0x1e90),0);
   }
-  FUN_1002e299(this,param_1,param_2,1,0,param_3,param_4,param_5,param_6,param_7,0,'\0','\0',param_10
+  FUN_1002e399(this,param_1,param_2,1,0,param_3,param_4,param_5,param_6,param_7,0,'\0','\0',param_10
               );
   return;
 }

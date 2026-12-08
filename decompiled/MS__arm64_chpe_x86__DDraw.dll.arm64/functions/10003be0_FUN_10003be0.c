@@ -34,12 +34,12 @@ undefined8 FUN_10003be0(int param_1)
     if (uVar1 >> 0x1e != 0) {
       iVar2 = -1;
     }
-    iVar2 = FUN_100914b0(iVar2);
+    iVar2 = FUN_10091600(iVar2);
     if (iVar2 == 0) {
       return 0;
     }
-    FUN_100917a0(iVar2,DAT_100be138,((ulonglong)DAT_100be140 & 0x3fffffff) << 2);
-    FUN_100914d0(DAT_100be138);
+    FUN_100918f0(iVar2,DAT_100be138,((ulonglong)DAT_100be140 & 0x3fffffff) << 2);
+    FUN_10091620(DAT_100be138);
     DAT_100be138 = iVar2;
     DAT_100be140 = uVar1;
   }

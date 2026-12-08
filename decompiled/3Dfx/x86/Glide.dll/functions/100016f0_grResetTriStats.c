@@ -15,7 +15,7 @@ void grResetTriStats(void)
   undefined *puVar2;
   
                     /* 0x16f0  64  _grResetTriStats@0 */
-  puVar2 = FUN_10012ab2();
+  puVar2 = FUN_10012af0();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

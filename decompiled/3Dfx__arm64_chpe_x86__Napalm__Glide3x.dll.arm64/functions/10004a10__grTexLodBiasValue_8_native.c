@@ -17,7 +17,7 @@ void _grTexLodBiasValue_8_native(int param_1)
   code *extraout_w11;
   float extraout_s0;
   
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

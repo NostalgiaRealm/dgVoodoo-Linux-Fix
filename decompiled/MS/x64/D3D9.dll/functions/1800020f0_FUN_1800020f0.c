@@ -12,20 +12,20 @@ ulonglong FUN_1800020f0(void)
   undefined8 uVar1;
   ulonglong uVar2;
   
-  if (DAT_180111f0c == 0) {
-    if (DAT_180111f00 != (HMODULE)0x0) {
-      FreeLibrary(DAT_180111f00);
-      DAT_180111f00 = (HMODULE)0x0;
+  if (DAT_180112f0c == 0) {
+    if (DAT_180112f00 != (HMODULE)0x0) {
+      FreeLibrary(DAT_180112f00);
+      DAT_180112f00 = (HMODULE)0x0;
     }
-    uVar1 = FUN_1800af334();
-    if (DAT_180111f18 != (longlong *)0x0) {
-      (**(code **)(*DAT_180111f18 + 0x60))();
-      if (DAT_180111f18 != (longlong *)0x0) {
-        (**(code **)*DAT_180111f18)(DAT_180111f18,1);
+    uVar1 = FUN_1800af90c();
+    if (DAT_180112f18 != (longlong *)0x0) {
+      (**(code **)(*DAT_180112f18 + 0x60))();
+      if (DAT_180112f18 != (longlong *)0x0) {
+        (**(code **)*DAT_180112f18)(DAT_180112f18,1);
       }
-      DAT_180111f18 = (longlong *)0x0;
-      uVar1 = FUN_1800f8148(DAT_180111f20);
-      DAT_180111f20 = (undefined8 *)0x0;
+      DAT_180112f18 = (longlong *)0x0;
+      uVar1 = FUN_1800f8758(DAT_180112f20);
+      DAT_180112f20 = (undefined8 *)0x0;
     }
     uVar2 = CONCAT71((int7)((ulonglong)uVar1 >> 8),1);
   }

@@ -30,7 +30,7 @@ void FUN_140009030(longlong param_1,undefined8 param_2,undefined8 param_3,undefi
   }
   uVar5 = 0x80;
   pbVar4 = abStack_98;
-  uVar2 = FUN_14000fca8(param_1,0x3f2,(LPARAM)pbVar4,0x80);
+  uVar2 = FUN_1400100a0(param_1,0x3f2,(LPARAM)pbVar4,0x80);
   uVar3 = FUN_140009210(uVar2,abStack_98,pbVar4,uVar5,param_5,param_6,param_7,param_8);
   if (uVar3 != 0) {
     *(int *)(*(longlong *)(param_1 + 0x80) + 0x2f) = (int)uVar3;

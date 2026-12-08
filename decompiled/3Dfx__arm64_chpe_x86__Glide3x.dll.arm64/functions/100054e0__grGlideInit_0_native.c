@@ -10,8 +10,8 @@ void _grGlideInit_0_native(void)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_100093b8();
-  FUN_10009ae0(uVar1);
+  uVar1 = FUN_10009450();
+  FUN_10009b78(uVar1);
   return;
 }
 

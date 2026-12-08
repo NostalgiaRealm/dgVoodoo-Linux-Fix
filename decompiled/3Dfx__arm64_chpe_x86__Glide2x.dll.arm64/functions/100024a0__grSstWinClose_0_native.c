@@ -10,8 +10,8 @@ void _grSstWinClose_0_native(void)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_1001ba50();
-  FUN_1001cc78(uVar1);
+  uVar1 = FUN_1001baf0();
+  FUN_1001cd18(uVar1);
   return;
 }
 

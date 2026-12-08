@@ -14,8 +14,8 @@ void guTexDownloadMipMapLevel(uint param_1,uint param_2,int *param_3)
   undefined *this;
   
                     /* 0x249a  130  _guTexDownloadMipMapLevel@12 */
-  this = FUN_10012760();
-  FUN_10014f1c(this,param_1,param_2,param_3);
+  this = FUN_100127a0();
+  FUN_10014f5c(this,param_1,param_2,param_3);
   return;
 }
 

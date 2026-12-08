@@ -12,7 +12,7 @@ void _grDrawTriangle_12(undefined8 param_1,undefined8 param_2,undefined8 param_3
   
                     /* 0x10d0  39  _grDrawTriangle@12
                        0x10d0  196  grDrawTriangle */
-  puVar1 = FUN_180015044();
+  puVar1 = FUN_180015084();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

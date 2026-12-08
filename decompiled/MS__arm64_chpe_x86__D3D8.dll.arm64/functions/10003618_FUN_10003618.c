@@ -14,7 +14,7 @@ undefined8 FUN_10003618(ulonglong param_1,int param_2)
   ulonglong uVar4;
   undefined8 uVar5;
   
-  uVar4 = FUN_10031650(param_1,param_2,(&DAT_101387d4)[param_2 * 0x8a]);
+  uVar4 = FUN_100317c0(param_1,param_2,(&DAT_101387d4)[param_2 * 0x8a]);
   if ((uVar4 & 1) == 0) {
     uVar5 = 0;
   }

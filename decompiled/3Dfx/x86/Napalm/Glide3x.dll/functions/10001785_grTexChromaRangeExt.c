@@ -14,8 +14,8 @@ void grTexChromaRangeExt(int param_1,uint param_2,uint param_3)
   undefined *this;
   
                     /* 0x1785  92  _grTexChromaRangeExt@16 */
-  this = FUN_10005411();
-  FUN_10005303(this,param_1,param_2,param_3);
+  this = FUN_10005454();
+  FUN_10005346(this,param_1,param_2,param_3);
   return;
 }
 

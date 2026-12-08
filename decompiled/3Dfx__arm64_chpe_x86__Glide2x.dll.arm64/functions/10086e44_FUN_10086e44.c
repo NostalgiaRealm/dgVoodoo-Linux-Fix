@@ -5,12 +5,9 @@
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10086e44(int param_1)
+void FUN_10086e44(void)
 
 {
-  if (*(int *)(param_1 + -0xc) != 0) {
-    *(int *)(param_1 + -0xc) = 0;
-  }
                     /* WARNING: Could not recover jumptable at 0x10086e60. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*__hybrid_WowA64DispatchRetLeafFunctionPointer)(4);

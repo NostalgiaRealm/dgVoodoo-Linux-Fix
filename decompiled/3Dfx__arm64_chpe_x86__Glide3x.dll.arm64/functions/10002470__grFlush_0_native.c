@@ -15,7 +15,7 @@ void _grFlush_0_native(void)
   undefined4 uVar5;
   code *extraout_w11;
   
-  iVar4 = FUN_100093b8();
+  iVar4 = FUN_10009450();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

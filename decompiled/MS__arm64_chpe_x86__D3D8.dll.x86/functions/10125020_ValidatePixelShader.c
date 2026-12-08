@@ -8,7 +8,7 @@
 void ValidatePixelShader(void)
 
 {
-  func_0x100b0540();
+  func_0x100b0460();
   return;
 }
 

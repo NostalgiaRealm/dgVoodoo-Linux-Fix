@@ -16,7 +16,7 @@ bool _grReset_4(uint param_1)
                     /* 0x202c  61  _grReset@4
                        0x202c  161  grReset */
   uVar3 = (ulonglong)param_1;
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   bVar4 = false;
   if (puVar2[100] != '\0') {
     LOCK();

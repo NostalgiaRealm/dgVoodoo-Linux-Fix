@@ -12,14 +12,14 @@ longlong FUN_1800014d0(longlong *param_1,longlong param_2)
   bool bVar2;
   longlong lVar3;
   
-  if ((DAT_18024d8a0 & 1) != 0) {
+  if ((DAT_18024d8b0 & 1) != 0) {
     LOAcquire();
     lVar3 = *param_1;
     *param_1 = lVar3 + param_2;
     LORelease();
     return lVar3 + param_2;
   }
-  if (DAT_18024d8a0 != 0) {
+  if (DAT_18024d8b0 != 0) {
     do {
       lVar3 = *param_1;
       cVar1 = '\x01';

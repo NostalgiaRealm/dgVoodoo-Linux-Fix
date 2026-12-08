@@ -12,7 +12,7 @@ void _grAADrawLine_8(undefined8 param_1,undefined8 param_2)
   
                     /* 0x11dc  5  _grAADrawLine@8
                        0x11dc  166  grAADrawLine */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

@@ -10,8 +10,8 @@ void _guGammaCorrectionRGB_12_native(void)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_100093b8();
-  FUN_1000c238(uVar1);
+  uVar1 = FUN_10009450();
+  FUN_1000c2d0(uVar1);
   return;
 }
 

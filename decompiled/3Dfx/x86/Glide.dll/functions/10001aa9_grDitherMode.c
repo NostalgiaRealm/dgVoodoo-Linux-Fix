@@ -14,8 +14,8 @@ void grDitherMode(uint param_1)
   undefined *this;
   
                     /* 0x1aa9  30  _grDitherMode@4 */
-  this = FUN_10012ab2();
-  FUN_1001415b(this,param_1);
+  this = FUN_10012af0();
+  FUN_10014199(this,param_1);
   return;
 }
 

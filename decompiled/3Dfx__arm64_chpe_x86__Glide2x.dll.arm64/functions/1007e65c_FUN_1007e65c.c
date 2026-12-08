@@ -1,7 +1,7 @@
 /*
  * FUN_1007e65c at 1007e65c
  * undefined FUN_1007e65c(void)
- * Address ranges: 1007e65c-1007e69f
+ * Address ranges: 1007e65c-1007e6a3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -18,8 +18,8 @@ void FUN_1007e65c(void)
   if (-1 < in_w5) {
     (*DAT_10093020)();
   }
-  _grTexNCCTable_8_native(unaff_w28[1],unaff_w28[2]);
-                    /* WARNING: Could not recover jumptable at 0x1007e68c. Too many branches */
+  _grTexTextureMemRequired_8_native(unaff_w28[1],unaff_w28[2]);
+                    /* WARNING: Could not recover jumptable at 0x1007e690. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*__hybrid_WowA64DispatchRetFunctionPointer)(0xc);
   return;

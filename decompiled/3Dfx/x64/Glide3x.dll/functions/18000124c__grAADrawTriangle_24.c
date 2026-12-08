@@ -15,12 +15,12 @@ void _grAADrawTriangle_24
   
                     /* 0x124c  1  _grAADrawTriangle@24
                        0x124c  101  grAADrawTriangle */
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;
     UNLOCK();
-    FUN_180009054(*(longlong *)(puVar2 + 0x18));
+    FUN_180009088(*(longlong *)(puVar2 + 0x18));
     plVar1 = *(longlong **)(puVar2 + 0x18);
     (**(code **)(*plVar1 + 0x238))
               (plVar1,*(undefined4 *)((longlong)plVar1 + 0x2a4),param_1,param_2,param_3,param_4,

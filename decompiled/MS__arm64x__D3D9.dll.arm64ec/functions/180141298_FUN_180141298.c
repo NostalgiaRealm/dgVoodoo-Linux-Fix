@@ -19,7 +19,7 @@ undefined4 FUN_180141298(longlong param_1,uint *param_2)
   undefined4 uVar9;
   
   uVar1 = *param_2;
-  thunk_FUN_1802236f8(param_1 + 0xb0);
+  thunk_FUN_1802239d8(param_1 + 0xb0);
   uVar2 = *(uint *)(param_1 + 0x98);
   if (uVar2 != 0) {
     uVar6 = 0;
@@ -48,7 +48,7 @@ undefined4 FUN_180141298(longlong param_1,uint *param_2)
   }
   uVar9 = 0xffffffff;
 LAB_180141330:
-  thunk_FUN_18022370c(param_1 + 0xb0);
+  thunk_FUN_1802239ec(param_1 + 0xb0);
   return uVar9;
 }
 

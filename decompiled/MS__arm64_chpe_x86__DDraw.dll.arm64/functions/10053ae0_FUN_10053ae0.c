@@ -10,10 +10,7 @@ undefined4 FUN_10053ae0(int param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = 0x887601c2;
-  if (*(char *)(*(int *)(param_1 + 4) + 8) == '\0') {
-    uVar1 = 0;
-  }
+  uVar1 = FUN_10044208(*(undefined4 *)(param_1 + 4));
   return uVar1;
 }
 

@@ -26,12 +26,12 @@ undefined4 __thiscall FUN_10008155(void *this,undefined4 *param_1)
     if ((int)((ulonglong)uVar5 * 4 >> 0x20) != 0) {
       SVar3 = 0xffffffff;
     }
-    puVar4 = (undefined4 *)FUN_1005c789(SVar3);
+    puVar4 = (undefined4 *)FUN_1005c949(SVar3);
     if (puVar4 == (undefined4 *)0x0) {
       return 0;
     }
-    FUN_1005ca00(puVar4,*(undefined4 **)this,*(int *)((int)this + 8) << 2);
-    thunk_FUN_1005c76c(*(LPVOID *)this);
+    FUN_1005cbc0(puVar4,*(undefined4 **)this,*(int *)((int)this + 8) << 2);
+    thunk_FUN_1005c92c(*(LPVOID *)this);
     *(undefined4 **)this = puVar4;
     *(uint *)((int)this + 8) = uVar5;
   }

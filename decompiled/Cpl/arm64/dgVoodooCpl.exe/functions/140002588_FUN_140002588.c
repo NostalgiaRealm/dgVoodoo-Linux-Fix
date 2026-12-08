@@ -18,7 +18,7 @@ undefined8 FUN_140002588(longlong param_1,int param_2,int param_3)
   local_30.nPos = param_3;
   iVar1 = SetScrollInfo(hwnd,2,&local_30,0);
   if (*(longlong **)(param_1 + -8) != (longlong *)0x0) {
-    FUN_140010a60(*(longlong **)(param_1 + -8),iVar1);
+    FUN_140010e58(*(longlong **)(param_1 + -8),iVar1);
   }
   return 1;
 }

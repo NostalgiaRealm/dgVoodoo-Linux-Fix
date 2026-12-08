@@ -15,8 +15,8 @@ void __thiscall FUN_100014dc(void *this,undefined4 *param_1)
   int *piVar5;
   uint uVar6;
   
-  piVar1 = DAT_100dea74;
-  uVar2 = (**(code **)(*DAT_100dea74 + 0x28))(&DAT_100d12e0);
+  piVar1 = DAT_100dfa74;
+  uVar2 = (**(code **)(*DAT_100dfa74 + 0x28))(&DAT_100d22e0);
   if (uVar2 != 0) {
     iVar3 = (**(code **)*param_1)();
     uVar6 = 0;
@@ -27,7 +27,7 @@ void __thiscall FUN_100014dc(void *this,undefined4 *param_1)
       }
       if (((*puVar4 & 0x203) == 0) && (uVar2 != 0)) {
         do {
-          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d12e0,uVar6);
+          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d22e0,uVar6);
           if (piVar5 != (int *)0x0) {
             (**(code **)(*piVar5 + 0xc))
                       (-(uint)(*(int *)((int)this + 0xd90) != 0) &
@@ -44,7 +44,7 @@ void __thiscall FUN_100014dc(void *this,undefined4 *param_1)
       }
       if (((*puVar4 & 0x203) == 0) && (uVar2 != 0)) {
         do {
-          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d12e0,uVar6);
+          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d22e0,uVar6);
           if (piVar5 != (int *)0x0) {
             (**(code **)(*piVar5 + 0x10))
                       (-(uint)(*(int *)((int)this + 0xd90) != 0) &
@@ -61,7 +61,7 @@ void __thiscall FUN_100014dc(void *this,undefined4 *param_1)
       }
       if (((*puVar4 & 0x200) == 0) && (uVar2 != 0)) {
         do {
-          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d12e0,uVar6);
+          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d22e0,uVar6);
           if (piVar5 != (int *)0x0) {
             (**(code **)(*piVar5 + 0x14))
                       (-(uint)(*(int *)((int)this + 0xd90) != 0) &

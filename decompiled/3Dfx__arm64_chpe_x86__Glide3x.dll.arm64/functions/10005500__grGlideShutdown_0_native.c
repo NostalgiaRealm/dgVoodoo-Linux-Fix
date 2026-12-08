@@ -3,7 +3,7 @@
  * undefined _grGlideShutdown@0_native(void)
  * Address ranges: 10005500-10005503
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Thunk: forwards to FUN_100450d8
+ * Thunk: forwards to FUN_100451e8
  */
 
 void _grGlideShutdown_0_native(void)
@@ -19,12 +19,12 @@ void _grGlideShutdown_0_native(void)
   code *extraout_w11_01;
   code *extraout_w11_02;
   
-  iVar3 = FUN_100093b8();
-  uVar5 = FUN_10008178();
+  iVar3 = FUN_10009450();
+  uVar5 = FUN_10008210();
   if ((uVar5 & 1) == 0) {
     *(undefined1 *)(iVar3 + 0x3d) = 1;
     if (*(char *)(iVar3 + 0x3c) != '\0') {
-      FUN_1000ab08(iVar3,0);
+      FUN_1000aba0(iVar3,0);
     }
     pcVar2 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
     piVar1 = (int *)(iVar3 + 0xc);
@@ -32,7 +32,7 @@ void _grGlideShutdown_0_native(void)
       uVar4 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
       (*extraout_w11)(uVar4);
       if (*(int *)(*piVar1 + 0x318) != 0) {
-        FUN_1007dd10(*(int *)(*piVar1 + 0x318),1);
+        FUN_1007de00(*(int *)(*piVar1 + 0x318),1);
       }
       uVar4 = (*pcVar2)();
       (*extraout_w11_00)(uVar4);

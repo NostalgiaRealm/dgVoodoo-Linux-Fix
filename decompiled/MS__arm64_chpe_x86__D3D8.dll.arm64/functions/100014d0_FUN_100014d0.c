@@ -16,7 +16,7 @@ undefined4 * FUN_100014d0(undefined4 *param_1,undefined4 param_2)
   *(undefined8 *)(param_1 + 3) = 0;
   *(undefined8 *)(param_1 + 5) = 0;
   param_1[7] = 0;
-  *param_1 = &PTR_FUN_101292f4;
+  *param_1 = &PTR_FUN_10129304;
   param_1[8] = param_2;
   *(undefined1 *)(param_1 + 9) = 0;
   *(undefined1 *)((int)param_1 + 0x46) = 0;
@@ -59,8 +59,8 @@ LAB_1000157c:
   *(undefined8 *)((int)param_1 + 0x36) = 0;
   *(undefined8 *)(param_1 + 0x19) = 0;
   param_1[0x1b] = 0;
-  *param_1 = &PTR_FUN_10129294;
-  param_1[0x18] = &PTR_FUN_10129290;
+  *param_1 = &PTR_FUN_101292a4;
+  param_1[0x18] = &PTR_FUN_101292a0;
   return param_1;
 }
 

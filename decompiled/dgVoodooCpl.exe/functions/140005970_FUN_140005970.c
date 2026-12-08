@@ -50,14 +50,14 @@ LAB_1400059c4:
     cVar5 = (int)uVar4 != 0;
     if ((int)uVar4 == 0) goto LAB_140005a68;
   }
-  iVar1 = FUN_1400242b4(local_1a8,(byte *)" %d_%d %c",param_3,param_4);
+  iVar1 = FUN_140024564(local_1a8,(byte *)" %d_%d %c",param_3,param_4);
   if (iVar1 == 2) {
     *param_4 = *param_4 | *param_3 << 0x10;
     *param_3 = -1;
     cVar3 = '\x01';
   }
   else {
-    iVar1 = FUN_1400242b4(local_1a8,(byte *)" ( %d | %d ) %c",param_3,param_4);
+    iVar1 = FUN_140024564(local_1a8,(byte *)" ( %d | %d ) %c",param_3,param_4);
     if (iVar1 == 2) {
       cVar3 = '\x01';
     }
@@ -66,13 +66,13 @@ LAB_140005a68:
   *param_6 = 0xffffffff;
   *param_5 = 0xffffffff;
   if ((cVar3 != '\0') && (cVar5 == '\x02')) {
-    iVar1 = FUN_1400242b4(local_128,(byte *)" pos:%s %c",local_a8,&local_res8);
-    if ((iVar1 == 1) && (iVar1 = FUN_140024ce8(local_a8,(byte *)"centered"), iVar1 == 0)) {
+    iVar1 = FUN_140024564(local_128,(byte *)" pos:%s %c",local_a8,&local_res8);
+    if ((iVar1 == 1) && (iVar1 = FUN_140024f98(local_a8,(byte *)"centered"), iVar1 == 0)) {
       *param_6 = 0xffffffff;
       *param_5 = 0xffffffff;
       return cVar3;
     }
-    iVar1 = FUN_1400242b4(local_128,(byte *)" pos:(%d|%d) %c",param_5,param_6);
+    iVar1 = FUN_140024564(local_128,(byte *)" pos:(%d|%d) %c",param_5,param_6);
     if (iVar1 != 2) {
       cVar3 = '\0';
     }

@@ -5,9 +5,9 @@ Small public interface: `GetD3DInterface` and `GetD3DVersion`. Follow these two 
 ## Identity
 
 - Machine/format: CHPE x86/ARM64 hybrid, PE32.
-- Preferred image base: `0x10000000`; entry RVA: `0x81e20`.
-- Supplied SHA-256: `67a9e8c6c4d465460cf5a6d5d33583d9c99fe485b4319a994a9011cbef449008`.
-- Prepared SHA-256: `67a9e8c6c4d465460cf5a6d5d33583d9c99fe485b4319a994a9011cbef449008`.
+- Preferred image base: `0x10000000`; entry RVA: `0x81ea0`.
+- Supplied SHA-256: `82d3cb473a4c54a5ead825294e03d75efbb62e9fa242163440bbb695f0dd7098`.
+- Prepared SHA-256: `82d3cb473a4c54a5ead825294e03d75efbb62e9fa242163440bbb695f0dd7098`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../../../inventory/metadata/MS/arm64_chpe_x86/D3DImm.dll.json).
 
@@ -17,7 +17,7 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [arm64](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64/full_decompilation.c) | 2,305 | 2,305 | 0 | 0 | 36,800 |
+| [arm64](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64/full_decompilation.c) | 2,303 | 2,303 | 0 | 0 | 36,772 |
 | [x86](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.x86/full_decompilation.c) | 5 | 5 | 0 | 0 | 514 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
@@ -42,5 +42,5 @@ This table preserves the original PE export names and aliases. Links use the fun
 
 | Ordinal | Export | RVA | Function/view |
 |---:|---|---|---|
-| 1 | `GetD3DInterface` | `0x99000` | [x86](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.x86/functions/10099000_GetD3DInterface.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64/functions/1004bd90_GetD3DInterface_native.c) |
-| 2 | `GetD3DVersion` | `0x99010` | [x86](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.x86/functions/10099010_GetD3DVersion.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64/functions/1004bd80_GetD3DVersion_native.c) |
+| 1 | `GetD3DInterface` | `0x99000` | [x86](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.x86/functions/10099000_GetD3DInterface.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64/functions/1004be10_GetD3DInterface_native.c) |
+| 2 | `GetD3DVersion` | `0x99010` | [x86](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.x86/functions/10099010_GetD3DVersion.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64/functions/1004be00_GetD3DVersion_native.c) |

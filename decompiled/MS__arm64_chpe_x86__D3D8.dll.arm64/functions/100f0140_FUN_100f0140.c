@@ -1,25 +1,71 @@
 /*
  * FUN_100f0140 at 100f0140
  * undefined FUN_100f0140(void)
- * Address ranges: 100f0140-100f01bb
+ * Address ranges: 100f0140-100f02bf
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_100f0140(int param_1,uint param_2)
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined8 FUN_100f0140(int param_1)
 
 {
-  uint uVar1;
+  uint *puVar1;
+  char *pcVar2;
+  undefined1 *puVar3;
+  int iVar4;
+  int iVar5;
+  char cVar6;
+  undefined1 uVar7;
+  short sVar8;
+  ulonglong uVar9;
+  int iVar10;
+  uint uVar11;
+  undefined1 auStack_150 [272];
   
-  if (7 < param_2) {
-    uVar1 = 0;
-    if (param_2 != 8) {
-      do {
-        if ((*(int *)(uVar1 + param_1) + DAT_1013743c == -0x4625eb46) &&
-           (((int *)(uVar1 + param_1))[1] + DAT_10137438 == 0xf1bdb2c)) {
-          return 0;
+  if ((DAT_1013d2d0 & 1) == 0) {
+    DAT_1013d2d0 = DAT_1013d2d0 | 1;
+    uRam1013d1b8 = 0x50b943729bd05598;
+    _DAT_1013d1b0 = 0xbc2bdf056d99cbf4;
+    DAT_1013d1c0 = 0x446f;
+  }
+  if ((*(ushort *)(param_1 + 0x2c) & 0xfffe) == 0x12) {
+    uVar11 = 0;
+    do {
+      sVar8 = FUN_100ffaf0(*(undefined2 *)(*(int *)(param_1 + 0x30) + uVar11 * 2));
+      if ((&DAT_1013d1b0)[uVar11] != (short)(sVar8 - (&DAT_1012ec80)[uVar11])) {
+        return 0;
+      }
+      uVar11 = uVar11 + 1;
+    } while (uVar11 < 9);
+    if (uVar11 == 9) {
+      iVar4 = *(int *)(param_1 + 0x18);
+      iVar10 = *(int *)(iVar4 + 0x3c) + iVar4;
+      if (*(int *)(iVar10 + 0x7c) != 0) {
+        uVar11 = 0;
+        iVar10 = *(int *)(iVar10 + 0x78) + iVar4;
+        iVar5 = *(int *)(iVar10 + 0x20);
+        puVar1 = (uint *)(iVar10 + 0x18);
+        if (*puVar1 != 0) {
+          do {
+            iVar10 = 0;
+            pcVar2 = (char *)(*(int *)(iVar5 + iVar4 + uVar11 * 4) + iVar4);
+            cVar6 = *pcVar2;
+            while (cVar6 != '\0') {
+              uVar7 = FUN_100ffb30(pcVar2[iVar10]);
+              puVar3 = auStack_150 + iVar10;
+              iVar10 = iVar10 + 1;
+              *puVar3 = uVar7;
+              cVar6 = pcVar2[iVar10];
+            }
+            uVar9 = FUN_100f00b0(auStack_150,iVar10);
+            if ((uVar9 & 1) != 0) {
+              return 1;
+            }
+            uVar11 = uVar11 + 1;
+          } while (uVar11 < *puVar1);
         }
-        uVar1 = uVar1 + 1;
-      } while (uVar1 < param_2 - 8);
+      }
     }
   }
   return 0;

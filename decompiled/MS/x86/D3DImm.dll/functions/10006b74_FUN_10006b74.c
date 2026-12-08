@@ -41,7 +41,7 @@ void __fastcall FUN_10006b74(int param_1)
   *(undefined4 *)(param_1 + 0x1e8) = 0;
   *(undefined1 *)(param_1 + 0x1ec) = 0;
   local_8 = param_1;
-  thunk_FUN_1005c76c((LPVOID)*this);
+  thunk_FUN_1005c92c((LPVOID)*this);
   *this = 0;
   *(undefined4 *)(param_1 + 0x17c) = 0;
   *(undefined4 *)(param_1 + 0x180) = 0;

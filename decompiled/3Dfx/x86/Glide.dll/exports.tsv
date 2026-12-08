@@ -126,4 +126,4 @@ address	name
 100025a2	pciFindCardMulti
 100025a5	pciGetConfigData
 100025a8	pciMapCardMulti
-1004f95d	entry
+1004fc1d	entry

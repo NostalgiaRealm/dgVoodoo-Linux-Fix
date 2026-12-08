@@ -15,7 +15,7 @@ void _grHints_8(uint param_1,uint param_2)
                     /* 0x2870  51  _grHints@8
                        0x2870  208  grHints */
   uVar3 = (ulonglong)param_1;
-  puVar2 = FUN_180015044();
+  puVar2 = FUN_180015084();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

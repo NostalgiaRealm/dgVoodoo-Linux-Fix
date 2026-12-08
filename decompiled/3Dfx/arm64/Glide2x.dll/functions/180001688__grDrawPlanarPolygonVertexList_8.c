@@ -15,9 +15,9 @@ void _grDrawPlanarPolygonVertexList_8(int param_1,undefined8 param_2)
                        0x1688  38  _grDrawPolygonVertexList@8
                        0x1688  192  grDrawPlanarPolygonVertexList
                        0x1688  195  grDrawPolygonVertexList */
-  lVar2 = FUN_180016878();
+  lVar2 = FUN_180016928();
   if (*(char *)(lVar2 + 100) != '\0') {
-    FUN_1800608b0((uint *)(lVar2 + 0x60));
+    FUN_1800609c0((uint *)(lVar2 + 0x60));
     if (2 < param_1) {
       iVar1 = 0x400;
       if (param_1 < 0x401) {
@@ -26,7 +26,7 @@ void _grDrawPlanarPolygonVertexList_8(int param_1,undefined8 param_2)
       (**(code **)(**(longlong **)(lVar2 + 0x18) + 0x218))
                 (*(longlong **)(lVar2 + 0x18),iVar1,param_2,0);
     }
-    FUN_1800608a0((uint *)(lVar2 + 0x60));
+    FUN_1800609b0((uint *)(lVar2 + 0x60));
   }
   return;
 }

@@ -45,7 +45,7 @@ LAB_10002a56:
       if (iVar4 == 0) {
         return local_c;
       }
-      FUN_10060ca2((LPCSTR)local_68);
+      FUN_10060fb2((LPCSTR)local_68);
       iVar4 = 0;
       do {
         if (local_68[iVar4] != (&DAT_10062628)[iVar4]) {
@@ -89,9 +89,9 @@ LAB_10002ae0:
 LAB_10002b42:
       if (puVar6 != (undefined4 *)0x0) {
         FUN_100036d3(puVar6);
-        FUN_10060be1(local_c);
+        FUN_10060ef1(local_c);
       }
-      this = (void *)FUN_10060bca(0x88);
+      this = (void *)FUN_10060eda(0x88);
       if (this == (void *)0x0) {
         puVar6 = (undefined4 *)0x0;
       }
@@ -108,7 +108,7 @@ LAB_10002b42:
         puVar6 = *(undefined4 **)(&DAT_1006c488 + iVar9);
         if (puVar6 != (undefined4 *)0x0) {
           FUN_100036d3(puVar6);
-          FUN_10060be1(puVar6);
+          FUN_10060ef1(puVar6);
         }
         *(undefined4 *)(&DAT_1006c488 + iVar9) = 0;
       }
@@ -127,7 +127,7 @@ LAB_10002b42:
     iVar4 = *(int *)(&DAT_1006c488 + iVar9);
     if (iVar4 != 0) {
       hdc = (HDC)0x0;
-      bVar2 = FUN_10005876((void *)(iVar4 + 4),(HANDLE)0x0,0,0,'\0');
+      bVar2 = FUN_10005996((void *)(iVar4 + 4),(HANDLE)0x0,0,0,'\0');
       if ((bVar2) && (hdc = CreateCompatibleDC((HDC)0x0), hdc != (HDC)0x0)) {
         pvVar7 = SelectObject(hdc,*(HGDIOBJ *)(iVar4 + 0x48));
         *(HGDIOBJ *)(iVar4 + 0x50) = pvVar7;

@@ -15,7 +15,7 @@ void _grHints_8_native(uint param_1,uint param_2)
   undefined4 uVar5;
   code *extraout_w11;
   
-  iVar4 = FUN_1001ba50();
+  iVar4 = FUN_1001baf0();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

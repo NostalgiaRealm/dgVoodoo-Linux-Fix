@@ -1,22 +1,24 @@
 /*
  * FUN_100af100 at 100af100
  * undefined FUN_100af100(void)
- * Address ranges: 100af100-100af14b
+ * Address ranges: 100af100-100af16b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined * FUN_100af100(int param_1)
+void FUN_100af100(undefined4 *param_1)
 
 {
-  if ((DAT_1013d2a4 & 1) == 0) {
-    DAT_1013d2a4 = DAT_1013d2a4 | 1;
-    uRam1013cff8 = uRam10129288;
-    _DAT_1013cff0 = _DAT_10129280;
-    uRam1013d008 = uRam101290b8;
-    _DAT_1013d000 = _DAT_101290b0;
+  ulonglong uVar1;
+  
+  *param_1 = &DAT_1012a2c4;
+  param_1[0x18] = &PTR_FUN_101292a0;
+  param_1[0x1c] = &PTR_FUN_1012a284;
+  uVar1 = FUN_10002950(param_1);
+  if ((uVar1 & 1) != 0) {
+    FUN_100b07f0();
   }
-  return &DAT_1013cff0 + param_1 * 0x10;
+  FUN_100fed00(param_1[0x20]);
+  FUN_100016a0(param_1);
+  return;
 }
 

@@ -16,7 +16,7 @@ void grTexDownloadTable(int param_1,undefined4 *param_2)
   int iVar2;
   
                     /* 0x1e86  100  _grTexDownloadTable@8 */
-  this = FUN_10005411();
+  this = FUN_10005454();
   if (this[0x3c] != '\0') {
     piVar1 = (int *)(this + 0x38);
     LOCK();
@@ -25,7 +25,7 @@ void grTexDownloadTable(int param_1,undefined4 *param_2)
     iVar2 = 0;
     if (0 < *(int *)(*(int *)(this + 0x1c) + 0x797)) {
       do {
-        FUN_10007492(this,iVar2,param_1,param_2);
+        FUN_100074d5(this,iVar2,param_1,param_2);
         iVar2 = iVar2 + 1;
       } while (iVar2 < *(int *)(*(int *)(this + 0x1c) + 0x797));
     }

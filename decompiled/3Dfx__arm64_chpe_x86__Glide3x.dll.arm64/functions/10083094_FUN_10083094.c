@@ -18,10 +18,10 @@ void FUN_10083094(void)
   if (-1 < in_w5) {
     (*DAT_10097020)();
   }
-  _gu3dfLoad_8_native(unaff_w28[1],unaff_w28[2]);
+  _guGammaCorrectionRGB_12_native(unaff_w28[1],unaff_w28[2],unaff_w28[3]);
                     /* WARNING: Could not recover jumptable at 0x100830c8. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(0xc);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(0x10);
   return;
 }
 

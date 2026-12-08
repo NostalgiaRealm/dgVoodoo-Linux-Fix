@@ -16,7 +16,7 @@ undefined1 grSstIsBusy(void)
   undefined *puVar3;
   
                     /* 0x1569  70  _grSstIsBusy@0 */
-  puVar3 = FUN_10012ab2();
+  puVar3 = FUN_10012af0();
   uVar2 = 0;
   if (puVar3[0x3c] != '\0') {
     piVar1 = (int *)(puVar3 + 0x38);

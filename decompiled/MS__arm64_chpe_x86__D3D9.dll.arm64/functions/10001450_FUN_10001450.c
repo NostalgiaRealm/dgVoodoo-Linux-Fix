@@ -15,11 +15,11 @@ void FUN_10001450(void)
   undefined8 *puVar5;
   int iVar6;
   
-  puVar1 = &DAT_101714e4;
-  puVar2 = &DAT_101714fc;
-  puVar3 = &DAT_10171580;
-  puVar4 = &DAT_1017158c;
-  puVar5 = &DAT_10171598;
+  puVar1 = &DAT_101724e4;
+  puVar2 = &DAT_101724fc;
+  puVar3 = &DAT_10172580;
+  puVar4 = &DAT_1017258c;
+  puVar5 = &DAT_10172598;
   iVar6 = 0x20;
   do {
     *puVar1 = 0;
@@ -42,7 +42,7 @@ void FUN_10001450(void)
     puVar4 = puVar4 + 0x45;
     puVar5 = puVar5 + 0x45;
   } while (iVar6 != 0);
-  FUN_101322f0(FUN_10136630);
+  FUN_10132760(FUN_10136aa0);
   return;
 }
 

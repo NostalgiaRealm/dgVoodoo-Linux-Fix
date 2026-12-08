@@ -44,8 +44,8 @@ FUN_10002058(undefined4 *param_1,undefined4 param_2,undefined4 param_3,int param
   param_1[0x19] = uVar2;
   param_1[0x1a] = param_19;
   *(undefined2 *)(param_1 + 0x1b) = 0;
-  *param_1 = &PTR_FUN_101292c8;
-  param_1[0x1c] = &PTR_FUN_101292c0;
+  *param_1 = &PTR_FUN_101292d8;
+  param_1[0x1c] = &PTR_FUN_101292d0;
   return param_1;
 }
 

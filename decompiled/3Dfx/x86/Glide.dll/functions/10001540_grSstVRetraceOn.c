@@ -17,7 +17,7 @@ bool grSstVRetraceOn(void)
   bool bVar4;
   
                     /* 0x1540  82  _grSstVRetraceOn@0 */
-  puVar3 = FUN_10012ab2();
+  puVar3 = FUN_10012af0();
   bVar4 = false;
   if (puVar3[0x3c] != '\0') {
     piVar1 = (int *)(puVar3 + 0x38);

@@ -10,8 +10,8 @@ void _grTBufferWriteMaskExt_4_native(ulonglong param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_1000ae60(param_1,param_1 & 0xffffffff);
-  FUN_10016798(uVar1);
+  uVar1 = FUN_1000aef8(param_1,param_1 & 0xffffffff);
+  FUN_10016860(uVar1);
   return;
 }
 

@@ -8,9 +8,9 @@
 void __fastcall FUN_10001b43(int param_1)
 
 {
-  thunk_FUN_10060be1(*(LPVOID *)(param_1 + 0x218));
-  thunk_FUN_10060be1(*(LPVOID *)(param_1 + 0x20c));
-  thunk_FUN_10060be1(*(LPVOID *)(param_1 + 0x200));
+  thunk_FUN_10060ef1(*(LPVOID *)(param_1 + 0x218));
+  thunk_FUN_10060ef1(*(LPVOID *)(param_1 + 0x20c));
+  thunk_FUN_10060ef1(*(LPVOID *)(param_1 + 0x200));
   return;
 }
 

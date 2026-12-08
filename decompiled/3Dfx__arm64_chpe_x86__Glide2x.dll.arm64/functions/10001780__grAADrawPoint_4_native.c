@@ -15,7 +15,7 @@ void _grAADrawPoint_4_native(ulonglong param_1)
   code *extraout_w11;
   undefined1 auVar5 [16];
   
-  iVar4 = FUN_1001ba50(param_1,param_1 & 0xffffffff);
+  iVar4 = FUN_1001baf0(param_1,param_1 & 0xffffffff);
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

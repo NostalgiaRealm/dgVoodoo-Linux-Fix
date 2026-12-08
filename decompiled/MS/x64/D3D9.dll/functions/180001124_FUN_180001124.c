@@ -10,11 +10,11 @@
 void FUN_180001124(void)
 
 {
-  FUN_1800fbea0(&DAT_180111b2b,0,0xc0);
-  DAT_180111c2b = 0;
-  _DAT_180111c1b = 1;
-  _DAT_180111c1f = 1;
-  _DAT_180111c23 = 1;
+  FUN_1800fc580(&DAT_180112b2b,0,0xc0);
+  DAT_180112c2b = 0;
+  _DAT_180112c1b = 1;
+  _DAT_180112c1f = 1;
+  _DAT_180112c23 = 1;
   return;
 }
 

@@ -8,9 +8,9 @@
 void FUN_100016a0(undefined4 *param_1)
 
 {
-  *param_1 = &PTR_FUN_10129294;
-  param_1[0x18] = &PTR_FUN_10129290;
-  FUN_1001f4f0(param_1 + 0x19);
+  *param_1 = &PTR_FUN_101292a4;
+  param_1[0x18] = &PTR_FUN_101292a0;
+  FUN_1001f660(param_1 + 0x19);
   FUN_100028f0(param_1);
   return;
 }

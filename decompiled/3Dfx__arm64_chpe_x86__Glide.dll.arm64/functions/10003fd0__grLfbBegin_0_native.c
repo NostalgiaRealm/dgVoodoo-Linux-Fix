@@ -19,15 +19,15 @@ void _grLfbBegin_0_native(void)
     uVar3 = 0;
     do {
       if ((&DAT_1009f7d8)[uVar3] != 0) {
-        uVar1 = FUN_1001beb0();
-        iVar2 = FUN_1001d6a8(uVar1,0,uVar3,DAT_1009f7c4,DAT_1009f7c8,DAT_1009f7c0,&local_40);
+        uVar1 = FUN_1001bf40();
+        iVar2 = FUN_1001d738(uVar1,0,uVar3,DAT_1009f7c4,DAT_1009f7c8,DAT_1009f7c0,&local_40);
         if (iVar2 != 0) {
           (&DAT_1009f7d8)[uVar3] = local_3c;
         }
       }
       if ((&DAT_1009f7cc)[uVar3] != 0) {
-        uVar1 = FUN_1001beb0();
-        iVar2 = FUN_1001d6a8(uVar1,1,uVar3,DAT_1009f7c4,DAT_1009f7c8,DAT_1009f7c0,&local_40);
+        uVar1 = FUN_1001bf40();
+        iVar2 = FUN_1001d738(uVar1,1,uVar3,DAT_1009f7c4,DAT_1009f7c8,DAT_1009f7c0,&local_40);
         if (iVar2 != 0) {
           (&DAT_1009f7cc)[uVar3] = local_3c;
         }

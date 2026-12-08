@@ -12,7 +12,7 @@ void _grSplash_20_native(ulonglong param_1)
   code *extraout_w11;
   
   param_1 = param_1 & 0xffffffff;
-  iVar1 = FUN_100093b8();
+  iVar1 = FUN_10009450();
   if ((*(int *)(iVar1 + 0x44) != 0) && (*(char *)(iVar1 + 0x59) != '\0')) {
     (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
     (*extraout_w11)(param_1 & 0xffffffff);

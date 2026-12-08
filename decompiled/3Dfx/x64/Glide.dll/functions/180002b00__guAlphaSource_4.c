@@ -19,14 +19,14 @@ void _guAlphaSource_4(int param_1)
                        0x2b00  272  guAlphaSource */
   iVar2 = 0;
   if (param_1 == 0) {
-    puVar1 = FUN_180015384();
+    puVar1 = FUN_1800153c4();
     uVar4 = 0;
     uVar3 = 2;
     uVar6 = 2;
   }
   else {
     if (param_1 == 1) {
-      puVar1 = FUN_180015384();
+      puVar1 = FUN_1800153c4();
       uVar5 = 0;
       uVar3 = 2;
       uVar4 = 0;
@@ -37,21 +37,21 @@ void _guAlphaSource_4(int param_1)
       if (param_1 != 3) {
         return;
       }
-      puVar1 = FUN_180015384();
+      puVar1 = FUN_1800153c4();
       uVar5 = 0;
       uVar6 = 1;
       uVar3 = 3;
       uVar4 = 1;
       goto LAB_180002b88;
     }
-    puVar1 = FUN_180015384();
+    puVar1 = FUN_1800153c4();
     uVar3 = 3;
     uVar6 = 1;
     uVar4 = 8;
   }
   uVar5 = 1;
 LAB_180002b88:
-  FUN_180016e20((longlong)puVar1,uVar3,uVar4,uVar5,uVar6,iVar2);
+  FUN_180016e58((longlong)puVar1,uVar3,uVar4,uVar5,uVar6,iVar2);
   return;
 }
 

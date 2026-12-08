@@ -24,12 +24,12 @@ LAB_1001a711:
       puVar1 = *(undefined4 **)(iVar2 + 0x20);
       if (puVar1 != (undefined4 *)0x0) {
         FUN_1001a75d(puVar1);
-        FUN_1005c76c(puVar1);
+        FUN_1005c92c(puVar1);
       }
       uVar3 = uVar3 + 1;
     } while (uVar3 < *(uint *)(param_1 + 0x14));
   }
-  thunk_FUN_1005c76c(*(LPVOID *)(param_1 + 0xc));
+  thunk_FUN_1005c92c(*(LPVOID *)(param_1 + 0xc));
   *(undefined4 *)(param_1 + 0xc) = 0;
   *(undefined4 *)(param_1 + 0x10) = 0;
   *(undefined4 *)(param_1 + 0x18) = 0;

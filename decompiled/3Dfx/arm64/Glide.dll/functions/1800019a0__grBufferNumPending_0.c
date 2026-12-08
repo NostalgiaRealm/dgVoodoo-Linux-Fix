@@ -13,12 +13,12 @@ undefined4 _grBufferNumPending_0(void)
   
                     /* 0x19a0  16  _grBufferNumPending@0
                        0x19a0  177  grBufferNumPending */
-  lVar2 = FUN_180017788();
+  lVar2 = FUN_180017858();
   uVar1 = 0;
   if (*(char *)(lVar2 + 100) != '\0') {
-    FUN_180061700((uint *)(lVar2 + 0x60));
+    FUN_180061830((uint *)(lVar2 + 0x60));
     uVar1 = (**(code **)(**(longlong **)(lVar2 + 0x18) + 200))();
-    FUN_1800616f0((uint *)(lVar2 + 0x60));
+    FUN_180061820((uint *)(lVar2 + 0x60));
   }
   return uVar1;
 }

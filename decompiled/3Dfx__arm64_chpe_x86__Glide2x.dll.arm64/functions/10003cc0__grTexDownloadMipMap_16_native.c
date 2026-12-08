@@ -11,8 +11,8 @@ void _grTexDownloadMipMap_16_native(undefined8 param_1,undefined8 param_2,ulongl
   ulonglong extraout_x11;
   undefined1 auVar1 [16];
   
-  auVar1 = FUN_1001ba50();
-  FUN_1001efe0(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
+  auVar1 = FUN_1001baf0();
+  FUN_1001f080(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
                param_3 & 0xffffffff);
   return;
 }

@@ -1,30 +1,102 @@
 /*
  * FUN_1005db80 at 1005db80
  * undefined FUN_1005db80(void)
- * Address ranges: 1005db80-1005dc57
+ * Address ranges: 1005db80-1005ddd7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1005db80(undefined4 *param_1)
+int * FUN_1005db80(int param_1,int *param_2,undefined8 param_3)
 
 {
-  undefined8 *puVar1;
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined8 uVar5;
+  ulonglong uVar6;
+  undefined8 in_x6;
+  code *extraout_w11;
+  code *extraout_w11_00;
+  code *pcVar7;
+  int iVar8;
+  int local_50;
+  int local_4c;
+  undefined4 local_48;
+  undefined1 local_44;
   
-  *param_1 = &PTR_FUN_10129848;
-  param_1[6] = &PTR_FUN_10129844;
-  FUN_100fd9e8(param_1[1] + param_1[2] * 0x16c0 + 0x1880);
-  FUN_1005df58(param_1[3],param_1[1],param_1[2]);
-  puVar1 = (undefined8 *)param_1[3];
-  if (puVar1 != (undefined8 *)0x0) {
-    FUN_100fed00(*(undefined4 *)puVar1);
-    *puVar1 = 0;
-    puVar1[1] = 0;
-    FUN_100fec90(puVar1,0xc0);
+  iVar4 = *(int *)(param_1 + 0xc) + 0x10;
+  uVar3 = *(undefined4 *)(param_1 + 0x1c);
+  uVar1 = *(undefined4 *)(param_1 + 0x20);
+  param_2[2] = 0;
+  param_2[3] = 0;
+  param_2[0] = 0;
+  param_2[1] = 0;
+  param_2[6] = 0;
+  param_2[7] = 0;
+  param_2[4] = 0;
+  param_2[5] = 0;
+  local_48 = 0x100;
+  param_2[10] = 0;
+  param_2[0xb] = 0;
+  param_2[8] = 0;
+  param_2[9] = 0;
+  param_2[0xe] = 0;
+  param_2[0xf] = 0;
+  param_2[0xc] = 0;
+  param_2[0xd] = 0;
+  param_2[0x12] = 0;
+  param_2[0x13] = 0;
+  param_2[0x10] = 0;
+  param_2[0x11] = 0;
+  local_44 = 1;
+  param_2[0x14] = 0;
+  param_2[0x15] = 0;
+  uVar5 = FUN_100fece0(0x100);
+  local_50 = (int)uVar5;
+  local_4c = local_50;
+  if (((uint)param_3 >> 8 & 1) == 0) {
+    uVar6 = FUN_10082ce8(param_1 + 0x34,*(undefined4 *)(param_1 + 0x24),param_3,uVar1,uVar3,iVar4,
+                         in_x6,0x10051,&local_50);
+    iVar8 = local_50;
+    if ((uVar6 & 1) != 0) {
+      iVar4 = FUN_100f20d0(local_4c - local_50,local_50);
+      *param_2 = iVar4;
+    }
+    goto LAB_1005ddac;
   }
-  param_1[6] = &PTR_FUN_101296e4;
-  *param_1 = &PTR_FUN_101296e8;
-  param_1[0xd] = &PTR_FUN_1012992c;
-  param_1[4] = &PTR_FUN_1012992c;
-  return;
+  uVar6 = FUN_100781f0(uVar5,param_3,uVar3,iVar4,0x10051,&local_50);
+  iVar8 = local_50;
+  if ((uVar6 & 1) == 0) goto LAB_1005ddac;
+  iVar2 = FUN_100f20d0(local_4c - local_50,local_50);
+  *param_2 = iVar2;
+  if (iVar2 == 0) goto LAB_1005ddac;
+  local_48 = 0x100;
+  local_44 = 1;
+  local_50 = FUN_100fece0(0x100);
+  local_4c = local_50;
+  uVar6 = FUN_100788e0(param_1 + 0x34,param_3,uVar3,*(undefined4 *)(param_1 + 0x24),iVar4,uVar1,
+                       in_x6,0x20051,&local_50);
+  iVar4 = local_50;
+  if ((uVar6 & 1) == 0) {
+    uVar3 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+    pcVar7 = extraout_w11_00;
+LAB_1005dd34:
+    (*pcVar7)(uVar3);
+    *param_2 = 0;
+  }
+  else {
+    iVar2 = FUN_100f20d0(local_4c - local_50,local_50);
+    param_2[0xb] = iVar2;
+    if (*param_2 == 0) {
+      (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+      uVar3 = 0;
+      pcVar7 = extraout_w11;
+      goto LAB_1005dd34;
+    }
+  }
+  FUN_100fed00(iVar4);
+LAB_1005ddac:
+  FUN_100fed00(iVar8);
+  return param_2;
 }
 

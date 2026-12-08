@@ -1,21 +1,31 @@
 /*
  * FUN_180133600 at 180133600
  * undefined FUN_180133600(void)
- * Address ranges: 180133600-180133627
+ * Address ranges: 180133600-18013367b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Analysis note: Recovered candidate function at an already-decoded orphan instruction range referenced by aligned pointer(s) in non-executable PE data. Exact pointer locations are in inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences; instruction bytes unchanged.
  */
 
-/* Recovered candidate function at an already-decoded orphan instruction range referenced by aligned
-   pointer(s) in non-executable PE data. Exact pointer locations are in
-   inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences;
-   instruction bytes unchanged. */
-
-undefined2 * FUN_180133600(longlong param_1,undefined2 *param_2)
+undefined8 FUN_180133600(undefined8 param_1,int param_2)
 
 {
-  *param_2 = 0x100;
-  *(bool *)(param_2 + 1) = 0xa0ff < *(int *)(param_1 + 0xf7e0);
-  return param_2;
+  int iVar1;
+  undefined8 uVar2;
+  code *extraout_x11;
+  undefined8 local_20;
+  uint local_18 [6];
+  
+  local_20 = 0;
+  local_18[0] = param_2 + 0xfU & 0xfffffff0;
+  local_18[1] = 2;
+  local_18[2] = 4;
+  local_18[3] = 0x10000;
+  local_18[4] = 0;
+  local_18[5] = local_18[0];
+  uVar2 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
+  iVar1 = (*extraout_x11)(uVar2,local_18,0,&local_20);
+  if (iVar1 < 0) {
+    local_20 = 0;
+  }
+  return local_20;
 }
 

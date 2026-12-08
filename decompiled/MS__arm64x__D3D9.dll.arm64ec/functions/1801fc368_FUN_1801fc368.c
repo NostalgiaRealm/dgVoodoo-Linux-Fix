@@ -1,33 +1,43 @@
 /*
  * FUN_1801fc368 at 1801fc368
  * undefined FUN_1801fc368(void)
- * Address ranges: 1801fc368-1801fc3b7
+ * Address ranges: 1801fc368-1801fc3f3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Analysis note: Recovered candidate function at an already-decoded orphan instruction range referenced by aligned pointer(s) in non-executable PE data. Exact pointer locations are in inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences; instruction bytes unchanged.
  */
 
-/* Recovered candidate function at an already-decoded orphan instruction range referenced by aligned
-   pointer(s) in non-executable PE data. Exact pointer locations are in
-   inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences;
-   instruction bytes unchanged. */
-
-undefined8 FUN_1801fc368(longlong param_1)
+bool FUN_1801fc368(longlong param_1,longlong param_2)
 
 {
-  int iVar1;
+  undefined4 uVar1;
+  bool bVar2;
+  longlong lVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
   
-  if (*(int *)(param_1 + 0x488) == 5) {
-    return 3;
+  lVar3 = FUN_1801fe568(*(undefined8 *)(param_1 + 8));
+  *(longlong *)(param_1 + 0x480) = lVar3;
+  if (lVar3 == 0) {
+    bVar2 = false;
   }
-  iVar1 = **(int **)(param_1 + 0x490);
-  if (iVar1 != 0xa000) {
-    if (iVar1 == 0xa100) {
-      return 2;
+  else {
+    uVar1 = *(undefined4 *)(param_2 + 0x8e);
+    if (*(char *)(param_2 + 0x22) == '\0') {
+      uVar5 = 1;
+      uVar4 = 0;
     }
-    if (iVar1 == 0xb000) {
-      return 4;
+    else {
+      uVar5 = *(undefined4 *)(param_2 + 0x96);
+      uVar4 = *(undefined4 *)(param_2 + 0x92);
     }
+    *(undefined4 *)(lVar3 + 0x668) = *(undefined4 *)(param_2 + 0x8a);
+    *(undefined4 *)(lVar3 + 0x66c) = uVar1;
+    *(undefined4 *)(lVar3 + 0x670) = uVar4;
+    *(undefined4 *)(lVar3 + 0x674) = uVar5;
+    *(undefined4 *)(param_1 + 0x18) = *(undefined4 *)(param_2 + 4);
+    *(longlong *)(param_1 + 0x10) = *(longlong *)(param_1 + 0x480);
+    *(undefined4 *)(*(longlong *)(param_1 + 0x480) + 0x678) = *(undefined4 *)(param_1 + 0x474);
+    bVar2 = *(longlong *)(param_1 + 0x10) != 0;
   }
-  return 1;
+  return bVar2;
 }
 

@@ -10,19 +10,19 @@ undefined4 * __fastcall FUN_1001b034(undefined4 param_1)
 {
   undefined4 *puVar1;
   
-  puVar1 = (undefined4 *)FUN_1005c755(0xdc);
+  puVar1 = (undefined4 *)FUN_1005c915(0xdc);
   if (puVar1 == (undefined4 *)0x0) {
     puVar1 = (undefined4 *)0x0;
   }
   else {
-    *puVar1 = &PTR_FUN_1005ebcc;
+    *puVar1 = &PTR_FUN_1005fbcc;
     puVar1[0x32] = 0xffffffff;
     puVar1[0x33] = 0;
     puVar1[0x34] = param_1;
     puVar1[0x35] = 0;
     puVar1[0x36] = 0;
-    FUN_1005c9cc(puVar1 + 1,0,0x78);
-    FUN_1005c9cc(puVar1 + 0x1f,0,0x34);
+    FUN_1005cb8c(puVar1 + 1,0,0x78);
+    FUN_1005cb8c(puVar1 + 0x1f,0,0x34);
     puVar1[0x2c] = 0;
     puVar1[0x2e] = 0;
     puVar1[0x2d] = 0;

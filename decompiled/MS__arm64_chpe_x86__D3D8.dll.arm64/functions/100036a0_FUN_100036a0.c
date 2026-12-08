@@ -1,11 +1,11 @@
 /*
  * FUN_100036a0 at 100036a0
  * undefined FUN_100036a0(void)
- * Address ranges: 100036a0-100037db;10003a10-10003a33
+ * Address ranges: 100036a0-100037bb;10003a48-10003a6b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-/* WARNING: Switch with 1 destination removed at 0x1000379c */
+/* WARNING: Switch with 1 destination removed at 0x1000377c */
 
 int FUN_100036a0(int param_1,undefined8 param_2,undefined4 param_3,undefined4 param_4,uint param_5,
                 uint param_6,int param_7,int param_8,byte param_9)
@@ -49,13 +49,9 @@ LAB_10003708:
     if ((uVar4 & 1) != 0) {
       uVar3 = FUN_10002f00(param_4);
       uVar4 = FUN_100034c0((&PTR_DAT_101353a8)[*(int *)(param_1 + 8) * 0x4d],uVar3);
-      if ((uVar4 & 1) != 0) {
-        FUN_10002f00(param_8);
-        FUN_10004650(param_1,param_3);
-        if ((((0 < param_7) && (param_8 - 0x65U < 2)) && (param_5 != 3 || param_6 == 0)) &&
-           ((param_5 != 1 || ((param_6 >> 9 & 1) == 0)))) {
-          iVar5 = 0;
-        }
+      if (((((uVar4 & 1) != 0) && (0 < param_7)) && (param_8 - 0x65U < 2)) &&
+         ((param_5 != 3 || param_6 == 0 && ((param_5 != 1 || ((param_6 >> 9 & 1) == 0)))))) {
+        iVar5 = 0;
       }
     }
   }

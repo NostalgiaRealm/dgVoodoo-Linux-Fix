@@ -1,28 +1,29 @@
 /*
  * FUN_18005fa90 at 18005fa90
- * undefined4 * __fastcall FUN_18005fa90(undefined4 * param_1)
- * Address ranges: 18005fa90-18005fafc
+ * char __fastcall FUN_18005fa90(void)
+ * Address ranges: 18005fa90-18005fb0f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 * FUN_18005fa90(undefined4 *param_1)
+char FUN_18005fa90(void)
 
 {
-  *param_1 = 0;
-  *(undefined8 *)(param_1 + 0x10) = 0;
-  *(undefined8 *)(param_1 + 0x14) = 0;
-  *(undefined8 *)(param_1 + 0x16) = 0;
-  *(undefined8 *)(param_1 + 0x18) = 0;
-  *(undefined8 *)(param_1 + 0x1a) = 0;
-  *(undefined8 *)(param_1 + 0x1c) = 0;
-  param_1[0x7e] = 0;
-  param_1[0x7f] = 0;
-  param_1[0x80] = 0;
-  *(undefined1 *)(param_1 + 0x81) = 1;
-  *(undefined1 *)((longlong)param_1 + 0x205) = 0;
-  *(undefined1 *)((longlong)param_1 + 0x206) = 0;
-  *(undefined1 *)((longlong)param_1 + 0x207) = 0;
-  FUN_180060f94((undefined1 *)(param_1 + 0x22),0,0x140);
-  return param_1;
+  HMODULE hModule;
+  FARPROC pFVar1;
+  HANDLE pvVar2;
+  
+  if (DAT_18006d9ac == '\0') {
+    hModule = LoadLibraryA("Kernel32.dll");
+    if (hModule != (HMODULE)0x0) {
+      pFVar1 = GetProcAddress(hModule,"IsWow64Process2");
+      if (pFVar1 != (FARPROC)0x0) {
+        pvVar2 = GetCurrentProcess();
+        (*pFVar1)(pvVar2,&DAT_18006d9a8,&DAT_18006d9aa);
+      }
+      FreeLibrary(hModule);
+    }
+    DAT_18006d9ac = '\x01';
+  }
+  return DAT_18006d9ac;
 }
 

@@ -1,9 +1,9 @@
 # Binary inputs and Ghidra databases are distributed in release downloads.
 /analysis-projects/
 /binaries/
-/tools/
+/tools
 /release-assets/
-/dgVoodoo2_87_5_inspection.tar.gz*
+/dgVoodoo2_87_*_inspection.tar.gz*
 /DELIVERY_SHA256SUMS
 
 # Local runtime caches and open-project locks.

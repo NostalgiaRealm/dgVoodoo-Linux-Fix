@@ -25,7 +25,7 @@ int FUN_100038e2(int *param_1,HWND param_2,UINT param_3,WPARAM param_4,int param
     goto LAB_10003999;
   }
   piVar3[9] = piVar3[9] + 1;
-  cVar2 = FUN_10003fa9(param_3,param_4,param_5);
+  cVar2 = FUN_10003fec(param_3,param_4,param_5);
   if (cVar2 == '\0') {
     param_3 = param_3 & 0xffffff;
     iVar4 = (*(code *)**(undefined4 **)piVar3[2])
@@ -43,7 +43,7 @@ int FUN_100038e2(int *param_1,HWND param_2,UINT param_3,WPARAM param_4,int param
         bVar5 = false;
       }
     }
-    *(bool *)((int)piVar3 + 0x2d) = bVar5;
+    *(bool *)((int)piVar3 + 0x3d) = bVar5;
   }
   else {
     this[0x971] = (code)0x1;

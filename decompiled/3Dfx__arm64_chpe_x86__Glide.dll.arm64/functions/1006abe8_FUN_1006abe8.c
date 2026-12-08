@@ -1,61 +1,55 @@
 /*
  * FUN_1006abe8 at 1006abe8
  * undefined FUN_1006abe8(void)
- * Address ranges: 1006abe8-1006ad3f
+ * Address ranges: 1006abe8-1006acc7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 * FUN_1006abe8(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
+void FUN_1006abe8(float param_1,float param_2,float param_3,float param_4,float param_5,
+                 float param_6,undefined8 param_7,undefined8 *param_8,uint param_9,uint param_10)
 
 {
-  undefined8 *puVar1;
-  int iVar2;
-  undefined4 *puVar3;
+  float fVar1;
+  float fVar2;
+  float fVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  float fVar7;
+  float fVar8;
   
-  param_1[2] = 0;
-  *(undefined2 *)(param_1 + 3) = 0;
-  param_1[4] = 0;
-  *param_1 = &PTR_FUN_10095374;
-  puVar3 = param_1 + 6;
-  iVar2 = 0x10;
-  do {
-    iVar2 = iVar2 + -1;
-    FUN_100682c0(puVar3);
-    puVar3 = puVar3 + 10;
-  } while (iVar2 != 0);
-  param_1[0xa6] = param_2;
-  *(undefined8 *)(param_1 + 0xa7) = 0;
-  *(undefined8 *)(param_1 + 0xa9) = 0;
-  *(undefined8 *)(param_1 + 0xab) = 0;
-  *(undefined8 *)(param_1 + 0xad) = 0;
-  *(undefined8 *)(param_1 + 0xaf) = 0;
-  *(undefined8 *)(param_1 + 0xb1) = 0;
-  *(undefined8 *)(param_1 + 0xb3) = 0;
-  param_1[0xb5] = 0x10000;
-  *(undefined1 *)(param_1 + 0xb6) = 0;
-  iVar2 = 8;
-  puVar1 = (undefined8 *)(param_1 + 0xb8);
-  do {
-    *puVar1 = 0;
-    *(undefined4 *)(puVar1 + 1) = 0;
-    iVar2 = iVar2 + -1;
-    puVar1 = puVar1 + 7;
-  } while (iVar2 != 0);
-  param_1[0x127] = 0;
-  *(undefined8 *)(param_1 + 0x12e) = 0;
-  *(undefined8 *)(param_1 + 0x130) = 0;
-  *(undefined8 *)(param_1 + 0x132) = 0;
-  param_1[0x138] = 0;
-  *(undefined1 *)(param_1 + 0x139) = 0;
-  param_1[0x13a] = param_3;
-  *(undefined8 *)(param_1 + 0x13b) = 0;
-  *(undefined8 *)(param_1 + 0x13d) = 0;
-  *(undefined8 *)(param_1 + 0x140) = 0;
-  *(undefined8 *)(param_1 + 0x12a) = 0;
-  *(undefined8 *)(param_1 + 0x128) = 0;
-  *(undefined8 *)(param_1 + 300) = 0;
-  *(undefined8 *)(param_1 + 0x136) = 0;
-  *(undefined8 *)(param_1 + 0x134) = 0;
-  return param_1;
+  fVar2 = (float)param_9;
+  fVar1 = (float)param_10;
+  fVar8 = (param_5 + param_5) / fVar2;
+  fVar7 = (param_6 + param_6) / fVar1;
+  fVar6 = ((param_1 + param_1) - fVar2) / fVar2;
+  fVar2 = ((param_3 + param_3) - fVar2) / fVar2;
+  fVar4 = fVar6 + fVar8;
+  fVar5 = (fVar1 - (param_2 + param_2)) / fVar1;
+  fVar1 = (fVar1 - (param_4 + param_4)) / fVar1;
+  fVar8 = fVar2 - fVar8;
+  fVar3 = fVar5 - fVar7;
+  fVar7 = fVar1 + fVar7;
+  param_8[1] = 0;
+  *param_8 = CONCAT44(fVar3,fVar4);
+  param_8[3] = 0;
+  param_8[2] = CONCAT44(fVar5,fVar6);
+  param_8[5] = 0;
+  param_8[4] = CONCAT44(fVar3,fVar8);
+  param_8[7] = 0;
+  param_8[6] = CONCAT44(fVar5,fVar2);
+  param_8[9] = 0;
+  param_8[8] = CONCAT44(fVar7,fVar8);
+  param_8[0xb] = 0;
+  param_8[10] = CONCAT44(fVar1,fVar2);
+  param_8[0xd] = 0;
+  param_8[0xc] = CONCAT44(fVar7,fVar4);
+  param_8[0xf] = 0;
+  param_8[0xe] = CONCAT44(fVar1,fVar6);
+  param_8[0x11] = 0;
+  param_8[0x10] = CONCAT44(fVar3,fVar4);
+  param_8[0x13] = 0;
+  param_8[0x12] = CONCAT44(fVar5,fVar6);
+  return;
 }
 

@@ -13,7 +13,7 @@ void _grDepthBiasLevel_4(int param_1)
   
                     /* 0x1c48  20  _grDepthBiasLevel@4
                        0x1c48  120  grDepthBiasLevel */
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

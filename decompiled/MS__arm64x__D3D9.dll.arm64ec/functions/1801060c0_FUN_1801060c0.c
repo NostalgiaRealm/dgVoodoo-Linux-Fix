@@ -287,7 +287,7 @@ LAB_1801062b0:
     }
   }
   if ((ulonglong)*(uint *)(param_1 + 2) < (param_1[1] - *param_1) + uVar23) {
-    uVar13 = FUN_1802229a8((int)uVar23 + *(uint *)(param_1 + 2) * 2);
+    uVar13 = FUN_180222c88((int)uVar23 + *(uint *)(param_1 + 2) * 2);
                     /* WARNING: Subroutine does not return */
     thunk_FUN_180104c48(param_1[1],uVar13,*param_1,(int)param_1[2]);
   }

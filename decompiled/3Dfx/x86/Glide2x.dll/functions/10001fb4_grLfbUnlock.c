@@ -20,7 +20,7 @@ bool grLfbUnlock(undefined4 param_1,int param_2)
   undefined4 local_8;
   
                     /* 0x1fb4  54  _grLfbUnlock@8 */
-  puVar3 = FUN_10012760();
+  puVar3 = FUN_100127a0();
   bVar4 = false;
   if (puVar3[0x3c] != '\0') {
     piVar1 = (int *)(puVar3 + 0x38);
@@ -29,7 +29,7 @@ bool grLfbUnlock(undefined4 param_1,int param_2)
     UNLOCK();
     local_c = 0;
     local_8 = 0;
-    FUN_10019d7b(*(void **)(puVar3 + 0xc),param_2,&local_c,&local_8);
+    FUN_10019dd7(*(void **)(puVar3 + 0xc),param_2,&local_c,&local_8);
     cVar2 = (**(code **)(*extraout_ECX + 0x78))(param_1,param_2,1,0,0,local_c,local_8,0);
     bVar4 = cVar2 != '\0';
     LOCK();

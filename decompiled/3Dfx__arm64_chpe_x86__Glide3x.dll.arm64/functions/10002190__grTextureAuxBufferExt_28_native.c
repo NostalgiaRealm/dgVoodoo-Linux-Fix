@@ -22,7 +22,7 @@ void _grTextureAuxBufferExt_28_native
   ulonglong uVar10;
   code *extraout_w11;
   
-  iVar8 = FUN_100093b8();
+  iVar8 = FUN_10009450();
   if (*(char *)(iVar8 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar8 + 0x38);
     do {
@@ -35,13 +35,13 @@ void _grTextureAuxBufferExt_28_native
     } while (cVar6 != '\0');
     DataMemoryBarrier(2,3);
     if (((((param_4 < 9 && param_3 < 9) && param_6 < 0x10) && (param_5 + 3U < 7)) &&
-        (uVar10 = FUN_10009ae0(iVar8), (uVar10 & 1) != 0)) &&
-       (iVar9 = FUN_1000ae88(iVar8), (&DAT_100a23f1)[iVar9 * 0x18] != '\0')) {
+        (uVar10 = FUN_10009b78(iVar8), (uVar10 & 1) != 0)) &&
+       (iVar9 = FUN_1000af20(iVar8), (&DAT_100a23f1)[iVar9 * 0x18] != '\0')) {
       puVar2 = (uint *)(iVar8 + 0xc);
       uVar10 = (ulonglong)*puVar2;
-      iVar8 = FUN_10008338(param_7,param_3 + 1,param_4,param_5,param_6);
+      iVar8 = FUN_100083d0(param_7,param_3 + 1,param_4,param_5,param_6);
       param_2 = iVar8 + *(int *)((int)uVar10 + param_1 * 0x4e8 + 0x31c) + param_2;
-      iVar8 = FUN_10008338(param_7,param_3,param_3,param_5,param_6);
+      iVar8 = FUN_100083d0(param_7,param_3,param_3,param_5,param_6);
       uVar4 = *(uint *)(&DAT_100997a8 + param_3 * 4);
       uVar5 = uVar4 >> (ulonglong)(*(byte *)(param_5 + 0x100997a3) & 0x1f);
       if (uVar5 == 0) {

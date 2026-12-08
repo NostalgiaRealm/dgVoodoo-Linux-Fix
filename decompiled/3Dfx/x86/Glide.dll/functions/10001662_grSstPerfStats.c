@@ -21,7 +21,7 @@ void grSstPerfStats(uint *param_1)
   uint local_10;
   
                     /* 0x1662  74  _grSstPerfStats@4 */
-  puVar2 = FUN_10012ab2();
+  puVar2 = FUN_10012af0();
   if (puVar2[0x3c] == '\0') {
     *param_1 = 0;
     param_1[1] = 0;

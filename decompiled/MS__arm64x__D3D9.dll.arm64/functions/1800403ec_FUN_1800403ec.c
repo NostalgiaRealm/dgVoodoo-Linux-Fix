@@ -1,38 +1,46 @@
 /*
  * FUN_1800403ec at 1800403ec
  * undefined FUN_1800403ec(void)
- * Address ranges: 1800403ec-180040473
+ * Address ranges: 1800403ec-1800404b3;180040504-18004051b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1800403ec(ulonglong param_1,longlong param_2,int param_3)
+undefined8 FUN_1800403ec(void)
 
 {
-  int iVar1;
-  uint uVar2;
+  char cVar1;
+  int iVar2;
   longlong lVar3;
-  uint in_stack_00000010;
+  longlong unaff_x19;
+  longlong unaff_x20;
+  undefined4 unaff_w21;
+  undefined8 in_stack_00000010;
   
-  iVar1 = (int)(uint)param_1 >> 3;
-  *(byte *)((longlong)&stack0x00000010 + (longlong)iVar1) =
-       *(byte *)((longlong)&stack0x00000010 + (longlong)iVar1) &
-       ((byte)(param_3 << (ulonglong)((uint)param_1 & 7)) ^ 0xff);
-  while( true ) {
-    lVar3 = *(longlong *)(param_2 + 0xff38 + (param_1 & 0xffffffff) * 8);
-    if (lVar3 != 0) {
-      FUN_1800015a0(lVar3 + 0x38);
-    }
-    uVar2 = (in_stack_00000010 & 0xaaaaaaaa) >> 1 | (in_stack_00000010 & 0x55555555) << 1;
-    uVar2 = (uVar2 & 0xcccccccc) >> 2 | (uVar2 & 0x33333333) << 2;
-    uVar2 = (uVar2 & 0xf0f0f0f0) >> 4 | (uVar2 & 0xf0f0f0f) << 4;
-    uVar2 = (uVar2 & 0xff00ff00) >> 8 | (uVar2 & 0xff00ff) << 8;
-    param_1 = LZCOUNT(uVar2 >> 0x10 | uVar2 << 0x10);
-    uVar2 = (uint)param_1;
-    if ((param_3 - (uVar2 >> 5) & 0xff) == 0) break;
-    *(byte *)((longlong)&stack0x00000010 + (longlong)((int)uVar2 >> 3)) =
-         *(byte *)((longlong)&stack0x00000010 + (longlong)((int)uVar2 >> 3)) &
-         ((byte)(param_3 << (ulonglong)(uVar2 & 7)) ^ 0xff);
+  (**(code **)(**(longlong **)(unaff_x20 + 0x688) + 0x60))
+            (*(longlong **)(unaff_x20 + 0x688),unaff_w21,1,in_stack_00000010._4_4_,0);
+  cVar1 = *(char *)(unaff_x20 + 0x674);
+  *(undefined1 *)(unaff_x20 + 0x674) = 0;
+  iVar2 = 8;
+  if (cVar1 == '\0') {
+    iVar2 = 1;
   }
-  return;
+  iVar2 = iVar2 + *(int *)(unaff_x20 + 0x678);
+  *(int *)(unaff_x20 + 0x678) = iVar2;
+  if (((*(int *)(unaff_x20 + 0x680) <= iVar2) && (*(longlong *)(unaff_x20 + 0xb10) != 0)) &&
+     (*(int *)(unaff_x20 + 0x684) == 0)) {
+    FUN_1800e8778(unaff_x20 + 8,0);
+  }
+  lVar3 = *(longlong *)(*(longlong *)(unaff_x19 + 0xf6e0) + 0x1548);
+  iVar2 = *(int *)(lVar3 + 0x684) + -1;
+  *(int *)(lVar3 + 0x684) = iVar2;
+  if ((iVar2 == 0) && (*(int *)(lVar3 + 0x680) <= *(int *)(lVar3 + 0x678))) {
+    FUN_1800e8778(lVar3 + 8,0);
+  }
+  FUN_18003fea0();
+  *(undefined8 *)(unaff_x19 + 0x30) = 0;
+  *(undefined8 *)(unaff_x19 + 0x38) = 0;
+  *(undefined8 *)(unaff_x19 + 0x40) = 0;
+  *(undefined8 *)(unaff_x19 + 0x48) = 0;
+  return 0;
 }
 

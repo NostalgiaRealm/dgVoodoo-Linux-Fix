@@ -46,8 +46,8 @@ void guAlphaSource(int param_1)
   uVar1 = 2;
 LAB_100021a5:
   iVar5 = 0;
-  this = FUN_10012ab2();
-  FUN_10014040(this,uVar1,uVar2,uVar3,uVar4,iVar5);
+  this = FUN_10012af0();
+  FUN_1001407e(this,uVar1,uVar2,uVar3,uVar4,iVar5);
   return;
 }
 

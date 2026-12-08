@@ -27,15 +27,15 @@ void FUN_18013c310(longlong param_1,undefined4 param_2,undefined8 param_3,undefi
     lVar3 = lVar3 + 1;
   } while (lVar3 != 4);
   if (*(longlong *)(param_1 + 0xf9d0) != 0) {
-    uVar2 = (*(code *)puVar1)(0x180224000);
+    uVar2 = (*(code *)puVar1)(0x180225000);
     (*extraout_x11_00)(uVar2,*(undefined4 *)(param_1 + 0xf9f8),*(undefined4 *)(param_1 + 0xf9fc),0);
   }
   if (param_10 == '\0') {
-    FUN_180169b60(param_1,param_2,param_3,1,0,param_4,param_5,param_6,param_7,param_8,param_9,0,0,
+    FUN_180169c30(param_1,param_2,param_3,1,0,param_4,param_5,param_6,param_7,param_8,param_9,0,0,
                   param_11,0);
   }
   else {
-    FUN_180169b60(param_1,param_2,param_3,1,0,param_4,param_5,param_6,param_7,param_8,param_9,1,0,
+    FUN_180169c30(param_1,param_2,param_3,1,0,param_4,param_5,param_6,param_7,param_8,param_9,1,0,
                   param_11,0);
   }
   return;

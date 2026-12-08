@@ -12,8 +12,8 @@ void _grGlideInit_0(void)
   
                     /* 0x2de4  46  _grGlideInit@0
                        0x2de4  146  grGlideInit */
-  pWVar1 = (WNDPROC)FUN_1800069ac();
-  FUN_180006b64(pWVar1);
+  pWVar1 = (WNDPROC)FUN_1800069e8();
+  FUN_180006ba0(pWVar1);
   return;
 }
 

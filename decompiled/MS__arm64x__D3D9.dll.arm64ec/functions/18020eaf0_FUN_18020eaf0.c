@@ -1,46 +1,43 @@
 /*
  * FUN_18020eaf0 at 18020eaf0
  * undefined FUN_18020eaf0(void)
- * Address ranges: 18020eaf0-18020eb57;18020eb68-18020ebaf
+ * Address ranges: 18020eaf0-18020ebcf
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_18020eaf0(longlong *param_1,undefined8 *param_2)
+undefined8 FUN_18020eaf0(longlong param_1,undefined8 param_2,undefined4 param_3)
 
 {
-  undefined8 *puVar1;
-  int iVar2;
-  uint uVar3;
-  undefined1 auVar4 [16];
-  undefined8 uVar5;
-  longlong lVar6;
+  longlong lVar1;
+  longlong *plVar2;
+  ulonglong uVar3;
+  code *extraout_x11;
+  undefined8 uVar4;
+  undefined4 local_30 [2];
+  undefined8 local_28;
   
-  iVar2 = *(int *)((longlong)param_1 + 0xc);
-  if ((int)param_1[1] == iVar2) {
-    uVar3 = iVar2 << 1;
-    if (iVar2 == 0) {
-      uVar3 = 0x10;
+  local_30[0] = param_3;
+  local_28 = param_2;
+  thunk_FUN_1802239d8(param_1 + 0x28);
+  uVar4 = 1;
+  lVar1 = FUN_18020ed10(param_1,&local_28);
+  if (lVar1 != 0) {
+    plVar2 = (longlong *)FUN_18020eee8(lVar1 + 8,local_30);
+    if (plVar2 == (longlong *)0x0) {
+      local_30[0] = 0xffffffff;
+      plVar2 = (longlong *)FUN_18020eee8(lVar1 + 8,local_30);
+      if (plVar2 == (longlong *)0x0) goto LAB_18020ebb4;
     }
-    lVar6 = CONCAT44(0,uVar3) * 0xc;
-    auVar4._8_8_ = 0;
-    auVar4._0_8_ = CONCAT44(0,uVar3);
-    if (SUB168(auVar4 * ZEXT816(0xc),8) != 0) {
-      lVar6 = -1;
+    if ((*(int *)((longlong)plVar2 + 0x14) == 0) || (*(int *)(*plVar2 + 0x30) == 3)) {
+      (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
+      uVar3 = (*extraout_x11)();
+      uVar4 = 1;
+      if ((ulonglong)plVar2[3] <= uVar3) goto LAB_18020ebb4;
     }
-    lVar6 = FUN_1802229a8(lVar6);
-    if (lVar6 != 0) {
-                    /* WARNING: Subroutine does not return */
-      thunk_FUN_180104c48(lVar6,*param_1,(ulonglong)*(uint *)((longlong)param_1 + 0xc) * 0xc);
-    }
-    uVar5 = 0;
+    uVar4 = 0;
   }
-  else {
-    uVar5 = 1;
-    puVar1 = (undefined8 *)(*param_1 + (ulonglong)*(uint *)(param_1 + 1) * 0xc);
-    *puVar1 = *param_2;
-    *(undefined4 *)(puVar1 + 1) = *(undefined4 *)(param_2 + 1);
-    *(int *)(param_1 + 1) = (int)param_1[1] + 1;
-  }
-  return uVar5;
+LAB_18020ebb4:
+  thunk_FUN_1802239ec(param_1 + 0x28);
+  return uVar4;
 }
 

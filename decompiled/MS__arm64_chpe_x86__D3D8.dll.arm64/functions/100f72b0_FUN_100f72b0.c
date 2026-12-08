@@ -8,6 +8,6 @@
 undefined4 FUN_100f72b0(int param_1,int param_2)
 
 {
-  return *(undefined4 *)(*(int *)(param_1 + 4) + param_2 * 0x16c0 + 0x1c98);
+  return *(undefined4 *)(*(int *)(param_1 + 4) + param_2 * 0x1700 + 0x1ce4);
 }
 

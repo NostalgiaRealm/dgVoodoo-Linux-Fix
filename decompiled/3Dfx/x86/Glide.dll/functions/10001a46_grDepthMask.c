@@ -14,8 +14,8 @@ void grDepthMask(int param_1)
   undefined *this;
   
                     /* 0x1a46  28  _grDepthMask@4 */
-  this = FUN_10012ab2();
-  FUN_10013cfd(this,param_1);
+  this = FUN_10012af0();
+  FUN_10013d3b(this,param_1);
   return;
 }
 

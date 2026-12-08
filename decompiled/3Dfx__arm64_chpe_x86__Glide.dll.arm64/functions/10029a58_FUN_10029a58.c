@@ -1,78 +1,55 @@
 /*
  * FUN_10029a58 at 10029a58
  * undefined FUN_10029a58(void)
- * Address ranges: 10029a58-10029bff
+ * Address ranges: 10029a58-10029b03
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_10029a58(int param_1)
+undefined4 * FUN_10029a58(undefined4 *param_1,undefined4 param_2)
 
 {
-  int *piVar1;
-  int iVar2;
-  int iVar3;
-  undefined8 uVar4;
-  undefined4 extraout_w1;
-  int iVar5;
-  uint uVar6;
-  int extraout_w11;
-  undefined4 local_70;
-  undefined4 uStack_6c;
-  undefined4 local_68;
-  undefined4 uStack_64;
-  undefined4 local_60;
-  undefined4 uStack_5c;
-  undefined4 local_58;
-  undefined4 uStack_54;
-  undefined4 local_50;
-  undefined4 uStack_4c;
-  undefined4 local_48;
-  undefined4 uStack_44;
-  uint uStack_3c;
-  undefined1 local_37;
-  undefined4 local_34;
-  undefined4 uStack_30;
-  undefined4 local_2c;
-  
-  iVar3 = *(int *)(param_1 + 4);
-  iVar2 = *(int *)(iVar3 + 4);
-  iVar5 = *(int *)(iVar2 + 0x18);
-  uVar6 = *(uint *)(iVar2 + 0xc2) & 4;
-  local_2c = *(undefined4 *)(iVar2 + 0xde);
-  uStack_30 = *(undefined4 *)(iVar2 + 0xda);
-  iVar2 = FUN_10055ad0((int *)(iVar3 + 4));
-  local_60 = *(undefined4 *)(iVar3 + 0xa4);
-  uStack_44 = *(undefined4 *)(&DAT_10096e18 + iVar2 * 4);
-  uStack_64 = *(undefined4 *)(iVar3 + 0xa0);
-  local_68 = *(undefined4 *)(iVar3 + 0x94);
-  uStack_6c = *(undefined4 *)(iVar3 + 0x2960);
-  uStack_4c = *(undefined4 *)(&DAT_10097910 + *(int *)(extraout_w11 + 0x1c) * 4);
-  local_50 = *(undefined4 *)(iVar3 + 0xb8);
-  uStack_54 = *(undefined4 *)(iVar3 + 0xb4);
-  local_58 = *(undefined4 *)(iVar3 + 0xac);
-  uStack_5c = *(undefined4 *)(iVar3 + 0xa8);
-  uStack_3c = (uint)(uVar6 != 0);
-  local_37 = iVar5 == 1;
-  local_48 = 0;
-  local_34 = 0;
-  local_70 = extraout_w1;
-  iVar3 = FUN_1006ad90(*(undefined4 *)(iVar3 + 0x295c),&local_70);
-  piVar1 = (int *)(param_1 + 8);
-  *piVar1 = iVar3;
-  if (iVar3 == 0) {
-    uVar4 = 0;
-  }
-  else {
-    FUN_10029c00(param_1);
-    iVar2 = *(int *)(param_1 + 4);
-    iVar3 = 0x1d58;
-    if (*(char *)(*(int *)(iVar2 + 4) + 0x50) != '\0') {
-      iVar3 = 0x1158;
-    }
-    FUN_1006bcc0(*(undefined4 *)(iVar2 + 0x295c),*piVar1,iVar3 + iVar2,iVar2 + 0x2958);
-    uVar4 = 1;
-    *(undefined1 *)(*piVar1 + 0xd5a) = 0;
-  }
-  return uVar4;
+  *param_1 = &PTR__grCheckForRoom_4_native_10094bc4;
+  param_1[1] = param_2;
+  param_1[2] = 0;
+  param_1[10] = 1;
+  *(undefined8 *)(param_1 + 0xc) = 0;
+  param_1[0xe] = 0;
+  param_1[0x48] = 0;
+  *(undefined2 *)(param_1 + 0x49) = 0;
+  *(undefined1 *)((int)param_1 + 0x126) = 0;
+  *(undefined8 *)(param_1 + 0x4a) = 0;
+  param_1[0x4c] = 0;
+  *(undefined8 *)(param_1 + 6) = 0;
+  *(undefined8 *)(param_1 + 4) = 0;
+  *(undefined8 *)(param_1 + 8) = 0;
+  *(undefined8 *)(param_1 + 0x12) = 0;
+  *(undefined8 *)(param_1 + 0x10) = 0;
+  *(undefined8 *)(param_1 + 0x16) = 0;
+  *(undefined8 *)(param_1 + 0x14) = 0;
+  *(undefined8 *)(param_1 + 0x1a) = 0;
+  *(undefined8 *)(param_1 + 0x18) = 0;
+  *(undefined8 *)(param_1 + 0x1e) = 0;
+  *(undefined8 *)(param_1 + 0x1c) = 0;
+  *(undefined8 *)(param_1 + 0x22) = 0;
+  *(undefined8 *)(param_1 + 0x20) = 0;
+  *(undefined8 *)(param_1 + 0x26) = 0;
+  *(undefined8 *)(param_1 + 0x24) = 0;
+  *(undefined8 *)(param_1 + 0x2a) = 0;
+  *(undefined8 *)(param_1 + 0x28) = 0;
+  *(undefined8 *)(param_1 + 0x2e) = 0;
+  *(undefined8 *)(param_1 + 0x2c) = 0;
+  *(undefined8 *)(param_1 + 0x32) = 0;
+  *(undefined8 *)(param_1 + 0x30) = 0;
+  *(undefined8 *)(param_1 + 0x36) = 0;
+  *(undefined8 *)(param_1 + 0x34) = 0;
+  *(undefined8 *)(param_1 + 0x3a) = 0;
+  *(undefined8 *)(param_1 + 0x38) = 0;
+  *(undefined8 *)(param_1 + 0x3e) = 0;
+  *(undefined8 *)(param_1 + 0x3c) = 0;
+  *(undefined8 *)(param_1 + 0x42) = 0;
+  *(undefined8 *)(param_1 + 0x40) = 0;
+  *(undefined8 *)(param_1 + 0x46) = 0;
+  *(undefined8 *)(param_1 + 0x44) = 0;
+  return param_1;
 }
 

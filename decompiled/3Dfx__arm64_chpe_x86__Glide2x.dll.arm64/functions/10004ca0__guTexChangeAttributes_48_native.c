@@ -32,7 +32,7 @@ _guTexChangeAttributes_48_native
   undefined8 uStack_98;
   undefined8 local_90;
   
-  iVar9 = FUN_1001ba50();
+  iVar9 = FUN_1001baf0();
   uVar10 = 0;
   if (*(char *)(iVar9 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar9 + 0x38);

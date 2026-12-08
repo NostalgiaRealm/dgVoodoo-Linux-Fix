@@ -1,17 +1,19 @@
 /*
  * FUN_10005000 at 10005000
- * undefined __fastcall FUN_10005000(undefined4 * param_1)
- * Address ranges: 10005000-1000501a
+ * undefined4 * __thiscall FUN_10005000(void * this, LPCSTR param_1)
+ * Address ranges: 10005000-10005034
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __fastcall FUN_10005000(undefined4 *param_1)
+undefined4 * __thiscall FUN_10005000(void *this,LPCSTR param_1)
 
 {
-  *param_1 = &PTR_FUN_10051748;
-  if (((HANDLE)param_1[1] != (HANDLE)0x0) && (*(char *)(param_1 + 2) != '\0')) {
-    CloseHandle((HANDLE)param_1[1]);
-  }
-  return;
+  HANDLE pvVar1;
+  
+  *(undefined ***)this = &PTR_FUN_10051748;
+  *(undefined1 *)((int)this + 8) = 1;
+  pvVar1 = CreateFileA(param_1,0x80000000,1,(LPSECURITY_ATTRIBUTES)0x0,3,0x80,(HANDLE)0x0);
+  *(HANDLE *)((int)this + 4) = pvVar1;
+  return this;
 }
 

@@ -1,47 +1,45 @@
 /*
  * FUN_1005d8f0 at 1005d8f0
  * undefined FUN_1005d8f0(void)
- * Address ranges: 1005d8f0-1005d973
+ * Address ranges: 1005d8f0-1005d9fb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-longlong * FUN_1005d8f0(int param_1,int *param_2)
+undefined8 FUN_1005d8f0(int param_1,undefined4 param_2)
 
 {
-  longlong *plVar1;
-  uint uVar2;
-  int iVar3;
-  uint uVar4;
-  uint uVar5;
-  ulonglong uVar6;
-  uint uVar7;
-  uint uVar8;
+  int iVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  ulonglong uVar4;
+  code *extraout_w11;
+  ulonglong extraout_x15;
+  undefined8 uVar5;
+  undefined4 local_30;
+  undefined4 local_2c [3];
   
-  uVar2 = *(uint *)(param_1 + 8);
-  if (uVar2 != 0) {
-    iVar3 = *param_2;
-    uVar8 = 0;
-    uVar7 = uVar2;
-    do {
-      uVar5 = uVar7 + uVar8 >> 1;
-      uVar6 = *(ulonglong *)(*(int *)(param_1 + 4) + uVar5 * 0x20);
-      uVar4 = uVar5;
-      if (uVar6 <= (ulonglong)(longlong)iVar3) {
-        if ((ulonglong)(longlong)iVar3 <= uVar6) break;
-        uVar8 = uVar5 + 1;
-        uVar5 = uVar8;
-        uVar4 = uVar7;
-      }
-      uVar7 = uVar4;
-    } while (uVar7 != uVar8);
-    if (uVar5 != uVar2) {
-      plVar1 = (longlong *)(*(int *)(param_1 + 4) + uVar5 * 0x20);
-      if (*plVar1 == (longlong)iVar3) {
-        return plVar1 + 2;
-      }
-      return (longlong *)0x0;
+  local_2c[0] = 0;
+  local_30 = param_2;
+  (*(code *)PTR_FUN_100a003c)(param_1 + 0x1c);
+  uVar5 = 1;
+  iVar1 = FUN_1005da88(param_1,&local_30);
+  if (iVar1 != 0) {
+    piVar2 = (int *)FUN_1005dcf0(iVar1 + 4,local_2c);
+    if (piVar2 == (int *)0x0) {
+      local_2c[0] = 0xffffffff;
+      piVar2 = (int *)FUN_1005dcf0(extraout_x15 & 0xffffffff,local_2c);
+      if (piVar2 == (int *)0x0) goto LAB_1005d9d8;
     }
+    if ((piVar2[3] == 0) || (*(int *)(*piVar2 + 0x20) == 3)) {
+      uVar3 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+      uVar4 = (*extraout_w11)(uVar3);
+      uVar5 = 1;
+      if (*(ulonglong *)(piVar2 + 4) <= uVar4) goto LAB_1005d9d8;
+    }
+    uVar5 = 0;
   }
-  return (longlong *)0x0;
+LAB_1005d9d8:
+  (*(code *)PTR_FUN_100a0090)(param_1 + 0x1c);
+  return uVar5;
 }
 

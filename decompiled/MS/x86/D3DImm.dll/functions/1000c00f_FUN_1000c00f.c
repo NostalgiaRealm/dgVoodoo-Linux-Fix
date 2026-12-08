@@ -2926,13 +2926,13 @@ LAB_1000c2de:
                     fVar84 = 0.0;
                   }
                   else {
-                    fVar81 = (float)DAT_10060100;
-                    fVar84 = DAT_10060100._4_4_;
+                    fVar81 = (float)DAT_10061100;
+                    fVar84 = DAT_10061100._4_4_;
                     puVar16 = (undefined8 *)((param_7 + local_1c * 2) * piVar19[1] + *piVar19);
                     uVar89 = *puVar16;
                     fVar88 = (float)uVar89;
                     fVar94 = (float)((ulonglong)uVar89 >> 0x20);
-                    auVar71._8_8_ = (longlong)DAT_10060100;
+                    auVar71._8_8_ = (longlong)DAT_10061100;
                     auVar71._0_8_ = *(undefined8 *)((int)puVar16 + piVar19[1]);
                   }
                   local_1c = local_1c + 1;

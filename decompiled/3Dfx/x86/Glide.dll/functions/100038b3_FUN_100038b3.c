@@ -27,7 +27,7 @@ void __thiscall FUN_100038b3(void *this,HWND param_1,LONG param_2)
     return;
   }
   while( true ) {
-    iVar8 = uVar11 * 0x48;
+    iVar8 = uVar11 * 0x58;
     piVar9 = (int *)(iVar8 + *(int *)((int)this + 0xd0));
     if (((HWND)*piVar9 == param_1) && (piVar9[2] == param_2)) break;
     uVar11 = uVar11 + 1;
@@ -48,8 +48,8 @@ void __thiscall FUN_100038b3(void *this,HWND param_1,LONG param_2)
   iVar5 = *(int *)((int)this + 0xd0);
   param_2 = *(LONG *)(iVar5 + 0x14 + iVar8);
   for (uVar6 = uVar11; uVar6 != 0; uVar6 = uVar6 - 1) {
-    if (*(HWND *)(iVar5 + -0x48 + uVar6 * 0x48) == param_1) {
-      param_2 = *(LONG *)(iVar5 + -0x30 + uVar6 * 0x48);
+    if (*(HWND *)(iVar5 + -0x58 + uVar6 * 0x58) == param_1) {
+      param_2 = *(LONG *)(iVar5 + -0x40 + uVar6 * 0x58);
       goto LAB_10003973;
     }
   }
@@ -97,9 +97,9 @@ LAB_10003a5f:
     return;
   }
   while (uVar11 = uVar11 + 1, uVar11 < uVar6) {
-    puVar10 = (undefined4 *)(uVar11 * 0x48 + *(int *)((int)this + 0xd0));
-    puVar12 = puVar10 + -0x12;
-    for (iVar8 = 0x12; iVar8 != 0; iVar8 = iVar8 + -1) {
+    puVar10 = (undefined4 *)(uVar11 * 0x58 + *(int *)((int)this + 0xd0));
+    puVar12 = puVar10 + -0x16;
+    for (iVar8 = 0x16; iVar8 != 0; iVar8 = iVar8 + -1) {
       *puVar12 = *puVar10;
       puVar10 = puVar10 + 1;
       puVar12 = puVar12 + 1;

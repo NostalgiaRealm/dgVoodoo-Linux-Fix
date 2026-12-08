@@ -18,7 +18,7 @@ FUN_10003655(void *this,undefined4 param_1,undefined4 param_2,undefined4 param_3
   undefined2 local_8;
   undefined1 local_6;
   
-  FUN_10005831((void *)((int)this + 4),param_1,0,0,0);
+  FUN_10005951((void *)((int)this + 4),param_1,0,0,0);
   *(undefined ***)this = &PTR_LAB_100626b8;
   *(int **)((int)this + 0x68) = param_7;
   uVar1 = (**(code **)(*param_7 + 0x14))();

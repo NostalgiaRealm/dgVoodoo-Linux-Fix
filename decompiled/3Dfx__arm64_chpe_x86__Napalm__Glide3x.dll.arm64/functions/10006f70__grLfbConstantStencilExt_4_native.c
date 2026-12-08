@@ -14,7 +14,7 @@ void _grLfbConstantStencilExt_4_native(void)
   int iVar4;
   ulonglong uVar5;
   
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -26,9 +26,9 @@ void _grLfbConstantStencilExt_4_native(void)
       }
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
-    uVar5 = FUN_1000b5c0(iVar4);
-    if (((uVar5 & 1) != 0) && (uVar5 = FUN_1000af10(iVar4), (uVar5 & 1) != 0)) {
-      FUN_1000cd68(iVar4);
+    uVar5 = FUN_1000b658(iVar4);
+    if (((uVar5 & 1) != 0) && (uVar5 = FUN_1000afa8(iVar4), (uVar5 & 1) != 0)) {
+      FUN_1000ce00(iVar4);
     }
     do {
       cVar2 = '\x01';

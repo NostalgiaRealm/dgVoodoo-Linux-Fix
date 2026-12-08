@@ -1,33 +1,37 @@
 /*
  * FUN_10091270 at 10091270
  * undefined FUN_10091270(void)
- * Address ranges: 10091270-10091323
+ * Address ranges: 10091270-1009135b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-char FUN_10091270(int param_1,ulonglong param_2,ulonglong param_3,byte param_4)
+void FUN_10091270(int param_1,ulonglong param_2,ulonglong param_3)
 
 {
-  byte *pbVar1;
-  uint uVar2;
-  char cVar3;
-  ulonglong uVar4;
+  int iVar1;
+  byte *pbVar2;
+  ulonglong uVar3;
+  uint uVar4;
   ulonglong uVar5;
   
-  uVar5 = (ulonglong)param_4;
-  uVar4 = FUN_1008f048(param_1,param_2,param_3,uVar5);
-  if ((uVar4 & 1) == 0) {
-    cVar3 = FUN_1008c970(param_1,param_2 & 0xffffffff,param_3 & 0xffffffff,uVar5 & 0xffffffff);
+  uVar5 = param_2 & 0xffffffff;
+  uVar3 = FUN_1008ef68(param_1);
+  uVar4 = (uint)param_2;
+  if ((uVar3 & 1) == 0) {
+    FUN_1008c9a0(param_1,uVar5,param_3 & 0xffffffff);
   }
   else {
-    cVar3 = FUN_10090280(param_1,param_2 & 0xffffffff,param_3 & 0xffffffff,uVar5 & 0xffffffff);
-    if (cVar3 != '\0') {
-      *(undefined1 *)(param_1 + 0xdb) = 0;
-      uVar2 = (int)param_2 + *(int *)(param_1 + 0x2c) * (int)param_3;
-      pbVar1 = (byte *)((uVar2 >> 3 & 3) + param_1 + ((uVar2 >> 5) + 0x33) * 4);
-      *pbVar1 = *pbVar1 & ((byte)(1 << (ulonglong)(uVar2 & 7)) ^ 0xff);
-    }
+    iVar1 = *(int *)(param_1 + 0x60) + uVar4 * 0x1c + 0xc;
+    (*(code *)PTR_FUN_10134298)(iVar1,iVar1);
+    iVar1 = param_1 + (uVar4 >> 5) * 4;
+    pbVar2 = (byte *)(((uint)(uVar5 >> 3) & 3) + iVar1 + 0x154);
+    *pbVar2 = *pbVar2 & ((byte)(1 << (ulonglong)(uVar4 & 7)) ^ 0xff);
+    pbVar2 = (byte *)(((uint)(uVar5 >> 3) & 3) + iVar1 + 0x178);
+    *pbVar2 = *pbVar2 & ((byte)(1 << (ulonglong)(uVar4 & 7)) ^ 0xff);
+    *(undefined1 *)(param_1 + 0xdb) = 0;
+    pbVar2 = (byte *)(((uint)(uVar5 >> 3) & 3) + iVar1 + 0xcc);
+    *pbVar2 = *pbVar2 & ((byte)(1 << (ulonglong)(uVar4 & 7)) ^ 0xff);
   }
-  return cVar3;
+  return;
 }
 

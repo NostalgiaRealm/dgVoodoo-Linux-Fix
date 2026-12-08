@@ -14,7 +14,7 @@ void FUN_100379e0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   
   (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
   (*extraout_w11)(param_1);
-  FUN_100375d8(param_1 + 0x2eb0,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9);
+  FUN_100376b8(param_1 + 0x2e80,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9);
   *(undefined1 *)(param_1 + 0x3650) = 1;
   return;
 }

@@ -10,8 +10,8 @@ void _grLoadGammaTable_16_native(undefined8 param_1,undefined8 param_2,ulonglong
 {
   undefined1 auVar1 [12];
   
-  auVar1 = FUN_100093b8();
-  FUN_10008d70(auVar1._0_8_ & 0xffffffff,auVar1._8_4_,auVar1._8_4_,param_3 & 0xffffffff);
+  auVar1 = FUN_10009450();
+  FUN_10008e08(auVar1._0_8_ & 0xffffffff,auVar1._8_4_,auVar1._8_4_,param_3 & 0xffffffff);
   return;
 }
 

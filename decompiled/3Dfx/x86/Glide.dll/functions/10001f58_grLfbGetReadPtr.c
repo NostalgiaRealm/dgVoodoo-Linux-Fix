@@ -12,7 +12,7 @@ void grLfbGetReadPtr(int param_1)
 
 {
                     /* 0x1f58  55  _grLfbGetReadPtr@4 */
-  FUN_10004501(param_1);
+  FUN_10004544(param_1);
   return;
 }
 

@@ -13,8 +13,8 @@ void _guFbWriteRegion_24(uint param_1,uint param_2,int param_3,uint param_4,unde
   
                     /* 0x2810  119  _guFbWriteRegion@24
                        0x2810  280  guFbWriteRegion */
-  puVar1 = FUN_180015384();
-  FUN_1800168c4((longlong)puVar1,DAT_18006c8e4,param_1,param_2,DAT_18006c8a4,param_3,param_4,param_6
+  puVar1 = FUN_1800153c4();
+  FUN_1800168fc((longlong)puVar1,DAT_18006c8e4,param_1,param_2,DAT_18006c8a4,param_3,param_4,param_6
                 ,param_5,0,0);
   return;
 }

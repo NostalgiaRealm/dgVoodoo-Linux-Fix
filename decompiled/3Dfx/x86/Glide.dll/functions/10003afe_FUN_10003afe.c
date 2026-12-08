@@ -9,7 +9,7 @@ int __fastcall FUN_10003afe(int param_1)
 
 {
   if (*(int *)(param_1 + 0xd4) != 0) {
-    return *(int *)(param_1 + 0xd0) + -0x48 + *(int *)(param_1 + 0xd4) * 0x48;
+    return *(int *)(param_1 + 0xd0) + -0x58 + *(int *)(param_1 + 0xd4) * 0x58;
   }
   return 0;
 }

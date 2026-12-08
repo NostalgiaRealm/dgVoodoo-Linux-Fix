@@ -14,8 +14,8 @@ void grConstantColorValueExt(int param_1,uint param_2)
   undefined *this;
   
                     /* 0x241c  23  _grConstantColorValueExt@8 */
-  this = FUN_10005411();
-  FUN_1000e4be(this,param_1,param_2);
+  this = FUN_10005454();
+  FUN_1000e51d(this,param_1,param_2);
   return;
 }
 

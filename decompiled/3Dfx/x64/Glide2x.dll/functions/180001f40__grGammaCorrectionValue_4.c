@@ -13,12 +13,12 @@ void _grGammaCorrectionValue_4(float param_1)
   
                     /* 0x1f40  44  _grGammaCorrectionValue@4
                        0x1f40  201  grGammaCorrectionValue */
-  puVar2 = FUN_180015044();
+  puVar2 = FUN_180015084();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;
     UNLOCK();
-    FUN_18001e25c((undefined4 *)(*(longlong *)(puVar2 + 0x18) + 0x1170),param_1,param_1,param_1);
+    FUN_18001e2a8((undefined4 *)(*(longlong *)(puVar2 + 0x18) + 0x1170),param_1,param_1,param_1);
     plVar1 = *(longlong **)(puVar2 + 0x18);
     (**(code **)(*plVar1 + 0x60))(plVar1,plVar1 + 0x22e);
     LOCK();

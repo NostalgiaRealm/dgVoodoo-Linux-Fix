@@ -23,7 +23,7 @@ void _grConstantColorValue4_16_native(undefined4 param_1,int param_2,int param_3
   iVar7 = param_2;
   iVar8 = param_3;
   iVar9 = param_4;
-  iVar5 = FUN_1001beb0();
+  iVar5 = FUN_1001bf40();
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);
     do {

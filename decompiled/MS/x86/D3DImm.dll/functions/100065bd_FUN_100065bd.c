@@ -15,13 +15,13 @@ void __fastcall FUN_100065bd(int param_1)
   
   local_c = param_1;
   local_8 = param_1;
-  thunk_FUN_1005c76c(*(LPVOID *)(param_1 + 0x14c));
+  thunk_FUN_1005c92c(*(LPVOID *)(param_1 + 0x14c));
   uVar1 = 0;
   *(undefined4 *)(param_1 + 0x14c) = 0;
   *(undefined4 *)(param_1 + 0x150) = 0;
   *(undefined4 *)(param_1 + 0x158) = 0;
   *(undefined4 *)(param_1 + 0x154) = 0;
-  thunk_FUN_1005c76c(*(LPVOID *)(param_1 + 0x15c));
+  thunk_FUN_1005c92c(*(LPVOID *)(param_1 + 0x15c));
   *(undefined4 *)(param_1 + 0x15c) = 0;
   this = (int *)(param_1 + 0x178);
   *(undefined4 *)(param_1 + 0x160) = 0;
@@ -44,7 +44,7 @@ void __fastcall FUN_100065bd(int param_1)
       }
       uVar1 = uVar1 + 1;
     } while (uVar1 < 8);
-    thunk_FUN_1005c76c((LPVOID)*this);
+    thunk_FUN_1005c92c((LPVOID)*this);
     *this = 0;
     *(undefined4 *)(param_1 + 0x17c) = 0;
     *(undefined4 *)(param_1 + 0x180) = 0;

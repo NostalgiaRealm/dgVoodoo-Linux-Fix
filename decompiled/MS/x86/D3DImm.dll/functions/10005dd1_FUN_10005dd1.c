@@ -8,7 +8,7 @@
 void __fastcall FUN_10005dd1(int param_1)
 
 {
-  FUN_1005c797(*(LPVOID *)(*(int *)(param_1 + 0x9cc) + -4));
+  FUN_1005c957(*(LPVOID *)(*(int *)(param_1 + 0x9cc) + -4));
   *(undefined4 *)(param_1 + 0x9cc) = 0;
   return;
 }

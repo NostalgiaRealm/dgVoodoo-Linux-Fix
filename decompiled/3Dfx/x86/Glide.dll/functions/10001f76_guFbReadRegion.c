@@ -17,8 +17,8 @@ void guFbReadRegion(uint param_1,uint param_2,int param_3,int param_4,undefined4
   
   iVar1 = DAT_10059788;
                     /* 0x1f76  116  _guFbReadRegion@24 */
-  this = FUN_10012ab2();
-  FUN_10013c1b(this,iVar1,param_1,param_2,param_3,param_4,param_6,param_5);
+  this = FUN_10012af0();
+  FUN_10013c59(this,iVar1,param_1,param_2,param_3,param_4,param_6,param_5);
   return;
 }
 

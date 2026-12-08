@@ -48,7 +48,7 @@ void __fastcall FUN_100027d7(int param_1)
       if (param_1 == 0) {
         puVar3 = (uint *)0x0;
       }
-      cVar2 = FUN_1002f618(piVar11,local_48c,puVar3);
+      cVar2 = FUN_1002f888(piVar11,local_48c,puVar3);
     }
     if (cVar2 == '\0') {
       GetModuleFileNameW((HMODULE)0x0,local_694,0x104);
@@ -60,24 +60,24 @@ void __fastcall FUN_100027d7(int param_1)
         if (param_1 == 0) {
           puVar3 = (uint *)0x0;
         }
-        cVar2 = FUN_1002f618(piVar11,local_694,puVar3);
+        cVar2 = FUN_1002f888(piVar11,local_694,puVar3);
         if (cVar2 != '\0') goto LAB_10002989;
       }
       iVar7 = SHGetFolderPathW(0,0x1a,0,0,local_284);
       if (-1 < iVar7) {
         PathAppendW(local_284,L"dgVoodoo");
-        FUN_1002fe17(local_7c,1,1,1);
-        cVar2 = FUN_1002f917(local_284,extraout_ECX);
+        FUN_10030087(local_7c,1,1,1);
+        cVar2 = FUN_1002fb87(local_284,extraout_ECX);
         if (cVar2 != '\0') {
-          FUN_1002f979(local_7c,local_284);
+          FUN_1002fbe9(local_7c,local_284);
         }
         PathAppendW(local_284,L"dgVoodoo.conf");
         puVar3 = puVar1;
         if (param_1 == 0) {
           puVar3 = (uint *)0x0;
         }
-        FUN_1002f618(piVar11,local_284,puVar3);
-        FUN_1002fe84(local_7c);
+        FUN_1002f888(piVar11,local_284,puVar3);
+        FUN_100300f4(local_7c);
       }
     }
   }
@@ -92,8 +92,8 @@ void __fastcall FUN_100027d7(int param_1)
 LAB_10002989:
   GetModuleFileNameA((HMODULE)0x0,local_894,0x200);
   pCVar4 = PathFindFileNameA(local_894);
-  if (((pCVar4 != local_894) && (FUN_100556bf(pCVar4), *(int *)(param_1 + 0x822) == 0)) &&
-     (pcVar5 = FUN_10055771(pCVar4,"dosbox"), pcVar5 != (char *)0x0)) {
+  if (((pCVar4 != local_894) && (FUN_1005599f(pCVar4), *(int *)(param_1 + 0x822) == 0)) &&
+     (pcVar5 = FUN_10055a51(pCVar4,"dosbox"), pcVar5 != (char *)0x0)) {
     *(undefined4 *)(param_1 + 0x822) = 1;
   }
   uVar6 = 2;

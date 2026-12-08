@@ -12,8 +12,8 @@ void _grTexMultibaseAddress_20_native
   ulonglong extraout_x11;
   undefined1 auVar1 [16];
   
-  auVar1 = FUN_1000ae60();
-  FUN_1000ac50(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
+  auVar1 = FUN_1000aef8();
+  FUN_1000ace8(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
                param_3 & 0xffffffff,param_4 & 0xffffffff);
   return;
 }

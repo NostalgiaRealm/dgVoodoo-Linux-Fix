@@ -1,575 +1,577 @@
 address	length	type	value
-140026480	10	string	%s, %%uHz
-140026490	12	string	Max%s, %uHz
-1400264a0	16	string	Max ISF%s, %uHz
-1400264b0	16	string	Max FHD%s, %uHz
-1400264c0	20	string	Max FHD ISF%s, %uHz
-1400264d8	16	string	Max QHD%s, %uHz
-1400264e8	20	string	Max QHD ISF%s, %uHz
-140026500	10	string	%ux, %uHz
-140026510	16	string	Desktop%s, %uHz
-140026520	6	string	Max%s
-140026528	10	string	Max ISF%s
-140026538	10	string	Max FHD%s
-140026548	14	string	Max FHD ISF%s
-140026558	10	string	Max QHD%s
-140026568	14	string	Max QHD ISF%s
-140026580	10	string	Desktop%s
-140026594	6	string	%ux%u
-1400265a0	12	string	%ux%u, %uHz
-1400265b0	10	string	 %u hz %c
-1400265bc	7	string	 %u %c
-1400265c8	12	string	 %u x %u %c
-1400265d8	20	string	 %u x %u , %u hz %c
-1400265f0	17	string	 %u x %u , %u %c
-140026618	8	string	Max ISF
-140026620	8	string	Max FHD
-140026628	12	string	Max FHD ISF
-140026638	8	string	Max QHD
-140026640	12	string	Max QHD ISF
-14002664c	7	string	Max 2x
-140026658	11	string	Max ISF 2x
-140026668	8	string	Desktop
-140026678	11	string	App driven
-140026740	17	string	Message disabled
-140026758	16	string	Message enabled
-140026768	36	string	Message enabled with debugger break
-140026790	8	string	Disable
-140026798	26	string	API Functions and methods
-1400267b8	37	string	+Additional trace info for internals
-140026f58	12	string	(undefined)
-140026f68	6	string	Intel
-140026f70	7	string	nVidia
-140026f78	17	string	0x0000 (unknown)
-140026f90	14	string	0x121A (3Dfx)
-140026fa0	17	string	0x3D3D (3D Labs)
-140026fb8	13	string	0x1002 (ATI)
-140026fc8	15	string	0x8086 (Intel)
-140026fd8	16	string	0x102B (Matrox)
-140026fe8	16	string	0x10DE (nVidia)
-140026ff8	19	string	0x3D07 (Permedia2)
-140027010	17	string	0x104A (PowerVR)
-140027028	12	string	0x5333 (S3)
-140027038	13	string	0x1039 (SiS)
-140027050	9	string	Classics
-140027068	9	string	Disabled
-140027078	25	string	Force on 16 bit surfaces
-140027098	13	string	Force always
-1400270a8	13	string	High quality
-1400270b8	12	string	Ordered 2x2
-1400270c8	12	string	Ordered 4x4
-1400270d8	10	string	Automatic
-1400270f8	24	string	Force 24 bit as minimum
-140027110	13	string	Force 32 bit
-140027120	13	string	ARGB 8:8:8:8
-140027130	16	string	ARGB 2:10:10:10
-140027140	17	string	ARGB 16:16:16:16
-140027168	14	string	Force level 2
-140027178	14	string	Force level 3
-140027188	14	string	Force level 4
-140027198	14	string	Force level 5
-1400271a8	14	string	Force level 6
-1400271b8	14	string	Force level 7
-1400271c8	14	string	Force level 8
-1400271e0	138	unicode	Adapter: %s Display output: %s Display output rect: (%d, %d, %d, %d)
-140027270	11	string	%d x %d %c
-140027280	16	string	%d x %d @ %d %c
-140027290	13	string	 max @ %d %c
-1400272a0	17	string	 max_4_3 @ %d %c
-1400272b8	18	string	 max_16_9 @ %d %c
-1400272cc	7	string	 %s %c
-1400272d8	8	string	max_4_3
-1400272e0	9	string	max_16_9
-140027300	6	string	%dx%d
-140027310	7	string	 %d %c
-140027318	9	string	 0x%x %c
-140027328	9	string	 0X%x %c
-140027450	9	string	Unforced
-140027460	27	string	dgVoodoo Virtual SVGA Card
-140027480	37	string	dgVoodoo Virtual 3D Accelerated Card
-1400274a8	17	string	GeForce4 Ti 4800
-1400274c0	16	string	ATI Radeon 8500
-1400274d0	20	string	Matrox Parhelia-512
-1400274e8	22	string	GeForce FX 5700 Ultra
-140027500	16	string	GeForce 9800 GT
-140027510	20	string	Force point sampled
-140027528	15	string	Force bilinear
-140027538	16	string	Force point mip
-140027548	17	string	Force linear mip
-140027560	16	string	Force trilinear
-140027570	21	string	Force anisotropic 2x
-140027588	21	string	Force anisotropic 4x
-1400275a0	21	string	Force anisotropic 8x
-1400275b8	22	string	Force anisotropic 16x
-1400275d0	27	string	Auto-gen with point filter
-1400275f0	30	string	Auto-gen with bilinear filter
-140027610	6	string	%d MB
-1400277f0	26	string	Current desktop bit depth
-140027818	14	string	Max available
-140027830	12	string	Whole image
-140027840	22	string	3:2 subrect, centered
-140027858	22	string	4:3 subrect, centered
-140027870	22	string	5:4 subrect, centered
-140027888	23	string	16:9 subrect, centered
-1400278a0	24	string	16:10 subrect, centered
-1400278b8	23	string	21:9 subrect, centered
-1400278d0	14	string	Point sampled
-1400278e0	9	string	Bilinear
-1400278f0	10	string	Lanczos-2
-140027900	8	string	Bicubic
-140027908	10	string	Lanczos-3
-140027918	8	string	Discard
-140027920	11	string	Sequential
-140027930	13	string	Flip discard
-140027940	16	string	Flip sequential
-140027950	22	string	ARGB:8888 (SDR, sRGB)
-140027968	25	string	ARGB:2101010 (SDR, sRGB)
-140027988	37	string	ARGB:2101010 (SDR, Wide Color Gamut)
-1400279b0	20	string	ARGB:16161616 (HDR)
-1400279c8	9	string	Infinite
-1400279d4	7	string	5 secs
-1400279e0	8	string	10 secs
-1400279e8	8	string	15 secs
-1400279f0	8	string	30 secs
-1400279f8	8	string	45 secs
-140027a00	8	string	60 secs
-140027a08	12	string	Unspecified
-140027a14	7	string	DosBox
-140027a28	10	string	Unlimited
-140027a70	27	string	Current desktop resolution
-140027a90	10	string	 %d_%d %c
-140027aa0	16	string	 ( %d | %d ) %c
-140027ab0	11	string	 pos:%s %c
-140027ac0	9	string	centered
-140027ad0	16	string	 pos:(%d|%d) %c
-140027ae0	6	string	%d_%d
-140027ae8	8	string	(%d|%d)
-140027af0	16	string	, pos:centered
-140027b00	14	string	, pos:(%d|%d)
-140027b10	11	string	x:%s, y:%s
-140027b1c	7	string	%d sec
-140027b28	19	string	 x : %d, y : %d %c
-140027c10	9	string	Centered
-140027c20	12	string	Stretched
-140027c30	28	string	Centered, keep Aspect Ratio
-140027c50	32	string	Stretched, keep Aspect Ratio
-140027c70	28	string	Stretched, 4:3 Aspect Ratio
-140027c90	40	string	Stretched, keep Aspect Ratio (CRT-like)
-140027cb8	40	string	Stretched, 4:3 Aspect Ratio (CRT-like)
-140027ce0	48	string	Stretched, 4:3 Aspect Ratio (VIC-II, C64-like)
-140027d10	19	string	Best available one
-140027d48	24	unicode	All of them
-140027d60	8	string	Default
-140027d68	14	string	(Unavailable)
-140027ef0	12	string	Pure 32 bit
-140027f00	11	string	Dither 2x2
-140027f10	11	string	Dither 4x4
-140027fd8	36	string	Voodoo Graphics    (2MB/4MB, 1 TMU)
-140028000	36	string	Voodoo Rush        (2MB/4MB, 1 TMU)
-140028028	38	string	Voodoo 2           (8MB/12MB, 2 TMUs)
-140028050	35	string	Voodoo Banshee   (8MB/16MB, 1 TMU)
-140028078	39	string	Other greater      (free to configure)
-1400280a0	6	string	%d kB
-1400281e4	6	string	%d %s
-140028208	49	string	Cannot communicate to the specified application!
-140028240	28	unicode	dgVoodoo.conf
-140028260	44	string	Cannot attach to the specified application!
-140028290	67	string	Another instance of setup is already attached to this application!
-1400282d8	10	unicode	open
-1400282e8	26	unicode	DGVOODOOCOMM
-140028308	22	unicode	[Running] 
-140028320	40	unicode	 (already attached)
-140028348	46	unicode	dgVoodooSetupPaths.dat
-140028378	20	unicode	RT_CUSTOM
-140028390	18	unicode	dgVoodoo
-1400283a8	62	unicode	Reset configuration to default
-1400283f0	78	unicode	Show all sections of the configuration
-140028440	54	unicode	Set global settings folder
-140028480	80	unicode	Reset Cpl application config to default
-1400284d0	16	unicode	General
-1400284e0	12	unicode	Glide
-1400284f0	16	unicode	DirectX
-140028500	24	unicode	GeneralExt
-140028518	18	unicode	GlideExt
-140028530	22	unicode	DirectXExt
-140028548	12	unicode	Debug
-140028558	16	string	[dgVoodoo CPL] 
-1400286c0	6	string	false
-1400286d0	17	string	showextendedtabs
-1400286e8	30	string	DataFolderRedirection = "%s" 
-14002870c	7	string	[Cpl] 
-140028718	23	string	ShowExtendedTabs = %s 
-140028730	7	string	Button
-140028738	9	string	ComboBox
-140028748	18	string	msctls_trackbar32
-140028760	14	string	SysListView32
-140028770	16	string	SysTabControl32
-140028788	10	string	ScrollBar
-140028798	26	unicode	comctl32.dll
-1400287b8	21	string	InitCommonControlsEx
-1400287d0	22	unicode	user32.dll
-1400287e8	26	string	EnableNonClientDpiScaling
-140028808	27	string	SetDialogDpiChangeBehavior
-140028828	14	unicode	#32770
-140028838	34	unicode	tooltips_class32
-140028a38	11	string	Shcore.dll
-140028a48	17	string	GetDpiForMonitor
-140028a60	13	string	D3D11 FL10.0
-140028a70	13	string	D3D11 FL10.1
-140028a80	13	string	D3D11 FL11.0
-140028a90	18	string	D3D11 WARP FL10.1
-140028aa8	13	string	D3D12 FL11.0
-140028ab8	13	string	D3D12 FL12.0
-140028b48	31	string	Direct3D 11 MS WARP (software)
-140028b68	33	string	Direct3D 11 (feature level 10.0)
-140028b90	33	string	Direct3D 11 (feature level 10.1)
-140028bb8	33	string	Direct3D 11 (feature level 11.0)
-140028c90	60	unicode	Microsoft Basic Render Driver
-140028e10	33	string	Direct3D 12 (feature level 12.0)
-140028e38	33	string	Direct3D 12 (feature level 11.0)
-140028f10	12	string	DGD3D11ROOT
-140028f20	10	string	D3D11.DLL
-140028f30	18	string	D3D11CreateDevice
-140028f58	9	string	DXGI.DLL
-140028f68	19	string	CreateDXGIFactory1
-140028fc0	12	string	DGD3D12ROOT
-140028fd0	10	string	D3D12.DLL
-140028fe0	18	string	D3D12CreateDevice
-140028ff8	28	string	D3D12SerializeRootSignature
-140029028	42	unicode	dgVoodooSettings.ini
-140029058	22	string	datafolderredirection
-140029070	9	string	unforced
-140029080	10	string	 max_%ux 
-140029090	14	string	 max_isf_%ux 
-1400290a0	8	string	max_isf
-1400290a8	14	string	 max_fhd_%ux 
-1400290b8	8	string	max_fhd
-1400290c0	18	string	 max_fhd_isf_%ux 
-1400290d8	12	string	max_fhd_isf
-1400290e8	14	string	 max_qhd_%ux 
-1400290f8	8	string	max_qhd
-140029100	18	string	 max_qhd_isf_%ux 
-140029118	12	string	max_qhd_isf
-140029128	14	string	 desktop_%ux 
-140029138	8	string	desktop
-140029140	9	string	 %u%c%s 
-140029150	10	string	 .%llu %c
-140029168	12	string	 %d.%llu %c
-140029174	7	string	%d.%s 
-14002917c	6	string	%d.%s
-140029188	22	string	[dgVoodoo IniParser] 
-140029278	8	string	refrate
-140029288	10	string	appdriven
-1400292a0	8	string	version
-1400292a8	10	string	outputapi
-1400292b8	10	string	d3d11warp
-1400292c8	13	string	d3d11_fl10_0
-1400292d8	13	string	d3d11_fl10_1
-1400292e8	13	string	d3d11_fl11_0
-1400292f8	13	string	d3d12_fl11_0
-140029308	13	string	d3d12_fl12_0
-140029318	14	string	bestavailable
-140029328	9	string	adapters
-140029338	17	string	fullscreenoutput
-140029350	8	string	default
-140029358	15	string	fullscreenmode
-140029368	12	string	scalingmode
-140029378	12	string	unspecified
-140029388	10	string	stretched
-140029398	13	string	stretched_ar
-1400293a8	14	string	stretched_4_3
-1400293b8	18	string	stretched_4_3_crt
-1400293d0	18	string	stretched_4_3_c64
-1400293e8	12	string	centered_ar
-1400293f8	17	string	stretched_ar_crt
-140029410	25	string	progressivescanlineorder
-140029430	22	string	enumeraterefreshrates
-140029448	11	string	brightness
-140029454	6	string	color
-140029460	9	string	contrast
-140029470	36	string	inheritcolorprofileinfullscreenmode
-140029498	22	string	keepwindowaspectratio
-1400294b0	13	string	capturemouse
-1400294c0	16	string	centerappwindow
-1400294d0	19	string	disablescreensaver
-1400294e8	10	string	videocard
-1400294f8	16	string	voodoo_graphics
-140029508	12	string	voodoo_rush
-140029518	9	string	voodoo_2
-140029528	15	string	voodoo_banshee
-140029538	14	string	other_greater
-140029548	11	string	onboardram
-140029558	16	string	memorysizeoftmu
-140029568	13	string	numberoftmus
-140029578	20	string	forcebilinearfilter
-140029590	13	string	tmufiltering
-1400295a0	13	string	pointsampled
-1400295b0	9	string	bilinear
-1400295c0	18	string	disablemipmapping
-1400295d8	11	string	resolution
-1400295e8	13	string	antialiasing
-1400295f8	21	string	enableglidegammaramp
-140029610	18	string	forceverticalsync
-140029628	28	string	forceemulatingtruepciaccess
-140029648	17	string	16bitdepthbuffer
-140029660	14	string	3dfxwatermark
-140029670	17	string	3dfxsplashscreen
-140029688	17	string	pointcastpalette
-1400296a0	23	string	enableinactiveappstate
-1400296b8	16	string	ditheringeffect
-1400296c8	10	string	pure32bit
-1400296d8	10	string	dither2x2
-1400296e8	10	string	dither4x4
-1400296f8	10	string	dithering
-140029708	9	string	disabled
-140029718	12	string	forcealways
-140029728	29	string	ditherorderedmatrixsizescale
-140029748	19	string	disableandpassthru
-140029768	11	string	internal3d
-140029778	16	string	geforce_ti_4800
-140029788	16	string	ati_radeon_8500
-140029798	20	string	matrox_parhelia-512
-1400297b0	22	string	geforce_fx_5700_ultra
-1400297c8	16	string	geforce_9800_gt
-1400297e0	10	string	filtering
-1400297f0	9	string	pointmip
-140029800	10	string	linearmip
-140029810	10	string	trilinear
-140029820	11	string	mipmapping
-140029830	14	string	autogen_point
-140029840	17	string	autogen_bilinear
-140029858	16	string	autogen_bicubic
-140029868	18	string	autogen_lanczos-2
-140029880	18	string	autogen_lanczos-3
-140029898	25	string	keepfilterifpointsampled
-1400298b8	24	string	appcontrolledscreenmode
-1400298d0	34	string	disablealtentertotogglescreenmode
-1400298f8	20	string	bilinearblitstretch
-140029910	21	string	bilinear2doperations
-140029928	25	string	phongshadingwhenpossible
-140029948	18	string	dgvoodoowatermark
-140029960	22	string	fastvideomemoryaccess
-140029978	20	string	disabled3dtnldevice
-140029990	14	string	adapteridtype
-1400299a0	7	string	nvidia
-1400299ac	6	string	intel
-1400299b8	9	string	vendorid
-1400299c8	9	string	deviceid
-1400299d8	12	string	subsystemid
-1400299e8	11	string	revisionid
-1400299f8	27	string	extraenumeratedresolutions
-140029a18	13	string	high_quality
-140029a28	11	string	ordered2x2
-140029a38	11	string	ordered4x4
-140029a48	13	string	forceon16bit
-140029a58	21	string	depthbuffersbitdepth
-140029a70	14	string	forcemin24bit
-140029a80	11	string	force32bit
-140029a90	22	string	default3drenderformat
-140029ab0	9	string	argb8888
-140029ac0	12	string	argb2101010
-140029ad0	13	string	argb16161616
-140029ae0	21	string	shadercodegenerating
-140029af8	20	string	maxvsconstregisters
-140029b10	23	string	npatchtesselationlevel
-140029b28	24	string	displayoutputenablemask
-140029b40	22	string	smootheddepthsampling
-140029b58	17	string	msd3ddevicenames
-140029b70	28	string	rttexturesforcescaleandmsaa
-140029b90	25	string	deferredscreenmodeswitch
-140029bb0	26	string	disabledefaultresolutions
-140029bd0	29	string	defaultenumeratedresolutions
-140029bf8	9	string	classics
-140029c08	30	string	enumeratedresolutionbitdepths
-140029c28	6	string	 8 %c
-140029c30	7	string	 16 %c
-140029c38	7	string	 32 %c
-140029c40	8	string	 all %c
-140029c48	28	string	primarysurfacebatchedupdate
-140029c68	25	string	enablespecializedshaders
-140029c88	20	string	d3d12boundschecking
-140029ca0	21	string	suppressamdblacklist
-140029cb8	19	string	alternativescaling
-140029cd0	24	string	forcenearestpointfilter
-140029ce8	11	string	resampling
-140029cf8	8	string	bicubic
-140029d00	10	string	lanczos-2
-140029d10	10	string	lanczos-3
-140029d20	18	string	presentationmodel
-140029d38	8	string	discard
-140029d48	13	string	flip_discard
-140029d58	9	string	flip_seq
-140029d68	11	string	colorspace
-140029d78	13	string	argb8888_sdr
-140029d88	16	string	argb2101010_sdr
-140029d98	20	string	argb2101010_sdr_wcg
-140029db0	17	string	argb16161616_hdr
-140029dc8	25	string	watermarkdisplayduration
-140029de8	13	string	deframersize
-140029df8	17	string	imagescalefactor
-140029e18	18	string	cursorscalefactor
-140029e30	11	string	displayroi
-140029e40	18	string	desktopresolution
-140029e58	16	string	desktopbitdepth
-140029e68	10	string	freemouse
-140029e78	9	string	fpslimit
-140029e88	12	string	environment
-140029e94	7	string	dosbox
-140029ea8	19	string	windowedattributes
-140029ec0	11	string	borderless
-140029ed0	12	string	alwaysontop
-140029ee0	15	string	fullscreensize
-140029ef0	21	string	fullscreenattributes
-140029f10	16	string	systemhookflags
-140029f24	7	string	cursor
-140029f30	17	string	enablegdihooking
-140029f48	8	string	disable
-140029f50	7	string	enable
-140029f58	12	string	enablebreak
-140029f70	8	string	warning
-140029f78	6	string	error
-140029f80	14	string	maxtracelevel
-140029f90	10	string	logtofile
-140029fa0	8	string	general
-140029fa8	6	string	glide
-140029fb0	8	string	directx
-140029fb8	9	string	glideext
-140029fc8	11	string	directxext
-140029fd8	11	string	generalext
-140029fe4	6	string	debug
-140029ff8	17	string	%s%s, refrate:%d
-14002a018	23	string	h:%d, v:%d, refrate:%d
-14002a030	11	string	h:%d, v:%d
-14002a040	11	string	Borderless
-14002a050	12	string	AlwaysOnTop
-14002a060	15	string	FullscreenSize
-14002a07c	7	string	Cursor
-14002a088	9	string	%dx%d@%d
-14002a098	11	string	x:%d, y:%d
-14002a0a8	11	string	internal3D
-14002a0b4	7	string	max@%d
-14002a0c0	11	string	max_4_3@%d
-14002a0d0	12	string	max_16_9@%d
-14002a3e8	8	string	.rdata
-14002a3f8	16	string	.rdata$voltmd
-14002a4b0	8	string	.data
-14002a4d0	8	string	.pdata
-14002b6e2	15	TerminatedCString	GetStockObject
-14002b6f4	9	TerminatedCString	DeleteDC
-14002b700	19	TerminatedCString	CreateCompatibleDC
-14002b716	13	TerminatedCString	SelectObject
-14002b726	20	TerminatedCString	CreateFontIndirectW
-14002b73c	13	TerminatedCString	DeleteObject
-14002b74c	11	TerminatedCString	GetObjectW
-14002b75a	14	TerminatedCString	GetDeviceCaps
-14002b768	10	TerminatedCString	GDI32.dll
-14002b774	17	TerminatedCString	GetModuleHandleW
-14002b788	17	TerminatedCString	CreateDirectoryW
-14002b79c	13	TerminatedCString	SetLastError
-14002b7ac	19	TerminatedCString	GetModuleFileNameW
-14002b7c2	13	TerminatedCString	GetLastError
-14002b7d2	20	TerminatedCString	GetCurrentProcessId
-14002b7e8	20	TerminatedCString	WideCharToMultiByte
-14002b7fe	13	TerminatedCString	LoadResource
-14002b80e	13	TerminatedCString	LockResource
-14002b81e	15	TerminatedCString	SizeofResource
-14002b830	14	TerminatedCString	FindResourceW
-14002b840	24	TerminatedCString	QueryPerformanceCounter
-14002b85a	12	TerminatedCString	ExitProcess
-14002b868	12	TerminatedCString	CreateFileA
-14002b876	12	TerminatedCString	CreateFileW
-14002b884	14	TerminatedCString	GetFileSizeEx
-14002b894	9	TerminatedCString	ReadFile
-14002b8a0	15	TerminatedCString	SetFilePointer
-14002b8b2	10	TerminatedCString	WriteFile
-14002b8be	12	TerminatedCString	CloseHandle
-14002b8cc	20	TerminatedCString	MultiByteToWideChar
-14002b8e2	13	TerminatedCString	LoadLibraryW
-14002b8f2	15	TerminatedCString	GetProcAddress
-14002b904	12	TerminatedCString	FreeLibrary
-14002b912	13	TerminatedCString	LoadLibraryA
-14002b922	7	TerminatedCString	MulDiv
-14002b92c	10	TerminatedCString	HeapAlloc
-14002b938	9	TerminatedCString	HeapFree
-14002b944	15	TerminatedCString	GetProcessHeap
-14002b954	13	TerminatedCString	KERNEL32.dll
-14002b964	11	TerminatedCString	LoadImageW
-14002b972	17	TerminatedCString	GetSysColorBrush
-14002b986	13	TerminatedCString	SendMessageW
-14002b996	9	TerminatedCString	FillRect
-14002b9a2	11	TerminatedCString	CharLowerA
-14002b9b0	10	TerminatedCString	wsprintfW
-14002b9bc	16	TerminatedCString	GetMonitorInfoW
-14002b9ce	11	TerminatedCString	GetDlgItem
-14002b9dc	15	TerminatedCString	GetWindowTextW
-14002b9ee	12	TerminatedCString	MessageBoxA
-14002b9fc	14	TerminatedCString	FindWindowExW
-14002ba0c	11	TerminatedCString	CharUpperW
-14002ba1a	12	TerminatedCString	LoadStringW
-14002ba28	13	TerminatedCString	EnableWindow
-14002ba38	16	TerminatedCString	DialogBoxParamW
-14002ba4a	10	TerminatedCString	GetParent
-14002ba56	16	TerminatedCString	GetClassInfoExW
-14002ba68	27	TerminatedCString	CreateDialogIndirectParamW
-14002ba86	10	TerminatedCString	DrawTextW
-14002ba92	12	TerminatedCString	AppendMenuW
-14002baa0	14	TerminatedCString	GetClientRect
-14002bab0	17	TerminatedCString	TrackPopupMenuEx
-14002bac4	13	TerminatedCString	SetRectEmpty
-14002bad4	18	TerminatedCString	EndDeferWindowPos
-14002bae8	10	TerminatedCString	SetParent
-14002baf4	13	TerminatedCString	SendMessageA
-14002bb04	12	TerminatedCString	DestroyMenu
-14002bb12	24	TerminatedCString	DialogBoxIndirectParamW
-14002bb2c	15	TerminatedCString	SetWindowTextA
-14002bb3e	16	TerminatedCString	MapWindowPoints
-14002bb50	17	TerminatedCString	SetMenuItemInfoW
-14002bb64	13	TerminatedCString	GetDlgCtrlID
-14002bb74	11	TerminatedCString	OffsetRect
-14002bb82	20	TerminatedCString	BeginDeferWindowPos
-14002bb98	11	TerminatedCString	ShowWindow
-14002bba6	13	TerminatedCString	GetScrollPos
-14002bbb6	17	TerminatedCString	RegisterClassExW
-14002bbca	18	TerminatedCString	GetWindowLongPtrW
-14002bbde	14	TerminatedCString	GetScrollInfo
-14002bbee	14	TerminatedCString	GetClassNameA
-14002bbfe	16	TerminatedCString	CreatePopupMenu
-14002bc10	17	TerminatedCString	GetSystemMetrics
-14002bc24	10	TerminatedCString	EndDialog
-14002bc30	16	TerminatedCString	CreateWindowExW
-14002bc42	18	TerminatedCString	SetWindowLongPtrW
-14002bc56	13	TerminatedCString	SetWindowPos
-14002bc66	14	TerminatedCString	DestroyWindow
-14002bc76	14	TerminatedCString	GetWindowRect
-14002bc86	16	TerminatedCString	CallWindowProcW
-14002bc98	15	TerminatedCString	DeferWindowPos
-14002bcaa	19	TerminatedCString	CreateDialogParamW
-14002bcc0	14	TerminatedCString	SetScrollInfo
-14002bcd0	15	TerminatedCString	GetWindowLongW
-14002bce2	10	TerminatedCString	ReleaseDC
-14002bcee	15	TerminatedCString	InvalidateRect
-14002bd00	16	TerminatedCString	MonitorFromRect
-14002bd12	6	TerminatedCString	GetDC
-14002bd1a	10	TerminatedCString	GetWindow
-14002bd26	11	TerminatedCString	wvsprintfA
-14002bd32	11	TerminatedCString	USER32.dll
-14002bd40	20	TerminatedCString	PathRemoveFileSpecW
-14002bd56	12	TerminatedCString	PathAppendW
-14002bd62	12	TerminatedCString	SHLWAPI.dll
-14002bd70	17	TerminatedCString	CoCreateInstance
-14002bd84	14	TerminatedCString	CoTaskMemFree
-14002bd92	10	TerminatedCString	ole32.dll
-14002bd9e	14	TerminatedCString	ShellExecuteW
-14002bdae	17	TerminatedCString	SHGetFolderPathW
-14002bdc0	12	TerminatedCString	SHELL32.dll
+140026490	10	string	%s, %%uHz
+1400264a0	12	string	Max%s, %uHz
+1400264b0	16	string	Max ISF%s, %uHz
+1400264c0	16	string	Max FHD%s, %uHz
+1400264d0	20	string	Max FHD ISF%s, %uHz
+1400264e8	16	string	Max QHD%s, %uHz
+1400264f8	20	string	Max QHD ISF%s, %uHz
+140026510	10	string	%ux, %uHz
+140026520	16	string	Desktop%s, %uHz
+140026530	6	string	Max%s
+140026538	10	string	Max ISF%s
+140026548	10	string	Max FHD%s
+140026558	14	string	Max FHD ISF%s
+140026568	10	string	Max QHD%s
+140026578	14	string	Max QHD ISF%s
+140026590	10	string	Desktop%s
+1400265a4	6	string	%ux%u
+1400265b0	12	string	%ux%u, %uHz
+1400265c0	10	string	 %u hz %c
+1400265cc	7	string	 %u %c
+1400265d8	12	string	 %u x %u %c
+1400265e8	20	string	 %u x %u , %u hz %c
+140026600	17	string	 %u x %u , %u %c
+140026628	8	string	Max ISF
+140026630	8	string	Max FHD
+140026638	12	string	Max FHD ISF
+140026648	8	string	Max QHD
+140026650	12	string	Max QHD ISF
+14002665c	7	string	Max 2x
+140026668	11	string	Max ISF 2x
+140026678	8	string	Desktop
+140026688	11	string	App driven
+140026750	17	string	Message disabled
+140026768	16	string	Message enabled
+140026778	36	string	Message enabled with debugger break
+1400267a0	8	string	Disable
+1400267a8	26	string	API Functions and methods
+1400267c8	37	string	+Additional trace info for internals
+140026f68	12	string	(undefined)
+140026f78	6	string	Intel
+140026f80	7	string	nVidia
+140026f88	17	string	0x0000 (unknown)
+140026fa0	14	string	0x121A (3Dfx)
+140026fb0	17	string	0x3D3D (3D Labs)
+140026fc8	13	string	0x1002 (ATI)
+140026fd8	15	string	0x8086 (Intel)
+140026fe8	16	string	0x102B (Matrox)
+140026ff8	16	string	0x10DE (nVidia)
+140027008	19	string	0x3D07 (Permedia2)
+140027020	17	string	0x104A (PowerVR)
+140027038	12	string	0x5333 (S3)
+140027048	13	string	0x1039 (SiS)
+140027060	9	string	Classics
+140027078	9	string	Disabled
+140027088	25	string	Force on 16 bit surfaces
+1400270a8	13	string	Force always
+1400270b8	13	string	High quality
+1400270c8	12	string	Ordered 2x2
+1400270d8	12	string	Ordered 4x4
+1400270e8	10	string	Automatic
+140027108	24	string	Force 24 bit as minimum
+140027120	13	string	Force 32 bit
+140027130	13	string	ARGB 8:8:8:8
+140027140	16	string	ARGB 2:10:10:10
+140027150	17	string	ARGB 16:16:16:16
+140027178	14	string	Force level 2
+140027188	14	string	Force level 3
+140027198	14	string	Force level 4
+1400271a8	14	string	Force level 5
+1400271b8	14	string	Force level 6
+1400271c8	14	string	Force level 7
+1400271d8	14	string	Force level 8
+1400271f0	138	unicode	Adapter: %s Display output: %s Display output rect: (%d, %d, %d, %d)
+140027280	11	string	%d x %d %c
+140027290	16	string	%d x %d @ %d %c
+1400272a0	13	string	 max @ %d %c
+1400272b0	17	string	 max_4_3 @ %d %c
+1400272c8	18	string	 max_16_9 @ %d %c
+1400272dc	7	string	 %s %c
+1400272e8	8	string	max_4_3
+1400272f0	9	string	max_16_9
+140027310	6	string	%dx%d
+140027320	7	string	 %d %c
+140027328	9	string	 0x%x %c
+140027338	9	string	 0X%x %c
+140027460	9	string	Unforced
+140027470	27	string	dgVoodoo Virtual SVGA Card
+140027490	37	string	dgVoodoo Virtual 3D Accelerated Card
+1400274b8	17	string	GeForce4 Ti 4800
+1400274d0	16	string	ATI Radeon 8500
+1400274e0	20	string	Matrox Parhelia-512
+1400274f8	22	string	GeForce FX 5700 Ultra
+140027510	16	string	GeForce 9800 GT
+140027520	20	string	Force point sampled
+140027538	15	string	Force bilinear
+140027548	16	string	Force point mip
+140027558	17	string	Force linear mip
+140027570	16	string	Force trilinear
+140027580	21	string	Force anisotropic 2x
+140027598	21	string	Force anisotropic 4x
+1400275b0	21	string	Force anisotropic 8x
+1400275c8	22	string	Force anisotropic 16x
+1400275e0	27	string	Auto-gen with point filter
+140027600	30	string	Auto-gen with bilinear filter
+140027620	6	string	%d MB
+140027800	26	string	Current desktop bit depth
+140027828	14	string	Max available
+140027840	12	string	Whole image
+140027850	22	string	3:2 subrect, centered
+140027868	22	string	4:3 subrect, centered
+140027880	22	string	5:4 subrect, centered
+140027898	23	string	16:9 subrect, centered
+1400278b0	24	string	16:10 subrect, centered
+1400278c8	23	string	21:9 subrect, centered
+1400278e0	14	string	Point sampled
+1400278f0	9	string	Bilinear
+140027900	10	string	Lanczos-2
+140027910	8	string	Bicubic
+140027918	10	string	Lanczos-3
+140027928	8	string	Discard
+140027930	11	string	Sequential
+140027940	13	string	Flip discard
+140027950	16	string	Flip sequential
+140027960	22	string	ARGB:8888 (SDR, sRGB)
+140027978	25	string	ARGB:2101010 (SDR, sRGB)
+140027998	37	string	ARGB:2101010 (SDR, Wide Color Gamut)
+1400279c0	20	string	ARGB:16161616 (HDR)
+1400279d8	9	string	Infinite
+1400279e4	7	string	5 secs
+1400279f0	8	string	10 secs
+1400279f8	8	string	15 secs
+140027a00	8	string	30 secs
+140027a08	8	string	45 secs
+140027a10	8	string	60 secs
+140027a18	12	string	Unspecified
+140027a24	7	string	DosBox
+140027a38	10	string	Unlimited
+140027a80	27	string	Current desktop resolution
+140027aa0	10	string	 %d_%d %c
+140027ab0	16	string	 ( %d | %d ) %c
+140027ac0	11	string	 pos:%s %c
+140027ad0	9	string	centered
+140027ae0	16	string	 pos:(%d|%d) %c
+140027af0	6	string	%d_%d
+140027af8	8	string	(%d|%d)
+140027b00	16	string	, pos:centered
+140027b10	14	string	, pos:(%d|%d)
+140027b20	11	string	x:%s, y:%s
+140027b2c	7	string	%d sec
+140027b38	19	string	 x : %d, y : %d %c
+140027c20	9	string	Centered
+140027c30	12	string	Stretched
+140027c40	28	string	Centered, keep Aspect Ratio
+140027c60	32	string	Stretched, keep Aspect Ratio
+140027c80	28	string	Stretched, 4:3 Aspect Ratio
+140027ca0	40	string	Stretched, keep Aspect Ratio (CRT-like)
+140027cc8	40	string	Stretched, 4:3 Aspect Ratio (CRT-like)
+140027cf0	48	string	Stretched, 4:3 Aspect Ratio (VIC-II, C64-like)
+140027d20	19	string	Best available one
+140027d58	24	unicode	All of them
+140027d70	8	string	Default
+140027d78	14	string	(Unavailable)
+140027f00	12	string	Pure 32 bit
+140027f10	11	string	Dither 2x2
+140027f20	11	string	Dither 4x4
+140027fe8	36	string	Voodoo Graphics    (2MB/4MB, 1 TMU)
+140028010	36	string	Voodoo Rush        (2MB/4MB, 1 TMU)
+140028038	38	string	Voodoo 2           (8MB/12MB, 2 TMUs)
+140028060	35	string	Voodoo Banshee   (8MB/16MB, 1 TMU)
+140028088	39	string	Other greater      (free to configure)
+1400280b0	6	string	%d kB
+1400281f4	6	string	%d %s
+140028218	20	unicode	RT_CUSTOM
+140028230	49	string	Cannot communicate to the specified application!
+140028268	28	unicode	dgVoodoo.conf
+140028288	44	string	Cannot attach to the specified application!
+1400282c0	67	string	Another instance of setup is already attached to this application!
+140028308	10	unicode	open
+140028318	26	unicode	DGVOODOOCOMM
+140028338	22	unicode	[Running] 
+140028350	40	unicode	 (already attached)
+140028378	46	unicode	dgVoodooSetupPaths.dat
+1400283a8	18	unicode	dgVoodoo
+1400283c0	62	unicode	Reset configuration to default
+140028400	78	unicode	Show all sections of the configuration
+140028450	54	unicode	Set global settings folder
+140028490	80	unicode	Reset Cpl application config to default
+1400284e0	16	unicode	General
+1400284f0	12	unicode	Glide
+140028500	16	unicode	DirectX
+140028510	22	unicode	GeneralExt
+140028528	18	unicode	GlideExt
+140028540	22	unicode	DirectXExt
+140028558	12	unicode	Debug
+140028568	16	string	[dgVoodoo CPL] 
+140028578	20	string	-writedefaultconfig
+1400286e8	6	string	false
+1400286f8	17	string	showextendedtabs
+140028710	30	string	DataFolderRedirection = "%s" 
+140028734	7	string	[Cpl] 
+140028740	23	string	ShowExtendedTabs = %s 
+140028758	7	string	Button
+140028760	9	string	ComboBox
+140028770	18	string	msctls_trackbar32
+140028788	14	string	SysListView32
+140028798	16	string	SysTabControl32
+1400287b0	10	string	ScrollBar
+1400287c0	26	unicode	comctl32.dll
+1400287e0	21	string	InitCommonControlsEx
+1400287f8	22	unicode	user32.dll
+140028810	26	string	EnableNonClientDpiScaling
+140028830	27	string	SetDialogDpiChangeBehavior
+140028850	14	unicode	#32770
+140028860	34	unicode	tooltips_class32
+140028a60	11	string	Shcore.dll
+140028a70	17	string	GetDpiForMonitor
+140028a88	13	string	D3D11 FL10.0
+140028a98	13	string	D3D11 FL10.1
+140028aa8	13	string	D3D11 FL11.0
+140028ab8	18	string	D3D11 WARP FL10.1
+140028ad0	13	string	D3D12 FL11.0
+140028ae0	13	string	D3D12 FL12.0
+140028b70	31	string	Direct3D 11 MS WARP (software)
+140028b90	33	string	Direct3D 11 (feature level 10.0)
+140028bb8	33	string	Direct3D 11 (feature level 10.1)
+140028be0	33	string	Direct3D 11 (feature level 11.0)
+140028cb8	60	unicode	Microsoft Basic Render Driver
+140028e38	33	string	Direct3D 12 (feature level 12.0)
+140028e60	33	string	Direct3D 12 (feature level 11.0)
+140028f38	12	string	DGD3D11ROOT
+140028f48	10	string	D3D11.DLL
+140028f58	18	string	D3D11CreateDevice
+140028f80	9	string	DXGI.DLL
+140028f90	19	string	CreateDXGIFactory1
+140028fe8	12	string	DGD3D12ROOT
+140028ff8	10	string	D3D12.DLL
+140029008	18	string	D3D12CreateDevice
+140029020	28	string	D3D12SerializeRootSignature
+140029050	42	unicode	dgVoodooSettings.ini
+140029080	22	string	datafolderredirection
+140029098	9	string	unforced
+1400290a8	10	string	 max_%ux 
+1400290b8	14	string	 max_isf_%ux 
+1400290c8	8	string	max_isf
+1400290d0	14	string	 max_fhd_%ux 
+1400290e0	8	string	max_fhd
+1400290e8	18	string	 max_fhd_isf_%ux 
+140029100	12	string	max_fhd_isf
+140029110	14	string	 max_qhd_%ux 
+140029120	8	string	max_qhd
+140029128	18	string	 max_qhd_isf_%ux 
+140029140	12	string	max_qhd_isf
+140029150	14	string	 desktop_%ux 
+140029160	8	string	desktop
+140029168	9	string	 %u%c%s 
+140029178	10	string	 .%llu %c
+140029190	12	string	 %d.%llu %c
+14002919c	7	string	%d.%s 
+1400291a4	6	string	%d.%s
+1400291b0	22	string	[dgVoodoo IniParser] 
+1400292a0	8	string	refrate
+1400292b0	10	string	appdriven
+1400292c8	8	string	version
+1400292d0	10	string	outputapi
+1400292e0	10	string	d3d11warp
+1400292f0	13	string	d3d11_fl10_0
+140029300	13	string	d3d11_fl10_1
+140029310	13	string	d3d11_fl11_0
+140029320	13	string	d3d12_fl11_0
+140029330	13	string	d3d12_fl12_0
+140029340	14	string	bestavailable
+140029350	9	string	adapters
+140029360	17	string	fullscreenoutput
+140029378	8	string	default
+140029380	15	string	fullscreenmode
+140029390	12	string	scalingmode
+1400293a0	12	string	unspecified
+1400293b0	10	string	stretched
+1400293c0	13	string	stretched_ar
+1400293d0	14	string	stretched_4_3
+1400293e0	18	string	stretched_4_3_crt
+1400293f8	18	string	stretched_4_3_c64
+140029410	12	string	centered_ar
+140029420	17	string	stretched_ar_crt
+140029438	25	string	progressivescanlineorder
+140029458	22	string	enumeraterefreshrates
+140029470	11	string	brightness
+14002947c	6	string	color
+140029488	9	string	contrast
+140029498	36	string	inheritcolorprofileinfullscreenmode
+1400294c0	22	string	keepwindowaspectratio
+1400294d8	13	string	capturemouse
+1400294e8	16	string	centerappwindow
+1400294f8	19	string	disablescreensaver
+140029510	10	string	videocard
+140029520	16	string	voodoo_graphics
+140029530	12	string	voodoo_rush
+140029540	9	string	voodoo_2
+140029550	15	string	voodoo_banshee
+140029560	14	string	other_greater
+140029570	11	string	onboardram
+140029580	16	string	memorysizeoftmu
+140029590	13	string	numberoftmus
+1400295a0	20	string	forcebilinearfilter
+1400295b8	13	string	tmufiltering
+1400295c8	13	string	pointsampled
+1400295d8	9	string	bilinear
+1400295e8	18	string	disablemipmapping
+140029600	11	string	resolution
+140029610	13	string	antialiasing
+140029620	21	string	enableglidegammaramp
+140029638	18	string	forceverticalsync
+140029650	28	string	forceemulatingtruepciaccess
+140029670	17	string	16bitdepthbuffer
+140029688	14	string	3dfxwatermark
+140029698	17	string	3dfxsplashscreen
+1400296b0	17	string	pointcastpalette
+1400296c8	23	string	enableinactiveappstate
+1400296e0	16	string	ditheringeffect
+1400296f0	10	string	pure32bit
+140029700	10	string	dither2x2
+140029710	10	string	dither4x4
+140029720	10	string	dithering
+140029730	9	string	disabled
+140029740	12	string	forcealways
+140029750	29	string	ditherorderedmatrixsizescale
+140029770	19	string	disableandpassthru
+140029790	11	string	internal3d
+1400297a0	16	string	geforce_ti_4800
+1400297b0	16	string	ati_radeon_8500
+1400297c0	20	string	matrox_parhelia-512
+1400297d8	22	string	geforce_fx_5700_ultra
+1400297f0	16	string	geforce_9800_gt
+140029808	10	string	filtering
+140029818	9	string	pointmip
+140029828	10	string	linearmip
+140029838	10	string	trilinear
+140029848	11	string	mipmapping
+140029858	14	string	autogen_point
+140029868	17	string	autogen_bilinear
+140029880	16	string	autogen_bicubic
+140029890	18	string	autogen_lanczos-2
+1400298a8	18	string	autogen_lanczos-3
+1400298c0	25	string	keepfilterifpointsampled
+1400298e0	24	string	appcontrolledscreenmode
+1400298f8	34	string	disablealtentertotogglescreenmode
+140029920	20	string	bilinearblitstretch
+140029938	21	string	bilinear2doperations
+140029950	25	string	phongshadingwhenpossible
+140029970	18	string	dgvoodoowatermark
+140029988	22	string	fastvideomemoryaccess
+1400299a0	20	string	disabled3dtnldevice
+1400299b8	14	string	adapteridtype
+1400299c8	7	string	nvidia
+1400299d4	6	string	intel
+1400299e0	9	string	vendorid
+1400299f0	9	string	deviceid
+140029a00	12	string	subsystemid
+140029a10	11	string	revisionid
+140029a20	27	string	extraenumeratedresolutions
+140029a40	13	string	high_quality
+140029a50	11	string	ordered2x2
+140029a60	11	string	ordered4x4
+140029a70	13	string	forceon16bit
+140029a80	21	string	depthbuffersbitdepth
+140029a98	14	string	forcemin24bit
+140029aa8	11	string	force32bit
+140029ab8	22	string	default3drenderformat
+140029ad8	9	string	argb8888
+140029ae8	12	string	argb2101010
+140029af8	13	string	argb16161616
+140029b08	21	string	shadercodegenerating
+140029b20	20	string	maxvsconstregisters
+140029b38	23	string	npatchtesselationlevel
+140029b50	24	string	displayoutputenablemask
+140029b68	22	string	smootheddepthsampling
+140029b80	17	string	msd3ddevicenames
+140029b98	28	string	rttexturesforcescaleandmsaa
+140029bb8	25	string	deferredscreenmodeswitch
+140029bd8	26	string	disabledefaultresolutions
+140029bf8	29	string	defaultenumeratedresolutions
+140029c20	9	string	classics
+140029c30	30	string	enumeratedresolutionbitdepths
+140029c50	6	string	 8 %c
+140029c58	7	string	 16 %c
+140029c60	7	string	 32 %c
+140029c68	8	string	 all %c
+140029c70	28	string	primarysurfacebatchedupdate
+140029c90	25	string	enablespecializedshaders
+140029cb0	20	string	d3d12boundschecking
+140029cc8	21	string	suppressamdblacklist
+140029ce0	19	string	alternativescaling
+140029cf8	24	string	forcenearestpointfilter
+140029d10	11	string	resampling
+140029d20	8	string	bicubic
+140029d28	10	string	lanczos-2
+140029d38	10	string	lanczos-3
+140029d48	18	string	presentationmodel
+140029d60	8	string	discard
+140029d70	13	string	flip_discard
+140029d80	9	string	flip_seq
+140029d90	11	string	colorspace
+140029da0	13	string	argb8888_sdr
+140029db0	16	string	argb2101010_sdr
+140029dc0	20	string	argb2101010_sdr_wcg
+140029dd8	17	string	argb16161616_hdr
+140029df0	25	string	watermarkdisplayduration
+140029e10	13	string	deframersize
+140029e20	17	string	imagescalefactor
+140029e40	18	string	cursorscalefactor
+140029e58	11	string	displayroi
+140029e68	18	string	desktopresolution
+140029e80	16	string	desktopbitdepth
+140029e90	10	string	freemouse
+140029ea0	9	string	fpslimit
+140029eb0	12	string	environment
+140029ebc	7	string	dosbox
+140029ed0	19	string	windowedattributes
+140029ee8	11	string	borderless
+140029ef8	12	string	alwaysontop
+140029f08	15	string	fullscreensize
+140029f18	21	string	fullscreenattributes
+140029f38	16	string	systemhookflags
+140029f4c	7	string	cursor
+140029f58	17	string	enablegdihooking
+140029f70	8	string	disable
+140029f78	7	string	enable
+140029f80	12	string	enablebreak
+140029f98	8	string	warning
+140029fa0	6	string	error
+140029fa8	14	string	maxtracelevel
+140029fb8	10	string	logtofile
+140029fc8	8	string	general
+140029fd0	6	string	glide
+140029fd8	8	string	directx
+140029fe0	9	string	glideext
+140029ff0	11	string	directxext
+14002a000	11	string	generalext
+14002a00c	6	string	debug
+14002a020	17	string	%s%s, refrate:%d
+14002a040	23	string	h:%d, v:%d, refrate:%d
+14002a058	11	string	h:%d, v:%d
+14002a068	11	string	Borderless
+14002a078	12	string	AlwaysOnTop
+14002a088	15	string	FullscreenSize
+14002a0a4	7	string	Cursor
+14002a0b0	9	string	%dx%d@%d
+14002a0c0	11	string	x:%d, y:%d
+14002a0d0	11	string	internal3D
+14002a0dc	7	string	max@%d
+14002a0e8	11	string	max_4_3@%d
+14002a0f8	12	string	max_16_9@%d
+14002a418	8	string	.rdata
+14002a428	16	string	.rdata$voltmd
+14002a4e0	8	string	.data
+14002a500	8	string	.pdata
+14002b732	15	TerminatedCString	GetStockObject
+14002b744	9	TerminatedCString	DeleteDC
+14002b750	19	TerminatedCString	CreateCompatibleDC
+14002b766	13	TerminatedCString	SelectObject
+14002b776	20	TerminatedCString	CreateFontIndirectW
+14002b78c	13	TerminatedCString	DeleteObject
+14002b79c	11	TerminatedCString	GetObjectW
+14002b7aa	14	TerminatedCString	GetDeviceCaps
+14002b7b8	10	TerminatedCString	GDI32.dll
+14002b7c4	17	TerminatedCString	GetModuleHandleW
+14002b7d8	17	TerminatedCString	CreateDirectoryW
+14002b7ec	13	TerminatedCString	SetLastError
+14002b7fc	19	TerminatedCString	GetModuleFileNameW
+14002b812	13	TerminatedCString	GetLastError
+14002b822	20	TerminatedCString	GetCurrentProcessId
+14002b838	20	TerminatedCString	WideCharToMultiByte
+14002b84e	13	TerminatedCString	LoadResource
+14002b85e	13	TerminatedCString	LockResource
+14002b86e	15	TerminatedCString	SizeofResource
+14002b880	14	TerminatedCString	FindResourceW
+14002b890	16	TerminatedCString	GetCommandLineW
+14002b8a2	24	TerminatedCString	QueryPerformanceCounter
+14002b8bc	12	TerminatedCString	ExitProcess
+14002b8ca	12	TerminatedCString	CreateFileA
+14002b8d8	12	TerminatedCString	CreateFileW
+14002b8e6	14	TerminatedCString	GetFileSizeEx
+14002b8f6	9	TerminatedCString	ReadFile
+14002b902	15	TerminatedCString	SetFilePointer
+14002b914	10	TerminatedCString	WriteFile
+14002b920	12	TerminatedCString	CloseHandle
+14002b92e	20	TerminatedCString	MultiByteToWideChar
+14002b944	13	TerminatedCString	LoadLibraryW
+14002b954	15	TerminatedCString	GetProcAddress
+14002b966	12	TerminatedCString	FreeLibrary
+14002b974	13	TerminatedCString	LoadLibraryA
+14002b984	7	TerminatedCString	MulDiv
+14002b98e	10	TerminatedCString	HeapAlloc
+14002b99a	9	TerminatedCString	HeapFree
+14002b9a6	15	TerminatedCString	GetProcessHeap
+14002b9b6	13	TerminatedCString	KERNEL32.dll
+14002b9c6	11	TerminatedCString	LoadImageW
+14002b9d4	17	TerminatedCString	GetSysColorBrush
+14002b9e8	13	TerminatedCString	SendMessageW
+14002b9f8	9	TerminatedCString	FillRect
+14002ba04	11	TerminatedCString	CharLowerA
+14002ba12	10	TerminatedCString	wsprintfW
+14002ba1e	16	TerminatedCString	GetMonitorInfoW
+14002ba30	11	TerminatedCString	GetDlgItem
+14002ba3e	15	TerminatedCString	GetWindowTextW
+14002ba50	12	TerminatedCString	MessageBoxA
+14002ba5e	14	TerminatedCString	FindWindowExW
+14002ba6e	11	TerminatedCString	CharUpperW
+14002ba7c	12	TerminatedCString	LoadStringW
+14002ba8a	13	TerminatedCString	EnableWindow
+14002ba9a	16	TerminatedCString	DialogBoxParamW
+14002baac	10	TerminatedCString	GetParent
+14002bab8	16	TerminatedCString	GetClassInfoExW
+14002baca	27	TerminatedCString	CreateDialogIndirectParamW
+14002bae8	10	TerminatedCString	DrawTextW
+14002baf4	12	TerminatedCString	AppendMenuW
+14002bb02	14	TerminatedCString	GetClientRect
+14002bb12	17	TerminatedCString	TrackPopupMenuEx
+14002bb26	13	TerminatedCString	SetRectEmpty
+14002bb36	18	TerminatedCString	EndDeferWindowPos
+14002bb4a	10	TerminatedCString	SetParent
+14002bb56	13	TerminatedCString	SendMessageA
+14002bb66	12	TerminatedCString	DestroyMenu
+14002bb74	24	TerminatedCString	DialogBoxIndirectParamW
+14002bb8e	15	TerminatedCString	SetWindowTextA
+14002bba0	16	TerminatedCString	MapWindowPoints
+14002bbb2	17	TerminatedCString	SetMenuItemInfoW
+14002bbc6	13	TerminatedCString	GetDlgCtrlID
+14002bbd6	11	TerminatedCString	OffsetRect
+14002bbe4	20	TerminatedCString	BeginDeferWindowPos
+14002bbfa	11	TerminatedCString	ShowWindow
+14002bc08	13	TerminatedCString	GetScrollPos
+14002bc18	17	TerminatedCString	RegisterClassExW
+14002bc2c	18	TerminatedCString	GetWindowLongPtrW
+14002bc40	14	TerminatedCString	GetScrollInfo
+14002bc50	14	TerminatedCString	GetClassNameA
+14002bc60	16	TerminatedCString	CreatePopupMenu
+14002bc72	17	TerminatedCString	GetSystemMetrics
+14002bc86	10	TerminatedCString	EndDialog
+14002bc92	16	TerminatedCString	CreateWindowExW
+14002bca4	18	TerminatedCString	SetWindowLongPtrW
+14002bcb8	13	TerminatedCString	SetWindowPos
+14002bcc8	14	TerminatedCString	DestroyWindow
+14002bcd8	14	TerminatedCString	GetWindowRect
+14002bce8	16	TerminatedCString	CallWindowProcW
+14002bcfa	15	TerminatedCString	DeferWindowPos
+14002bd0c	19	TerminatedCString	CreateDialogParamW
+14002bd22	14	TerminatedCString	SetScrollInfo
+14002bd32	15	TerminatedCString	GetWindowLongW
+14002bd44	10	TerminatedCString	ReleaseDC
+14002bd50	15	TerminatedCString	InvalidateRect
+14002bd62	16	TerminatedCString	MonitorFromRect
+14002bd74	6	TerminatedCString	GetDC
+14002bd7c	10	TerminatedCString	GetWindow
+14002bd88	11	TerminatedCString	wvsprintfA
+14002bd94	11	TerminatedCString	USER32.dll
+14002bda2	20	TerminatedCString	PathRemoveFileSpecW
+14002bdb8	12	TerminatedCString	PathAppendW
+14002bdc4	12	TerminatedCString	SHLWAPI.dll
+14002bdd2	17	TerminatedCString	CoCreateInstance
+14002bde6	14	TerminatedCString	CoTaskMemFree
+14002bdf4	10	TerminatedCString	ole32.dll
+14002be00	14	TerminatedCString	ShellExecuteW
+14002be10	17	TerminatedCString	SHGetFolderPathW
+14002be22	12	TerminatedCString	SHELL32.dll
 140061902	30	TerminatedUnicode	StringFileInfo
 140061926	18	TerminatedUnicode	040904b0
 14006193e	24	TerminatedUnicode	CompanyName
 140061958	26	TerminatedUnicode	Dege's stuff
 14006197a	32	TerminatedUnicode	FileDescription
-14006199c	60	TerminatedUnicode	dgVoodoo 2.87.5 Control Panel
+14006199c	60	TerminatedUnicode	dgVoodoo 2.87.6 Control Panel
 1400619de	24	TerminatedUnicode	FileVersion
-1400619f8	16	TerminatedUnicode	2.8.7.5
+1400619f8	16	TerminatedUnicode	2.8.7.6
 140061a0e	26	TerminatedUnicode	InternalName
 140061a28	30	TerminatedUnicode	dgVoodooCpl.rc
 140061a4e	30	TerminatedUnicode	LegalCopyright
@@ -579,7 +581,7 @@ address	length	type	value
 140061aea	24	TerminatedUnicode	ProductName
 140061b04	18	TerminatedUnicode	dgVoodoo
 140061b1e	30	TerminatedUnicode	ProductVersion
-140061b3c	16	TerminatedUnicode	2.8.7.5
+140061b3c	16	TerminatedUnicode	2.8.7.6
 140061b52	24	TerminatedUnicode	VarFileInfo
 140061b72	24	TerminatedUnicode	Translation
 140067070	2	PascalUnicode	

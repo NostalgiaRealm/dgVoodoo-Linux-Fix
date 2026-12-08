@@ -15,7 +15,7 @@ undefined8 _guFogTableIndexToW_4(uint param_1)
   
                     /* 0x2980  119  _guFogTableIndexToW@4
                        0x2980  276  guFogTableIndexToW */
-  dVar1 = FUN_1800064a0(2.0,(double)((float)((int)param_1 >> 2) + 3.0));
+  dVar1 = FUN_1800064e0(2.0,(double)((float)((int)param_1 >> 2) + 3.0));
   auVar2._0_8_ = dVar1 / (double)(int)(8 - (param_1 & 3));
   auVar2._8_8_ = extraout_XMM0_Qb;
   auVar3._4_12_ = auVar2._4_12_;

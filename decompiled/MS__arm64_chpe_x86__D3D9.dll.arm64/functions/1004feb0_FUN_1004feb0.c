@@ -1,18 +1,20 @@
 /*
  * FUN_1004feb0 at 1004feb0
  * undefined FUN_1004feb0(void)
- * Address ranges: 1004feb0-1004fef7
+ * Address ranges: 1004feb0-1004ff67
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 * FUN_1004feb0(undefined4 *param_1,ulonglong param_2)
+undefined8 FUN_1004feb0(longlong *param_1,longlong *param_2)
 
 {
-  *param_1 = &PTR_D3DPERF_GetStatus_native_1015eb3c;
-  FUN_1004f7f0(param_1 + 4);
-  if ((param_2 & 1) != 0) {
-    FUN_10132260(param_1,0x78);
+  undefined8 uVar1;
+  
+  if ((((*param_1 != *param_2) || (param_1[1] != param_2[1])) || (param_1[2] != param_2[2])) ||
+     (((param_1[3] != param_2[3] || (param_1[4] != param_2[4])) ||
+      ((param_1[5] != param_2[5] || (uVar1 = 1, param_1[6] != param_2[6])))))) {
+    uVar1 = 0;
   }
-  return param_1;
+  return uVar1;
 }
 

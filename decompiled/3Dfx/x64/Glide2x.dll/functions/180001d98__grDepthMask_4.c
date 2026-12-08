@@ -12,8 +12,8 @@ void _grDepthMask_4(int param_1)
   
                     /* 0x1d98  30  _grDepthMask@4
                        0x1d98  187  grDepthMask */
-  puVar1 = FUN_180015044();
-  FUN_180016678((longlong)puVar1,param_1);
+  puVar1 = FUN_180015084();
+  FUN_1800166b0((longlong)puVar1,param_1);
   return;
 }
 

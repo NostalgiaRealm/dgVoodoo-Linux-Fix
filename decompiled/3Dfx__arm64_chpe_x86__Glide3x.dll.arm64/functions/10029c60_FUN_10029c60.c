@@ -1,0 +1,83 @@
+/*
+ * FUN_10029c60 at 10029c60
+ * undefined FUN_10029c60(void)
+ * Address ranges: 10029c60-10029e2f
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_10029c60(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6,
+                 int param_7)
+
+{
+  int *piVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  char cVar4;
+  int iVar5;
+  char cVar6;
+  bool bVar7;
+  bool bVar8;
+  undefined4 *puVar9;
+  
+  FUN_10021df8(param_1 + 0x35c0);
+  iVar5 = *(int *)(param_1 + 0x3308);
+  puVar2 = (undefined4 *)(iVar5 + 0x11c0);
+  FUN_10045cd8(puVar2);
+  cVar4 = *(char *)(iVar5 + 0x1328);
+  bVar8 = true;
+  if (cVar4 == '\0') {
+LAB_10029da0:
+    if (cVar4 != '\0') goto LAB_10029dec;
+  }
+  else {
+    puVar9 = (undefined4 *)FUN_10045b88(puVar2,0x1c);
+    if (puVar9 != (undefined4 *)0x0) {
+      piVar1 = (int *)(iVar5 + 0x1200);
+      do {
+        cVar6 = '\x01';
+        bVar7 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
+        if (bVar7) {
+          *piVar1 = *piVar1 + 1;
+          cVar6 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar6 != '\0');
+      DataMemoryBarrier(2,3);
+      puVar9[1] = 0x1c;
+      puVar9[2] = param_1;
+      puVar9[3] = param_2;
+      puVar9[4] = param_3;
+      puVar9[5] = param_4;
+      puVar9[6] = param_5;
+      puVar9[7] = param_6;
+      puVar9[8] = param_7;
+      puVar3 = (undefined4 *)((int)puVar9 + 0x27U & 0xfffffffc);
+      *puVar3 = 0;
+      *puVar9 = FUN_10029e40;
+      puVar2[*(int *)(iVar5 + 0x1324) * 5 + 0x2a] = puVar3;
+      if (*(char *)(iVar5 + 0x1329) != '\0') {
+        *puVar2 = 0;
+        (*(code *)PTR_FUN_100a00c4)(*(undefined4 *)(iVar5 + 0x1260));
+        bVar8 = false;
+      }
+      goto LAB_10029da0;
+    }
+    *puVar2 = 0;
+    (*(code *)PTR_FUN_100a00dc)(100);
+    FUN_10045cd8(puVar2);
+  }
+  piVar1 = *(int **)(iVar5 + 0x1310);
+  *piVar1 = param_1;
+  piVar1[1] = param_2;
+  piVar1[2] = param_3;
+  piVar1[3] = param_4;
+  piVar1[4] = param_5;
+  piVar1[5] = param_6;
+  piVar1[6] = param_7;
+  FUN_10029e40(piVar1);
+LAB_10029dec:
+  if (bVar8) {
+    *puVar2 = 0;
+  }
+  return;
+}
+

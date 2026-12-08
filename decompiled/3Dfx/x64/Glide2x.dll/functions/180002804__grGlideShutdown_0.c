@@ -3,7 +3,7 @@
  * undefined __fastcall _grGlideShutdown@0(undefined8 param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)
  * Address ranges: 180002804-180002808
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Thunk: forwards to FUN_180005968
+ * Thunk: forwards to FUN_1800059a4
  */
 
 void _grGlideShutdown_0(undefined8 param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
@@ -14,15 +14,15 @@ void _grGlideShutdown_0(undefined8 param_1,undefined8 param_2,undefined8 param_3
   
                     /* 0x2804  50  _grGlideShutdown@0
                        0x2804  207  grGlideShutdown */
-  puVar2 = FUN_180015044();
+  puVar2 = FUN_180015084();
   puVar2[0x65] = 1;
   if (puVar2[100] != '\0') {
-    FUN_180015e80((longlong)puVar2,param_2,param_3,param_4);
+    FUN_180015ec0((longlong)puVar2,param_2,param_3,param_4);
   }
   if (*(longlong **)(puVar2 + 0x18) != (longlong *)0x0) {
     (**(code **)(**(longlong **)(puVar2 + 0x18) + 0x18))();
     if (*(LPVOID *)(*(longlong *)(puVar2 + 0x18) + 0x2b0) != (LPVOID)0x0) {
-      FUN_18005d720(*(LPVOID *)(*(longlong *)(puVar2 + 0x18) + 0x2b0));
+      FUN_18005d7d0(*(LPVOID *)(*(longlong *)(puVar2 + 0x18) + 0x2b0));
     }
     (**(code **)**(undefined8 **)(puVar2 + 0x18))();
     *(undefined8 *)(puVar2 + 0x18) = 0;
@@ -35,7 +35,7 @@ void _grGlideShutdown_0(undefined8 param_1,undefined8 param_2,undefined8 param_3
     }
     *(undefined8 *)(puVar2 + 0x28) = 0;
   }
-  FUN_18005d720(*(LPVOID *)(puVar2 + 0xa0));
+  FUN_18005d7d0(*(LPVOID *)(puVar2 + 0xa0));
   *(undefined8 *)(puVar2 + 0xa0) = 0;
   FUN_1800041c8(*(undefined8 **)(puVar2 + 0x30));
   *(undefined8 *)(puVar2 + 0x30) = 0;

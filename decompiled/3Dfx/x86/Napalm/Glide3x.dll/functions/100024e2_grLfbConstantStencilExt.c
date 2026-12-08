@@ -15,13 +15,13 @@ void grLfbConstantStencilExt(void)
   undefined *this;
   
                     /* 0x24e2  60  _grLfbConstantStencilExt@4 */
-  this = FUN_10005411();
+  this = FUN_10005454();
   if (this[0x3c] != '\0') {
     piVar1 = (int *)(this + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();
-    FUN_100051b3(this,4);
+    FUN_100051f6(this,4);
     LOCK();
     *piVar1 = *piVar1 + -1;
     UNLOCK();

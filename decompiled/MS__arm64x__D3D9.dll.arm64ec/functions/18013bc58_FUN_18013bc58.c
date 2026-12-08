@@ -42,7 +42,7 @@ undefined8 * FUN_18013bc58(longlong param_1,undefined8 param_2,longlong param_3)
   local_50._6_2_ = SUB82(uVar4,6);
   local_50._0_6_ =
        CONCAT15(*(undefined1 *)(param_1 + 0xae),CONCAT14(bVar5,*(undefined4 *)(param_1 + 0xa4)));
-  puVar6 = (undefined8 *)FUN_1802229a8(0x108);
+  puVar6 = (undefined8 *)FUN_180222c88(0x108);
   if (puVar6 == (undefined8 *)0x0) {
     puVar6 = (undefined8 *)0x0;
   }
@@ -65,7 +65,7 @@ undefined8 * FUN_18013bc58(longlong param_1,undefined8 param_2,longlong param_3)
     puVar6[0x19] = 0;
     puVar6[0x1a] = 0;
     *(undefined4 *)(puVar6 + 0x1b) = 0;
-    thunk_FUN_18022384c(puVar6 + 0x1c);
+    thunk_FUN_180223b2c(puVar6 + 0x1c);
     puVar6[7] = param_3;
     puVar6[1] = uVar11;
     *(undefined4 *)(puVar6 + 2) = uVar2;

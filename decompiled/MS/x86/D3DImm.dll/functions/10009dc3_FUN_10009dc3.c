@@ -29,7 +29,7 @@ FUN_10009dc3(void *this,int param_1,int param_2,uint param_3,int param_4,uint pa
   if (iVar1 == 0) {
     uVar3 = param_3;
   }
-  FUN_1005c9cc(local_120,0,0x40);
+  FUN_1005cb8c(local_120,0,0x40);
   local_114 = *(int *)(param_2 + 0xc);
   local_104 = 2;
   iVar2 = local_114 * param_4 + param_1;

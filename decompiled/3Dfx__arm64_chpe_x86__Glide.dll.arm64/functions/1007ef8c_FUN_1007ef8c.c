@@ -18,10 +18,10 @@ void FUN_1007ef8c(void)
   if (-1 < in_w5) {
     (*DAT_10093020)();
   }
-  _grLfbOrigin_4_native(unaff_w28[1]);
+  _grTexMultibase_8_native(unaff_w28[1],unaff_w28[2]);
                     /* WARNING: Could not recover jumptable at 0x1007efbc. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(8);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(0xc);
   return;
 }
 

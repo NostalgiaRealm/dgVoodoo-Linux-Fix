@@ -12,7 +12,7 @@ undefined8 FUN_10003448(int param_1)
   
   uVar1 = 0;
   do {
-    if (param_1 == (&DAT_1012aec0)[uVar1]) {
+    if (param_1 == (&DAT_1012aed0)[uVar1]) {
       return 1;
     }
     uVar1 = uVar1 + 1;

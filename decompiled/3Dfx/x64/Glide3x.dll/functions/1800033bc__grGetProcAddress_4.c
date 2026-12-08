@@ -23,14 +23,14 @@ undefined * _grGetProcAddress_4(byte *param_1)
     if (puVar1 == (undefined *)0x0) {
       return (undefined *)0x0;
     }
-    iVar3 = FUN_180060b28(param_1,(&PTR_s_grGetGammaTableExt_18006263f_1_18006c150)[uVar6 * 3]);
+    iVar3 = FUN_180060c68(param_1,(&PTR_s_grGetGammaTableExt_18006263f_1_18006c150)[uVar6 * 3]);
     if (iVar3 == 0) break;
     uVar6 = (ulonglong)((int)uVar6 + 1);
     puVar1 = (&PTR_s_grGetGammaTableExt_18006263f_1_18006c150)[uVar6 * 3];
   }
   uVar5 = (uint)(byte)(&DAT_18006c160)[uVar6 * 0x18];
-  pWVar4 = (WNDPROC)FUN_1800069ac();
-  bVar2 = FUN_180006754(pWVar4,uVar5);
+  pWVar4 = (WNDPROC)FUN_1800069e8();
+  bVar2 = FUN_180006790(pWVar4,uVar5);
   if (!bVar2) {
     return (undefined *)0x0;
   }

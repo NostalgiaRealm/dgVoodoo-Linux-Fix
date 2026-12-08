@@ -208,13 +208,13 @@ FUN_1000b1f9(void *this,int param_1,float *param_2,int param_3,undefined4 *param
   fStack_c8 = (float)(int)CONCAT32(auVar11._10_3_,(ushort)(byte)(uVar22 >> 0x10));
   fStack_c4 = (float)(uint3)(auVar11._10_3_ >> 0x10);
   if (*(uint *)((int)this + 0x9b4) < uVar26) {
-    thunk_FUN_1005c76c(*(LPVOID *)((int)this + 0x9ac));
+    thunk_FUN_1005c92c(*(LPVOID *)((int)this + 0x9ac));
     *(undefined4 *)((int)this + 0x9b4) = 0;
     SVar20 = (SIZE_T)((ulonglong)uVar26 * 8);
     if ((int)((ulonglong)uVar26 * 8 >> 0x20) != 0) {
       SVar20 = 0xffffffff;
     }
-    iVar21 = FUN_1005c789(SVar20);
+    iVar21 = FUN_1005c949(SVar20);
     auVar68 = ZEXT816(0);
     *(int *)((int)this + 0x9ac) = iVar21;
     uVar22 = 0;
@@ -284,7 +284,7 @@ LAB_1000b398:
     fStack_48 = fStack_d8;
     fStack_44 = fStack_d4;
     puVar27 = param_14;
-    auVar88 = _DAT_10060210;
+    auVar88 = _DAT_10061210;
     fVar92 = local_e0;
     fVar93 = fStack_dc;
     fVar94 = fStack_d8;
@@ -490,7 +490,7 @@ LAB_1000b398:
             if ((char)piVar6[0x1a] == '\0') {
               if (cVar4 == '\0') {
                 auVar68 = rcpps(_local_60,_local_60);
-                auVar68 = minps(auVar68,_DAT_10060200);
+                auVar68 = minps(auVar68,_DAT_10061200);
                 _local_60 = maxps(auVar68,ZEXT816(0));
               }
             }
@@ -549,7 +549,7 @@ LAB_1000b398:
             _local_110 = maxps(auVar68,ZEXT816(0));
             auVar68 = rsqrtss(auVar78,auVar78);
             fVar84 = auVar68._0_4_;
-            _local_90 = _DAT_100601b0;
+            _local_90 = _DAT_100611b0;
             auVar79 = _local_90;
             local_80 = puStack_74;
             puStack_7c = puStack_74;
@@ -570,8 +570,8 @@ LAB_1000b398:
                 auVar70._8_4_ = fVar76 - pfVar25[0x1a];
                 auVar70._12_4_ = fVar76 - pfVar25[0x1b];
                 auVar68 = divps(auVar70,*(undefined1 (*) [16])(pfVar25 + 0x14));
-                auVar68 = maxps(auVar68,_DAT_100600b0);
-                _local_90 = minps(auVar68,_DAT_100601b0);
+                auVar68 = maxps(auVar68,_DAT_100610b0);
+                _local_90 = minps(auVar68,_DAT_100611b0);
                 fVar76 = local_90._0_4_;
                 auVar31._4_4_ = -(uint)(local_90._4_4_ == 0.0);
                 auVar31._0_4_ = -(uint)(fVar76 == 1.0);
@@ -581,7 +581,7 @@ LAB_1000b398:
                 auVar79 = _local_90;
                 if (iVar21 == 0) {
                   uVar26 = (uint)(fVar76 * 1024.0);
-                  auVar79 = _DAT_100601b0;
+                  auVar79 = _DAT_100611b0;
                   if ((float)piVar6[0x14] != 0.0) {
                     auVar79._0_12_ = ZEXT812(0);
                     auVar79._12_4_ = 0;
@@ -591,7 +591,7 @@ LAB_1000b398:
                        (fVar82 = *(float *)(*(int *)((int)this + 0x950) + uVar26 * 4) *
                                  (float)piVar6[0x14], 1024.0 <= ABS(fVar82))) {
                       dVar28 = (double)fVar76;
-                      FUN_1005c520();
+                      FUN_1005c6e0();
                       fVar76 = (float)dVar28;
                       fVar92 = local_50;
                       fVar93 = fStack_4c;
@@ -627,7 +627,7 @@ LAB_1000b398:
                 auVar80._4_4_ = (float)(uVar26 >> 8 & 0xff);
                 auVar80._8_4_ = (float)(int)CONCAT32(auVar12._10_3_,(ushort)(byte)(uVar26 >> 0x10));
                 auVar80._12_4_ = (float)(uint3)(auVar12._10_3_ >> 0x10);
-                auVar81 = divps(auVar80,_DAT_10060210);
+                auVar81 = divps(auVar80,_DAT_10061210);
               }
               else {
                 auVar81._4_4_ = uStack_ec;
@@ -696,7 +696,7 @@ LAB_1000b398:
               auVar72._4_4_ = auVar72._0_4_;
               auVar72._8_4_ = auVar72._0_4_;
               auVar72._12_4_ = auVar72._0_4_;
-              auVar68 = minps(auVar72,_DAT_100601b0);
+              auVar68 = minps(auVar72,_DAT_100611b0);
               auVar68 = maxps(auVar68,ZEXT816(0));
               fVar84 = (float)(-(uint)(*(float *)((int)this + 0x148) < auVar68._0_4_) &
                               (uint)auVar68._0_4_);
@@ -708,7 +708,7 @@ LAB_1000b398:
                    (fVar89 = *(float *)(*(int *)((int)this + 0x950) + uVar26 * 4) *
                              *(float *)((int)this + 0x144), 1024.0 <= ABS(fVar89))) {
                   dVar28 = (double)fVar84;
-                  FUN_1005c520();
+                  FUN_1005c6e0();
                   fVar84 = (float)dVar28;
                   fVar92 = local_50;
                   fVar93 = fStack_4c;
@@ -746,7 +746,7 @@ LAB_1000b398:
                 auVar59._4_4_ = (float)(uVar26 >> 8 & 0xff);
                 auVar59._8_4_ = (float)(int)CONCAT32(auVar13._10_3_,(ushort)(byte)(uVar26 >> 0x10));
                 auVar59._12_4_ = (float)(uint3)(auVar13._10_3_ >> 0x10);
-                auVar60 = divps(auVar59,_DAT_10060210);
+                auVar60 = divps(auVar59,_DAT_10061210);
               }
               else {
                 auVar60._4_4_ = fStack_dc;
@@ -777,10 +777,10 @@ LAB_1000b398:
         auVar68 = ZEXT816(0);
         pfVar25 = local_24;
         puVar27 = param_14;
-        auVar88 = _DAT_10060210;
+        auVar88 = _DAT_10061210;
       }
       if (puVar27 != (uint *)0x0) {
-        auVar32 = minps(_local_70,_DAT_100601b0);
+        auVar32 = minps(_local_70,_DAT_100611b0);
         auVar32 = maxps(auVar32,ZEXT816(0));
         auVar61._0_8_ =
              CONCAT44((int)(auVar32._4_4_ * auVar88._4_4_),(int)(auVar32._0_4_ * auVar88._0_4_));
@@ -806,7 +806,7 @@ LAB_1000b398:
           uVar26 = *param_8 & 0xff000000;
         }
         else {
-          auVar74 = minps(auVar74,_DAT_100601b0);
+          auVar74 = minps(auVar74,_DAT_100611b0);
           auVar74 = maxps(auVar74,ZEXT816(0));
           auVar62._0_8_ =
                CONCAT44((int)(auVar74._4_4_ * auVar88._4_4_),(int)(auVar74._0_4_ * auVar88._0_4_));

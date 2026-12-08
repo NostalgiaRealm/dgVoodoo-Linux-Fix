@@ -20,7 +20,7 @@ void _grTexCombine_28(int param_1,uint param_2,uint param_3,uint param_4,uint pa
                        0x2444  173  grTexCombine */
   lVar5 = (longlong)param_1;
   uVar2 = (undefined1)param_3;
-  puVar4 = FUN_1800069ac();
+  puVar4 = FUN_1800069e8();
   if (puVar4[100] != '\0') {
     LOCK();
     *(int *)(puVar4 + 0x60) = *(int *)(puVar4 + 0x60) + 1;
@@ -42,7 +42,7 @@ void _grTexCombine_28(int param_1,uint param_2,uint param_3,uint param_4,uint pa
         *(int *)(lVar5 + 0x1a7 + *(longlong *)(puVar4 + 0x18)) = param_6;
         *(int *)(lVar5 + 0x1ab + *(longlong *)(puVar4 + 0x18)) = param_7;
       }
-      FUN_18000791c((longlong)puVar4);
+      FUN_180007958((longlong)puVar4);
       *(undefined4 *)(*(longlong *)(puVar4 + 0x18) + 0x2a4) = 0;
     }
     LOCK();

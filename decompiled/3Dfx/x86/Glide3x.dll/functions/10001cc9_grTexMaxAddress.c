@@ -17,8 +17,8 @@ int grTexMaxAddress(int param_1)
   int iVar4;
   
                     /* 0x1cc9  82  _grTexMaxAddress@4 */
-  puVar3 = FUN_1000504c();
-  cVar2 = FUN_1000522d((int)puVar3);
+  puVar3 = FUN_1000508f();
+  cVar2 = FUN_10005270((int)puVar3);
   if (cVar2 == '\0') {
     iVar4 = 0;
   }

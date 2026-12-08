@@ -14,7 +14,7 @@ void grLfbWriteMode(int param_1)
                     /* 0x1f32  61  _grLfbWriteMode@4 */
   if (DAT_10059768 != param_1) {
     DAT_10059768 = param_1;
-    FUN_10004276();
+    FUN_100042b9();
   }
   return;
 }

@@ -5,13 +5,13 @@
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10091690(undefined4 param_1)
+void FUN_10091690(void)
 
 {
-  undefined4 uVar1;
-  
-  uVar1 = (*(code *)PTR_FUN_100ba0d8)();
-  (*(code *)PTR_FUN_100ba0e8)(uVar1,0,param_1);
+  if (DAT_100be0ac != 0) {
+    FUN_10091720(DAT_100be0a4,DAT_100be0a4 + DAT_100be0ac * 4);
+  }
+  FUN_100917e0(DAT_100be0a4);
   return;
 }
 

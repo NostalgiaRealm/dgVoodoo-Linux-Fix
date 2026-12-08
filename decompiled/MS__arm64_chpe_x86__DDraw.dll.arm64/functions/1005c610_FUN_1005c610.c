@@ -1,18 +1,15 @@
 /*
  * FUN_1005c610 at 1005c610
  * undefined FUN_1005c610(void)
- * Address ranges: 1005c610-1005c6b3
+ * Address ranges: 1005c610-1005c69b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 *
-FUN_1005c610(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+undefined4 * FUN_1005c610(undefined4 *param_1)
 
 {
-  param_1[1] = param_2;
-  param_1[2] = param_3;
-  param_1[3] = param_4;
-  param_1[4] = s__dgVoodoo_IniParser__100b3ec8;
+  *(undefined8 *)(param_1 + 1) = 0;
+  *(undefined8 *)(param_1 + 3) = 0;
   *(undefined8 *)(param_1 + 5) = 0;
   *param_1 = &PTR_FUN_100b2c10;
   *(undefined8 *)(param_1 + 7) = 0;

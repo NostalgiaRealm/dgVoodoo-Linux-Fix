@@ -26,7 +26,7 @@ LAB_1001a063:
       uVar2 = uVar2 + 1;
     } while (uVar2 < *(uint *)(param_1 + 0x10));
   }
-  thunk_FUN_1005c76c(*(LPVOID *)(param_1 + 8));
+  thunk_FUN_1005c92c(*(LPVOID *)(param_1 + 8));
   *(undefined4 *)(param_1 + 8) = 0;
   *(undefined4 *)(param_1 + 0xc) = 0;
   *(undefined4 *)(param_1 + 0x14) = 0;

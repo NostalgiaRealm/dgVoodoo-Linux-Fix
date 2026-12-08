@@ -13,7 +13,7 @@ void _grSplash_20(undefined4 param_1,undefined4 param_2,undefined8 param_3,undef
   
                     /* 0x1ed0  64  _grSplash@20
                        0x1ed0  164  grSplash */
-  puVar1 = FUN_1800069ac();
+  puVar1 = FUN_1800069e8();
   if ((*(longlong *)(puVar1 + 0x70) != 0) && (puVar1[0x99] != '\0')) {
     (**(code **)(puVar1 + 0x90))(param_1,param_2);
   }

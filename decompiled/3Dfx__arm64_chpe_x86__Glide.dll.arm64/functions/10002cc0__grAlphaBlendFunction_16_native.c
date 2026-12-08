@@ -11,8 +11,8 @@ void _grAlphaBlendFunction_16_native(undefined8 param_1,undefined8 param_2,ulong
   ulonglong extraout_x11;
   undefined1 auVar1 [16];
   
-  auVar1 = FUN_1001beb0();
-  FUN_1001dc78(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
+  auVar1 = FUN_1001bf40();
+  FUN_1001dd08(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
                param_3 & 0xffffffff);
   return;
 }

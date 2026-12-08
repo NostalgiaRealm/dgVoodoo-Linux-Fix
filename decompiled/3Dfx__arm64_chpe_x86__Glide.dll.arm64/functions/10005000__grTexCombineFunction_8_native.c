@@ -8,7 +8,7 @@
 void _grTexCombineFunction_8_native(undefined4 param_1,undefined4 param_2)
 
 {
-  FUN_100085c8(param_1,param_2);
+  FUN_10008660(param_1,param_2);
   return;
 }
 

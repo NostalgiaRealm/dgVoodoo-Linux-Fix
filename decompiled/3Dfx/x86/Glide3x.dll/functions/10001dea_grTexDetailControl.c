@@ -14,8 +14,8 @@ void grTexDetailControl(int param_1,int param_2,byte param_3,float param_4)
   undefined *this;
   
                     /* 0x1dea  74  _grTexDetailControl@16 */
-  this = FUN_1000504c();
-  FUN_10007038(this,param_1,param_2,param_3,param_4);
+  this = FUN_1000508f();
+  FUN_1000707b(this,param_1,param_2,param_3,param_4);
   return;
 }
 

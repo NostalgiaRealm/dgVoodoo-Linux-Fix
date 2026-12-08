@@ -23,8 +23,8 @@ void guFbWriteRegion(uint param_1,uint param_2,int param_3,uint param_4,undefine
   uVar3 = 0;
   iVar1 = DAT_1005978c;
   uVar2 = DAT_10059768;
-  this = FUN_10012ab2();
-  FUN_10013b62(this,iVar1,param_1,param_2,uVar2,param_3,param_4,param_6,param_5,uVar3,uVar4);
+  this = FUN_10012af0();
+  FUN_10013ba0(this,iVar1,param_1,param_2,uVar2,param_3,param_4,param_6,param_5,uVar3,uVar4);
   return;
 }
 

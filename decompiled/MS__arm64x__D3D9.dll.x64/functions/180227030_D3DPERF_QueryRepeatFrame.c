@@ -8,7 +8,7 @@
 void D3DPERF_QueryRepeatFrame(void)
 
 {
-  func_0x00018011abd0();
+  func_0x00018011ac10();
   return;
 }
 

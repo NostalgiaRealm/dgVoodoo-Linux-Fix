@@ -10,8 +10,8 @@ void _grGlideSetVertexLayout_4_native(ulonglong param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_100093b8(param_1,param_1 & 0xffffffff);
-  FUN_100083f0(uVar1);
+  uVar1 = FUN_10009450(param_1,param_1 & 0xffffffff);
+  FUN_10008488(uVar1);
   return;
 }
 

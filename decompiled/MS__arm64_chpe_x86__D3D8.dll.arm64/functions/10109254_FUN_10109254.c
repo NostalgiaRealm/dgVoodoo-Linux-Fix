@@ -1,7 +1,7 @@
 /*
  * FUN_10109254 at 10109254
  * undefined FUN_10109254(void)
- * Address ranges: 10109254-101092a7
+ * Address ranges: 10109254-1010929f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -18,11 +18,10 @@ void FUN_10109254(undefined4 param_1)
   if (-1 < in_w5) {
     param_1 = (*DAT_10127028)();
   }
-  FUN_1003edb0(param_1,unaff_w28[1],unaff_w28[2],unaff_w28[3],unaff_w28[4],unaff_w28[5],unaff_w28[6]
-               ,unaff_w28[7]);
-                    /* WARNING: Could not recover jumptable at 0x10109294. Too many branches */
+  FUN_1003e960(param_1,unaff_w28[1],unaff_w28[2],unaff_w28[3],unaff_w28[4]);
+                    /* WARNING: Could not recover jumptable at 0x1010928c. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(0x20);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(0x14);
   return;
 }
 

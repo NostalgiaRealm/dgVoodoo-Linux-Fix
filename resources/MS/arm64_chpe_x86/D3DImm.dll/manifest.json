@@ -1,6 +1,6 @@
 {
   "binary": "MS/arm64_chpe_x86/D3DImm.dll",
-  "sha256": "67a9e8c6c4d465460cf5a6d5d33583d9c99fe485b4319a994a9011cbef449008",
+  "sha256": "82d3cb473a4c54a5ead825294e03d75efbb62e9fa242163440bbb695f0dd7098",
   "resources": [
     {
       "type": "RT_CUSTOM",
@@ -406,7 +406,7 @@
       "file_offset": "0xf9468",
       "size": 724,
       "code_page": 0,
-      "sha256": "41a8714472e006650f6d010c1f6b80b55ddeee9fb7fac2b16d361603b402b35f",
+      "sha256": "46a135e19c2cbc5bbf732a6359639aa0ad7195d1f296f55b828b18c81c635026",
       "file": "16__1__1038.bin"
     },
     {

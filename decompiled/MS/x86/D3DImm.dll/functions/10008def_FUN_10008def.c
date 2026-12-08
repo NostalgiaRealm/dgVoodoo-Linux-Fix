@@ -19,7 +19,7 @@ void __thiscall FUN_10008def(void *this,uint param_1)
     if ((int)((ulonglong)lVar1 >> 0x20) != 0) {
       SVar2 = 0xffffffff;
     }
-    iVar3 = FUN_1005c789(SVar2);
+    iVar3 = FUN_1005c949(SVar2);
     *(int *)((int)this + 0x9a8) = iVar3;
     if (iVar3 != 0) {
       *(uint *)((int)this + 0x9b0) = param_1;

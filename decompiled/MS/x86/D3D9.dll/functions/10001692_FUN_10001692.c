@@ -14,7 +14,7 @@ FUN_10001692(void *this,undefined4 param_1,undefined4 param_2,int param_3,undefi
   undefined4 uVar1;
   undefined4 *extraout_ECX;
   
-  FUN_10013bb7(this,param_3,param_7,param_6);
+  FUN_10013c94(this,param_3,param_7,param_6);
   extraout_ECX[0xe] = param_1;
   extraout_ECX[0xf] = param_2;
   extraout_ECX[0x10] = param_12;
@@ -33,8 +33,8 @@ FUN_10001692(void *this,undefined4 param_1,undefined4 param_2,int param_3,undefi
   extraout_ECX[0x19] = uVar1;
   extraout_ECX[0x1a] = param_13;
   *(undefined2 *)(extraout_ECX + 0x1b) = 0;
-  *extraout_ECX = &PTR_FUN_100d1578;
-  extraout_ECX[0x1c] = &PTR_LAB_100d1570;
+  *extraout_ECX = &PTR_FUN_100d2578;
+  extraout_ECX[0x1c] = &PTR_LAB_100d2570;
   return extraout_ECX;
 }
 

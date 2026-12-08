@@ -18,8 +18,8 @@ void guFogGenerateLinear(int param_1)
                     /* 0x22b2  116  _guFogGenerateLinear@12 */
   uVar2 = 0;
   do {
-    FUN_10004ae1(uVar2);
-    lVar3 = FUN_10050550();
+    FUN_10004b24(uVar2);
+    lVar3 = FUN_10050820();
     iVar1 = (int)lVar3;
     if (iVar1 < 0) {
       iVar1 = 0;

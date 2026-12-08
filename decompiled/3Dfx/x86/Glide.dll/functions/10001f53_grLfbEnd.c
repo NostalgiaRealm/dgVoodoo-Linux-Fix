@@ -23,8 +23,8 @@ void grLfbEnd(void)
       if ((&DAT_1005977c)[uVar2] != 0) {
         uVar3 = 0;
         uVar4 = uVar2;
-        puVar1 = FUN_10012ab2();
-        FUN_10013b0b(puVar1,uVar3,uVar4);
+        puVar1 = FUN_10012af0();
+        FUN_10013b49(puVar1,uVar3,uVar4);
         if (DAT_10059788 != uVar2) {
           (&DAT_1005977c)[uVar2] = 0;
         }
@@ -32,8 +32,8 @@ void grLfbEnd(void)
       if ((&DAT_10059770)[uVar2] != 0) {
         uVar3 = 1;
         uVar4 = uVar2;
-        puVar1 = FUN_10012ab2();
-        FUN_10013b0b(puVar1,uVar3,uVar4);
+        puVar1 = FUN_10012af0();
+        FUN_10013b49(puVar1,uVar3,uVar4);
         if (DAT_1005978c != uVar2) {
           (&DAT_10059770)[uVar2] = 0;
         }

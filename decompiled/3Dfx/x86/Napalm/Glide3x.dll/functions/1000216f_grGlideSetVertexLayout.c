@@ -14,8 +14,8 @@ void grGlideSetVertexLayout(undefined4 *param_1)
   undefined *this;
   
                     /* 0x216f  56  _grGlideSetVertexLayout@4 */
-  this = FUN_10005411();
-  FUN_10004530(this,param_1);
+  this = FUN_10005454();
+  FUN_10004573(this,param_1);
   return;
 }
 

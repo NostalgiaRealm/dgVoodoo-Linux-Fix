@@ -22,7 +22,7 @@ void _grTexCombine_28_native
   code *extraout_w11;
   
   iVar9 = param_7;
-  iVar7 = FUN_100093b8();
+  iVar7 = FUN_10009450();
   if (*(char *)(iVar7 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar7 + 0x38);
     do {
@@ -51,7 +51,7 @@ void _grTexCombine_28_native
         *(int *)(iVar6 + *piVar2 + 0x197) = param_6;
         *(int *)(iVar6 + *piVar2 + 0x19b) = param_7;
       }
-      FUN_1000ad98(iVar7);
+      FUN_1000ae30(iVar7);
       *(undefined4 *)(*piVar2 + 0x294) = 0;
     }
     do {

@@ -9,10 +9,10 @@ void FUN_180106698(undefined8 *param_1)
 
 {
   *param_1 = &PTR_FUN_180229b48;
-  FUN_1802229d8(param_1[0xf]);
-  FUN_1802229d8(param_1[0xd]);
+  FUN_180222cb8(param_1[0xf]);
+  FUN_180222cb8(param_1[0xd]);
   if (param_1[1] != 0) {
-    FUN_1802229d8(param_1[1],0x10);
+    FUN_180222cb8(param_1[1],0x10);
   }
   return;
 }

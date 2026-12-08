@@ -13,7 +13,7 @@ void _grSstOrigin_4(uint param_1)
   
                     /* 0x16a8  65  _grSstOrigin@4
                        0x16a8  165  grSstOrigin */
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

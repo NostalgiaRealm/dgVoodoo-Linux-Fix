@@ -11,7 +11,7 @@ bool _grSelectContext_4_native(void)
   int iVar1;
   int extraout_w11;
   
-  iVar1 = FUN_1000ae60();
+  iVar1 = FUN_1000aef8();
   return extraout_w11 == *(int *)(iVar1 + 0x30);
 }
 

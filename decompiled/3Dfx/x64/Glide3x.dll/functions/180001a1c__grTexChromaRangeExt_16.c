@@ -21,17 +21,17 @@ void _grTexChromaRangeExt_16(int param_1,uint param_2,uint param_3)
   
                     /* 0x1a1c  71  _grTexChromaRangeExt@16
                        0x1a1c  171  grTexChromaRangeExt */
-  pWVar2 = (WNDPROC)FUN_1800069ac();
+  pWVar2 = (WNDPROC)FUN_1800069e8();
   if (pWVar2[100] != (WNDPROC)0x0) {
     LOCK();
     *(int *)(pWVar2 + 0x60) = *(int *)(pWVar2 + 0x60) + 1;
     UNLOCK();
-    bVar1 = FUN_180006754(pWVar2,2);
+    bVar1 = FUN_180006790(pWVar2,2);
     if (bVar1) {
       plVar9 = *(longlong **)(pWVar2 + 0x18);
-      uVar3 = FUN_18000acc4((longlong)plVar9,(ulonglong)param_2);
+      uVar3 = FUN_18000acf8((longlong)plVar9,(ulonglong)param_2);
       uVar3 = uVar3 & 0xffffffff;
-      uVar4 = FUN_18000acc4((longlong)plVar9,(ulonglong)param_3);
+      uVar4 = FUN_18000acf8((longlong)plVar9,(ulonglong)param_3);
       uVar4 = uVar4 & 0xffffffff;
       uVar5 = 0xff000000;
       iVar10 = 3;

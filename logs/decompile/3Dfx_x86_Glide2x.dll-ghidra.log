@@ -1,50 +1,52 @@
-2026-10-15 17:46:36 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-10-15 17:46:36 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/logs/decompile/3Dfx_x86_Glide2x.dll-ghidra.log  
-2026-10-15 17:46:36 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
-2026-10-15 17:46:36 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
-2026-10-15 17:46:36 INFO  (ClassSearcher) Searching for classes...  
-2026-10-15 17:46:36 INFO  (ClassSearcher) Class search complete (800 ms)  
-2026-10-15 17:46:37 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
-2026-10-15 17:46:37 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
-2026-10-15 17:46:37 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
-2026-10-15 17:46:37 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
-2026-10-15 17:46:37 INFO  (AnalyzeHeadless) Headless startup complete (1561 ms)  
-2026-10-15 17:46:37 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
-2026-10-15 17:46:37 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts  
-2026-10-15 17:46:37 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-10-15 17:46:37 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
-2026-10-15 17:46:37 INFO  (DefaultProject) Creating project: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
-2026-10-15 17:46:37 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
-2026-10-15 17:46:37 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
-2026-10-15 17:46:37 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
-2026-10-15 17:46:38 INFO  (ProgramLoader) Using Loader: Portable Executable (PE)  
-2026-10-15 17:46:38 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:windows  
-2026-10-15 17:46:38 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
-2026-10-15 17:46:38 INFO  (ProgramLoader) Additional info:
-Loading file:///home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll?MD5=8b37903e49d5a3e93e5f742858b5bde4...
+2026-12-08 16:15:13 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-08 16:15:13 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/logs/decompile/3Dfx_x86_Glide2x.dll-ghidra.log  
+2026-12-08 16:15:13 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-08 16:15:13 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-12-08 16:15:13 INFO  (ClassSearcher) Searching for classes...  
+2026-12-08 16:15:14 INFO  (ClassSearcher) Class search complete (680 ms)  
+2026-12-08 16:15:14 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-08 16:15:14 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-08 16:15:14 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-08 16:15:14 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-08 16:15:14 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: /var/tmp/rick-ghidra/fscache2  
+2026-12-08 16:15:14 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-12-08 16:15:14 INFO  (AnalyzeHeadless) Headless startup complete (1699 ms)  
+2026-12-08 16:15:14 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-12-08 16:15:14 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-12-08 16:15:14 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-08 16:15:14 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
+2026-12-08 16:15:14 INFO  (DefaultProject) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
+2026-12-08 16:15:14 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-08 16:15:14 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
+2026-12-08 16:15:14 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:15:15 INFO  (ProgramLoader) Using Loader: Portable Executable (PE)  
+2026-12-08 16:15:15 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:windows  
+2026-12-08 16:15:15 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-12-08 16:15:16 INFO  (ProgramLoader) Additional info:
+Loading file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll?MD5=913db084c9ff2b89d5875df6f85d019f...
 ------------------------------------------------
 
 Searching 7 paths for library GDI32.DLL...
@@ -76,200 +78,236 @@ Linking the External Programs of 'Glide2x.dll' to imported libraries...
 ------------------------------------------------
 
   
-2026-10-15 17:46:38 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
-2026-10-15 17:46:39 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
-2026-10-15 17:46:39 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn  
-2026-10-15 17:46:39 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn  
-2026-10-15 17:46:39 INFO  (PdbUniversalAnalyzer) Skipping PDB processing: missing PDB information in program metadata  
-2026-10-15 17:46:49 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
-2026-10-15 17:46:49 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/win32/windows_vs12_32.gdt  
-2026-10-15 17:46:49 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_32  
-2026-10-15 17:46:55 INFO  (AutoAnalysisManager) -----------------------------------------------------
-    ASCII Strings                              0.239 secs
-    Apply Data Archives                        0.339 secs
-    Call Convention ID                         0.008 secs
-    Call-Fixup Installer                       0.016 secs
-    Create Address Tables                      0.068 secs
-    Create Address Tables - One Time           0.041 secs
-    Create Function                            0.340 secs
+2026-12-08 16:15:16 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-08 16:15:16 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:15:16 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn  
+2026-12-08 16:15:16 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn  
+2026-12-08 16:15:16 INFO  (PdbUniversalAnalyzer) Skipping PDB processing: missing PDB information in program metadata  
+2026-12-08 16:15:27 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
+2026-12-08 16:15:27 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/win32/windows_vs12_32.gdt  
+2026-12-08 16:15:27 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_32  
+2026-12-08 16:15:34 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.261 secs
+    Apply Data Archives                        0.364 secs
+    Call Convention ID                         0.007 secs
+    Call-Fixup Installer                       0.020 secs
+    Create Address Tables                      0.112 secs
+    Create Address Tables - One Time           0.038 secs
+    Create Function                            0.367 secs
     Data Reference                             0.074 secs
-    Decompiler Parameter ID                    3.318 secs
-    Decompiler Switch Analysis                 4.484 secs
-    Demangler Microsoft                        0.044 secs
-    Disassemble                                0.960 secs
-    Disassemble Entry Points                   0.641 secs
+    Decompiler Parameter ID                    3.694 secs
+    Decompiler Switch Analysis                 4.567 secs
+    Demangler Microsoft                        0.055 secs
+    Disassemble                                1.047 secs
+    Disassemble Entry Points                   0.706 secs
     Disassemble Entry Points - One Time        0.005 secs
-    Embedded Media                             0.009 secs
-    External Entry References                  0.001 secs
-    Function ID                                0.561 secs
-    Function Start Pre Search                  0.010 secs
-    Function Start Search                      0.049 secs
-    Function Start Search After Code           0.020 secs
-    Function Start Search After Data           0.085 secs
-    Non-Returning Functions - Discovered       0.120 secs
-    Non-Returning Functions - Known            0.001 secs
+    Embedded Media                             0.011 secs
+    External Entry References                  0.002 secs
+    Function ID                                0.713 secs
+    Function Start Pre Search                  0.011 secs
+    Function Start Search                      0.037 secs
+    Function Start Search After Code           0.017 secs
+    Function Start Search After Data           0.022 secs
+    Non-Returning Functions - Discovered       0.170 secs
+    Non-Returning Functions - Known            0.003 secs
     PDB Universal                              0.001 secs
-    Reference                                  0.122 secs
-    Scalar Operand References                  0.627 secs
-    Shared Return Calls                        0.110 secs
-    Stack                                      1.909 secs
-    Subroutine References                      0.060 secs
+    Reference                                  0.111 secs
+    Scalar Operand References                  0.624 secs
+    Shared Return Calls                        0.141 secs
+    Stack                                      2.468 secs
+    Subroutine References                      0.077 secs
     Subroutine References - One Time           0.006 secs
-    Windows x86 PE Exception Handling          0.004 secs
+    Windows x86 PE Exception Handling          0.006 secs
     Windows x86 PE RTTI Analyzer               0.003 secs
     Windows x86 Thread Environment Block (TEB) Analyzer     0.011 secs
-    WindowsResourceReference                   0.353 secs
-    X86 Function Callee Purge                  0.142 secs
-    x86 Constant Reference Analyzer            1.691 secs
+    WindowsResourceReference                   0.393 secs
+    X86 Function Callee Purge                  0.173 secs
+    x86 Constant Reference Analyzer            1.623 secs
 -----------------------------------------------------
-     Total Time   16 secs
+     Total Time   17 secs
 -----------------------------------------------------
   
-2026-10-15 17:46:55 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
-2026-10-15 17:46:55 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo2_87_5_Decompiled/decompiled/3Dfx/x86/Glide2x.dll'   
-2026-10-15 17:46:55 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/scripts/ExportAll.java  
-2026-10-15 17:46:56 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-10-15 17:46:56 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-10-15 17:46:57 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-10-15 17:46:58 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-10-15 17:46:58 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-10-15 17:46:59 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-10-15 17:46:59 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-10-15 17:46:59 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-10-15 17:47:00 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-10-15 17:47:01 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-10-15 17:47:01 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-10-15 17:47:01 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-10-15 17:47:02 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
-2026-10-15 17:47:02 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
-2026-10-15 17:47:03 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
-2026-10-15 17:47:03 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=1594 decompiled=1594 fallback=0 output=/home/rick/Documents/dgVoodoo2_87_5_Decompiled/decompiled/3Dfx/x86/Glide2x.dll  
-2026-10-15 17:47:03 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
-2026-10-15 17:47:03 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
-2026-10-15 17:47:03 INFO  (LocalFileSystem) /Glide2x.dll: file created (rick)  
-2026-10-15 17:47:03 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /Glide2x.dll (analysis:/Glide2x.dll)  
-2026-10-15 17:47:03 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
-2026-10-15 17:53:28 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-10-15 17:53:28 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/logs/decompile/3Dfx_x86_Glide2x.dll-ghidra.log  
-2026-10-15 17:53:28 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
-2026-10-15 17:53:28 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
-2026-10-15 17:53:28 INFO  (ClassSearcher) Searching for classes...  
-2026-10-15 17:53:29 INFO  (ClassSearcher) Class search complete (750 ms)  
-2026-10-15 17:53:29 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
-2026-10-15 17:53:29 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
-2026-10-15 17:53:29 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
-2026-10-15 17:53:29 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
-2026-10-15 17:53:30 INFO  (AnalyzeHeadless) Headless startup complete (1548 ms)  
-2026-10-15 17:53:30 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
-2026-10-15 17:53:30 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts  
-2026-10-15 17:53:30 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-10-15 17:53:30 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
-2026-10-15 17:53:30 INFO  (HeadlessProject) Opening project: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
-2026-10-15 17:53:31 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /Glide2x.dll  
-2026-10-15 17:53:31 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
-2026-10-15 17:53:31 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/scripts/RecoverFunctions.java  
-2026-10-15 17:53:31 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-10-15 17:53:31 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo2_87_5_Decompiled/decompiled/3Dfx/x86/Glide2x.dll'   
-2026-10-15 17:53:31 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/scripts/ExportAll.java  
-2026-10-15 17:53:33 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-10-15 17:53:33 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-10-15 17:53:34 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-10-15 17:53:35 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-10-15 17:53:35 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-10-15 17:53:36 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-10-15 17:53:36 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-10-15 17:53:37 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-10-15 17:53:37 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-10-15 17:53:38 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-10-15 17:53:38 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-10-15 17:53:38 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-10-15 17:53:39 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
-2026-10-15 17:53:39 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
-2026-10-15 17:53:40 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
-2026-10-15 17:53:40 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=1594 decompiled=1594 fallback=0 output=/home/rick/Documents/dgVoodoo2_87_5_Decompiled/decompiled/3Dfx/x86/Glide2x.dll  
-2026-10-15 17:53:40 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /Glide2x.dll  
-2026-10-15 18:02:54 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-10-15 18:02:54 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/logs/decompile/3Dfx_x86_Glide2x.dll-ghidra.log  
-2026-10-15 18:02:54 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
-2026-10-15 18:02:54 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
-2026-10-15 18:02:54 INFO  (ClassSearcher) Searching for classes...  
-2026-10-15 18:02:55 INFO  (ClassSearcher) Class search complete (747 ms)  
-2026-10-15 18:02:55 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
-2026-10-15 18:02:55 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
-2026-10-15 18:02:55 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
-2026-10-15 18:02:55 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
-2026-10-15 18:02:55 INFO  (AnalyzeHeadless) Headless startup complete (1510 ms)  
-2026-10-15 18:02:55 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
-2026-10-15 18:02:55 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/scripts
-    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts  
-2026-10-15 18:02:55 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-10-15 18:02:55 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
-2026-10-15 18:02:55 INFO  (HeadlessProject) Opening project: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
-2026-10-15 18:02:56 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /Glide2x.dll  
-2026-10-15 18:02:56 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
-2026-10-15 18:02:57 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/scripts/RecoverFunctions.java  
-2026-10-15 18:02:57 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-10-15 18:02:57 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo2_87_5_Decompiled/decompiled/3Dfx/x86/Glide2x.dll'   
-2026-10-15 18:02:57 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/scripts/ExportAll.java  
-2026-10-15 18:02:59 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-10-15 18:02:59 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-10-15 18:03:00 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-10-15 18:03:01 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-10-15 18:03:01 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-10-15 18:03:02 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-10-15 18:03:02 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-10-15 18:03:02 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-10-15 18:03:03 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-10-15 18:03:04 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-10-15 18:03:04 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-10-15 18:03:04 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-10-15 18:03:05 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
-2026-10-15 18:03:05 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
-2026-10-15 18:03:06 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
-2026-10-15 18:03:06 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=1594 decompiled=1594 fallback=0 output=/home/rick/Documents/dgVoodoo2_87_5_Decompiled/decompiled/3Dfx/x86/Glide2x.dll  
-2026-10-15 18:03:06 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /Glide2x.dll  
+2026-12-08 16:15:34 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:15:34 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
+2026-12-08 16:15:34 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RecoverFunctions.java  
+2026-12-08 16:15:34 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-08 16:15:34 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/3Dfx/x86/Glide2x.dll'   
+2026-12-08 16:15:34 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ExportAll.java  
+2026-12-08 16:15:35 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-08 16:15:36 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-08 16:15:37 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-08 16:15:38 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-08 16:15:38 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-08 16:15:39 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-08 16:15:39 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-08 16:15:39 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-08 16:15:40 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-08 16:15:41 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-08 16:15:42 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-08 16:15:42 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-08 16:15:42 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-08 16:15:43 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-08 16:15:43 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-08 16:15:44 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=1594 decompiled=1594 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:15:44 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:15:44 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:15:44 INFO  (LocalFileSystem) /Glide2x.dll: file created (rick)  
+2026-12-08 16:15:44 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /Glide2x.dll (analysis:/Glide2x.dll)  
+2026-12-08 16:15:44 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-12-08 16:22:27 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-08 16:22:27 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/logs/decompile/3Dfx_x86_Glide2x.dll-ghidra.log  
+2026-12-08 16:22:27 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-08 16:22:27 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-12-08 16:22:27 INFO  (ClassSearcher) Searching for classes...  
+2026-12-08 16:22:28 INFO  (ClassSearcher) Class search complete (779 ms)  
+2026-12-08 16:22:28 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-08 16:22:28 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-08 16:22:28 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-08 16:22:28 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-08 16:22:28 INFO  (AnalyzeHeadless) Headless startup complete (1673 ms)  
+2026-12-08 16:22:28 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-12-08 16:22:29 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-12-08 16:22:29 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-08 16:22:29 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
+2026-12-08 16:22:29 INFO  (HeadlessProject) Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
+2026-12-08 16:22:29 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-08 16:22:29 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/3Dfx_x86_Glide2x.dll/analysis  
+2026-12-08 16:22:29 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:22:30 INFO  (ProgramLoader) Using Loader: Portable Executable (PE)  
+2026-12-08 16:22:30 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:windows  
+2026-12-08 16:22:30 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-12-08 16:22:30 INFO  (ProgramLoader) Additional info:
+Loading file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll?MD5=913db084c9ff2b89d5875df6f85d019f...
+------------------------------------------------
+
+Searching 7 paths for library GDI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SHELL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SHLWAPI.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Linking the External Programs of 'Glide2x.dll' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [SHLWAPI.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+------------------------------------------------
+
+  
+2026-12-08 16:22:30 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-08 16:22:30 INFO  (LocalFileSystem) /Glide2x.dll: file deleted (rick)  
+2026-12-08 16:22:30 INFO  (GhidraFileData) Deleted local file Glide2x.dll  
+2026-12-08 16:22:30 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /Glide2x.dll  
+2026-12-08 16:22:31 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:22:31 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn  
+2026-12-08 16:22:31 WARN  (NoReturnFunctionAnalyzer) Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn  
+2026-12-08 16:22:31 INFO  (PdbUniversalAnalyzer) Skipping PDB processing: missing PDB information in program metadata  
+2026-12-08 16:22:41 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
+2026-12-08 16:22:41 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/win32/windows_vs12_32.gdt  
+2026-12-08 16:22:42 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: windows_vs12_32  
+2026-12-08 16:22:49 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.360 secs
+    Apply Data Archives                        0.429 secs
+    Call Convention ID                         0.007 secs
+    Call-Fixup Installer                       0.017 secs
+    Create Address Tables                      0.132 secs
+    Create Address Tables - One Time           0.048 secs
+    Create Function                            0.437 secs
+    Data Reference                             0.068 secs
+    Decompiler Parameter ID                    3.921 secs
+    Decompiler Switch Analysis                 4.541 secs
+    Demangler Microsoft                        0.055 secs
+    Disassemble                                0.954 secs
+    Disassemble Entry Points                   0.718 secs
+    Disassemble Entry Points - One Time        0.006 secs
+    Embedded Media                             0.011 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.733 secs
+    Function Start Pre Search                  0.011 secs
+    Function Start Search                      0.049 secs
+    Function Start Search After Code           0.020 secs
+    Function Start Search After Data           0.028 secs
+    Non-Returning Functions - Discovered       0.150 secs
+    Non-Returning Functions - Known            0.002 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.103 secs
+    Scalar Operand References                  0.597 secs
+    Shared Return Calls                        0.130 secs
+    Stack                                      2.451 secs
+    Subroutine References                      0.069 secs
+    Subroutine References - One Time           0.007 secs
+    Windows x86 PE Exception Handling          0.005 secs
+    Windows x86 PE RTTI Analyzer               0.004 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.012 secs
+    WindowsResourceReference                   0.382 secs
+    X86 Function Callee Purge                  0.133 secs
+    x86 Constant Reference Analyzer            1.969 secs
+-----------------------------------------------------
+     Total Time   18 secs
+-----------------------------------------------------
+  
+2026-12-08 16:22:49 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:22:49 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
+2026-12-08 16:22:49 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RecoverFunctions.java  
+2026-12-08 16:22:49 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-08 16:22:49 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/3Dfx/x86/Glide2x.dll'   
+2026-12-08 16:22:49 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ExportAll.java  
+2026-12-08 16:22:51 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-08 16:22:51 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-08 16:22:52 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-08 16:22:53 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-08 16:22:54 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-08 16:22:54 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-08 16:22:55 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-08 16:22:55 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-08 16:22:56 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-08 16:22:57 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-08 16:22:57 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-08 16:22:58 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-08 16:22:58 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-08 16:22:59 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-08 16:22:59 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-08 16:23:00 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=1594 decompiled=1594 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:23:00 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:23:00 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll  
+2026-12-08 16:23:00 INFO  (LocalFileSystem) /Glide2x.dll: file created (rick)  
+2026-12-08 16:23:00 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /Glide2x.dll (analysis:/Glide2x.dll)  
+2026-12-08 16:23:00 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

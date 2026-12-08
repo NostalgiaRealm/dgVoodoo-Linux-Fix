@@ -17,7 +17,7 @@ void _grTexDetailControl_16(int param_1,int param_2,byte param_3,float param_4)
   
                     /* 0x2160  91  _grTexDetailControl@16
                        0x2160  252  grTexDetailControl */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

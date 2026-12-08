@@ -16,7 +16,7 @@ void _grDrawLine_8_native(ulonglong param_1)
   undefined1 auVar5 [16];
   
   param_1 = param_1 & 0xffffffff;
-  iVar4 = FUN_1001ba50();
+  iVar4 = FUN_1001baf0();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

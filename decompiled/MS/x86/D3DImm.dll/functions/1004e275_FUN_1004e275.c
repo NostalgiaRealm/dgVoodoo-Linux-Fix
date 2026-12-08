@@ -8,7 +8,7 @@
 void FUN_1004e275(int param_1)
 
 {
-  FUN_1004b134(*(void **)(param_1 + 4),0x1005d200);
+  FUN_1004b1ec(*(void **)(param_1 + 4),0x1005e2a0);
   return;
 }
 

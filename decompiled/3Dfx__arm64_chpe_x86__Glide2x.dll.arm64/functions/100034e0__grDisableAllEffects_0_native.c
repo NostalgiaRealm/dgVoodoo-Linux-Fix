@@ -13,7 +13,7 @@ void _grDisableAllEffects_0_native(void)
   bool bVar3;
   int iVar4;
   
-  iVar4 = FUN_1001ba50();
+  iVar4 = FUN_1001baf0();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -25,11 +25,11 @@ void _grDisableAllEffects_0_native(void)
       }
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
-    FUN_1001d7f8(iVar4,4,0,4,0);
-    FUN_1001d930(iVar4,7);
-    FUN_1001d9f0(iVar4,0);
-    FUN_1001d680(iVar4,0);
-    FUN_1001e158(iVar4,0);
+    FUN_1001d898(iVar4,4,0,4,0);
+    FUN_1001d9d0(iVar4,7);
+    FUN_1001da90(iVar4,0);
+    FUN_1001d720(iVar4,0);
+    FUN_1001e1f8(iVar4,0);
     do {
       cVar2 = '\x01';
       bVar3 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);

@@ -8,7 +8,7 @@
 void ValidateVertexShader(void)
 
 {
-  func_0x100b0650();
+  func_0x100b0570();
   return;
 }
 

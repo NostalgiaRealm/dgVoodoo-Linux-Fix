@@ -36,7 +36,7 @@ void FUN_18013d5a0(longlong param_1,int param_2,int param_3,longlong param_4,und
   uVar5 = param_2 - 1;
   uVar20 = (ulonglong)uVar5;
   if (uVar5 < 4) {
-    FUN_180137af0(param_1,0,0,0);
+    FUN_180137ac0(param_1,0,0,0);
     puVar7 = __hybrid_os_arm64x_dispatch_icall;
     lVar1 = param_1 + uVar20 * 8;
     iVar3 = (int)uVar5 >> 3;
@@ -45,7 +45,7 @@ void FUN_18013d5a0(longlong param_1,int param_2,int param_3,longlong param_4,und
       *(undefined8 *)(lVar1 + 0xfc40) = 0;
     }
     else {
-      (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+      (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
       iVar10 = (*extraout_x11)(param_4);
       if (iVar10 == 1) {
         *(longlong *)(lVar1 + 0xfc40) = param_4 + -0x20;
@@ -93,7 +93,7 @@ void FUN_18013d5a0(longlong param_1,int param_2,int param_3,longlong param_4,und
       }
       else {
         param_4 = param_4 + -0xe0;
-        (*(code *)puVar7)(0x180224000);
+        (*(code *)puVar7)(0x180225000);
         (*extraout_x11_00)(param_4,param_5);
         *(longlong *)(lVar1 + 0xfc18) = param_4;
         *(undefined8 *)(lVar1 + 0xfc40) = 0;
@@ -102,9 +102,9 @@ void FUN_18013d5a0(longlong param_1,int param_2,int param_3,longlong param_4,und
           *(byte *)(param_1 + 0xf6bc + (longlong)iVar3) =
                *(byte *)(param_1 + 0xf6bc + (longlong)iVar3) | (byte)(1 << (ulonglong)(uVar5 & 7));
         }
-        (*(code *)puVar7)(0x180224000);
+        (*(code *)puVar7)(0x180225000);
         cVar8 = (*extraout_x11_01)(param_4);
-        (*(code *)puVar7)(0x180224000);
+        (*(code *)puVar7)(0x180225000);
         cVar9 = (*extraout_x11_02)(param_4);
         lVar1 = param_1 + uVar20 * 0x20;
         uVar13 = (uVar20 + 0x2a1) * 0x20;

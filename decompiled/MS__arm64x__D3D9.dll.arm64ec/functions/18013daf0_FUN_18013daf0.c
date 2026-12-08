@@ -26,7 +26,7 @@ int FUN_18013daf0(longlong param_1,longlong param_2,int param_3,undefined8 *para
   
   param_6 = param_6 & 1;
   if (param_6 != 0) {
-    FUN_180137af0(param_1,0,0,0);
+    FUN_180137ac0(param_1,0,0,0);
   }
   uVar5 = *(undefined8 *)(param_2 + 0x20);
   iVar2 = -0x7fffbffb;
@@ -34,7 +34,7 @@ int FUN_18013daf0(longlong param_1,longlong param_2,int param_3,undefined8 *para
   if (param_3 == 9) {
     if (param_5 - 1U < 3) goto LAB_18013db8c;
     auVar7 = (*(code *)__hybrid_os_arm64x_dispatch_icall)
-                       (0x180224000,*(undefined8 *)(*(longlong *)(param_1 + 0xf6d8) + 8),uVar5);
+                       (0x180225000,*(undefined8 *)(*(longlong *)(param_1 + 0xf6d8) + 8),uVar5);
     iVar3 = (*extraout_x11_02)(auVar7._0_8_,auVar7._8_8_,&local_40);
   }
   else {
@@ -48,7 +48,7 @@ int FUN_18013daf0(longlong param_1,longlong param_2,int param_3,undefined8 *para
             puVar1 = (undefined4 *)0x0;
           }
           (*(code *)__hybrid_os_arm64x_dispatch_icall)
-                    (0x180224000,*(undefined8 *)(*(longlong *)(param_1 + 0xf6d8) + 8),uVar5,puVar1,
+                    (0x180225000,*(undefined8 *)(*(longlong *)(param_1 + 0xf6d8) + 8),uVar5,puVar1,
                      uVar6,param_6 ^ 1);
           iVar3 = (*extraout_x11_00)();
           if (iVar3 == 0) {
@@ -61,7 +61,7 @@ int FUN_18013daf0(longlong param_1,longlong param_2,int param_3,undefined8 *para
         }
       }
       else {
-        auVar7 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+        auVar7 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
         iVar3 = (*extraout_x11)(auVar7._0_8_,auVar7._8_8_,param_4,param_5);
         if (iVar3 == 0) {
           return 0;
@@ -77,7 +77,7 @@ int FUN_18013daf0(longlong param_1,longlong param_2,int param_3,undefined8 *para
       puVar1 = (undefined4 *)0x0;
     }
     (*(code *)__hybrid_os_arm64x_dispatch_icall)
-              (0x180224000,*(undefined8 *)(*(longlong *)(param_1 + 0xf6d8) + 8),uVar5,puVar1,uVar6,
+              (0x180225000,*(undefined8 *)(*(longlong *)(param_1 + 0xf6d8) + 8),uVar5,puVar1,uVar6,
                param_6 ^ 1);
     iVar3 = (*extraout_x11_01)();
     local_40 = local_38;

@@ -37,8 +37,8 @@ void grLfbBegin(void)
         uVar6 = DAT_10059768;
         uVar7 = DAT_1005976c;
         iVar8 = DAT_10059764;
-        puVar2 = FUN_10012ab2();
-        bVar1 = FUN_10013ac7(puVar2,uVar4,uVar5,uVar6,uVar7,iVar8,puVar9);
+        puVar2 = FUN_10012af0();
+        bVar1 = FUN_10013b05(puVar2,uVar4,uVar5,uVar6,uVar7,iVar8,puVar9);
         if (CONCAT31(extraout_var,bVar1) != 0) {
           (&DAT_1005977c)[uVar3] = uStack_14;
         }
@@ -50,8 +50,8 @@ void grLfbBegin(void)
         uVar6 = DAT_10059768;
         uVar7 = DAT_1005976c;
         iVar8 = DAT_10059764;
-        puVar2 = FUN_10012ab2();
-        bVar1 = FUN_10013ac7(puVar2,uVar4,uVar5,uVar6,uVar7,iVar8,puVar9);
+        puVar2 = FUN_10012af0();
+        bVar1 = FUN_10013b05(puVar2,uVar4,uVar5,uVar6,uVar7,iVar8,puVar9);
         if (CONCAT31(extraout_var_00,bVar1) != 0) {
           (&DAT_10059770)[uVar3] = uStack_14;
         }

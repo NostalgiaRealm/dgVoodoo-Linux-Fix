@@ -56,7 +56,7 @@ void FUN_10097220(void)
 void GetD3DInterface(void)
 
 {
-  func_0x1004bd90();
+  func_0x1004be10();
   return;
 }
 
@@ -72,7 +72,7 @@ void GetD3DInterface(void)
 void GetD3DVersion(void)
 
 {
-  func_0x1004bd80();
+  func_0x1004be00();
   return;
 }
 

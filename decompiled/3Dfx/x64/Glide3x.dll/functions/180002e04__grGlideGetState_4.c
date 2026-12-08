@@ -12,8 +12,8 @@ void _grGlideGetState_4(undefined8 *param_1)
   
                     /* 0x2e04  44  _grGlideGetState@4
                        0x2e04  144  grGlideGetState */
-  puVar1 = FUN_1800069ac();
-  FUN_180007a08((longlong)puVar1,param_1);
+  puVar1 = FUN_1800069e8();
+  FUN_180007a44((longlong)puVar1,param_1);
   return;
 }
 

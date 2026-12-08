@@ -1,29 +1,36 @@
 /*
  * FUN_14000e340 at 14000e340
- * ulonglong __fastcall FUN_14000e340(longlong param_1, int param_2, LPARAM param_3, LPARAM param_4)
- * Address ranges: 14000e340-14000e3cc
+ * longlong __fastcall FUN_14000e340(longlong * param_1, longlong param_2, undefined8 param_3, undefined8 param_4, ulonglong param_5)
+ * Address ranges: 14000e340-14000e38a
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-ulonglong FUN_14000e340(longlong param_1,int param_2,LPARAM param_3,LPARAM param_4)
+longlong FUN_14000e340(longlong *param_1,longlong param_2,undefined8 param_3,undefined8 param_4,
+                      ulonglong param_5)
 
 {
-  HWND pHVar1;
-  ulonglong uVar2;
-  LRESULT LVar3;
-  ulonglong uVar4;
+  longlong lVar1;
+  uint uVar2;
   
-  pHVar1 = GetDlgItem(*(HWND *)(param_1 + 0x18),param_2);
-  uVar2 = SendMessageA(pHVar1,0x143,0,param_3);
-  if (1 < (int)uVar2 + 2U) {
-    pHVar1 = GetDlgItem(*(HWND *)(param_1 + 0x18),param_2);
-    LVar3 = SendMessageW(pHVar1,0x151,(longlong)(int)uVar2,param_4);
-    uVar4 = 0xffffffff;
-    if (LVar3 != -1) {
-      uVar4 = uVar2 & 0xffffffff;
-    }
-    return uVar4;
+  uVar2 = (uint)(param_5 >> 0x10) & 0xffff;
+  if (uVar2 == 1) {
+                    /* WARNING: Could not recover jumptable at 0x00014000e388. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    lVar1 = (**(code **)*param_1)(param_1,param_5 & 0xffff);
+    return lVar1;
   }
-  return 0xffffffff;
+  if (uVar2 != 4) {
+    if ((uVar2 == 5) && (*(char *)(param_2 + 0x3c) != '\0')) {
+                    /* WARNING: Could not recover jumptable at 0x00014000e36f. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      lVar1 = (**(code **)(*param_1 + 0x10))(param_1,param_5 & 0xffff);
+      return lVar1;
+    }
+    return (param_5 >> 0x18) << 8;
+  }
+                    /* WARNING: Could not recover jumptable at 0x00014000e37d. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  lVar1 = (**(code **)(*param_1 + 8))(param_1,param_5 & 0xffff);
+  return lVar1;
 }
 

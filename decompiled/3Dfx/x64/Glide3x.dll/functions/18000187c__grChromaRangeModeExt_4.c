@@ -14,12 +14,12 @@ void _grChromaRangeModeExt_4(int param_1)
   
                     /* 0x187c  11  _grChromaRangeModeExt@4
                        0x187c  111  grChromaRangeModeExt */
-  pWVar3 = (WNDPROC)FUN_1800069ac();
+  pWVar3 = (WNDPROC)FUN_1800069e8();
   if (pWVar3[100] != (WNDPROC)0x0) {
     LOCK();
     *(int *)(pWVar3 + 0x60) = *(int *)(pWVar3 + 0x60) + 1;
     UNLOCK();
-    bVar2 = FUN_180006754(pWVar3,1);
+    bVar2 = FUN_180006790(pWVar3,1);
     if ((bVar2) &&
        (plVar1 = *(longlong **)(pWVar3 + 0x18), param_1 != *(int *)((longlong)plVar1 + 0x152))) {
       (**(code **)(*plVar1 + 0x270))(plVar1,param_1);

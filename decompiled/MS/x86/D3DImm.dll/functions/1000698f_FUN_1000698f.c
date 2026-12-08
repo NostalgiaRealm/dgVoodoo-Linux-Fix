@@ -13,8 +13,8 @@ undefined4 __fastcall FUN_1000698f(void *param_1)
   undefined4 uVar3;
   uint uVar4;
   
-  FUN_1005c9cc((int *)((int)param_1 + 0x230),0,0x60);
-  piVar2 = FUN_1005c9cc((int *)((int)param_1 + 0x290),0,0x264);
+  FUN_1005cb8c((int *)((int)param_1 + 0x230),0,0x60);
+  piVar2 = FUN_1005cb8c((int *)((int)param_1 + 0x290),0,0x264);
   if (*(int *)((int)param_1 + 4) != 0) {
     uVar4 = 0;
     do {
@@ -26,7 +26,7 @@ undefined4 __fastcall FUN_1000698f(void *param_1)
   uVar4 = 1;
 LAB_100069df:
   do {
-    if ((&UNK_1005dd28)[uVar4] != '\0') {
+    if ((&UNK_1005ed28)[uVar4] != '\0') {
       pcVar1 = *(code **)(**(int **)((int)param_1 + 0x14) + 0x50);
       if (uVar4 == 0x1a) {
         uVar3 = FUN_10005ef9(param_1,*(undefined4 *)((int)param_1 + uVar4 * 4 + 0x290));

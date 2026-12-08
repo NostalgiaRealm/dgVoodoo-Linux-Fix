@@ -12,8 +12,8 @@ undefined4 _grGet_12_native(void)
   ulonglong extraout_x11;
   undefined1 auVar2 [16];
   
-  auVar2 = FUN_1000ae60();
-  uVar1 = FUN_10009c98(auVar2._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar2._8_8_ & 0xffffffff
+  auVar2 = FUN_1000aef8();
+  uVar1 = FUN_10009d30(auVar2._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar2._8_8_ & 0xffffffff
                       );
   return uVar1;
 }

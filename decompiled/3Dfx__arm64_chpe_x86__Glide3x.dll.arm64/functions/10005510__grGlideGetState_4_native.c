@@ -10,8 +10,8 @@ void _grGlideGetState_4_native(ulonglong param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_100093b8(param_1,param_1 & 0xffffffff);
-  FUN_1000aed8(uVar1);
+  uVar1 = FUN_10009450(param_1,param_1 & 0xffffffff);
+  FUN_1000af70(uVar1);
   return;
 }
 

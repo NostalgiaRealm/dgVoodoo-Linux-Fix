@@ -10,8 +10,8 @@ void _grLfbConstantAlpha_4_native(ulonglong param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_1000ae60(param_1,param_1 & 0xff);
-  FUN_1000d280(uVar1);
+  uVar1 = FUN_1000aef8(param_1,param_1 & 0xff);
+  FUN_1000d318(uVar1);
   return;
 }
 

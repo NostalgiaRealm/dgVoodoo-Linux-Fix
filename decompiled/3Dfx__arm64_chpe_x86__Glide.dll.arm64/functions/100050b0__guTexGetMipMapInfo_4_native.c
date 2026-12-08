@@ -15,7 +15,7 @@ int _guTexGetMipMapInfo_4_native(void)
   int iVar5;
   uint extraout_w12;
   
-  iVar4 = FUN_1001beb0();
+  iVar4 = FUN_1001bf40();
   iVar5 = 0;
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);

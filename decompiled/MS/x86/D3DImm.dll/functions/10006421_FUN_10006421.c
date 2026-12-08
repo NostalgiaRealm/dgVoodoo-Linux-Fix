@@ -84,7 +84,7 @@ uint __thiscall FUN_10006421(void *this,int *param_1,int *param_2)
     }
     iVar1 = local_28;
     local_58 = local_28;
-    FUN_1005c9cc((int *)&local_54,0,0x2c);
+    FUN_1005cb8c((int *)&local_54,0,0x2c);
     puVar3 = local_8;
     pvVar2 = local_c;
     if (iVar1 == 0) {

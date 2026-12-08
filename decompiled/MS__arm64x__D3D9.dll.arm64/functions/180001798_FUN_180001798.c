@@ -10,11 +10,11 @@ void FUN_180001798(undefined8 *param_1)
 {
   *param_1 = &PTR_FUN_180230220;
   param_1[0xd04] = &PTR_DAT_1802296c8;
-  thunk_FUN_180102fc0(param_1[0xd05]);
+  thunk_FUN_1801033d0(param_1[0xd05]);
   param_1[0xd05] = 0;
   param_1[0xd06] = 0;
-  thunk_FUN_180102fc0(0);
-  FUN_1800059d8(param_1);
+  thunk_FUN_1801033d0(0);
+  FUN_180005958(param_1);
   return;
 }
 

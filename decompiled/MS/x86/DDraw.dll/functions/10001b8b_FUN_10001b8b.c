@@ -19,7 +19,7 @@ bool FUN_10001b8b(void)
   if (DAT_1006c21c != (int *)0x0) {
     return true;
   }
-  DAT_1006c210 = FUN_1005d3eb();
+  DAT_1006c210 = FUN_1005d5e7();
   if (DAT_1006c210 == (WNDPROC)0x0) {
     return false;
   }
@@ -32,7 +32,7 @@ bool FUN_10001b8b(void)
     if ((iVar6 != 6) && (iVar6 != 5)) goto LAB_10001bf2;
 LAB_10001c07:
     bVar2 = false;
-    DAT_1006c21c = FUN_100441a6(iVar6,(int)(DAT_1006c210 + 0x764));
+    DAT_1006c21c = FUN_10044328(iVar6,(int)(DAT_1006c210 + 0x764));
     if (DAT_1006c21c != (int *)0x0) {
       iVar6 = *DAT_1006c21c;
       pcVar1 = DAT_1006c210 + 0x764;
@@ -54,13 +54,13 @@ LAB_10001c07:
     bVar3 = true;
 LAB_10001bf2:
     bVar2 = false;
-    if ((iVar6 == 0) && (uVar5 = FUN_1005f590(), iVar6 = extraout_ECX, (char)uVar5 != '\0'))
+    if ((iVar6 == 0) && (uVar5 = FUN_1005f7d0(), iVar6 = extraout_ECX, (char)uVar5 != '\0'))
     goto LAB_10001c07;
 LAB_10001c69:
     if (DAT_1006c21c != (int *)0x0) goto LAB_10001cae;
   }
   if (((bVar3) &&
-      (DAT_1006c21c = FUN_10043e90(DAT_1006c21c,DAT_1006c210 + 0x764), DAT_1006c21c != (int *)0x0))
+      (DAT_1006c21c = FUN_10044012(DAT_1006c21c,DAT_1006c210 + 0x764), DAT_1006c21c != (int *)0x0))
      && (cVar4 = (**(code **)(*DAT_1006c21c + 4))(DAT_1006c210 + 0x764,0), cVar4 != '\0')) {
     return true;
   }
@@ -70,7 +70,7 @@ LAB_10001cae:
       (**(code **)*DAT_1006c21c)(1);
     }
     DAT_1006c21c = (int *)0x0;
-    FUN_1005d470((undefined4 *)DAT_1006c210);
+    FUN_1005d66c((undefined4 *)DAT_1006c210);
   }
   return bVar2;
 }

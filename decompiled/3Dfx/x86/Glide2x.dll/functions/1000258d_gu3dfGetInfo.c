@@ -15,9 +15,9 @@ bool gu3dfGetInfo(LPCSTR param_1,uint *param_2)
   int local_10 [3];
   
                     /* 0x258d  102  _gu3dfGetInfo@8 */
-  FUN_10004c70(local_10,param_1);
-  iVar1 = FUN_1000464c(local_10,param_2);
-  FUN_10004cb0(local_10);
+  FUN_10004cb0(local_10,param_1);
+  iVar1 = FUN_1000468f(local_10,param_2);
+  FUN_10004cf0(local_10);
   return iVar1 != 0;
 }
 

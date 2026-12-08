@@ -14,7 +14,7 @@ void FUN_18013c130(longlong param_1,longlong param_2)
   bool bVar4;
   uint uVar5;
   
-  FUN_180137af0(param_1,0,0,0);
+  FUN_180137ac0(param_1,0,0,0);
   if (param_2 == 0) {
     bVar3 = false;
     *(undefined8 *)(param_1 + 0xf7a8) = 0;

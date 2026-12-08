@@ -21,14 +21,14 @@ void FUN_140007c14(longlong param_1,undefined8 param_2,undefined8 param_3,undefi
   }
   else {
     if (uVar1 != 400) {
-      FUN_140024290(local_88,"%d%%",(ulonglong)uVar1,param_4);
+      FUN_140024540(local_88,"%d%%",(ulonglong)uVar1,param_4);
       goto LAB_140007c70;
     }
     pCVar2 = "Full";
   }
-  FUN_140024290(local_88,pCVar2,(ulonglong)uVar1,param_4);
+  FUN_140024540(local_88,pCVar2,(ulonglong)uVar1,param_4);
 LAB_140007c70:
-  FUN_14000e180(param_1,0x400,local_88);
+  FUN_14000e3b0(param_1,0x400,local_88);
   return;
 }
 

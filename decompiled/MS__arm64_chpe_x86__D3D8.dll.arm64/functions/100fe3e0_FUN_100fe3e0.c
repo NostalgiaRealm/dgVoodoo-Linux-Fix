@@ -8,7 +8,7 @@
 void FUN_100fe3e0(undefined4 *param_1)
 
 {
-  *param_1 = &PTR_FUN_1012ad64;
+  *param_1 = &PTR_FUN_1012ad74;
   FUN_100fed00(param_1[0xf]);
   FUN_100fed00(param_1[0xc]);
   FUN_100fed00(param_1[9]);

@@ -17,7 +17,7 @@ void _grGammaCorrectionValue_4_native(void)
   code *extraout_w11;
   undefined4 extraout_s0;
   
-  iVar4 = FUN_1001ba50();
+  iVar4 = FUN_1001baf0();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -31,7 +31,7 @@ void _grGammaCorrectionValue_4_native(void)
     DataMemoryBarrier(2,3);
     piVar6 = (int *)(iVar4 + 0xc);
     iVar4 = 0x1158;
-    FUN_10027138(extraout_s0,extraout_s0,extraout_s0,*piVar6 + 0x1158);
+    FUN_10027200(extraout_s0,extraout_s0,extraout_s0,*piVar6 + 0x1158);
     uVar5 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)(*piVar6,*piVar6 + iVar4);
     (*extraout_w11)(uVar5);
     do {

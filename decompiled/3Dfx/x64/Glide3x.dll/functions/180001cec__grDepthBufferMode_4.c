@@ -12,8 +12,8 @@ void _grDepthBufferMode_4(uint param_1)
   
                     /* 0x1cec  22  _grDepthBufferMode@4
                        0x1cec  122  grDepthBufferMode */
-  puVar1 = FUN_1800069ac();
-  FUN_180008110((longlong)puVar1,param_1);
+  puVar1 = FUN_1800069e8();
+  FUN_180008144((longlong)puVar1,param_1);
   return;
 }
 

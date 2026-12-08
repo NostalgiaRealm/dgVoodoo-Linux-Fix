@@ -11,13 +11,13 @@ undefined4 FUN_10001f95(void)
   uint in_EAX;
   undefined4 uVar1;
   
-  if (DAT_100dea68 == 0) {
-    if (DAT_100dea60 != (HMODULE)0x0) {
-      FreeLibrary(DAT_100dea60);
-      DAT_100dea60 = (HMODULE)0x0;
+  if (DAT_100dfa68 == 0) {
+    if (DAT_100dfa60 != (HMODULE)0x0) {
+      FreeLibrary(DAT_100dfa60);
+      DAT_100dfa60 = (HMODULE)0x0;
     }
-    FUN_1009130d();
-    uVar1 = FUN_10029bbf();
+    FUN_100915c6();
+    uVar1 = FUN_10029bf6();
     return CONCAT31((int3)((uint)uVar1 >> 8),1);
   }
   return in_EAX & 0xffffff00;

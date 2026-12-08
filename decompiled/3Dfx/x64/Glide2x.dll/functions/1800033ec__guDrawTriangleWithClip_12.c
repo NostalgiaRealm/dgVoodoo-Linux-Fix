@@ -12,7 +12,7 @@ void _guDrawTriangleWithClip_12(undefined8 param_1,undefined8 param_2,undefined8
   
                     /* 0x33ec  110  _guDrawTriangleWithClip@12
                        0x33ec  267  guDrawTriangleWithClip */
-  puVar1 = FUN_180015044();
+  puVar1 = FUN_180015084();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

@@ -13,14 +13,14 @@ ulonglong FUN_180001490(uint *param_1,int param_2)
   uint uVar3;
   ulonglong uVar4;
   
-  if ((DAT_18024d8a0 & 1) != 0) {
+  if ((DAT_18024d8b0 & 1) != 0) {
     LOAcquire();
     uVar3 = *param_1;
     *param_1 = uVar3 + param_2;
     LORelease();
     return (ulonglong)(uVar3 + param_2);
   }
-  if (DAT_18024d8a0 != 0) {
+  if (DAT_18024d8b0 != 0) {
     do {
       uVar3 = *param_1;
       cVar1 = '\x01';

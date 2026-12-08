@@ -8,7 +8,7 @@
 void CompleteCreateSysmemSurface(void)
 
 {
-  func_0x10040390();
+  func_0x10040460();
   return;
 }
 

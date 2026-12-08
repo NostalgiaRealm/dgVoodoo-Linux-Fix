@@ -15,8 +15,8 @@ void grSplash(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined
   undefined *this;
   
                     /* 0x1c30  60  _grSplash@20 */
-  this = FUN_10012760();
-  FUN_1001536d(this,param_1,param_2,param_3,param_4,param_5);
+  this = FUN_100127a0();
+  FUN_100153ad(this,param_1,param_2,param_3,param_4,param_5);
   return;
 }
 

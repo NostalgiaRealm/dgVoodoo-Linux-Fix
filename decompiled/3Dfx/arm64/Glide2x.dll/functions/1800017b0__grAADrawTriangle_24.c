@@ -14,12 +14,12 @@ void _grAADrawTriangle_24
   
                     /* 0x17b0  9  _grAADrawTriangle@24
                        0x17b0  166  grAADrawTriangle */
-  lVar1 = FUN_180016878();
+  lVar1 = FUN_180016928();
   if (*(char *)(lVar1 + 100) != '\0') {
-    FUN_1800608b0((uint *)(lVar1 + 0x60));
+    FUN_1800609c0((uint *)(lVar1 + 0x60));
     (**(code **)(**(longlong **)(lVar1 + 0x18) + 0x230))
               (*(longlong **)(lVar1 + 0x18),param_1,param_2,param_3,param_4,param_5,param_6);
-    FUN_1800608a0((uint *)(lVar1 + 0x60));
+    FUN_1800609b0((uint *)(lVar1 + 0x60));
   }
   return;
 }

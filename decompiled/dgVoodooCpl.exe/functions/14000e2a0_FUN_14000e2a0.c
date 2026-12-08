@@ -1,30 +1,39 @@
 /*
  * FUN_14000e2a0 at 14000e2a0
- * ulonglong __fastcall FUN_14000e2a0(longlong param_1, undefined8 param_2, undefined8 param_3, LPARAM param_4, LPARAM param_5)
+ * longlong __fastcall FUN_14000e2a0(longlong * param_1, longlong param_2, int param_3, undefined8 param_4, ulonglong param_5)
  * Address ranges: 14000e2a0-14000e33f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-ulonglong FUN_14000e2a0(longlong param_1,undefined8 param_2,undefined8 param_3,LPARAM param_4,
-                       LPARAM param_5)
+longlong FUN_14000e2a0(longlong *param_1,longlong param_2,int param_3,undefined8 param_4,
+                      ulonglong param_5)
 
 {
-  HWND pHVar1;
-  ulonglong uVar2;
-  LRESULT LVar3;
-  ulonglong uVar4;
+  uint uVar1;
+  HWND hWnd;
+  longlong lVar2;
   
-  pHVar1 = GetDlgItem(*(HWND *)(param_1 + 0x18),0x402);
-  uVar2 = SendMessageW(pHVar1,0x14a,0,param_4);
-  if (1 < (int)uVar2 + 2U) {
-    pHVar1 = GetDlgItem(*(HWND *)(param_1 + 0x18),0x402);
-    LVar3 = SendMessageW(pHVar1,0x151,(longlong)(int)uVar2,param_5);
-    uVar4 = 0xffffffff;
-    if (LVar3 != -1) {
-      uVar4 = uVar2 & 0xffffffff;
-    }
-    return uVar4;
+  if ((short)(param_5 >> 0x10) != 0) {
+    return (param_5 >> 0x18) << 8;
   }
-  return 0xffffffff;
+  hWnd = GetDlgItem(*(HWND *)(param_2 + 0x18),param_3);
+  uVar1 = GetWindowLongW(hWnd,-0x10);
+  uVar1 = uVar1 & 0xf;
+  if ((uVar1 != 2) && (uVar1 != 3)) {
+    if ((uVar1 != 4) && (uVar1 != 9)) {
+                    /* WARNING: Could not recover jumptable at 0x00014000e311. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      lVar2 = (**(code **)*param_1)(param_1,param_3);
+      return lVar2;
+    }
+                    /* WARNING: Could not recover jumptable at 0x00014000e326. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    lVar2 = (**(code **)(*param_1 + 0x10))(param_1,param_3);
+    return lVar2;
+  }
+                    /* WARNING: Could not recover jumptable at 0x00014000e33c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  lVar2 = (**(code **)(*param_1 + 8))(param_1,param_3);
+  return lVar2;
 }
 

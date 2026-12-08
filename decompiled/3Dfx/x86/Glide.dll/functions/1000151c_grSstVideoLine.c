@@ -16,7 +16,7 @@ undefined4 grSstVideoLine(void)
   undefined4 uVar3;
   
                     /* 0x151c  84  _grSstVideoLine@0 */
-  puVar2 = FUN_10012ab2();
+  puVar2 = FUN_10012af0();
   uVar3 = 0;
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);

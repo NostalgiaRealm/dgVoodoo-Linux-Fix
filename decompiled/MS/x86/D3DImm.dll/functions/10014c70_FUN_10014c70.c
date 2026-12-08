@@ -124,7 +124,7 @@ void __fastcall FUN_10014c70(int param_1)
             if ((int)((ulonglong)lVar4 >> 0x20) != 0) {
               SVar9 = 0xffffffff;
             }
-            local_14 = FUN_1005c789(SVar9);
+            local_14 = FUN_1005c949(SVar9);
             if (local_14 != 0) {
               uVar14 = 0;
               if (*(int *)(local_8 + 0x3a0) != 0) {
@@ -168,7 +168,7 @@ void __fastcall FUN_10014c70(int param_1)
                   uVar18 = local_18;
                 } while (uVar14 < *(uint *)(local_8 + 0x3a0));
               }
-              thunk_FUN_1005c76c((LPVOID)*piVar11);
+              thunk_FUN_1005c92c((LPVOID)*piVar11);
               *piVar11 = local_14;
               *(int *)(local_8 + 0x3a0) = *(int *)(local_8 + 0x3a0) << 1;
             }
@@ -231,9 +231,9 @@ void __fastcall FUN_10014c70(int param_1)
           *(undefined4 *)(iVar17 + 0x30) = uStack_34;
           *(undefined4 *)(iVar17 + 0x34) = uStack_30;
           *(undefined4 *)(iVar17 + 0x38) = local_2c;
-          piVar10 = (int *)FUN_1005c755(0x2d0);
+          piVar10 = (int *)FUN_1005c915(0x2d0);
           if (piVar10 != (int *)0x0) {
-            FUN_1005c9cc(piVar10,0,0x2d0);
+            FUN_1005cb8c(piVar10,0,0x2d0);
           }
           *(int **)(*piVar11 + 0x3c + iVar8) = piVar10;
           *(int *)(local_8 + 0x3a4) = *(int *)(local_8 + 0x3a4) + 1;
@@ -308,9 +308,9 @@ void __fastcall FUN_10014c70(int param_1)
     LeaveCriticalSection((LPCRITICAL_SECTION)(iVar17 + 0x4a0));
     iVar8 = local_c;
     *(undefined4 *)(local_c + 0x1d74) = 0;
-    thunk_FUN_1005c76c(*(LPVOID *)(local_c + 0x1c));
+    thunk_FUN_1005c92c(*(LPVOID *)(local_c + 0x1c));
     *(undefined4 *)(iVar8 + 0x1c) = 0;
-    thunk_FUN_1005c76c(*(LPVOID *)(iVar8 + 0x18));
+    thunk_FUN_1005c92c(*(LPVOID *)(iVar8 + 0x18));
     piVar11 = *(int **)(iVar8 + 0x1d50);
     *(undefined4 *)(iVar8 + 0x18) = 0;
     if (piVar11 != (int *)0x0) {

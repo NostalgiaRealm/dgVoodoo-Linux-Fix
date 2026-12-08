@@ -1,36 +1,22 @@
 /*
  * FUN_100579eb at 100579eb
- * undefined __fastcall FUN_100579eb(uint param_1, int * param_2)
- * Address ranges: 100579eb-10057a90
+ * uint __fastcall FUN_100579eb(uint param_1, byte param_2, uint param_3, int param_4, uint param_5, uint param_6, uint param_7)
+ * Address ranges: 100579eb-10057a48
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __fastcall FUN_100579eb(uint param_1,int *param_2)
+uint __fastcall
+FUN_100579eb(uint param_1,byte param_2,uint param_3,int param_4,uint param_5,uint param_6,
+            uint param_7)
 
 {
-  int iVar1;
+  uint uVar1;
   
-  if (param_1 < 0x10041) {
-    if (((param_1 == 0x10040) || (param_1 == 0x40)) || (param_1 == 0x41)) goto LAB_10057a5c;
-    iVar1 = param_1 - 0x50;
+  uVar1 = (uint)(param_4 == 1);
+  if (param_4 == 4) {
+    uVar1 = 2;
   }
-  else {
-    if (param_1 == 0x10050) goto LAB_10057a5c;
-    if (param_1 == 0x10051) goto LAB_10057a10;
-    iVar1 = param_1 - 0x20050;
-  }
-  if (iVar1 != 0) {
-    if (iVar1 != 1) {
-      return;
-    }
-LAB_10057a10:
-    FUN_100577d6(8,0xe4,3,4,0,0,0);
-    FUN_10057663(param_2,7);
-    return;
-  }
-LAB_10057a5c:
-  FUN_100577d6(8,0xe4,2,4,0,0,0);
-  FUN_10057663(param_2,4);
-  return;
+  return ((((((param_7 & 3) << 3 | param_6 & 3) << 3 | param_5 & 3) << 2 | param_3 & 3) << 8 |
+          param_1 & 0xff) << 8 | param_2 & 3) << 4 | uVar1 | 8;
 }
 

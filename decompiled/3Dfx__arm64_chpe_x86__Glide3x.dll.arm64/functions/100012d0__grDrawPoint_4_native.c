@@ -19,7 +19,7 @@ void _grDrawPoint_4_native(ulonglong param_1,undefined8 param_2)
   code *extraout_w11;
   
   uVar6 = param_1 & 0xffffffff;
-  iVar4 = FUN_100093b8(param_1,param_2,uVar6);
+  iVar4 = FUN_10009450(param_1,param_2,uVar6);
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -32,7 +32,7 @@ void _grDrawPoint_4_native(ulonglong param_1,undefined8 param_2)
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
     piVar7 = (int *)(iVar4 + 0xc);
-    FUN_1000c798(*piVar7);
+    FUN_1000c830(*piVar7);
     puVar8 = (undefined4 *)(*piVar7 + 0x294);
     uVar5 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
     (*extraout_w11)(uVar5,*puVar8,uVar6 & 0xffffffff);

@@ -60,9 +60,9 @@ FUN_10001877(int *param_1,uint param_2,uint param_3,uint param_4,uint param_5,in
   iVar6 = uVar9 * 3;
   bVar7 = 0;
   local_c = 0;
-  local_24 = (uint)(char)(&UNK_100d484c)[iVar6];
-  local_2c = (uint)(char)(&UNK_100d484d)[iVar6];
-  cVar1 = (&UNK_100d484e)[iVar6];
+  local_24 = (uint)(char)(&UNK_100d584c)[iVar6];
+  local_2c = (uint)(char)(&UNK_100d584d)[iVar6];
+  cVar1 = (&UNK_100d584e)[iVar6];
   local_1c = param_3 & 3;
   if (local_1c == 3) {
     bVar7 = 0x48;
@@ -159,7 +159,7 @@ LAB_10001a4d:
   do {
     uVar13 = __aullshr((char)uVar10 * '\x04' + 0x14,param_4);
     if ((uVar13 & 0xf) != 0) {
-      bVar7 = (&DAT_100d4847)[(uint)uVar13 & 0xf];
+      bVar7 = (&DAT_100d5847)[(uint)uVar13 & 0xf];
       if ((bVar7 == 0xf) && ((byte)local_c != 0)) {
         local_4c[uVar9] = (byte)local_c;
         uVar9 = uVar9 + 1;

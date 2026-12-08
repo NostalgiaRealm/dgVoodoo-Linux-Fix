@@ -21,7 +21,7 @@ void _guTexDownloadMipMapLevel_12(uint param_1,uint param_2,longlong *param_3)
                     /* 0x3318  136  _guTexDownloadMipMapLevel@12
                        0x3318  297  guTexDownloadMipMapLevel */
   uVar8 = (ulonglong)param_1;
-  puVar6 = FUN_180015384();
+  puVar6 = FUN_1800153c4();
   if (puVar6[100] != '\0') {
     LOCK();
     *(int *)(puVar6 + 0x60) = *(int *)(puVar6 + 0x60) + 1;
@@ -45,8 +45,8 @@ void _guTexDownloadMipMapLevel_12(uint param_1,uint param_2,longlong *param_3)
         uVar7 = *(uint *)(lVar9 + 0x10 + lVar4);
         uVar2 = *(uint *)(lVar9 + 0x50 + lVar4);
         uVar3 = *(uint *)(lVar9 + 0x20 + lVar4);
-        uVar5 = FUN_180017d78(uVar2,param_2,param_2,uVar7,uVar3);
-        FUN_1800175f0((longlong)puVar6,iVar1,*(uint *)(lVar9 + 0x54 + lVar4),param_2,
+        uVar5 = FUN_180017db0(uVar2,param_2,param_2,uVar7,uVar3);
+        FUN_180017628((longlong)puVar6,iVar1,*(uint *)(lVar9 + 0x54 + lVar4),param_2,
                       *(uint *)(lVar9 + 0x48 + lVar4),uVar7,uVar3,uVar2,(undefined8 *)*param_3);
         *param_3 = *param_3 + (ulonglong)uVar5;
       }

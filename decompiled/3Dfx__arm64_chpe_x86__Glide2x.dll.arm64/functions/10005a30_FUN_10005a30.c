@@ -9,7 +9,7 @@ undefined8 FUN_10005a30(undefined4 param_1,int param_2)
 
 {
   if (param_2 == 0) {
-    FUN_10008018();
+    FUN_100080b0();
   }
   else if (param_2 == 1) {
     DAT_1009f7ac = param_1;

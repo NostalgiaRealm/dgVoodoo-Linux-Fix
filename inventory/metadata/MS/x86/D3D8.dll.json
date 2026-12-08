@@ -1,7 +1,7 @@
 {
   "path": "MS/x86/D3D8.dll",
-  "source_sha256": "5378acb402918882dd341d4c0e4540d4275e30466c49e898798f64cd8460cd0d",
-  "prepared_sha256": "5378acb402918882dd341d4c0e4540d4275e30466c49e898798f64cd8460cd0d",
+  "source_sha256": "2192b07edd5ad11e7e63a9139e4b11223b59b4cb9d77dd4eb803ac6f114357a8",
+  "prepared_sha256": "2192b07edd5ad11e7e63a9139e4b11223b59b4cb9d77dd4eb803ac6f114357a8",
   "format": "PE32",
   "architecture": "x86",
   "machine": 332,
@@ -9,12 +9,12 @@
   "is_dll": true,
   "managed_cli": false,
   "image_base": 268435456,
-  "entry_point_rva": 711197,
-  "entry_point_va": 269146653,
+  "entry_point_rva": 712061,
+  "entry_point_va": 269147517,
   "size_of_image": 1527808,
-  "pe_timestamp": 1789416849,
+  "pe_timestamp": 1793042405,
   "checksum_header": 0,
-  "checksum_calculated": 1555773,
+  "checksum_calculated": 1520811,
   "subsystem": 2,
   "characteristics": 8450,
   "dll_characteristics": 320,
@@ -24,15 +24,15 @@
       "name_hex": "2e74657874000000",
       "rva": 4096,
       "va": 268439552,
-      "virtual_size": 709609,
+      "virtual_size": 710473,
       "raw_offset": 1024,
-      "raw_size": 709632,
+      "raw_size": 710656,
       "characteristics": 1610612768,
       "readable": true,
       "writable": false,
       "executable": true,
-      "entropy": 6.591849,
-      "raw_sha256": "fd73451432258eea506600024fb594cb7f1b6369026dd823ac2531f87530398c"
+      "entropy": 6.590473,
+      "raw_sha256": "1b4034e502cd7f55c75cabc0e8bab06d37f442ef3beac787d19f27dd60bc4d33"
     },
     {
       "name": ".rdata",
@@ -40,14 +40,14 @@
       "rva": 716800,
       "va": 269152256,
       "virtual_size": 32726,
-      "raw_offset": 710656,
+      "raw_offset": 711680,
       "raw_size": 32768,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 4.927334,
-      "raw_sha256": "776dd69b2e03fcdaae83ec934a0fa91cdd77fa7ef51c5d376c7ec9760ef7c66c"
+      "entropy": 4.923697,
+      "raw_sha256": "65822ea0b5fc1e3fb2d76c57dbe2d5cbac2d4e1515abd3e6819a23c562380a00"
     },
     {
       "name": ".data",
@@ -55,14 +55,14 @@
       "rva": 749568,
       "va": 269185024,
       "virtual_size": 33216,
-      "raw_offset": 743424,
+      "raw_offset": 744448,
       "raw_size": 12800,
       "characteristics": 3221225536,
       "readable": true,
       "writable": true,
       "executable": false,
-      "entropy": 2.555882,
-      "raw_sha256": "d6437c60f3f19571ced435b99dcfa297cc99d81980ab8eae9611ac24bf0cdee1"
+      "entropy": 2.554547,
+      "raw_sha256": "cc674560cb547351d563d4639c02b01d6dfa33931fd191f08c124f3fcf33002f"
     },
     {
       "name": ".rsrc",
@@ -70,29 +70,29 @@
       "rva": 786432,
       "va": 269221888,
       "virtual_size": 721912,
-      "raw_offset": 756224,
+      "raw_offset": 757248,
       "raw_size": 721920,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 3.222571,
-      "raw_sha256": "4cae70b1586241a6cc77a2fb831df1671de727f77870b9344dc5674ea22fd35f"
+      "entropy": 3.222555,
+      "raw_sha256": "a94a301e5a0e3c87b04968807f02f387a96ecb0a60e2732330aa631ea1347dd3"
     },
     {
       "name": ".reloc",
       "name_hex": "2e72656c6f630000",
       "rva": 1511424,
       "va": 269946880,
-      "virtual_size": 14508,
-      "raw_offset": 1478144,
+      "virtual_size": 14496,
+      "raw_offset": 1479168,
       "raw_size": 14848,
       "characteristics": 1107296320,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 6.569298,
-      "raw_sha256": "d9de57e521375bec08496fdab09b88d8efd208521f6ed5cccc76f2e9e94c85a5"
+      "entropy": 6.575571,
+      "raw_sha256": "1b4bb1ee81ffac8a55ac2091b0945034f68dcfdf651f36c1a5bbe547a3778e56"
     }
   ],
   "imports": [
@@ -286,13 +286,13 @@
           "hint": 0
         },
         {
-          "name": "VirtualFree",
+          "name": "SignalObjectAndWait",
           "ordinal": null,
           "iat_va": 269152440,
           "hint": 0
         },
         {
-          "name": "TerminateThread",
+          "name": "VirtualFree",
           "ordinal": null,
           "iat_va": 269152444,
           "hint": 0
@@ -496,7 +496,7 @@
           "hint": 0
         },
         {
-          "name": "SignalObjectAndWait",
+          "name": "TerminateThread",
           "ordinal": null,
           "iat_va": 269152580,
           "hint": 0
@@ -1140,29 +1140,29 @@
     {
       "name": "DebugSetMute",
       "ordinal": 1,
-      "rva": 501311,
-      "va": 268936767,
+      "rva": 501781,
+      "va": 268937237,
       "forwarder": null
     },
     {
       "name": "Direct3DCreate8",
       "ordinal": 2,
-      "rva": 501296,
-      "va": 268936752,
+      "rva": 501766,
+      "va": 268937222,
       "forwarder": null
     },
     {
       "name": "ValidatePixelShader",
       "ordinal": 3,
-      "rva": 501342,
-      "va": 268936798,
+      "rva": 501812,
+      "va": 268937268,
       "forwarder": null
     },
     {
       "name": "ValidateVertexShader",
       "ordinal": 4,
-      "rva": 501368,
-      "va": 268936824,
+      "rva": 501838,
+      "va": 268937294,
       "forwarder": null
     }
   ],
@@ -1197,7 +1197,7 @@
     {
       "name": "IMAGE_DIRECTORY_ENTRY_BASERELOC",
       "rva": 1511424,
-      "size": 14508
+      "size": 14496
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_DEBUG",

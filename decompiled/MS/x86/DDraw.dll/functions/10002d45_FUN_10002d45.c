@@ -18,7 +18,7 @@ undefined4 FUN_10002d45(int *param_1)
     uVar3 = 0;
     if (DAT_1006c2a4 != 0) {
       do {
-        cVar2 = FUN_10004e50(*(void **)(DAT_1006c2a0 + uVar3 * 4),*(uint *)(*piVar1 + 0x18));
+        cVar2 = FUN_10004f70(*(void **)(DAT_1006c2a0 + uVar3 * 4),*(uint *)(*piVar1 + 0x18));
         if (cVar2 != '\0') {
           LeaveCriticalSection(DAT_1006c254);
           return 0xffffffff;

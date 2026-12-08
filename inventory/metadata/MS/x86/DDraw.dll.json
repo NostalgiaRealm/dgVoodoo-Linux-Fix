@@ -1,7 +1,7 @@
 {
   "path": "MS/x86/DDraw.dll",
-  "source_sha256": "2ed78bef2eb5935f81a122d8cf5707516d5b6c65094c51b253b6569fadd96454",
-  "prepared_sha256": "2ed78bef2eb5935f81a122d8cf5707516d5b6c65094c51b253b6569fadd96454",
+  "source_sha256": "7e7c4a8ece3f5e5067fc60f078c40bd0ad46839150f352e4741028d69e25f7d0",
+  "prepared_sha256": "7e7c4a8ece3f5e5067fc60f078c40bd0ad46839150f352e4741028d69e25f7d0",
   "format": "PE32",
   "architecture": "x86",
   "machine": 332,
@@ -9,12 +9,12 @@
   "is_dll": true,
   "managed_cli": false,
   "image_base": 268435456,
-  "entry_point_rva": 396500,
-  "entry_point_va": 268831956,
+  "entry_point_rva": 397284,
+  "entry_point_va": 268832740,
   "size_of_image": 933888,
-  "pe_timestamp": 1789416826,
+  "pe_timestamp": 1793042389,
   "checksum_header": 0,
-  "checksum_calculated": 929549,
+  "checksum_calculated": 939531,
   "subsystem": 2,
   "characteristics": 8450,
   "dll_characteristics": 320,
@@ -24,15 +24,15 @@
       "name_hex": "2e74657874000000",
       "rva": 4096,
       "va": 268439552,
-      "virtual_size": 396099,
+      "virtual_size": 396883,
       "raw_offset": 1024,
-      "raw_size": 396288,
+      "raw_size": 397312,
       "characteristics": 1610612768,
       "readable": true,
       "writable": false,
       "executable": true,
-      "entropy": 6.561766,
-      "raw_sha256": "ed62b8aad7021b677e47ede7272c051d0594c61a3e2b6ea4438bc10246f56c3f"
+      "entropy": 6.558746,
+      "raw_sha256": "a173bd7ae25af14958e3532126a14fc809584c7ae1d0d0b487afd7161feca376"
     },
     {
       "name": ".rdata",
@@ -40,14 +40,14 @@
       "rva": 401408,
       "va": 268836864,
       "virtual_size": 25910,
-      "raw_offset": 397312,
+      "raw_offset": 398336,
       "raw_size": 26112,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 5.292118,
-      "raw_sha256": "36d5ad11dacad61e9df6058e6392b84b01ee59c4818c39274f099b34e4117214"
+      "entropy": 5.303253,
+      "raw_sha256": "dbe16b28898b1b8769cbdb64d3ca6733c3d18516415a8447bd5fca5de23901d0"
     },
     {
       "name": ".data",
@@ -55,14 +55,14 @@
       "rva": 430080,
       "va": 268865536,
       "virtual_size": 31676,
-      "raw_offset": 423424,
+      "raw_offset": 424448,
       "raw_size": 12800,
       "characteristics": 3221225536,
       "readable": true,
       "writable": true,
       "executable": false,
-      "entropy": 1.970279,
-      "raw_sha256": "18591e852673933e93ca5fc64c4f4ee5b76b49dacc7cef060b3eb5268dc2e8f2"
+      "entropy": 1.969818,
+      "raw_sha256": "c810ef8b18212168fa8088054ff7a041e7362be7da9faab41dba63408d8010ed"
     },
     {
       "name": ".rsrc",
@@ -70,29 +70,29 @@
       "rva": 462848,
       "va": 268898304,
       "virtual_size": 457720,
-      "raw_offset": 436224,
+      "raw_offset": 437248,
       "raw_size": 457728,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 3.29447,
-      "raw_sha256": "42a30c1962adde2b3c609e2941087d8ec43cea4bcb52242049a5c74b1936bd05"
+      "entropy": 3.294447,
+      "raw_sha256": "bcb152dfa1124ff3ffae23c8cbb2f73a2e94df3faf9d4281423b95bd6c8cbdb4"
     },
     {
       "name": ".reloc",
       "name_hex": "2e72656c6f630000",
       "rva": 921600,
       "va": 269357056,
-      "virtual_size": 11304,
-      "raw_offset": 893952,
+      "virtual_size": 11316,
+      "raw_offset": 894976,
       "raw_size": 11776,
       "characteristics": 1107296320,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 6.557486,
-      "raw_sha256": "682ce01c4d11178ff6c657ace9240c8d5b49d3f65f1dba9b748ccff323a4aa19"
+      "entropy": 6.557722,
+      "raw_sha256": "134b03d9717e6b107f0d56a0a64132744b9727885898e084e7a17554e195fddb"
     }
   ],
   "imports": [
@@ -238,13 +238,13 @@
           "hint": 0
         },
         {
-          "name": "CreateEventA",
+          "name": "GetCurrentProcess",
           "ordinal": null,
           "iat_va": 268837056,
           "hint": 0
         },
         {
-          "name": "GetProcessAffinityMask",
+          "name": "CreateEventA",
           "ordinal": null,
           "iat_va": 268837060,
           "hint": 0
@@ -502,7 +502,7 @@
           "hint": 0
         },
         {
-          "name": "GetCurrentProcess",
+          "name": "GetProcessAffinityMask",
           "ordinal": null,
           "iat_va": 268837232,
           "hint": 0
@@ -1254,106 +1254,106 @@
     {
       "name": "AcquireDDThreadLock",
       "ordinal": 1,
-      "rva": 167309,
-      "va": 268602765,
+      "rva": 167687,
+      "va": 268603143,
       "forwarder": null
     },
     {
       "name": "CompleteCreateSysmemSurface",
       "ordinal": 2,
-      "rva": 167447,
-      "va": 268602903,
+      "rva": 167825,
+      "va": 268603281,
       "forwarder": null
     },
     {
       "name": "D3DParseUnknownCommand",
       "ordinal": 3,
-      "rva": 167485,
-      "va": 268602941,
+      "rva": 167863,
+      "va": 268603319,
       "forwarder": null
     },
     {
       "name": "DDInternalLock",
       "ordinal": 4,
-      "rva": 167371,
-      "va": 268602827,
+      "rva": 167749,
+      "va": 268603205,
       "forwarder": null
     },
     {
       "name": "DDInternalUnlock",
       "ordinal": 5,
-      "rva": 167409,
-      "va": 268602865,
+      "rva": 167787,
+      "va": 268603243,
       "forwarder": null
     },
     {
       "name": "DirectDrawCreate",
       "ordinal": 6,
-      "rva": 166873,
-      "va": 268602329,
+      "rva": 167251,
+      "va": 268602707,
       "forwarder": null
     },
     {
       "name": "DirectDrawCreateClipper",
       "ordinal": 7,
-      "rva": 166995,
-      "va": 268602451,
+      "rva": 167373,
+      "va": 268602829,
       "forwarder": null
     },
     {
       "name": "DirectDrawCreateEx",
       "ordinal": 8,
-      "rva": 166920,
-      "va": 268602376,
+      "rva": 167298,
+      "va": 268602754,
       "forwarder": null
     },
     {
       "name": "DirectDrawEnumerateA",
       "ordinal": 9,
-      "rva": 167173,
-      "va": 268602629,
+      "rva": 167551,
+      "va": 268603007,
       "forwarder": null
     },
     {
       "name": "DirectDrawEnumerateExA",
       "ordinal": 10,
-      "rva": 167191,
-      "va": 268602647,
+      "rva": 167569,
+      "va": 268603025,
       "forwarder": null
     },
     {
       "name": "DirectDrawEnumerateExW",
       "ordinal": 11,
-      "rva": 167254,
-      "va": 268602710,
+      "rva": 167632,
+      "va": 268603088,
       "forwarder": null
     },
     {
       "name": "DirectDrawEnumerateW",
       "ordinal": 12,
-      "rva": 167213,
-      "va": 268602669,
+      "rva": 167591,
+      "va": 268603047,
       "forwarder": null
     },
     {
       "name": "DllCanUnloadNow",
       "ordinal": 13,
-      "rva": 167562,
-      "va": 268603018,
+      "rva": 167940,
+      "va": 268603396,
       "forwarder": null
     },
     {
       "name": "DllGetClassObject",
       "ordinal": 14,
-      "rva": 167523,
-      "va": 268602979,
+      "rva": 167901,
+      "va": 268603357,
       "forwarder": null
     },
     {
       "name": "ReleaseDDThreadLock",
       "ordinal": 15,
-      "rva": 167340,
-      "va": 268602796,
+      "rva": 167718,
+      "va": 268603174,
       "forwarder": null
     }
   ],
@@ -1388,7 +1388,7 @@
     {
       "name": "IMAGE_DIRECTORY_ENTRY_BASERELOC",
       "rva": 921600,
-      "size": 11304
+      "size": 11316
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_DEBUG",

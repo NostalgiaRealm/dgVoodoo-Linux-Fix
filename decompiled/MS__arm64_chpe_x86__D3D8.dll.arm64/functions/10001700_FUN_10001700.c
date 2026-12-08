@@ -31,7 +31,7 @@ byte FUN_10001700(int param_1)
   }
   puVar1 = (undefined4 *)(param_1 + 100);
   (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-  uVar5 = (*extraout_w11)(uVar6,&DAT_10129030);
+  uVar5 = (*extraout_w11)(uVar6,&DAT_10129040);
   uVar9 = 0;
   while( true ) {
     if (uVar5 <= uVar9) {
@@ -58,8 +58,8 @@ byte FUN_10001700(int param_1)
       return 0;
     }
     (*pcVar3)();
-    local_50[0] = (*extraout_w11_00)(uVar6,&DAT_10129030,uVar9);
-    if ((local_50[0] == 0) || (uVar7 = FUN_10006490(puVar1,local_50), (uVar7 & 1) == 0)) break;
+    local_50[0] = (*extraout_w11_00)(uVar6,&DAT_10129040,uVar9);
+    if ((local_50[0] == 0) || (uVar7 = FUN_10006520(puVar1,local_50), (uVar7 & 1) == 0)) break;
     uVar9 = uVar9 + 1;
   }
   return 0;

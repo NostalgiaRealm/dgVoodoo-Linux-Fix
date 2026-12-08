@@ -15,7 +15,7 @@ void grAlphaTestReferenceValue(undefined4 param_1)
   undefined *puVar2;
   
                     /* 0x164a  8  _grAlphaTestReferenceValue@4 */
-  puVar2 = FUN_10005411();
+  puVar2 = FUN_10005454();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

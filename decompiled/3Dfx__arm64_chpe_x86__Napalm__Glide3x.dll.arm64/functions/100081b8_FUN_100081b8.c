@@ -15,7 +15,7 @@ undefined8 FUN_100081b8(int param_1,char param_2)
     (*(code *)PTR_FUN_100a800c)(*(undefined4 *)(param_1 + 0x33c));
     *(undefined8 *)(param_1 + 0x338) = 0;
     if (param_2 != '\0') {
-      FUN_10083b40(param_1 + 0x54c,param_1 + 0x340,0x20c);
+      FUN_10083c20(param_1 + 0x54c,param_1 + 0x340,0x20c);
       *(undefined1 *)(param_1 + 0x759) = 1;
       return 1;
     }

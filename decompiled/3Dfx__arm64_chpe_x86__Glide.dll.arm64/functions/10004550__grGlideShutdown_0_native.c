@@ -3,7 +3,7 @@
  * undefined _grGlideShutdown@0_native(void)
  * Address ranges: 10004550-10004553
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Thunk: forwards to FUN_10008178
+ * Thunk: forwards to FUN_10008210
  */
 
 void _grGlideShutdown_0_native(void)
@@ -24,7 +24,7 @@ void _grGlideShutdown_0_native(void)
   code *extraout_w11_04;
   code *extraout_w11_05;
   
-  iVar5 = FUN_1001beb0();
+  iVar5 = FUN_1001bf40();
   *(undefined1 *)(iVar5 + 0x3d) = 1;
   pcVar3 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
   if (*(char *)(iVar5 + 0x3c) != '\0') {
@@ -51,11 +51,11 @@ void _grGlideShutdown_0_native(void)
     }
     bVar4 = false;
     if ((*(int *)(*piVar1 + 0x94) != 0) &&
-       (iVar7 = FUN_10007848(*(undefined4 *)(iVar5 + 0x1c),*(int *)(*piVar1 + 0x94)), iVar7 != 0)) {
+       (iVar7 = FUN_10007868(*(undefined4 *)(iVar5 + 0x1c),*(int *)(*piVar1 + 0x94)), iVar7 != 0)) {
       bVar4 = *(int *)(iVar7 + 0x24) != 0;
     }
-    FUN_10026bb0(iVar5,0,0);
-    FUN_10027030(iVar5,*(undefined4 *)(*piVar1 + 0x94));
+    FUN_10026c40(iVar5,0,0);
+    FUN_100270e8(iVar5,*(undefined4 *)(*piVar1 + 0x94));
     uVar6 = (*pcVar3)();
     (*extraout_w11_01)(uVar6);
     if (*(int *)(iVar5 + 0x20) != 0) {
@@ -67,7 +67,7 @@ void _grGlideShutdown_0_native(void)
       }
       *(int *)(iVar5 + 0x20) = 0;
     }
-    FUN_10007360(*(int *)(iVar5 + 0x1c));
+    FUN_10007370(*(int *)(iVar5 + 0x1c));
     iVar7 = *(int *)(iVar5 + 0x1c);
     iVar2 = *(int *)(iVar7 + 0xf8) + -1;
     *(int *)(iVar7 + 0xf8) = iVar2;
@@ -85,7 +85,7 @@ void _grGlideShutdown_0_native(void)
     uVar6 = (*pcVar3)();
     (*extraout_w11_02)(uVar6);
     if (*(int *)(*piVar1 + 0x29c) != 0) {
-      FUN_1007a470(*(int *)(*piVar1 + 0x29c),1);
+      FUN_1007a550(*(int *)(*piVar1 + 0x29c),1);
     }
     uVar6 = (*pcVar3)();
     (*extraout_w11_03)(uVar6);
@@ -101,7 +101,7 @@ void _grGlideShutdown_0_native(void)
     }
     *piVar1 = 0;
   }
-  FUN_1007a470(*(undefined4 *)(iVar5 + 0x5c),0xc4);
+  FUN_1007a550(*(undefined4 *)(iVar5 + 0x5c),0xc4);
   *(undefined4 *)(iVar5 + 0x5c) = 0;
   FUN_10006a00(*(undefined4 *)(iVar5 + 0x1c));
   *(undefined4 *)(iVar5 + 0x1c) = 0;

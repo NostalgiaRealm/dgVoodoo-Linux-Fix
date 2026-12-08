@@ -12,7 +12,7 @@ void gu3dfLoad(LPCSTR param_1,uint *param_2)
 
 {
                     /* 0x2586  107  _gu3dfLoad@8 */
-  FUN_10004d52(param_1,param_2);
+  FUN_10004d95(param_1,param_2);
   return;
 }
 

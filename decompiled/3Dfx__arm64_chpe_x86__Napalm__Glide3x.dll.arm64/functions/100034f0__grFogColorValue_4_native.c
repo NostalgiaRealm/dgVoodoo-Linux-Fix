@@ -16,7 +16,7 @@ void _grFogColorValue_4_native(ulonglong param_1)
   ulonglong uVar6;
   code *extraout_w11;
   
-  iVar4 = FUN_1000ae60(param_1,param_1 & 0xffffffff);
+  iVar4 = FUN_1000aef8(param_1,param_1 & 0xffffffff);
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -29,7 +29,7 @@ void _grFogColorValue_4_native(ulonglong param_1)
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
     uVar6 = (ulonglong)*(uint *)(iVar4 + 0xc);
-    iVar5 = FUN_10010da8(uVar6);
+    iVar5 = FUN_10010e48(uVar6);
     if (iVar5 != *(int *)((int)uVar6 + 0x156)) {
       (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
       (*extraout_w11)(uVar6 & 0xffffffff,iVar5);

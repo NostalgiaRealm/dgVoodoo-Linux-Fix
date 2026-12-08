@@ -12,7 +12,7 @@ void _grFinish_0(void)
   
                     /* 0x153c  35  _grFinish@0
                        0x153c  135  grFinish */
-  puVar1 = FUN_1800069ac();
+  puVar1 = FUN_1800069e8();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

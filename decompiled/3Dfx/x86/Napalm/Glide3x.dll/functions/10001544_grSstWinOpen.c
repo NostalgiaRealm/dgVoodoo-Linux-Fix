@@ -13,7 +13,7 @@ void grSstWinOpen(undefined4 param_1,uint param_2,uint param_3,undefined4 param_
 
 {
                     /* 0x1544  77  _grSstWinOpen@28 */
-  FUN_1002d55f(param_1,param_2,param_3,param_4,param_5,param_6,param_7);
+  FUN_1002d701(param_1,param_2,param_3,param_4,param_5,param_6,param_7);
   return;
 }
 

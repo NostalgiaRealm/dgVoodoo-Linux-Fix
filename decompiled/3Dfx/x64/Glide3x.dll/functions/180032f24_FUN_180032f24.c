@@ -1,0 +1,44 @@
+/*
+ * FUN_180032f24 at 180032f24
+ * undefined __fastcall FUN_180032f24(ulonglong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)
+ * Address ranges: 180032f24-180032fd3
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_180032f24(ulonglong param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  undefined8 *puVar1;
+  char cVar2;
+  HMODULE pHVar3;
+  
+  pHVar3 = (HMODULE)FUN_1800069e8();
+  cVar2 = FUN_1800057ec(param_1);
+  if (cVar2 == '\0') {
+    *(undefined1 *)((longlong)&pHVar3[0x19].unused + 1) = 1;
+    if ((char)pHVar3[0x19].unused != '\0') {
+      FUN_1800077c0(pHVar3,0,param_3,param_4);
+    }
+    if (*(longlong **)(pHVar3 + 6) != (longlong *)0x0) {
+      (**(code **)(**(longlong **)(pHVar3 + 6) + 0x20))();
+      if (*(LPVOID *)(*(longlong *)(pHVar3 + 6) + 0x328) != (LPVOID)0x0) {
+        FUN_180060c00(*(LPVOID *)(*(longlong *)(pHVar3 + 6) + 0x328));
+      }
+      (**(code **)(**(longlong **)(pHVar3 + 6) + 8))();
+      *(undefined8 *)(pHVar3 + 6) = 0;
+    }
+    if (*(longlong **)(pHVar3 + 10) != (longlong *)0x0) {
+      (**(code **)(**(longlong **)(pHVar3 + 10) + 0x60))();
+      puVar1 = *(undefined8 **)(pHVar3 + 10);
+      if (puVar1 != (undefined8 *)0x0) {
+        (**(code **)*puVar1)(puVar1,1);
+      }
+      *(undefined8 *)(pHVar3 + 10) = 0;
+    }
+    FUN_180004010(*(undefined8 **)(pHVar3 + 0xc));
+    *(undefined8 *)(pHVar3 + 0xc) = 0;
+    *(undefined2 *)((longlong)&pHVar3[0x19].unused + 1) = 0;
+  }
+  return;
+}
+

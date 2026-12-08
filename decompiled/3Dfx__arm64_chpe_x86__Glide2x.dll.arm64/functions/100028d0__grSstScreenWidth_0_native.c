@@ -11,7 +11,7 @@ undefined4 _grSstScreenWidth_0_native(void)
   int iVar1;
   undefined4 uVar2;
   
-  iVar1 = FUN_1001ba50();
+  iVar1 = FUN_1001baf0();
   if (*(char *)(iVar1 + 0x3c) == '\0') {
     uVar2 = (*(code *)PTR_FUN_1009d178)(0x4e);
   }

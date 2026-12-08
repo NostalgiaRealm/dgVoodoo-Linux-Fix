@@ -1,16 +1,17 @@
 /*
  * FUN_1001b120 at 1001b120
  * undefined FUN_1001b120(void)
- * Address ranges: 1001b120-1001b143
+ * Address ranges: 1001b120-1001b15b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1001b120(int param_1,int param_2)
+undefined4 * FUN_1001b120(undefined4 *param_1,ulonglong param_2)
 
 {
-  if (*(int *)(param_1 + 0x1ef8) == *(int *)(param_2 + 0xc)) {
-    *(int *)(param_1 + 0x1ef8) = 0;
+  *param_1 = &PTR_FUN_1009c758;
+  if ((param_2 & 1) != 0) {
+    FUN_10081dd0(param_1,4);
   }
-  return;
+  return param_1;
 }
 

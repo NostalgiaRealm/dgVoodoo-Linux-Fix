@@ -16,8 +16,8 @@ undefined4 FUN_1000210a(void)
       FreeLibrary(DAT_100ba2a0);
       DAT_100ba2a0 = (HMODULE)0x0;
     }
-    FUN_1007a7de();
-    uVar1 = FUN_10022527();
+    FUN_1007a9b4();
+    uVar1 = FUN_10022506();
     return CONCAT31((int3)((uint)uVar1 >> 8),1);
   }
   return in_EAX & 0xffffff00;

@@ -1,42 +1,23 @@
 /*
  * FUN_1014cc54 at 1014cc54
  * undefined FUN_1014cc54(void)
- * Address ranges: 1014cc54-1014ccb3
+ * Address ranges: 1014cc54-1014cc83
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 void FUN_1014cc54(void)
 
 {
-  uint uVar1;
-  undefined8 *puVar2;
-  int in_w5;
-  uint *unaff_w28;
-  undefined4 unaff_000040e4;
-  ulonglong unaff_x29;
-  undefined8 uVar3;
-  undefined8 uVar4;
-  undefined8 uVar5;
+  char *pcVar1;
+  int unaff_w28;
   
-  *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 0x10) = unaff_x29 | (ulonglong)*unaff_w28 << 0x20;
-  *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 8) = CONCAT44(unaff_000040e4,unaff_w28);
-  if (-1 < in_w5) {
-    (*DAT_1015c028)();
+  pcVar1 = (char *)(*(int *)(unaff_w28 + 4) + 0x10);
+  if (*pcVar1 != '\0') {
+    *pcVar1 = '\0';
   }
-  uVar1 = unaff_w28[1];
-  puVar2 = (undefined8 *)unaff_w28[2];
-  if (puVar2 != (undefined8 *)0x0) {
-    uVar5 = *(undefined8 *)(uVar1 - 0x34);
-    uVar4 = *(undefined8 *)(uVar1 - 0x1c);
-    uVar3 = *(undefined8 *)(uVar1 - 0x24);
-    puVar2[1] = *(undefined8 *)(uVar1 - 0x2c);
-    *puVar2 = uVar5;
-    puVar2[3] = uVar4;
-    puVar2[2] = uVar3;
-  }
-                    /* WARNING: Could not recover jumptable at 0x1014cca0. Too many branches */
+                    /* WARNING: Could not recover jumptable at 0x1014cc80. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(0xc);
+  (*__hybrid_WowA64DispatchRetLeafFunctionPointer)(8);
   return;
 }
 

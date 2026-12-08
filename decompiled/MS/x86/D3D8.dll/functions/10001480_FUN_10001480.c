@@ -10,7 +10,7 @@ undefined4 * __thiscall FUN_10001480(void *this,byte param_1)
 {
   FUN_100014a2(this);
   if ((param_1 & 1) != 0) {
-    FUN_100ad48c(this);
+    FUN_100ad7ec(this);
   }
   return this;
 }

@@ -3,14 +3,14 @@
  * bool __fastcall FUN_140002910(longlong param_1, int param_2, LPWSTR param_3, int param_4)
  * Address ranges: 140002910-140002a0d
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Analysis note: Inspection export repair: Ghidra originally failed with overlapping input varnodes. Relaxed inferred signature source. Original inferred signature: bool __fastcall FUN_140002910(longlong param_1, int param_2, LPWSTR param_3, int param_4). Machine code unchanged; new types remain inferred.
+ * Analysis note: Inspection export repair: Ghidra originally failed with Low-level Error: Overlapping input varnodes. Relaxed inferred signature source. Original inferred signature: bool __fastcall FUN_140002910(longlong param_1, int param_2, LPWSTR param_3, int param_4). Machine code unchanged; new types remain inferred.
  */
 
 /* WARNING: Restarted to delay deadcode elimination for space: register */
-/* Inspection export repair: Ghidra originally failed with overlapping input varnodes. Relaxed
-   inferred signature source. Original inferred signature: bool __fastcall FUN_140002910(longlong
-   param_1, int param_2, LPWSTR param_3, int param_4). Machine code unchanged; new types remain
-   inferred. */
+/* Inspection export repair: Ghidra originally failed with Low-level Error: Overlapping input
+   varnodes. Relaxed inferred signature source. Original inferred signature: bool __fastcall
+   FUN_140002910(longlong param_1, int param_2, LPWSTR param_3, int param_4). Machine code
+   unchanged; new types remain inferred. */
 
 bool FUN_140002910(longlong param_1,int param_2,LPWSTR param_3,int param_4)
 
@@ -26,7 +26,7 @@ bool FUN_140002910(longlong param_1,int param_2,LPWSTR param_3,int param_4)
   
   uVar4 = FUN_140002714(param_1,param_2);
   if ((int)uVar4 == -1) {
-    bVar3 = FUN_140023e70((HINSTANCE)0x0,param_2 + 0x4300,param_3,param_4);
+    bVar3 = FUN_1400240a0((HINSTANCE)0x0,param_2 + 0x4300,param_3,param_4);
   }
   else {
     bVar3 = false;

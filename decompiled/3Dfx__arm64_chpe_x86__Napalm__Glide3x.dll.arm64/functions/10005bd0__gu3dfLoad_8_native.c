@@ -19,13 +19,13 @@ undefined8 _gu3dfLoad_8_native(undefined4 param_1,int param_2)
   int local_40 [2];
   undefined1 auStack_38 [24];
   
-  FUN_1004bb48(auStack_38,param_1);
-  iVar6 = FUN_1004ab78(auStack_38,param_2);
+  FUN_1004bc48(auStack_38,param_1);
+  iVar6 = FUN_1004ac78(auStack_38,param_2);
   if (iVar6 != 0) {
-    FUN_1004bc00(auStack_38,iVar6,0,0);
+    FUN_1004bd00(auStack_38,iVar6,0,0);
     local_40[0] = 0;
     puVar4 = (uint *)(param_2 + 0x41c);
-    FUN_1004bc90(auStack_38,*puVar4,*(int *)(param_2 + 0x418),local_40);
+    FUN_1004bd90(auStack_38,*puVar4,*(int *)(param_2 + 0x418),local_40);
     if ((int)(*puVar4 - 7) <= local_40[0]) {
       if (*(int *)(param_2 + 0x14) - 8U < 7) {
         iVar6 = *(int *)(param_2 + 0x418);
@@ -50,7 +50,7 @@ undefined8 _gu3dfLoad_8_native(undefined4 param_1,int param_2)
   }
   uVar8 = 0;
 LAB_10005cc8:
-  FUN_1004bbc0(auStack_38);
+  FUN_1004bcc0(auStack_38);
   return uVar8;
 }
 

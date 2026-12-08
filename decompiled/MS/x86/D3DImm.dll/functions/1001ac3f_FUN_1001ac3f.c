@@ -74,7 +74,7 @@ bool __fastcall FUN_1001ac3f(int param_1)
   }
   local_18[0] = (undefined *)0x0;
   local_18[1] = (undefined *)0x1;
-  local_18[2] = &DAT_1005ebb8;
+  local_18[2] = &DAT_1005fbb8;
   local_8 = 5;
   ppuVar3 = local_18;
   puVar4 = local_b8;
@@ -85,7 +85,7 @@ bool __fastcall FUN_1001ac3f(int param_1)
   }
   local_18[0] = (undefined *)0x0;
   local_18[1] = (undefined *)0x1;
-  local_18[2] = &DAT_1005eba4;
+  local_18[2] = &DAT_1005fba4;
   local_8 = 5;
   ppuVar3 = local_18;
   puVar4 = local_a4;
@@ -96,7 +96,7 @@ bool __fastcall FUN_1001ac3f(int param_1)
   }
   local_18[0] = (undefined *)0x0;
   local_18[1] = (undefined *)0x1;
-  local_18[2] = &DAT_1005eb90;
+  local_18[2] = &DAT_1005fb90;
   local_8 = 5;
   ppuVar3 = local_18;
   puVar4 = local_90;
@@ -152,7 +152,7 @@ bool __fastcall FUN_1001ac3f(int param_1)
   local_8 = 5;
   local_18[0] = (undefined *)0x0;
   local_18[1] = (undefined *)0x1;
-  local_18[2] = &DAT_1005eb7c;
+  local_18[2] = &DAT_1005fb7c;
   ppuVar3 = local_18;
   puVar4 = local_2c;
   for (; iVar2 != 0; iVar2 = iVar2 + -1) {
@@ -162,7 +162,7 @@ bool __fastcall FUN_1001ac3f(int param_1)
   }
   local_18[0] = (undefined *)0xc;
   local_18[2] = (undefined *)0x1;
-  local_18[3] = &DAT_1005eb48;
+  local_18[3] = &DAT_1005fb48;
   local_8 = 0xd;
   local_18[1] = (undefined *)local_108;
   iVar2 = (**(code **)(*(int *)(*(int *)(param_1 + 0xcc) + 0x50c) + 4))

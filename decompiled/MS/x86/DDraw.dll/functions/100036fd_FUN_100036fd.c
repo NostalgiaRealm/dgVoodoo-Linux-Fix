@@ -35,7 +35,7 @@ void __fastcall FUN_100036fd(int param_1)
   *(undefined1 *)(param_1 + 0x65) = 0;
   local_38 = 0;
   local_34 = 0;
-  uVar1 = FUN_1005d9c9((int *)(*piVar2 + 4));
+  uVar1 = FUN_1005dbc5((int *)(*piVar2 + 4));
   local_30 = CONCAT44(2,uVar1);
   uStack_28 = 2;
   puStack_4c = *(undefined4 **)(param_1 + 0x70);
@@ -44,7 +44,7 @@ void __fastcall FUN_100036fd(int param_1)
   if (param_1 == 0) {
     piVar2 = (int *)0x0;
   }
-  FUN_10004bf5(&uStack_3c,extraout_EDX,(int)piVar2,0,0,(LONG *)0x0,(LONG *)0x0,
+  FUN_10004d15(&uStack_3c,extraout_EDX,(int)piVar2,0,0,(LONG *)0x0,(LONG *)0x0,
                (RECT *)(param_1 + 0x78),0,extraout_ECX,extraout_ECX,(int *)&puStack_4c);
   return;
 }

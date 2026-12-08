@@ -17,7 +17,7 @@ void _grFinish_0_native(void)
   code *extraout_w11;
   code *extraout_w11_00;
   
-  iVar5 = FUN_100093b8();
+  iVar5 = FUN_10009450();
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);
     do {

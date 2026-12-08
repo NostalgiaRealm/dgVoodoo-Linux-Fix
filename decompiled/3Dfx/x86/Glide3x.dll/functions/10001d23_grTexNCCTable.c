@@ -16,7 +16,7 @@ void grTexNCCTable(undefined4 param_1)
   int iVar3;
   
                     /* 0x1d23  87  _grTexNCCTable@4 */
-  puVar2 = FUN_1000504c();
+  puVar2 = FUN_1000508f();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

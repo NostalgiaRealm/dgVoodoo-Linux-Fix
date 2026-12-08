@@ -83,9 +83,9 @@ FUN_10019536(void *this,int param_1,uint *param_2,int param_3,ushort *param_4,un
   else {
     iVar17 = param_1 * 3;
     local_8 = 0;
-    bVar1 = (&DAT_1005e9ac)[iVar17];
-    bVar2 = (&DAT_1005e9ad)[iVar17];
-    bVar3 = (&DAT_1005e9ae)[iVar17];
+    bVar1 = (&DAT_1005f9ac)[iVar17];
+    bVar2 = (&DAT_1005f9ad)[iVar17];
+    bVar3 = (&DAT_1005f9ae)[iVar17];
     for (; bVar1 <= param_6; param_6 = param_6 + (bVar3 - uVar19)) {
       iVar17 = *(int *)((int)this + 0x6c) + *(int *)((int)this + 0x68);
       if (0x1000U - iVar17 < 0x10) {

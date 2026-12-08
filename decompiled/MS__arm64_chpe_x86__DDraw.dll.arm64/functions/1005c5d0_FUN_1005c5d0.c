@@ -5,12 +5,12 @@
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_1005c5d0(undefined4 param_1,ulonglong param_2)
+undefined4 * FUN_1005c5d0(undefined4 *param_1,ulonglong param_2)
 
 {
-  FUN_1005c6c0(param_1);
+  *param_1 = &PTR_FUN_100b2c60;
   if ((param_2 & 1) != 0) {
-    FUN_10091460(param_1,0x6c);
+    FUN_100915b0(param_1,4);
   }
   return param_1;
 }

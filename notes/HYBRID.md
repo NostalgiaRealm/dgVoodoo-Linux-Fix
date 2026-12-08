@@ -15,17 +15,17 @@ outside the selected instruction range. The ranges in
 
 | Original DLL | ARM64 code-map bytes | x86 code-map bytes | Metadata function seeds, ARM64 / x86 |
 |---|---:|---:|---:|
-| `3Dfx/arm64_chpe_x86/Glide.dll` | 581,028 | 2,835 | 2,247 / 165 |
-| `3Dfx/arm64_chpe_x86/Glide2x.dll` | 579,460 | 2,771 | 2,234 / 161 |
-| `3Dfx/arm64_chpe_x86/Glide3x.dll` | 594,740 | 1,747 | 2,231 / 102 |
-| `3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll` | 620,836 | 3,699 | 2,328 / 224 |
-| `MS/arm64_chpe_x86/D3D8.dll` | 1,184,964 | 947 | 3,849 / 6 |
-| `MS/arm64_chpe_x86/D3D9.dll` | 1,404,900 | 1,059 | 4,310 / 13 |
-| `MS/arm64_chpe_x86/D3DImm.dll` | 614,132 | 579 | 2,237 / 4 |
-| `MS/arm64_chpe_x86/DDraw.dll` | 696,676 | 1,043 | 2,779 / 17 |
+| `3Dfx/arm64_chpe_x86/Glide.dll` | 581,252 | 2,835 | 2,247 / 165 |
+| `3Dfx/arm64_chpe_x86/Glide2x.dll` | 579,700 | 2,771 | 2,234 / 161 |
+| `3Dfx/arm64_chpe_x86/Glide3x.dll` | 594,980 | 1,747 | 2,231 / 102 |
+| `3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll` | 621,060 | 3,699 | 2,328 / 224 |
+| `MS/arm64_chpe_x86/D3D8.dll` | 1,185,044 | 947 | 3,855 / 6 |
+| `MS/arm64_chpe_x86/D3D9.dll` | 1,406,116 | 1,059 | 4,312 / 13 |
+| `MS/arm64_chpe_x86/D3DImm.dll` | 614,180 | 579 | 2,235 / 4 |
+| `MS/arm64_chpe_x86/DDraw.dll` | 697,012 | 1,043 | 2,779 / 17 |
 
 These eight files identify as machine `0x014c` and contain version 4 CHPE
-metadata. Each has four declared code ranges. Bit zero of each encoded range
+metadata. Each has four declared code ranges, two per architecture. Bit zero of each encoded range
 start identifies native ARM64 code; the remaining ranges contain x86. The
 range lengths include any embedded data or padding, so they are not a count of
 decoded instruction bytes.
@@ -34,12 +34,12 @@ decoded instruction bytes.
 
 | View | RVA interval, end exclusive | Code-map bytes | Metadata function seeds |
 |---|---|---:|---:|
-| ARM64 | `0x1000–0x103b44` | 1,059,652 | 1,752 |
-| ARM64EC | `0x104000–0x2256d8` | 1,185,496 | 1,957 |
+| ARM64 | `0x1000–0x103f54` | 1,060,692 | 1,754 |
+| ARM64EC | `0x104000–0x2259b8` | 1,186,232 | 1,960 |
 | x64 | `0x226000–0x2270c0` | 4,288 | 15 |
 
-The original ARM64 exception directory contains 3,701 eight-byte runtime
-function records: 1,749 starts in the ARM64 range and 1,952 in ARM64EC. The
+The original ARM64 exception directory contains 3,706 eight-byte runtime
+function records: 1,751 starts in the ARM64 range and 1,955 in ARM64EC. The
 extra x64 runtime table contains two twelve-byte records. Starts are combined
 with exports, entry points, CFG targets and explicit hybrid redirections. They
 are analysis seeds, not a promise that every record represents an independent
@@ -49,14 +49,14 @@ source-language function.
 
 Windows changes parts of an ARM64X image when presenting its compatible view.
 `scripts/hybrid_metadata.py` reads the dynamic relocation table from section 9,
-offset `0x2298`, at RVA `0x316298`. It finds DVRT version 1 and symbol 6. All
+offset `0x22a0`, at RVA `0x3162a0`. It finds DVRT version 1 and symbol 6. All
 347 records in this input are value replacements: 336 target `.text`, three
 target `.rdata`, and eight target headers. These replacements are applied to
 the ARM64EC and x64 analysis images. The native ARM64 image keeps the original
 bytes.
 
 The header changes include machine `0xaa64 → 0x8664`, entry RVA
-`0x103198 → 0x2270b0`, the export directory, the exception directory and the
+`0x1035a8 → 0x2270b0`, the export directory, the exception directory and the
 load-config directory. The 336 `.text` replacements change 352 actual byte
 values. Ignoring them would leave the compatible implementation's static
 view incorrect. Each record's RVA, original bytes and replacement bytes is
@@ -66,7 +66,8 @@ For a concrete example, the instruction at `0x180104f40` changes from
 `adrp x16, 0x180228000` to `adrp x16, 0x180245000`. The following load retains
 offset `0x2a8`. The former page holds the regular IAT; metadata designates the
 latter as the auxiliary IAT. The corresponding regular import is
-`SHLWAPI.dll!PathAppendW`. This illustrates why an unchanged-looking import
+`SHLWAPI.dll!PathAppendW`. This instruction sits at the same address as in
+2.87.5 and was re-read from the 2.87.6 images. It illustrates why an unchanged-looking import
 stub can need different table addresses in the ARM64EC view. LLVM describes
 the [auxiliary IAT's native-callable role](https://github.com/llvm/llvm-project/pull/108304).
 
@@ -118,7 +119,7 @@ instructions from a different architecture.
 ### Reading a native draw wrapper
 
 In CHPE Glide, [the native `grDrawPoint` wrapper at `0x10001410`](../decompiled/3Dfx__arm64_chpe_x86__Glide.dll.arm64/functions/10001410__grDrawPoint_4_native.c)
-calls `0x1001beb0`, checks a byte at offset `0x3c` of the resulting object,
+calls `0x1001bf40`, checks a byte at offset `0x3c` of the resulting object,
 then conditionally brackets an indirect call with atomic increment/decrement
 operations on the 32-bit value at offset `0x38`. The instruction listing shows
 `ldaxr`/`stlxr` retry loops and `dmb ISH` barriers. Interpreting this as active-call
@@ -135,8 +136,8 @@ alongside the C instead of assigning meaning to an inferred temporary name.
 
 ```sh
 python scripts/hybrid_metadata.py \
-  --source /home/rick/Documents/dgVoodoo2_87_5_FIXED \
-  --output /home/rick/Documents/dgVoodoo2_87_5_Decompiled
+  --source /path/to/dgVoodoo2_87_6_FIXED \
+  --output "$PWD"
 ```
 
 The helper emits 19 jobs, their projected bytes and SHA-256 values, code-range
@@ -157,9 +158,12 @@ remain four bytes while instructions remain AArch64. ARM64 and ARM64EC use
 views use x86 or x64 Windows specifications. Code outside a view's architecture
 ranges must not be disassembled as that architecture.
 
-`inventory/hybrid_validation.json` records verification of every projected
-image hash and all 26,631 seed addresses. Capstone decoded the first instruction
-at every seed with no failures. This check verifies architecture placement and
+The job manifest lists 26,642 seed addresses across the 19 views. This edition
+does not ship a separate `inventory/hybrid_validation.json`; the check was
+recomputed for this note instead. Every projected image matches the SHA-256 in
+`inventory/hybrid_jobs.json`, every seed lies inside its view's code ranges, and
+Capstone decoded the first instruction at every seed with no failures. This
+check verifies architecture placement and
 readable starting bytes; it does not validate inferred C semantics.
 
 ## Limits when reading the C
@@ -181,13 +185,15 @@ and residual coverage must remain visible in the individual output reports.
 The first ARM64X export also exposed decoded leaf/thunk bodies with no function
 entry. `scripts/hybrid_orphan_seeds.py` checked their starts against aligned
 pointer-width values in non-executable PE sections. It recorded 147 ARM64 and
-316 ARM64EC candidates in `inventory/hybrid_orphan_pointer_evidence.json`;
-461 are additional addresses and two overlap existing metadata starts. These
+314 ARM64EC candidates in `inventory/hybrid_orphan_pointer_evidence.json`.
+All 461 are additional addresses; none coincides with a metadata start in this
+build. The same file lists the orphan bodies that have no such reference (19
+ARM64, 20 ARM64EC and one in CHPE DDraw), which were not promoted. These
 are evidence-backed static function candidates, not recovered original names.
 The recovery script records what it creates in `.pointer-recoveries.tsv`.
 Unreferenced orphan fragments are retained in the assembly and coverage lists.
 
-Two ARM64EC metadata starts, `0x1801dd3e0` and `0x1801e3e80`, were initially
+Two ARM64EC metadata starts, `0x1801dd2e0` and `0x1801e3da0`, were initially
 displaced by an inferred function starting twelve bytes into their prologues.
 The metadata reconciliation pass checks that the prefix is straight-line code
 and that no incoming call supports the displaced start, then restores the
@@ -196,13 +202,14 @@ metadata entry. The `.seed-repairs.tsv` record preserves this decision.
 Three CHPE functions initially triggered Ghidra's ILP32 diagnostic
 `Trying to build dynamic symbol on locked varnode`. Their instructions implement
 compact switches: load a signed byte from a bounded table, multiply it by four,
-and add it to the table address. The table bytes were read independently from
-the original inputs and recorded in
+and add it to the table address. `scripts/plan_decompiler_repairs.py` detects
+the failing functions from the first export, reads the table bytes from the
+unchanged mapped images and records them in
 `inventory/hybrid_switch_table_evidence.json`. The analysis supplies those exact
 destinations through a Ghidra jump-table override, retaining the original
-instruction bytes and ILP32 ABI. In D3DImm's function at `0x1007b170`, the table
-`f5 f7 ff f9` maps selectors 1, 2, 3 and 4 to `0x1007b194`, `0x1007b19c`,
-`0x1007b1bc` and `0x1007b1a4`; selector 3 reaches the return instruction.
+instruction bytes and ILP32 ABI. In D3DImm's function at `0x1007b1f0`, the table
+`f5 f7 ff f9` maps selectors 1, 2, 3 and 4 to `0x1007b214`, `0x1007b21c`,
+`0x1007b23c` and `0x1007b224`; selector 3 reaches the return instruction.
 
 `scripts/hybrid_audit.py` independently checks the final exports, including all
 metadata and additional pointer seeds. Its report,
@@ -214,14 +221,14 @@ can be rerun after the inspection bundle is moved or extracted elsewhere.
 ## Final audit result
 
 All 19 hybrid views passed the independent audit after the repairs above.
-They contain **28,549 recovered functions with 28,549 C outputs and no assembly
-fallbacks**. The audit compared all 2,041,111 exported instruction records with
-their projected bytes, checked 1,290,660 decompiler instruction origins, and
-confirmed coverage of all 27,092 distinct metadata/pointer seed addresses
+They contain **28,561 recovered functions with 28,561 C outputs and no assembly
+fallbacks**. The audit compared all 2,051,368 exported instruction records with
+their projected bytes, checked 1,291,462 decompiler instruction origins, and
+confirmed coverage of all 27,103 distinct metadata/pointer seed addresses
 across the views. All 336 ARM64EC code fixups are present in the exported
 instructions. The 689 cross-view boundary overrides are recorded explicitly.
 These totals include related implementations and compatibility stubs, not
-28,549 distinct functions from the author's original source tree.
+28,561 distinct functions from the author's original source tree.
 
 Decoded instruction bytes outside Ghidra's assigned function bodies remain
 visible in the assembly and coverage evidence:
@@ -230,11 +237,11 @@ visible in the assembly and coverage evidence:
 |---|---:|
 | CHPE DDraw ARM64 | 28 |
 | ARM64X D3D9 ARM64 | 924 |
-| ARM64X D3D9 ARM64EC | 2,252 |
+| ARM64X D3D9 ARM64EC | 2,256 |
 | All other hybrid views | 0 |
 
-The DDraw range `0x1004a914–0x1004a92f` sets up arguments, calls `0x1004a240`,
-then falls into a block assigned to function `0x1004a3d0`. It is an internal
+The DDraw range `0x1004a9e4–0x1004a9ff` sets up arguments, calls `0x1004a310`,
+then falls into a block assigned to function `0x1004a4a0`. It is an internal
 fragment candidate without a data-pointer entry reference; no separate function
 was invented for it. The other residual ranges are likewise retained for
 inspection. Successful function decompilation does not prove exhaustive

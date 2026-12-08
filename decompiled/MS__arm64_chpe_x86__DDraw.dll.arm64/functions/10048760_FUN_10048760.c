@@ -9,8 +9,8 @@ void FUN_10048760(undefined8 param_1,int *param_2,undefined8 param_3,undefined8 
                  int param_6,int param_7,int param_8)
 
 {
-  int iVar1;
-  undefined8 *puVar2;
+  undefined8 *puVar1;
+  undefined1 *puVar2;
   uint uVar3;
   int iVar4;
   uint uVar5;
@@ -22,25 +22,24 @@ void FUN_10048760(undefined8 param_1,int *param_2,undefined8 param_3,undefined8 
   if (iVar6 < param_2[3]) {
     do {
       uVar5 = 0;
-      if (uVar3 >> 3 != 0) {
+      if (uVar3 >> 4 != 0) {
         do {
-          iVar1 = uVar5 * -0x10;
-          puVar2 = (undefined8 *)(param_8 + uVar5 * 0x10);
+          iVar4 = uVar5 * -0x10;
+          puVar1 = (undefined8 *)(param_8 + uVar5 * 0x10);
           uVar5 = uVar5 + 1;
-          auVar7 = NEON_rev64(*(undefined1 (*) [16])(param_6 + iVar1 + -0x10),2);
-          puVar2[1] = auVar7._0_8_;
-          *puVar2 = auVar7._8_8_;
-        } while (uVar5 < uVar3 >> 3);
+          auVar7 = NEON_rev64(*(undefined1 (*) [16])(param_6 + iVar4 + -0x10),1);
+          puVar1[1] = auVar7._0_8_;
+          *puVar1 = auVar7._8_8_;
+        } while (uVar5 < uVar3 >> 4);
       }
       uVar5 = 0;
-      if ((uVar3 & 7) != 0) {
+      if ((uVar3 & 0xf) != 0) {
         do {
-          iVar4 = uVar5 * -2;
-          iVar1 = uVar5 * 2;
+          iVar4 = (param_6 - (uVar3 & 0xfffffff0)) - uVar5;
+          puVar2 = (undefined1 *)(uVar5 + (uVar3 & 0xfffffff0) + param_8);
           uVar5 = uVar5 + 1;
-          *(undefined2 *)(param_8 + (uVar3 & 0xfffffff8) * 2 + iVar1) =
-               *(undefined2 *)(param_6 + (uVar3 & 0xfffffff8) * -2 + iVar4 + -2);
-        } while (uVar5 < (uVar3 & 7));
+          *puVar2 = *(undefined1 *)(iVar4 + -1);
+        } while (uVar5 < (uVar3 & 0xf));
       }
       iVar6 = iVar6 + 1;
       param_6 = param_6 + param_7;

@@ -14,7 +14,7 @@ void _grCullMode_4(uint param_1)
   
                     /* 0x1b74  19  _grCullMode@4
                        0x1b74  119  grCullMode */
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

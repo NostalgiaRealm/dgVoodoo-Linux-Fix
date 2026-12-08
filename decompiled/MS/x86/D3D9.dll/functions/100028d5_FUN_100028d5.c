@@ -12,10 +12,10 @@ undefined4 __thiscall FUN_100028d5(void *this,int param_1)
   undefined4 uVar2;
   int extraout_ECX;
   
-  puVar1 = FUN_100035d8(this,param_1);
+  puVar1 = FUN_100036cc(this,param_1);
   uVar2 = *(undefined4 *)(puVar1 + 200);
   if ((*(int *)(extraout_ECX + 8) == 0) || (*(int *)(extraout_ECX + 8) == 1)) {
-    uVar2 = *(undefined4 *)(DAT_100dea74 + 0x94b);
+    uVar2 = *(undefined4 *)(DAT_100dfa74 + 0x94b);
   }
   return uVar2;
 }

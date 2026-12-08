@@ -1,18 +1,57 @@
 /*
  * FUN_1005d860 at 1005d860
  * undefined FUN_1005d860(void)
- * Address ranges: 1005d860-1005d8a7
+ * Address ranges: 1005d860-1005d90b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 * FUN_1005d860(undefined4 *param_1,ulonglong param_2)
+uint FUN_1005d860(int param_1,int param_2)
 
 {
-  *param_1 = &PTR_FUN_1012983c;
-  FUN_1005d490(param_1);
-  if ((param_2 & 1) != 0) {
-    FUN_100fec90(param_1,0x80);
+  int iVar1;
+  uint uVar2;
+  ulonglong uVar3;
+  uint uVar4;
+  ulonglong uVar5;
+  uint uVar6;
+  uint uVar7;
+  
+  uVar6 = *(uint *)(param_1 + 8);
+  uVar2 = 0;
+  if (uVar6 != 0) {
+    uVar7 = 0;
+    do {
+      uVar2 = uVar6 + uVar7 >> 1;
+      iVar1 = *(int *)(param_1 + 4) + uVar2 * 0x40;
+      uVar4 = 0;
+      do {
+        uVar5 = *(ulonglong *)(iVar1 + uVar4 * 8);
+        uVar3 = *(ulonglong *)(param_2 + uVar4 * 8);
+        if (uVar5 != uVar3) {
+          uVar4 = uVar2;
+          if (uVar3 < uVar5) goto LAB_1005d8fc;
+          break;
+        }
+        uVar4 = uVar4 + 1;
+      } while (uVar4 < 7);
+      uVar7 = 0;
+      while (uVar5 = *(ulonglong *)(iVar1 + uVar7 * 8), uVar3 = *(ulonglong *)(param_2 + uVar7 * 8),
+            uVar5 == uVar3) {
+        uVar7 = uVar7 + 1;
+        if (6 < uVar7) {
+          return uVar2;
+        }
+      }
+      if (uVar3 <= uVar5) {
+        return uVar2;
+      }
+      uVar7 = uVar2 + 1;
+      uVar4 = uVar6;
+      uVar2 = uVar7;
+LAB_1005d8fc:
+      uVar6 = uVar4;
+    } while (uVar6 != uVar7);
   }
-  return param_1;
+  return uVar2;
 }
 

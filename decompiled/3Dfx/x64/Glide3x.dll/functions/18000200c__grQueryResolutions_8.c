@@ -12,8 +12,8 @@ void _grQueryResolutions_8(int *param_1,uint *param_2)
   
                     /* 0x200c  59  _grQueryResolutions@8
                        0x200c  159  grQueryResolutions */
-  pWVar1 = (WNDPROC)FUN_1800069ac();
-  FUN_180006494(pWVar1,param_1,param_2);
+  pWVar1 = (WNDPROC)FUN_1800069e8();
+  FUN_1800064d0(pWVar1,param_1,param_2);
   return;
 }
 

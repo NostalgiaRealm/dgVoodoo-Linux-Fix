@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_root": "/home/rick/Documents/dgVoodoo2_87_5_FIXED",
+  "source_root": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_FIXED",
   "jobs": [
     {
       "id": "3Dfx__arm64_chpe_x86__Glide.dll.arm64",
@@ -8,23 +8,23 @@
       "source_relative_path": "3Dfx/arm64_chpe_x86/Glide.dll",
       "kind": "chpe_x86",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "08287551eba73e5eb03ca49e6fef060c05d94cc61eefc90cbeb8861faf8f7dc6",
-      "source_sha256": "8e085d45d91b32ca24678009d72327e7a751b7c433fa30b70cddba099f601135",
+      "input_sha256": "32ee41fd82062e0f220458dd978b14bb7fe3565e7583126069af7ecc80b2a8c9",
+      "source_sha256": "ba10cde3771fe11fc97fcfef4140e2b3070ac8792f5b7908f2d81d5d823269d6",
       "image_base": "0x10000000",
       "language_id": "AARCH64:LE:32:ilp32",
       "compiler_spec": "default",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.arm64.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.arm64.functions.tsv",
       "function_seed_count": 2247,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 584976,
+          "rva_end_exclusive": 585200,
           "start": "0x10001000",
-          "end_exclusive": "0x1008ed10",
-          "length": 580880,
+          "end_exclusive": "0x1008edf0",
+          "length": 581104,
           "encoded_start": 4097
         },
         {
@@ -37,9 +37,9 @@
           "encoded_start": 589825
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -49,14 +49,14 @@
       "source_relative_path": "3Dfx/arm64_chpe_x86/Glide.dll",
       "kind": "chpe_x86",
       "architecture": "x86",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.x86.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.x86.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "08287551eba73e5eb03ca49e6fef060c05d94cc61eefc90cbeb8861faf8f7dc6",
-      "source_sha256": "8e085d45d91b32ca24678009d72327e7a751b7c433fa30b70cddba099f601135",
+      "input_sha256": "32ee41fd82062e0f220458dd978b14bb7fe3565e7583126069af7ecc80b2a8c9",
+      "source_sha256": "ba10cde3771fe11fc97fcfef4140e2b3070ac8792f5b7908f2d81d5d823269d6",
       "image_base": "0x10000000",
       "language_id": "x86:LE:32:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.x86.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.x86.functions.tsv",
       "function_seed_count": 165,
       "code_ranges": [
         {
@@ -78,9 +78,9 @@
           "encoded_start": 593920
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.x86.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.x86.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.x86.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.x86.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -90,23 +90,23 @@
       "source_relative_path": "3Dfx/arm64_chpe_x86/Glide2x.dll",
       "kind": "chpe_x86",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "fef586613c3f69a2e1183991b6128068d8fa06c2d4314be0ecb421dee1ed4d4f",
-      "source_sha256": "37b50fb176f2926d424eca81e73ca7c1cac10b96e8a61235e5c321b14bd51c67",
+      "input_sha256": "c67223c52d96eb8e4d454f6588afc3baa91a3a5edf827ebd03d1877e1a63ed6c",
+      "source_sha256": "dc9240a654d411fffcb0256b6e2e80a97b05fd04aec374c2db541df9648b85c0",
       "image_base": "0x10000000",
       "language_id": "AARCH64:LE:32:ilp32",
       "compiler_spec": "default",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.arm64.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.arm64.functions.tsv",
       "function_seed_count": 2234,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 583408,
+          "rva_end_exclusive": 583648,
           "start": "0x10001000",
-          "end_exclusive": "0x1008e6f0",
-          "length": 579312,
+          "end_exclusive": "0x1008e7e0",
+          "length": 579552,
           "encoded_start": 4097
         },
         {
@@ -119,9 +119,9 @@
           "encoded_start": 589825
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -131,14 +131,14 @@
       "source_relative_path": "3Dfx/arm64_chpe_x86/Glide2x.dll",
       "kind": "chpe_x86",
       "architecture": "x86",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "fef586613c3f69a2e1183991b6128068d8fa06c2d4314be0ecb421dee1ed4d4f",
-      "source_sha256": "37b50fb176f2926d424eca81e73ca7c1cac10b96e8a61235e5c321b14bd51c67",
+      "input_sha256": "c67223c52d96eb8e4d454f6588afc3baa91a3a5edf827ebd03d1877e1a63ed6c",
+      "source_sha256": "dc9240a654d411fffcb0256b6e2e80a97b05fd04aec374c2db541df9648b85c0",
       "image_base": "0x10000000",
       "language_id": "x86:LE:32:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.functions.tsv",
       "function_seed_count": 161,
       "code_ranges": [
         {
@@ -160,9 +160,9 @@
           "encoded_start": 593920
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -172,23 +172,23 @@
       "source_relative_path": "3Dfx/arm64_chpe_x86/Glide3x.dll",
       "kind": "chpe_x86",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "ae1b88da127faaaa9d5c43777db9761c83a5869b3303b1ab93a5dd35dff02525",
-      "source_sha256": "6e0541c8363d9f8307185175eb43ea517c803eeddb5cba2c626e88dac83380bf",
+      "input_sha256": "629c629984e541f06acb000370a8c1565dd7af892b863121be0031992b67c93f",
+      "source_sha256": "67fb1ce81fe344687853c7154ffcea505b80262945f9a107bacd9d138024f2e1",
       "image_base": "0x10000000",
       "language_id": "AARCH64:LE:32:ilp32",
       "compiler_spec": "default",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.arm64.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.arm64.functions.tsv",
       "function_seed_count": 2231,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 598688,
+          "rva_end_exclusive": 598928,
           "start": "0x10001000",
-          "end_exclusive": "0x100922a0",
-          "length": 594592,
+          "end_exclusive": "0x10092390",
+          "length": 594832,
           "encoded_start": 4097
         },
         {
@@ -201,9 +201,9 @@
           "encoded_start": 606209
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -213,14 +213,14 @@
       "source_relative_path": "3Dfx/arm64_chpe_x86/Glide3x.dll",
       "kind": "chpe_x86",
       "architecture": "x86",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.x86.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.x86.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "ae1b88da127faaaa9d5c43777db9761c83a5869b3303b1ab93a5dd35dff02525",
-      "source_sha256": "6e0541c8363d9f8307185175eb43ea517c803eeddb5cba2c626e88dac83380bf",
+      "input_sha256": "629c629984e541f06acb000370a8c1565dd7af892b863121be0031992b67c93f",
+      "source_sha256": "67fb1ce81fe344687853c7154ffcea505b80262945f9a107bacd9d138024f2e1",
       "image_base": "0x10000000",
       "language_id": "x86:LE:32:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.x86.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.x86.functions.tsv",
       "function_seed_count": 102,
       "code_ranges": [
         {
@@ -242,9 +242,9 @@
           "encoded_start": 610304
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.x86.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.x86.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.x86.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.x86.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide3x.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -254,23 +254,23 @@
       "source_relative_path": "3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
       "kind": "chpe_x86",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "4e101ffd8e4ec4a5fb662f357eb1ca0bb2a3a58ca10c59da366b5e9da1419526",
-      "source_sha256": "c1290149d935ab9d84295ee58904d6aa5f1e187c04d102b8b73158613c506fac",
+      "input_sha256": "a5c977d72150530116e26e21293c98c54340869b5dd9f56cb5e7d983e57b05b9",
+      "source_sha256": "5a22dcb1a7882932f9f45173fba69dff954b44b2b91f824f804ebb4babb92927",
       "image_base": "0x10000000",
       "language_id": "AARCH64:LE:32:ilp32",
       "compiler_spec": "default",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64.functions.tsv",
       "function_seed_count": 2328,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 624784,
+          "rva_end_exclusive": 625008,
           "start": "0x10001000",
-          "end_exclusive": "0x10098890",
-          "length": 620688,
+          "end_exclusive": "0x10098970",
+          "length": 620912,
           "encoded_start": 4097
         },
         {
@@ -283,9 +283,9 @@
           "encoded_start": 630785
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -295,14 +295,14 @@
       "source_relative_path": "3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
       "kind": "chpe_x86",
       "architecture": "x86",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "4e101ffd8e4ec4a5fb662f357eb1ca0bb2a3a58ca10c59da366b5e9da1419526",
-      "source_sha256": "c1290149d935ab9d84295ee58904d6aa5f1e187c04d102b8b73158613c506fac",
+      "input_sha256": "a5c977d72150530116e26e21293c98c54340869b5dd9f56cb5e7d983e57b05b9",
+      "source_sha256": "5a22dcb1a7882932f9f45173fba69dff954b44b2b91f824f804ebb4babb92927",
       "image_base": "0x10000000",
       "language_id": "x86:LE:32:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86.functions.tsv",
       "function_seed_count": 224,
       "code_ranges": [
         {
@@ -324,9 +324,9 @@
           "encoded_start": 634880
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -336,23 +336,23 @@
       "source_relative_path": "MS/arm64_chpe_x86/D3D8.dll",
       "kind": "chpe_x86",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "3e4e54e64dd1d46f19ef3060f5c3a613650099731353d353266c33e6df64953b",
-      "source_sha256": "e2a128a095a533622dcae3e6b1b450af7ff97b29a6723b4dbeca7f6ec2bdbc9c",
+      "input_sha256": "5c68c311fc6a6063e960f17617d1901d87a74125fb7fdde18b8b5a3e9b9e2641",
+      "source_sha256": "f612148e33534d96fd0c66ab3abb31f00cdb5edd1a3531b12b8388888f340c96",
       "image_base": "0x10000000",
       "language_id": "AARCH64:LE:32:ilp32",
       "compiler_spec": "default",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv",
-      "function_seed_count": 3849,
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv",
+      "function_seed_count": 3855,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 1184792,
+          "rva_end_exclusive": 1184872,
           "start": "0x10001000",
-          "end_exclusive": "0x10121418",
-          "length": 1180696,
+          "end_exclusive": "0x10121468",
+          "length": 1180776,
           "encoded_start": 4097
         },
         {
@@ -365,9 +365,9 @@
           "encoded_start": 1191937
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -377,14 +377,14 @@
       "source_relative_path": "MS/arm64_chpe_x86/D3D8.dll",
       "kind": "chpe_x86",
       "architecture": "x86",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.x86.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.x86.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "3e4e54e64dd1d46f19ef3060f5c3a613650099731353d353266c33e6df64953b",
-      "source_sha256": "e2a128a095a533622dcae3e6b1b450af7ff97b29a6723b4dbeca7f6ec2bdbc9c",
+      "input_sha256": "5c68c311fc6a6063e960f17617d1901d87a74125fb7fdde18b8b5a3e9b9e2641",
+      "source_sha256": "f612148e33534d96fd0c66ab3abb31f00cdb5edd1a3531b12b8388888f340c96",
       "image_base": "0x10000000",
       "language_id": "x86:LE:32:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.x86.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.x86.functions.tsv",
       "function_seed_count": 6,
       "code_ranges": [
         {
@@ -406,9 +406,9 @@
           "encoded_start": 1200128
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.x86.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.x86.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.x86.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.x86.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -418,38 +418,38 @@
       "source_relative_path": "MS/arm64_chpe_x86/D3D9.dll",
       "kind": "chpe_x86",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D9.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D9.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "c978f69ea9f24a2c16151f18794dbf04732d241847b415474c7b9e38665e78bf",
-      "source_sha256": "24637a61fcaeb89214ec182c98b0619caf32cd3633fb75a07517d0005fba53da",
+      "input_sha256": "f1c3625af631b6782addd48d3ff472f7f82c7f5045c7323bc41cf0bb91353bdd",
+      "source_sha256": "beb65f54553d0df8277197496e0cbc561532125901460caf1cee7fdd20154dbd",
       "image_base": "0x10000000",
       "language_id": "AARCH64:LE:32:ilp32",
       "compiler_spec": "default",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.arm64.functions.tsv",
-      "function_seed_count": 4310,
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.arm64.functions.tsv",
+      "function_seed_count": 4312,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 1408824,
+          "rva_end_exclusive": 1410040,
           "start": "0x10001000",
-          "end_exclusive": "0x10157f38",
-          "length": 1404728,
+          "end_exclusive": "0x101583f8",
+          "length": 1405944,
           "encoded_start": 4097
         },
         {
           "architecture": "arm64",
-          "rva_start": 1413120,
-          "rva_end_exclusive": 1413292,
-          "start": "0x10159000",
-          "end_exclusive": "0x101590ac",
+          "rva_start": 1417216,
+          "rva_end_exclusive": 1417388,
+          "start": "0x1015a000",
+          "end_exclusive": "0x1015a0ac",
           "length": 172,
-          "encoded_start": 1413121
+          "encoded_start": 1417217
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -459,38 +459,38 @@
       "source_relative_path": "MS/arm64_chpe_x86/D3D9.dll",
       "kind": "chpe_x86",
       "architecture": "x86",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D9.dll.x86.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D9.dll.x86.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "c978f69ea9f24a2c16151f18794dbf04732d241847b415474c7b9e38665e78bf",
-      "source_sha256": "24637a61fcaeb89214ec182c98b0619caf32cd3633fb75a07517d0005fba53da",
+      "input_sha256": "f1c3625af631b6782addd48d3ff472f7f82c7f5045c7323bc41cf0bb91353bdd",
+      "source_sha256": "beb65f54553d0df8277197496e0cbc561532125901460caf1cee7fdd20154dbd",
       "image_base": "0x10000000",
       "language_id": "x86:LE:32:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.x86.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.x86.functions.tsv",
       "function_seed_count": 13,
       "code_ranges": [
         {
           "architecture": "x86",
-          "rva_start": 1409024,
-          "rva_end_exclusive": 1409907,
-          "start": "0x10158000",
-          "end_exclusive": "0x10158373",
+          "rva_start": 1413120,
+          "rva_end_exclusive": 1414003,
+          "start": "0x10159000",
+          "end_exclusive": "0x10159373",
           "length": 883,
-          "encoded_start": 1409024
+          "encoded_start": 1413120
         },
         {
           "architecture": "x86",
-          "rva_start": 1417216,
-          "rva_end_exclusive": 1417392,
-          "start": "0x1015a000",
-          "end_exclusive": "0x1015a0b0",
+          "rva_start": 1421312,
+          "rva_end_exclusive": 1421488,
+          "start": "0x1015b000",
+          "end_exclusive": "0x1015b0b0",
           "length": 176,
-          "encoded_start": 1417216
+          "encoded_start": 1421312
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.x86.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.x86.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.x86.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.x86.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D9.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -500,23 +500,23 @@
       "source_relative_path": "MS/arm64_chpe_x86/D3DImm.dll",
       "kind": "chpe_x86",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "a75bc8ed43337c6c29839b063c8adf76763c9b9cbcd7a31ea32c87ab0b67f34d",
-      "source_sha256": "67a9e8c6c4d465460cf5a6d5d33583d9c99fe485b4319a994a9011cbef449008",
+      "input_sha256": "4393e619eba7ab7ee86da67421dfc77410a4e3a0962ff42e86f63822837ccc46",
+      "source_sha256": "82d3cb473a4c54a5ead825294e03d75efbb62e9fa242163440bbb695f0dd7098",
       "image_base": "0x10000000",
       "language_id": "AARCH64:LE:32:ilp32",
       "compiler_spec": "default",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv",
-      "function_seed_count": 2237,
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv",
+      "function_seed_count": 2235,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 617936,
+          "rva_end_exclusive": 617984,
           "start": "0x10001000",
-          "end_exclusive": "0x10096dd0",
-          "length": 613840,
+          "end_exclusive": "0x10096e00",
+          "length": 613888,
           "encoded_start": 4097
         },
         {
@@ -529,9 +529,9 @@
           "encoded_start": 622593
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -541,14 +541,14 @@
       "source_relative_path": "MS/arm64_chpe_x86/D3DImm.dll",
       "kind": "chpe_x86",
       "architecture": "x86",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.x86.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.x86.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "a75bc8ed43337c6c29839b063c8adf76763c9b9cbcd7a31ea32c87ab0b67f34d",
-      "source_sha256": "67a9e8c6c4d465460cf5a6d5d33583d9c99fe485b4319a994a9011cbef449008",
+      "input_sha256": "4393e619eba7ab7ee86da67421dfc77410a4e3a0962ff42e86f63822837ccc46",
+      "source_sha256": "82d3cb473a4c54a5ead825294e03d75efbb62e9fa242163440bbb695f0dd7098",
       "image_base": "0x10000000",
       "language_id": "x86:LE:32:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.x86.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.x86.functions.tsv",
       "function_seed_count": 4,
       "code_ranges": [
         {
@@ -570,9 +570,9 @@
           "encoded_start": 626688
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.x86.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.x86.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.x86.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.x86.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -582,23 +582,23 @@
       "source_relative_path": "MS/arm64_chpe_x86/DDraw.dll",
       "kind": "chpe_x86",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__DDraw.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__DDraw.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "32ba7077daf43454ecdf9a8cf083959ebefc33c715f188957bffac81aced8450",
-      "source_sha256": "e48e007fe9b4fc141fa42574acdf5733cca87761f7eb6eefd168e55f70d456c5",
+      "input_sha256": "5081b65e05b95917b5f2489ecae90b2db467c4177fb7bd4a5f12419f115de618",
+      "source_sha256": "a6ff78de7ae83d94a5ce27eed4e911560ec764a3032fd4e98cab7641fc1ab571",
       "image_base": "0x10000000",
       "language_id": "AARCH64:LE:32:ilp32",
       "compiler_spec": "default",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.arm64.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.arm64.functions.tsv",
       "function_seed_count": 2779,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 696504,
+          "rva_end_exclusive": 696840,
           "start": "0x10001000",
-          "end_exclusive": "0x100aa0b8",
-          "length": 692408,
+          "end_exclusive": "0x100aa208",
+          "length": 692744,
           "encoded_start": 4097
         },
         {
@@ -611,9 +611,9 @@
           "encoded_start": 704513
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -623,14 +623,14 @@
       "source_relative_path": "MS/arm64_chpe_x86/DDraw.dll",
       "kind": "chpe_x86",
       "architecture": "x86",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__DDraw.dll.x86.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__DDraw.dll.x86.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "32ba7077daf43454ecdf9a8cf083959ebefc33c715f188957bffac81aced8450",
-      "source_sha256": "e48e007fe9b4fc141fa42574acdf5733cca87761f7eb6eefd168e55f70d456c5",
+      "input_sha256": "5081b65e05b95917b5f2489ecae90b2db467c4177fb7bd4a5f12419f115de618",
+      "source_sha256": "a6ff78de7ae83d94a5ce27eed4e911560ec764a3032fd4e98cab7641fc1ab571",
       "image_base": "0x10000000",
       "language_id": "x86:LE:32:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.x86.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.x86.functions.tsv",
       "function_seed_count": 17,
       "code_ranges": [
         {
@@ -652,9 +652,9 @@
           "encoded_start": 712704
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.x86.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.x86.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.x86.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.x86.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__DDraw.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -664,29 +664,29 @@
       "source_relative_path": "MS/arm64x/D3D9.dll",
       "kind": "arm64x",
       "architecture": "arm64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "fc13f0f62ff9be5efd2a631d68c2f7e6b64176e7eaec82826f20408dfcabc9b7",
-      "source_sha256": "d213eea2478b312b9c5913759e301d9aeb3fb3ea9c05f8cc7ae8e592525dd21d",
+      "input_sha256": "62bf337e42311f776478c8e3f2e1d655ed1f4b77ae002600ea77abae385f4f6a",
+      "source_sha256": "c7b0543299758a326d6ab0a7ac60b7e8c2669bdc03e5a033ca6bace12d5ca48a",
       "image_base": "0x180000000",
       "language_id": "AARCH64:LE:64:v8A",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.functions.tsv",
-      "function_seed_count": 1752,
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.functions.tsv",
+      "function_seed_count": 1754,
       "code_ranges": [
         {
           "architecture": "arm64",
           "rva_start": 4096,
-          "rva_end_exclusive": 1063748,
+          "rva_end_exclusive": 1064788,
           "start": "0x180001000",
-          "end_exclusive": "0x180103b44",
-          "length": 1059652,
+          "end_exclusive": "0x180103f54",
+          "length": 1060692,
           "encoded_start": 4096
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.json",
       "conditional_fixups_applied": false,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -696,29 +696,29 @@
       "source_relative_path": "MS/arm64x/D3D9.dll",
       "kind": "arm64x",
       "architecture": "arm64ec",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64ec.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64ec.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "122d6585f2fea35de540615fe623152544cb1f28f51b2f13ca8dc7607a14a2af",
-      "source_sha256": "d213eea2478b312b9c5913759e301d9aeb3fb3ea9c05f8cc7ae8e592525dd21d",
+      "input_sha256": "55c11f50a2655d1bdacde0bc3e6225dff368f488215b0dd4ad70d30e74aa4240",
+      "source_sha256": "c7b0543299758a326d6ab0a7ac60b7e8c2669bdc03e5a033ca6bace12d5ca48a",
       "image_base": "0x180000000",
       "language_id": "AARCH64:LE:64:v8A",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64ec.functions.tsv",
-      "function_seed_count": 1957,
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64ec.functions.tsv",
+      "function_seed_count": 1960,
       "code_ranges": [
         {
           "architecture": "arm64ec",
           "rva_start": 1064960,
-          "rva_end_exclusive": 2250456,
+          "rva_end_exclusive": 2251192,
           "start": "0x180104000",
-          "end_exclusive": "0x1802256d8",
-          "length": 1185496,
+          "end_exclusive": "0x1802259b8",
+          "length": 1186232,
           "encoded_start": 1064961
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64ec.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64ec.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64ec.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64ec.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.json",
       "conditional_fixups_applied": true,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     },
@@ -728,14 +728,14 @@
       "source_relative_path": "MS/arm64x/D3D9.dll",
       "kind": "arm64x",
       "architecture": "x64",
-      "input_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.x64.mapped.bin",
+      "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.x64.mapped.bin",
       "input_format": "raw_mapped_image",
-      "input_sha256": "122d6585f2fea35de540615fe623152544cb1f28f51b2f13ca8dc7607a14a2af",
-      "source_sha256": "d213eea2478b312b9c5913759e301d9aeb3fb3ea9c05f8cc7ae8e592525dd21d",
+      "input_sha256": "55c11f50a2655d1bdacde0bc3e6225dff368f488215b0dd4ad70d30e74aa4240",
+      "source_sha256": "c7b0543299758a326d6ab0a7ac60b7e8c2669bdc03e5a033ca6bace12d5ca48a",
       "image_base": "0x180000000",
       "language_id": "x86:LE:64:default",
       "compiler_spec": "windows",
-      "function_starts": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.x64.functions.tsv",
+      "function_starts": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.x64.functions.tsv",
       "function_seed_count": 15,
       "code_ranges": [
         {
@@ -748,9 +748,9 @@
           "encoded_start": 2252802
         }
       ],
-      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.x64.ranges.tsv",
-      "labels_tsv": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.x64.labels.tsv",
-      "metadata_path": "/home/rick/Documents/dgVoodoo2_87_5_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.json",
+      "code_ranges_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.x64.ranges.tsv",
+      "labels_tsv": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.x64.labels.tsv",
+      "metadata_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.json",
       "conditional_fixups_applied": true,
       "notes": "Flat memory image: file offset equals original RVA. Import at image_base; restrict code to code_ranges. CHPE/ARM64EC ABI types and calls remain approximate."
     }

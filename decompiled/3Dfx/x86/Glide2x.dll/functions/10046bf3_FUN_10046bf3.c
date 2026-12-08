@@ -1,35 +1,28 @@
 /*
  * FUN_10046bf3 at 10046bf3
- * undefined __thiscall FUN_10046bf3(void * this, int param_1)
- * Address ranges: 10046bf3-10046c26
+ * uint __thiscall FUN_10046bf3(void * this, int param_1, int param_2)
+ * Address ranges: 10046bf3-10046c34
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_10046bf3(void *this,int param_1)
+uint __thiscall FUN_10046bf3(void *this,int param_1,int param_2)
 
 {
   uint uVar1;
-  int iVar2;
-  uint uVar3;
-  undefined4 *puVar4;
-  undefined4 *puVar5;
+  uint uVar2;
   
-  uVar3 = param_1 + 1;
-  uVar1 = *(uint *)((int)this + 8);
-  if (uVar3 < uVar1) {
-    do {
-      puVar4 = (undefined4 *)(uVar3 * 0x38 + *(int *)((int)this + 4));
-      uVar3 = uVar3 + 1;
-      puVar5 = puVar4 + -0xe;
-      for (iVar2 = 0xe; iVar2 != 0; iVar2 = iVar2 + -1) {
-        *puVar5 = *puVar4;
-        puVar4 = puVar4 + 1;
-        puVar5 = puVar5 + 1;
-      }
-      uVar1 = *(uint *)((int)this + 8);
-    } while (uVar3 < uVar1);
+  uVar1 = *(uint *)((int)this + 0x18);
+  uVar1 = (param_2 + -1 + uVar1 & -uVar1) / uVar1;
+  if (uVar1 == 0) {
+    uVar2 = 0;
   }
-  *(uint *)((int)this + 8) = uVar1 - 1;
-  return;
+  else {
+    uVar2 = FUN_1004d62a(*(int *)(param_1 + 0x10),*(byte **)(param_1 + 0x14),
+                         *(int *)(param_1 + 0x1c),uVar1);
+    if (uVar2 != 0xffffffff) {
+      *(int *)(param_1 + 0x20) = *(int *)(param_1 + 0x20) + uVar1;
+    }
+  }
+  return uVar2;
 }
 

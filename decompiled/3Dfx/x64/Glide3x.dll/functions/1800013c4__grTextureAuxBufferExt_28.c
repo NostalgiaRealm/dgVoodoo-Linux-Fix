@@ -22,17 +22,17 @@ void _grTextureAuxBufferExt_28
                     /* 0x13c4  90  _grTextureAuxBufferExt@28
                        0x13c4  190  grTextureAuxBufferExt */
   uVar8 = param_4;
-  pWVar6 = (WNDPROC)FUN_1800069ac();
+  pWVar6 = (WNDPROC)FUN_1800069e8();
   if (pWVar6[100] != (WNDPROC)0x0) {
     LOCK();
     *(int *)(pWVar6 + 0x60) = *(int *)(pWVar6 + 0x60) + 1;
     UNLOCK();
     if (((((int)uVar8 < 9) && (param_3 < 9)) && (param_6 < 0x10)) &&
-       ((param_5 + 3U < 7 && (bVar3 = FUN_180006754(pWVar6,3), bVar3)))) {
+       ((param_5 + 3U < 7 && (bVar3 = FUN_180006790(pWVar6,3), bVar3)))) {
       plVar1 = *(longlong **)(pWVar6 + 0x18);
-      iVar4 = FUN_180005928(param_7,param_3 + 1,param_4,param_5,param_6);
+      iVar4 = FUN_180005964(param_7,param_3 + 1,param_4,param_5,param_6);
       iVar7 = param_2 + iVar4 + (int)plVar1[(longlong)param_1 * 0x9d + 0x66];
-      iVar4 = FUN_180005928(param_7,param_3,param_3,param_5,param_6);
+      iVar4 = FUN_180005964(param_7,param_3,param_3,param_5,param_6);
       uVar8 = *(uint *)(&DAT_180063968 + (longlong)param_3 * 4);
       uVar5 = uVar8 >> ((&DAT_180063963)[param_5] & 0x1f);
       if (uVar8 >> ((&DAT_180063963)[param_5] & 0x1f) == 0) {

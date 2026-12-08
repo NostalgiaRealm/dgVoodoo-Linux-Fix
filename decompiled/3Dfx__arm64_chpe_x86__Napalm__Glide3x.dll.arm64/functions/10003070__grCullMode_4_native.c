@@ -16,7 +16,7 @@ void _grCullMode_4_native(uint param_1)
   undefined4 uVar6;
   code *extraout_w11;
   
-  iVar5 = FUN_1000ae60();
+  iVar5 = FUN_1000aef8();
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);
     do {

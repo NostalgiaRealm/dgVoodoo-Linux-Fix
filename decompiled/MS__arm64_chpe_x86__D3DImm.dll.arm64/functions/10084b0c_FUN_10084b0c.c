@@ -17,7 +17,7 @@ void FUN_10084b0c(int param_1)
     cVar2 = '\x01';
     bVar3 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
     if (bVar3) {
-      *piVar1 = *piVar1 + -1;
+      *piVar1 = *piVar1 + 1;
       cVar2 = ExclusiveMonitorsStatus();
     }
   } while (cVar2 != '\0');

@@ -12,8 +12,8 @@ void _grChromakeyMode_4(int param_1)
   
                     /* 0x184c  12  _grChromakeyMode@4
                        0x184c  112  grChromakeyMode */
-  puVar1 = FUN_1800069ac();
-  FUN_1800082bc((longlong)puVar1,param_1);
+  puVar1 = FUN_1800069e8();
+  FUN_1800082f0((longlong)puVar1,param_1);
   return;
 }
 

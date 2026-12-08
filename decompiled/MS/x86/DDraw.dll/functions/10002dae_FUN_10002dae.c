@@ -37,7 +37,7 @@ void FUN_10002dae(void)
       bVar3 = FUN_1000297e((HMONITOR)(&DAT_1006c408)[uVar9 * 0x8a],(LPMONITORINFO)0x0);
       (&DAT_1006c498)[uVar9 * 0x228] = bVar3;
       if (!bVar3 && (&DAT_1006c2b0)[uVar9 * 0x8a] == 0) {
-        FUN_10060d45(&DAT_1006c2b0 + uVar9 * 0x8a,0,0x228);
+        FUN_10061055(&DAT_1006c2b0 + uVar9 * 0x8a,0,0x228);
       }
       uVar9 = uVar9 + 1;
     } while (uVar9 < 0x20);

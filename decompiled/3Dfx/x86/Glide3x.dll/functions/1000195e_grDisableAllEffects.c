@@ -15,17 +15,17 @@ void grDisableAllEffects(void)
   undefined *this;
   
                     /* 0x195e  26  _grDisableAllEffects@0 */
-  this = FUN_1000504c();
+  this = FUN_1000508f();
   if (this[0x3c] != '\0') {
     piVar1 = (int *)(this + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();
-    FUN_100063ab(this,4,0,4,0);
-    FUN_10006452(this,7);
-    FUN_1000649b(this,0);
-    FUN_10006324(this,0);
-    FUN_1000682b(this,0);
+    FUN_100063ee(this,4,0,4,0);
+    FUN_10006495(this,7);
+    FUN_100064de(this,0);
+    FUN_10006367(this,0);
+    FUN_1000686e(this,0);
     LOCK();
     *piVar1 = *piVar1 + -1;
     UNLOCK();

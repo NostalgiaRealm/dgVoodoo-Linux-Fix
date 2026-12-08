@@ -25,7 +25,7 @@ int _guTexAllocateMemory_60
                     /* 0x2c50  127  _guTexAllocateMemory@60
                        0x2c50  284  guTexAllocateMemory */
   lVar7 = (longlong)param_1;
-  puVar5 = FUN_180015044();
+  puVar5 = FUN_180015084();
   iVar8 = -1;
   iVar3 = -1;
   if (puVar5[100] != '\0') {
@@ -35,9 +35,9 @@ int _guTexAllocateMemory_60
     lVar2 = *(longlong *)(puVar5 + 0xa0);
     if (((lVar2 != 0) && (iVar8 = iVar3, param_1 < *(int *)(*(longlong *)(puVar5 + 0x30) + 0x833)))
        && (uVar1 = *(uint *)(puVar5 + 0xa8), uVar1 < 0x400)) {
-      iVar3 = FUN_1800178d8(param_2 & 0xff,param_7,param_8,param_9,param_5);
+      iVar3 = FUN_180017910(param_2 & 0xff,param_7,param_8,param_9,param_5);
       uVar9 = *(int *)(puVar5 + lVar7 * 4 + 0xac) + iVar3 + 7 & 0xfffffff8;
-      uVar4 = FUN_180016bcc((longlong)puVar5,param_1);
+      uVar4 = FUN_180016c04((longlong)puVar5,param_1);
       if (uVar9 <= uVar4) {
         lVar6 = (ulonglong)uVar1 * 0xd0;
         *(int *)(lVar6 + 0x10 + lVar2) = param_9;

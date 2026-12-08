@@ -15,7 +15,7 @@ void grDrawPoint(undefined4 param_1)
   undefined *puVar2;
   
                     /* 0x1260  34  _grDrawPoint@4 */
-  puVar2 = FUN_10012ab2();
+  puVar2 = FUN_10012af0();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

@@ -1,19 +1,14 @@
 /*
  * FUN_1800fccb0 at 1800fccb0
- * int __fastcall FUN_1800fccb0(int param_1)
- * Address ranges: 1800fccb0-1800fccbe
+ * undefined __fastcall FUN_1800fccb0(byte * param_1, undefined8 * param_2, uint param_3)
+ * Address ranges: 1800fccb0-1800fccba
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_1800fccb0(int param_1)
+void FUN_1800fccb0(byte *param_1,undefined8 *param_2,uint param_3)
 
 {
-  int iVar1;
-  
-  iVar1 = param_1 + -0x20;
-  if (0x19 < (ushort)((short)param_1 - 0x61U)) {
-    iVar1 = CONCAT22((short)((uint)iVar1 >> 0x10),(short)param_1);
-  }
-  return iVar1;
+  FUN_1800fccbc(param_1,param_2,param_3,1);
+  return;
 }
 

@@ -28,10 +28,10 @@ FUN_10018d90(void *this,uint param_1,int param_2,int *param_3,uint param_4,uint 
         puVar2 = (uint *)0x0;
       }
       *(int **)((int)this + param_1 * 4 + 0x1e94) = piVar3;
-      FUN_1002bd70(this,param_1,param_2,piVar3,puVar2,param_4,param_5,param_6,param_7,(int *)0x1);
+      FUN_1002be70(this,param_1,param_2,piVar3,puVar2,param_4,param_5,param_6,param_7,(int *)0x1);
       return;
     }
-    FUN_1002bd70(this,param_1,param_2,(int *)0x0,(uint *)0x0,param_4,param_5,param_6,param_7,
+    FUN_1002be70(this,param_1,param_2,(int *)0x0,(uint *)0x0,param_4,param_5,param_6,param_7,
                  (int *)0x1);
     *(undefined4 *)((int)this + param_1 * 4 + 0x1e94) = 0;
   }

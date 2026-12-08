@@ -13,13 +13,13 @@ void FUN_1400023e0(longlong param_1,int param_2)
   LRESULT LVar3;
   ulonglong uVar4;
   
-  LVar3 = FUN_14000fd38(*(longlong *)(param_1 + 8),*(int *)(param_1 + 0x10));
+  LVar3 = FUN_140010130(*(longlong *)(param_1 + 8),*(int *)(param_1 + 0x10));
   uVar4 = 0;
   if ((uint)LVar3 != 0) {
     do {
-      iVar2 = FUN_14000fd78(*(longlong *)(param_1 + 8),*(int *)(param_1 + 0x10),uVar4);
+      iVar2 = FUN_140010170(*(longlong *)(param_1 + 8),*(int *)(param_1 + 0x10),uVar4);
       if (iVar2 == param_2) {
-        FUN_14000fff0(*(longlong *)(param_1 + 8),*(int *)(param_1 + 0x10),(int)uVar4);
+        FUN_1400103e8(*(longlong *)(param_1 + 8),*(int *)(param_1 + 0x10),(int)uVar4);
         return;
       }
       uVar1 = (int)uVar4 + 1;

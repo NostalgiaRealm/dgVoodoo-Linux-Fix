@@ -15,7 +15,7 @@ FUN_10002a88(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   undefined4 uVar3;
   ulonglong uVar4;
   
-  iVar2 = FUN_10004650(param_1,param_2);
+  iVar2 = FUN_100046e0(param_1,param_2);
   uVar3 = FUN_10002f00(param_3);
   uVar4 = FUN_100034c0(*(undefined4 *)(iVar2 + 0xe8),uVar3);
   uVar3 = 0x8876086a;

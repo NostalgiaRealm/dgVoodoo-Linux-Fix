@@ -11,8 +11,8 @@ void _grClipWindow_16_native(undefined8 param_1,undefined8 param_2,ulonglong par
   ulonglong extraout_x11;
   undefined1 auVar1 [16];
   
-  auVar1 = FUN_100093b8();
-  FUN_1000c050(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
+  auVar1 = FUN_10009450();
+  FUN_1000c0e8(auVar1._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar1._8_8_ & 0xffffffff,
                param_3 & 0xffffffff);
   return;
 }

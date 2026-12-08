@@ -1,0 +1,21 @@
+/*
+ * FUN_1001b337 at 1001b337
+ * undefined4 * __thiscall FUN_1001b337(void * this, int param_1, int param_2, undefined4 param_3, undefined4 param_4, int param_5, undefined4 param_6, int param_7, uint param_8, uint param_9)
+ * Address ranges: 1001b337-1001b3ad
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined4 * __thiscall
+FUN_1001b337(void *this,int param_1,int param_2,undefined4 param_3,undefined4 param_4,int param_5,
+            undefined4 param_6,int param_7,uint param_8,uint param_9)
+
+{
+  FUN_10022059(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9);
+  *(undefined ***)this = &PTR_LAB_10063e80;
+  *(undefined4 *)((int)this + 0x40) = *(undefined4 *)(param_1 + 0xcf00);
+  FUN_100149b6((void *)((int)this + 0x48),*(int *)(param_1 + 0xcf00),param_2);
+  FUN_100149b6((void *)((int)this + 0x84),*(int *)(param_1 + 0xcf00),param_2);
+  *(int *)((int)this + 0x44) = *(int *)((int)this + 0x40) + param_2 * 0x1700 + 0x6c0;
+  return this;
+}
+

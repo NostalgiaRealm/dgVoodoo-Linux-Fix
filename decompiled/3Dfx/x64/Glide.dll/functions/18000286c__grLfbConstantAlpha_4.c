@@ -13,7 +13,7 @@ void _grLfbConstantAlpha_4(char param_1)
   
                     /* 0x286c  54  _grLfbConstantAlpha@4
                        0x286c  215  grLfbConstantAlpha */
-  puVar2 = FUN_180015384();
+  puVar2 = FUN_1800153c4();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

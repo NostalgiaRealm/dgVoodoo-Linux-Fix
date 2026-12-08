@@ -14,8 +14,8 @@ int _grTexMaxAddress_4(int param_1)
   
                     /* 0x22b0  82  _grTexMaxAddress@4
                        0x22b0  182  grTexMaxAddress */
-  pWVar3 = (WNDPROC)FUN_1800069ac();
-  cVar1 = FUN_180006b64(pWVar3);
+  pWVar3 = (WNDPROC)FUN_1800069e8();
+  cVar1 = FUN_180006ba0(pWVar3);
   if (cVar1 == '\0') {
     iVar2 = 0;
   }

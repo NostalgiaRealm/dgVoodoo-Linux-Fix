@@ -8,10 +8,10 @@
 void FUN_10001410(undefined8 *param_1)
 
 {
-  FUN_10081dc0(*(undefined4 *)param_1);
+  FUN_10081e40(*(undefined4 *)param_1);
   *param_1 = 0;
   *(undefined4 *)(param_1 + 1) = 0;
-  FUN_10081dc0(0);
+  FUN_10081e40(0);
   return;
 }
 

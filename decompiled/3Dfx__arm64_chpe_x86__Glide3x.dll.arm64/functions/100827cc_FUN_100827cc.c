@@ -1,7 +1,7 @@
 /*
  * FUN_100827cc at 100827cc
  * undefined FUN_100827cc(void)
- * Address ranges: 100827cc-10082813
+ * Address ranges: 100827cc-10082817
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -18,8 +18,8 @@ void FUN_100827cc(void)
   if (-1 < in_w5) {
     (*DAT_10097020)();
   }
-  _grTexDownloadMipMap_16_native(unaff_w28[1],unaff_w28[2],unaff_w28[3],unaff_w28[4]);
-                    /* WARNING: Could not recover jumptable at 0x10082800. Too many branches */
+  _grTexDetailControl_16_native(unaff_w28[4],unaff_w28[1],unaff_w28[2],unaff_w28[3]);
+                    /* WARNING: Could not recover jumptable at 0x10082804. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*__hybrid_WowA64DispatchRetFunctionPointer)(0x14);
   return;

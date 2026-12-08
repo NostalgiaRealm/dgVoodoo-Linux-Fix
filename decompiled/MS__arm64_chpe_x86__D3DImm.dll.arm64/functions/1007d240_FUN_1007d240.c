@@ -10,7 +10,7 @@ undefined4 FUN_1007d240(int param_1,int param_2,undefined4 param_3)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_100288e0(*(int *)(param_1 + 4) + param_2 * 0x16c0 + 0x1ce0,param_3);
+  uVar1 = FUN_100294c0(*(int *)(param_1 + 4) + param_2 * 0x1700 + 0x1cf0,param_3);
   return uVar1;
 }
 

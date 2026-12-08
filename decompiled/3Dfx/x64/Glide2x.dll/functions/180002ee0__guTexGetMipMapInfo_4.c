@@ -15,7 +15,7 @@ longlong _guTexGetMipMapInfo_4(uint param_1)
                     /* 0x2ee0  134  _guTexGetMipMapInfo@4
                        0x2ee0  291  guTexGetMipMapInfo */
   uVar3 = (ulonglong)param_1;
-  puVar1 = FUN_180015044();
+  puVar1 = FUN_180015084();
   lVar2 = 0;
   if (puVar1[100] != '\0') {
     LOCK();

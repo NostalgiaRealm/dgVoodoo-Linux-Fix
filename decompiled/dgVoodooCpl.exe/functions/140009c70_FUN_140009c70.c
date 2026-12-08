@@ -16,23 +16,23 @@ undefined4 FUN_140009c70(ulonglong param_1,byte *param_2)
   byte local_408 [1024];
   
   local_res8 = param_1;
-  FUN_14002511c(local_408,0,0x400);
+  FUN_1400253cc(local_408,0,0x400);
   local_res8 = local_res8 & 0xffffffff00000000;
-  iVar3 = FUN_1400242b4(param_2,(byte *)"%d %s",&local_res8,local_408);
+  iVar3 = FUN_140024564(param_2,(byte *)"%d %s",&local_res8,local_408);
   if (iVar3 == 2) {
     pbVar4 = local_408;
     bVar2 = local_408[0];
     bVar1 = local_408[0];
     while (bVar1 != 0) {
       local_408[0] = bVar2;
-      iVar3 = FUN_140024604((int)(char)*pbVar4);
+      iVar3 = FUN_1400248b4((int)(char)*pbVar4);
       *pbVar4 = (byte)iVar3;
       pbVar4 = pbVar4 + 1;
       bVar2 = local_408[0];
       bVar1 = *pbVar4;
     }
-    iVar3 = FUN_140024ce8(local_408,&DAT_1400281fc);
-    if (((iVar3 != 0) && (iVar3 = FUN_140024ce8(local_408,&DAT_140028200), iVar3 != 0)) &&
+    iVar3 = FUN_140024f98(local_408,&DAT_14002820c);
+    if (((iVar3 != 0) && (iVar3 = FUN_140024f98(local_408,&DAT_140028210), iVar3 != 0)) &&
        ((bVar2 != 0x73 || (local_408[1] != '\0')))) {
       return 0;
     }

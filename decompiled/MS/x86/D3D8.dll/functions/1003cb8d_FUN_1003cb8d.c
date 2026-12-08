@@ -1,0 +1,73 @@
+/*
+ * FUN_1003cb8d at 1003cb8d
+ * undefined __thiscall FUN_1003cb8d(void * this, int * param_1)
+ * Address ranges: 1003cb8d-1003cc56
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __thiscall FUN_1003cb8d(void *this,int *param_1)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  int *piVar5;
+  int *piVar6;
+  int *piVar7;
+  int *piVar8;
+  int local_4c [17];
+  void *local_8;
+  
+  iVar4 = *(int *)((int)this + 0xd9b8);
+  piVar5 = local_4c;
+  for (iVar2 = 0x11; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *piVar5 = *param_1;
+    param_1 = param_1 + 1;
+    piVar5 = piVar5 + 1;
+  }
+  piVar5 = (int *)(iVar4 + 0x11c0);
+  local_8 = this;
+  FUN_100abff0(piVar5);
+  if (*(char *)(iVar4 + 0x1328) != '\0') {
+    puVar1 = (undefined4 *)FUN_100abef0(piVar5,0x48);
+    if (puVar1 != (undefined4 *)0x0) {
+      LOCK();
+      *(int *)(iVar4 + 0x1200) = *(int *)(iVar4 + 0x1200) + 1;
+      UNLOCK();
+      puVar1[1] = 0x48;
+      puVar1[2] = local_8;
+      piVar6 = local_4c;
+      piVar8 = puVar1 + 3;
+      for (iVar2 = 0x11; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *piVar8 = *piVar6;
+        piVar6 = piVar6 + 1;
+        piVar8 = piVar8 + 1;
+      }
+      puVar3 = (undefined4 *)((int)puVar1 + 0x53U & 0xfffffffc);
+      *puVar3 = 0;
+      *puVar1 = FUN_1003cc57;
+      piVar5[*(int *)(iVar4 + 0x1324) * 5 + 0x2a] = (int)puVar3;
+      if (*(char *)(iVar4 + 0x1329) != '\0') {
+        *piVar5 = 0;
+        SetEvent(*(HANDLE *)(iVar4 + 0x1260));
+        return;
+      }
+      goto LAB_1003cc4a;
+    }
+    FUN_1002f9ad(piVar5);
+  }
+  piVar6 = *(int **)(iVar4 + 0x1310);
+  *piVar6 = (int)local_8;
+  piVar7 = local_4c;
+  piVar8 = piVar6;
+  for (iVar4 = 0x11; piVar8 = piVar8 + 1, iVar4 != 0; iVar4 = iVar4 + -1) {
+    *piVar8 = *piVar7;
+    piVar7 = piVar7 + 1;
+  }
+  FUN_1003cc57(piVar6);
+LAB_1003cc4a:
+  *piVar5 = 0;
+  return;
+}
+

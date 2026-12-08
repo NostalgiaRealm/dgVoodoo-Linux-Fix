@@ -12,7 +12,7 @@ void _grResetTriStats_0(void)
   
                     /* 0x18dc  66  _grResetTriStats@0
                        0x18dc  227  grResetTriStats */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

@@ -42,7 +42,7 @@ void FUN_100012c0(void)
     puVar4 = puVar4 + 0x45;
     puVar5 = puVar5 + 0x45;
   } while (iVar6 != 0);
-  FUN_100914f0(FUN_10095c60);
+  FUN_10091640(FUN_10095db0);
   return;
 }
 

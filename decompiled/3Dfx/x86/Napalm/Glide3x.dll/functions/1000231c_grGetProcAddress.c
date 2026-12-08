@@ -12,7 +12,7 @@ void grGetProcAddress(byte *param_1)
 
 {
                     /* 0x231c  49  _grGetProcAddress@4 */
-  FUN_1002d678(param_1);
+  FUN_1002d81a(param_1);
   return;
 }
 

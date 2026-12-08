@@ -14,8 +14,8 @@ void _grTexDownloadMipMapLevelPartial_40
   
                     /* 0x2874  77  _grTexDownloadMipMapLevelPartial@40
                        0x2874  177  grTexDownloadMipMapLevelPartial */
-  puVar1 = FUN_1800069ac();
-  FUN_180008b68((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,
+  puVar1 = FUN_1800069e8();
+  FUN_180008b9c((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,
                 param_9,param_10);
   return;
 }

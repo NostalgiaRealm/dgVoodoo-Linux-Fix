@@ -14,7 +14,7 @@ void FUN_10001cd7(void)
       (**(code **)*DAT_1006c21c)(1);
     }
     DAT_1006c21c = (int *)0x0;
-    FUN_1005d470(DAT_1006c210);
+    FUN_1005d66c(DAT_1006c210);
     DAT_1006c210 = (undefined4 *)0x0;
   }
   return;

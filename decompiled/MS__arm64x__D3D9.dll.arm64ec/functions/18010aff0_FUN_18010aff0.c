@@ -1,27 +1,57 @@
 /*
  * FUN_18010aff0 at 18010aff0
  * undefined FUN_18010aff0(void)
- * Address ranges: 18010aff0-18010b073
+ * Address ranges: 18010aff0-18010b0b7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_18010aff0(undefined8 *param_1)
+void FUN_18010aff0(longlong param_1,longlong param_2)
 
 {
-  *param_1 = &PTR_FUN_1802296d8;
-  FUN_1802229d8(param_1[0x1e4]);
-  param_1[0x1e6] = 0;
-  param_1[0x1e4] = 0;
-  param_1[0x1e5] = 0;
-  FUN_1802229d8(param_1[0x1e2]);
-  FUN_1802229d8(param_1[0x1e0]);
-  FUN_1802229d8(param_1[0x1de]);
-  FUN_1802229d8(param_1[0x1dc]);
-  FUN_1802229d8(param_1[0x1da]);
-  FUN_1802229d8(param_1[0x1d8]);
-  FUN_1802229d8(param_1[0x1d6]);
-  FUN_1802229d8(param_1[0x1c6]);
-  FUN_18011c268(param_1);
+  uint uVar1;
+  uint uVar2;
+  ulonglong uVar3;
+  
+  if (*(uint *)(param_1 + 0xe38) != 0) {
+    uVar3 = 0;
+    do {
+      if (*(longlong *)(*(longlong *)(param_1 + 0xe30) + uVar3 * 8) == param_2) {
+        if ((int)uVar3 != -1) {
+          return;
+        }
+        break;
+      }
+      uVar2 = (int)uVar3 + 1;
+      uVar3 = (ulonglong)uVar2;
+    } while (uVar2 < *(uint *)(param_1 + 0xe38));
+  }
+  if (*(uint *)(param_1 + 0xeb8) != 0) {
+    uVar3 = 0;
+    do {
+      uVar2 = (uint)uVar3;
+      if (*(longlong *)(*(longlong *)(param_1 + 0xeb0) + uVar3 * 8) == param_2) {
+        if (uVar2 == 0xffffffff) {
+          return;
+        }
+        (&DAT_18024ea80)[(ulonglong)*(uint *)(param_1 + 0xea8) * 0x4b] =
+             (&DAT_18024ea80)[(ulonglong)*(uint *)(param_1 + 0xea8) * 0x4b] +
+             (ulonglong)*(uint *)(param_2 + 0x114);
+        uVar1 = *(uint *)(param_1 + 0xeb8);
+        if (uVar1 <= uVar2) {
+          return;
+        }
+        while (uVar2 = (int)uVar3 + 1, uVar2 < uVar1) {
+          *(undefined8 *)(*(longlong *)(param_1 + 0xeb0) + uVar3 * 8) =
+               *(undefined8 *)(*(longlong *)(param_1 + 0xeb0) + (ulonglong)uVar2 * 8);
+          uVar3 = (ulonglong)uVar2;
+          uVar1 = *(uint *)(param_1 + 0xeb8);
+        }
+        *(uint *)(param_1 + 0xeb8) = uVar1 - 1;
+        return;
+      }
+      uVar3 = (ulonglong)(uVar2 + 1);
+    } while (uVar2 + 1 < *(uint *)(param_1 + 0xeb8));
+  }
   return;
 }
 

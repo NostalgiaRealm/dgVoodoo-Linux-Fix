@@ -1,6 +1,6 @@
 {
   "binary": "MS/arm64_chpe_x86/D3D8.dll",
-  "sha256": "e2a128a095a533622dcae3e6b1b450af7ff97b29a6723b4dbeca7f6ec2bdbc9c",
+  "sha256": "f612148e33534d96fd0c66ab3abb31f00cdb5edd1a3531b12b8388888f340c96",
   "resources": [
     {
       "type": "RT_CUSTOM",
@@ -1902,7 +1902,7 @@
       "file_offset": "0x1e41a0",
       "size": 712,
       "code_page": 0,
-      "sha256": "c6cae565d607e239ec23939b0bc552ccd703c0b2e2038ba14b09889d125dff8c",
+      "sha256": "0efad5d450f816ea1117ffb26842b1086b07a5f57e15b386f80e0509127d5259",
       "file": "16__1__1038.bin"
     },
     {

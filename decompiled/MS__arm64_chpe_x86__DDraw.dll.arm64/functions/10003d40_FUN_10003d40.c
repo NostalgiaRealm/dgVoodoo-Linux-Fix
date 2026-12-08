@@ -156,7 +156,7 @@ void FUN_10003d40(uint *param_1,int param_2)
     case 8:
       puVar13 = &DAT_100be150;
       iVar12 = 0x228;
-      uVar7 = FUN_1008e158(&local_60,&local_58,iVar9);
+      uVar7 = FUN_1008e208(&local_60,&local_58,iVar9);
       uVar19 = extraout_w13;
       uVar20 = extraout_w14;
       iVar21 = extraout_w15;

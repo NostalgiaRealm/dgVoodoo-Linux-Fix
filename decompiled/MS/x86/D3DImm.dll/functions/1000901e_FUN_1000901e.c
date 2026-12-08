@@ -11,7 +11,7 @@ void FUN_1000901e(int param_1,int param_2,int *param_3)
   uint uVar1;
   uint uVar2;
   
-  FUN_1005c9cc(param_3,0,0xb4);
+  FUN_1005cb8c(param_3,0,0xb4);
   uVar1 = 0;
   if (*(int *)(param_1 + 8) != 0) {
     do {

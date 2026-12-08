@@ -1,0 +1,74 @@
+/*
+ * FUN_10028e90 at 10028e90
+ * undefined FUN_10028e90(void)
+ * Address ranges: 10028e90-10028ff3
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined4 FUN_10028e90(int param_1)
+
+{
+  int *piVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  char cVar4;
+  int iVar5;
+  char cVar6;
+  bool bVar7;
+  bool bVar8;
+  undefined4 *puVar9;
+  undefined4 local_40 [4];
+  
+  local_40[0] = 0;
+  iVar5 = *(int *)(param_1 + 0x3308);
+  puVar2 = (undefined4 *)(iVar5 + 0x11c0);
+  FUN_10045cd8(puVar2);
+  cVar4 = *(char *)(iVar5 + 0x1328);
+  bVar8 = true;
+  if (cVar4 == '\0') {
+LAB_10028f84:
+    if (cVar4 != '\0') goto LAB_10028fa8;
+  }
+  else {
+    puVar9 = (undefined4 *)FUN_10045b88(puVar2,8);
+    if (puVar9 != (undefined4 *)0x0) {
+      piVar1 = (int *)(iVar5 + 0x1200);
+      do {
+        cVar6 = '\x01';
+        bVar7 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
+        if (bVar7) {
+          *piVar1 = *piVar1 + 1;
+          cVar6 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar6 != '\0');
+      DataMemoryBarrier(2,3);
+      puVar9[1] = 8;
+      puVar9[2] = param_1;
+      puVar9[3] = local_40;
+      puVar3 = (undefined4 *)((int)puVar9 + 0x13U & 0xfffffffc);
+      *puVar3 = 0;
+      *puVar9 = FUN_10029000;
+      puVar2[*(int *)(iVar5 + 0x1324) * 5 + 0x2a] = puVar3;
+      if (*(char *)(iVar5 + 0x1329) != '\0') {
+        *puVar2 = 0;
+        (*(code *)PTR_FUN_100a00c4)(*(undefined4 *)(iVar5 + 0x1260));
+        bVar8 = false;
+      }
+      goto LAB_10028f84;
+    }
+    *puVar2 = 0;
+    (*(code *)PTR_FUN_100a00dc)(100);
+    FUN_10045cd8(puVar2);
+  }
+  piVar1 = *(int **)(iVar5 + 0x1310);
+  *piVar1 = param_1;
+  piVar1[1] = (int)local_40;
+  FUN_10029000(piVar1);
+LAB_10028fa8:
+  if (bVar8) {
+    *puVar2 = 0;
+  }
+  FUN_100463c8(*(int *)(param_1 + 0x3308) + 0x11c0);
+  return local_40[0];
+}
+

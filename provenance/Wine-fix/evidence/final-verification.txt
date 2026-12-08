@@ -1,6 +1,10 @@
-PASS: all 32 source file hashes unchanged.
-PASS: all 32 source files included in fixed tree.
-PASS: independent rebuild matches every delivered distribution file.
-PASS: 22 affected DLLs patched (23 instruction bytes after unpacking).
-PASS: 2 D3DImm DLLs and 8 non-DLL files copied byte-for-byte.
-PASS: user confirmed patched 2.87.5 Tutorial gameplay renders and responds.
+PASS: all 32 source file hashes match the recorded official 2.87.6 release files.
+PASS: all 32 source files are present in the fixed tree.
+PASS: 10 unaffected files are byte-identical to the originals: Cpl/arm64/dgVoodooCpl.exe, Cpl/x64/ReadMe.txt, Doc/Readme.url, Doc/ReadmeDirectX.url, Doc/ReadmeGlide.url, MS/arm64_chpe_x86/D3DImm.dll, MS/x86/D3DImm.dll, QuickGuide.url, dgVoodoo.conf, dgVoodooCpl.exe
+PASS: 22 DLLs patched, 23 predicate instructions, 23 changed bytes relative to the unpacked originals.
+INFO: 12 packed files; 12 had a scrambled UPX length field that was recovered and checksum-verified; packed and unchanged: MS/x86/D3DImm.dll
+PASS: independent second run of the patcher reproduces every distribution file byte for byte.
+PASS: the tree used for the Wine runtime probes is byte-identical to the delivered tree.
+PASS: 3,220 emulated predicate executions over 23 predicate copies (see emulation-results.json).
+PASS: 11 of 11 fixed x86/x64 DLLs render under Wine; 11 of 11 originals stop at device/context creation (see runtime-probes.json).
+PASS: the same patcher reproduces all 32 distribution files of the earlier dgVoodoo2_87_5_FIXED release byte for byte.

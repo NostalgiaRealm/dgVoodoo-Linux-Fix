@@ -14,8 +14,8 @@ void grFogMode(uint param_1)
   undefined *this;
   
                     /* 0x1a15  45  _grFogMode@4 */
-  this = FUN_10005411();
-  FUN_10006c8f(this,param_1);
+  this = FUN_10005454();
+  FUN_10006cd2(this,param_1);
   return;
 }
 

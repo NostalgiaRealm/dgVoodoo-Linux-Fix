@@ -16,7 +16,7 @@ void _grTexDownloadMipMapLevel_32
   
                     /* 0x27c0  76  _grTexDownloadMipMapLevel@32
                        0x27c0  176  grTexDownloadMipMapLevel */
-  puVar3 = FUN_1800069ac();
+  puVar3 = FUN_1800069e8();
   uVar1 = *(uint *)(&DAT_180063968 + (longlong)(int)param_3 * 4);
   uVar2 = uVar1 >> ((&DAT_180063963)[param_5] & 0x1f);
   if (uVar1 >> ((&DAT_180063963)[param_5] & 0x1f) == 0) {
@@ -25,7 +25,7 @@ void _grTexDownloadMipMapLevel_32
   if (-1 < param_5) {
     uVar1 = uVar2;
   }
-  FUN_180008b68((longlong)puVar3,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,0,
+  FUN_180008b9c((longlong)puVar3,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,0,
                 (uVar1 & 0xffff) - 1);
   return;
 }

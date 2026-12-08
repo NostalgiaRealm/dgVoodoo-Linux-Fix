@@ -24,11 +24,11 @@ FUN_140002d10(undefined8 param_1,byte *param_2,undefined8 *param_3,undefined8 pa
   byte abStack_b8 [136];
   
   local_cc = 0;
-  iVar1 = FUN_1400248b0(param_2,(byte *)" max @ %d %c",&local_cc,&uStack_d0,param_5,param_6,param_7,
+  iVar1 = FUN_140024ca8(param_2,(byte *)" max @ %d %c",&local_cc,&uStack_d0,param_5,param_6,param_7,
                         param_8);
-  iVar2 = FUN_1400248b0(param_2,(byte *)" max_4_3 @ %d %c",&local_cc,&uStack_d0,param_5,param_6,
+  iVar2 = FUN_140024ca8(param_2,(byte *)" max_4_3 @ %d %c",&local_cc,&uStack_d0,param_5,param_6,
                         param_7,param_8);
-  iVar3 = FUN_1400248b0(param_2,(byte *)" max_16_9 @ %d %c",&local_cc,&uStack_d0,param_5,param_6,
+  iVar3 = FUN_140024ca8(param_2,(byte *)" max_16_9 @ %d %c",&local_cc,&uStack_d0,param_5,param_6,
                         param_7,param_8);
   if (iVar1 == 1) {
     uVar5 = 0xffffffffffffffff;
@@ -38,33 +38,33 @@ FUN_140002d10(undefined8 param_1,byte *param_2,undefined8 *param_3,undefined8 pa
   }
   else {
     if (iVar3 != 1) {
-      iVar1 = FUN_1400248b0(param_2,(byte *)" %s %c",abStack_b8,&uStack_d0,param_5,param_6,param_7,
+      iVar1 = FUN_140024ca8(param_2,(byte *)" %s %c",abStack_b8,&uStack_d0,param_5,param_6,param_7,
                             param_8);
-      if ((iVar1 == 1) && (uVar4 = FUN_140024ce0(abStack_b8,&DAT_140027374), uVar4 == 0)) {
+      if ((iVar1 == 1) && (uVar4 = FUN_1400250d8(abStack_b8,&DAT_140027384), uVar4 == 0)) {
         uVar5 = 0xffffffffffffffff;
 LAB_140002e64:
         *param_3 = uVar5;
         *(undefined4 *)(param_3 + 1) = 0;
         return 1;
       }
-      iVar1 = FUN_1400248b0(param_2,(byte *)" %s %c",abStack_b8,&uStack_d0,param_5,param_6,param_7,
+      iVar1 = FUN_140024ca8(param_2,(byte *)" %s %c",abStack_b8,&uStack_d0,param_5,param_6,param_7,
                             param_8);
-      if ((iVar1 == 1) && (uVar4 = FUN_140024ce0(abStack_b8,(byte *)"max_4_3"), uVar4 == 0)) {
+      if ((iVar1 == 1) && (uVar4 = FUN_1400250d8(abStack_b8,(byte *)"max_4_3"), uVar4 == 0)) {
         uVar5 = 0x100ffffffff;
         goto LAB_140002e64;
       }
-      iVar1 = FUN_1400248b0(param_2,(byte *)" %s %c",abStack_b8,&uStack_d0,param_5,param_6,param_7,
+      iVar1 = FUN_140024ca8(param_2,(byte *)" %s %c",abStack_b8,&uStack_d0,param_5,param_6,param_7,
                             param_8);
-      if ((iVar1 == 1) && (uVar4 = FUN_140024ce0(abStack_b8,(byte *)"max_16_9"), uVar4 == 0)) {
+      if ((iVar1 == 1) && (uVar4 = FUN_1400250d8(abStack_b8,(byte *)"max_16_9"), uVar4 == 0)) {
         uVar5 = 0x101ffffffff;
         goto LAB_140002e64;
       }
       local_c0[0] = 0;
       local_cf[0] = 0;
-      iVar1 = FUN_1400248b0(param_2,(byte *)"%d x %d %c",&local_c8,&uStack_c4,local_cf,param_6,
+      iVar1 = FUN_140024ca8(param_2,(byte *)"%d x %d %c",&local_c8,&uStack_c4,local_cf,param_6,
                             param_7,param_8);
       if ((iVar1 != 2) &&
-         (iVar1 = FUN_1400248b0(param_2,(byte *)"%d x %d @ %d %c",&local_c8,&uStack_c4,local_c0,
+         (iVar1 = FUN_140024ca8(param_2,(byte *)"%d x %d @ %d %c",&local_c8,&uStack_c4,local_c0,
                                 local_cf,param_7,param_8), iVar1 != 3)) {
         return 0;
       }

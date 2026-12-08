@@ -16,13 +16,13 @@ _grSstWinOpenExt_32_native
   undefined4 uVar3;
   ulonglong uVar4;
   
-  iVar1 = FUN_1000ae60();
-  uVar4 = FUN_1000b5c0(iVar1);
+  iVar1 = FUN_1000aef8();
+  uVar4 = FUN_1000b658(iVar1);
   if (((uVar4 & 1) != 0) && (*(int *)(iVar1 + 0x30) == 0)) {
     switch(param_6) {
     case 3:
 switchD_10005e0c_caseD_3:
-      uVar3 = FUN_1000b968(iVar1,param_1,param_2,param_3,param_4,param_6,param_5,param_7,param_8);
+      uVar3 = FUN_1000ba00(iVar1,param_1,param_2,param_3,param_4,param_6,param_5,param_7,param_8);
       return uVar3;
     case 4:
     case 5:
@@ -35,7 +35,7 @@ switchD_10005e0c_caseD_3:
     case 0xc:
     case 0xd:
     case 0xe:
-      uVar2 = FUN_1000cd68(iVar1);
+      uVar2 = FUN_1000ce00(iVar1);
       if (3 < uVar2) goto switchD_10005e0c_caseD_3;
     }
   }

@@ -12,8 +12,8 @@ void _grLoadGammaTable_16(undefined8 param_1,undefined8 param_2,longlong param_3
   
                     /* 0x1eac  58  _grLoadGammaTable@16
                        0x1eac  158  grLoadGammaTable */
-  puVar1 = FUN_1800069ac();
-  FUN_1800066ac((longlong)puVar1,param_2,param_2,param_3,param_4);
+  puVar1 = FUN_1800069e8();
+  FUN_1800066e8((longlong)puVar1,param_2,param_2,param_3,param_4);
   return;
 }
 

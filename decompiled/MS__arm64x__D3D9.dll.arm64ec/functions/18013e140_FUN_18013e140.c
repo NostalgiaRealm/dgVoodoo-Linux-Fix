@@ -10,7 +10,7 @@ void FUN_18013e140(longlong param_1)
 {
   if (param_1 != 0) {
     FUN_18013e100();
-    FUN_1802229d8(param_1,0x28);
+    FUN_180222cb8(param_1,0x28);
   }
   return;
 }

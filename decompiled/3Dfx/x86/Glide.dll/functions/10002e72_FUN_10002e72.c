@@ -19,7 +19,7 @@ void __fastcall FUN_10002e72(undefined4 *param_1)
       FUN_10002fd2(param_1,'\0');
       FUN_10002bad((int)param_1);
       FUN_10002daa(param_1);
-      FUN_1004f9b6(param_1);
+      FUN_1004fc76(param_1);
     }
   }
   return;

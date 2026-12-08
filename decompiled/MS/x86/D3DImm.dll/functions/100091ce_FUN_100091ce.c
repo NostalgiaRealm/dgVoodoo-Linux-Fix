@@ -21,21 +21,21 @@ void __thiscall FUN_100091ce(void *this,int param_1)
     uVar1 = *(uint *)((int)this + iVar5 + 0x4f8) & 0x1f;
     if (uVar1 == 1) break;
     iVar3 = uVar1 * 3;
-    if ((&DAT_1005d300)[iVar3] != '\0') {
-      uVar2 = uVar2 | *(uint *)(&DAT_1005e618 +
+    if ((&DAT_1005e300)[iVar3] != '\0') {
+      uVar2 = uVar2 | *(uint *)(&DAT_1005f618 +
                                (uVar4 + (*(uint *)((int)this + iVar5 + 0x4fc) & 0xf) * 8) * 4);
     }
-    if ((&DAT_1005d301)[iVar3] != '\0') {
-      uVar2 = uVar2 | *(uint *)(&DAT_1005e618 +
+    if ((&DAT_1005e301)[iVar3] != '\0') {
+      uVar2 = uVar2 | *(uint *)(&DAT_1005f618 +
                                (uVar4 + (*(uint *)((int)this + iVar5 + 0x500) & 0xf) * 8) * 4);
     }
     iVar3 = (*(uint *)((int)this + iVar5 + 0x504) & 0x1f) * 3;
-    if ((&DAT_1005d300)[iVar3] != '\0') {
-      uVar2 = uVar2 | *(uint *)(&DAT_1005e618 +
+    if ((&DAT_1005e300)[iVar3] != '\0') {
+      uVar2 = uVar2 | *(uint *)(&DAT_1005f618 +
                                (uVar4 + (*(uint *)((int)this + iVar5 + 0x508) & 0xf) * 8) * 4);
     }
-    if ((&DAT_1005d301)[iVar3] != '\0') {
-      uVar2 = uVar2 | *(uint *)(&DAT_1005e618 +
+    if ((&DAT_1005e301)[iVar3] != '\0') {
+      uVar2 = uVar2 | *(uint *)(&DAT_1005f618 +
                                (uVar4 + (*(uint *)((int)this + iVar5 + 0x50c) & 0xf) * 8) * 4);
     }
     uVar4 = uVar4 + 1;

@@ -32,7 +32,7 @@ void FUN_10002100(undefined8 param_1,int param_2)
     iVar5 = *(int *)(&DAT_100be328 + param_2 * 0x228);
     if (iVar5 != 0) {
       FUN_10004360(iVar5);
-      param_1 = FUN_10091460(iVar5,0x88);
+      param_1 = FUN_100915b0(iVar5,0x88);
     }
     *(undefined4 *)(&DAT_100be328 + param_2 * 0x228) = 0;
     iVar5 = FUN_10002240(param_1,param_2);
@@ -44,13 +44,13 @@ void FUN_10002100(undefined8 param_1,int param_2)
       (*extraout_w11_00)(uVar6);
     }
     (&DAT_100be150)[param_2 * 0x8a] = 0;
-    FUN_100914d0(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
+    FUN_10091620(*(undefined4 *)(&DAT_100be350 + param_2 * 0x45));
     (&DAT_100be350)[param_2 * 0x45] = 0;
     (&DAT_100be358)[param_2 * 0x8a] = 0;
-    FUN_100914d0(*(undefined4 *)(&DAT_100be35c + param_2 * 0x45));
+    FUN_10091620(*(undefined4 *)(&DAT_100be35c + param_2 * 0x45));
     (&DAT_100be35c)[param_2 * 0x45] = 0;
     (&DAT_100be364)[param_2 * 0x8a] = 0;
-    FUN_100914d0(*(undefined4 *)(&DAT_100be368 + param_2 * 0x45));
+    FUN_10091620(*(undefined4 *)(&DAT_100be368 + param_2 * 0x45));
     (&DAT_100be368)[param_2 * 0x45] = 0;
     (&DAT_100be370)[param_2 * 0x8a] = 0;
   }

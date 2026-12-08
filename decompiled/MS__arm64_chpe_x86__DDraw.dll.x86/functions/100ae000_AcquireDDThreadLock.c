@@ -8,7 +8,7 @@
 void AcquireDDThreadLock(void)
 
 {
-  func_0x100401a0();
+  func_0x10040270();
   return;
 }
 

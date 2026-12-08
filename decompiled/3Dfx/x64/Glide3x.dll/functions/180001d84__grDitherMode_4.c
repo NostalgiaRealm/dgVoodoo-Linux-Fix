@@ -13,7 +13,7 @@ void _grDitherMode_4(uint param_1)
   
                     /* 0x1d84  27  _grDitherMode@4
                        0x1d84  127  grDitherMode */
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

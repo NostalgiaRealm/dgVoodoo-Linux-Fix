@@ -22,7 +22,7 @@ WNDPROC FUN_10002db7(void)
   hInstance = GetModuleHandleW((LPCWSTR)0x0);
   BVar1 = GetClassInfoExA(hInstance,lpszClass,lpwcx);
   if ((BVar1 == 0) || (local_34.lpfnWndProc == (WNDPROC)0x0)) {
-    puVar3 = (undefined4 *)FUN_1005566f(0x974);
+    puVar3 = (undefined4 *)FUN_1005594f(0x974);
     if (puVar3 != (undefined4 *)0x0) {
       pWVar4 = (WNDPROC)FUN_10002c20(puVar3);
       if (pWVar4 == (WNDPROC)0x0) {
@@ -31,7 +31,7 @@ WNDPROC FUN_10002db7(void)
       iVar2 = FUN_10002a46(pWVar4);
       if ((char)iVar2 != '\0') goto LAB_10002e2e;
       FUN_10002d74((undefined4 *)pWVar4);
-      FUN_10055686(pWVar4);
+      FUN_10055966(pWVar4);
     }
     pWVar4 = (WNDPROC)0x0;
   }

@@ -13,7 +13,7 @@ undefined1 _grSstIsBusy_0(void)
   
                     /* 0x1440  68  _grSstIsBusy@0
                        0x1440  225  grSstIsBusy */
-  puVar2 = FUN_180015044();
+  puVar2 = FUN_180015084();
   uVar1 = 0;
   if (puVar2[100] != '\0') {
     LOCK();

@@ -12,13 +12,13 @@ undefined4 * __thiscall FUN_100145ec(void *this,undefined4 param_1,undefined4 pa
   byte bVar2;
   undefined4 *puVar3;
   
-  puVar3 = (undefined4 *)FUN_1005c755(0x1c);
+  puVar3 = (undefined4 *)FUN_1005c915(0x1c);
   if (puVar3 != (undefined4 *)0x0) {
     uVar1 = *(undefined4 *)((int)this + 0x134);
     puVar3[1] = *(undefined4 *)((int)this + 0x130);
     puVar3[4] = uVar1;
     puVar3[5] = param_1;
-    *puVar3 = &PTR_FUN_1005e9c0;
+    *puVar3 = &PTR_FUN_1005f9c0;
     puVar3[2] = 0;
     puVar3[3] = 0;
     puVar3[6] = param_2;
@@ -27,7 +27,7 @@ undefined4 * __thiscall FUN_100145ec(void *this,undefined4 param_1,undefined4 pa
       return puVar3;
     }
     FUN_1001982f(puVar3);
-    FUN_1005c76c(puVar3);
+    FUN_1005c92c(puVar3);
   }
   return (undefined4 *)0x0;
 }

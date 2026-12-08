@@ -19,9 +19,9 @@ byte FUN_180001928(longlong param_1,undefined8 *param_2)
   uint uVar9;
   byte bVar10;
   
-  plVar3 = DAT_18024de60;
+  plVar3 = DAT_18024de80;
   bVar10 = 1;
-  uVar5 = (**(code **)(*DAT_18024de60 + 0x50))(DAT_18024de60,&DAT_180229468);
+  uVar5 = (**(code **)(*DAT_18024de80 + 0x50))(DAT_18024de80,&DAT_180229468);
   if (uVar5 != 0) {
     iVar6 = (**(code **)*param_2)(param_2);
     if (iVar6 == 0) {

@@ -9,7 +9,7 @@ import tarfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE = 'dgVoodoo2_87_5_inspection.tar.gz'
+ARCHIVE = 'dgVoodoo2_87_6_inspection.tar.gz'
 INCLUDE = ['.gitignore', '.gitattributes', 'README.md', 'INDEX.md', 'notes', 'scripts', 'provenance', 'evidence',
            'inventory', 'resources', 'binaries', 'decompiled', 'analysis-projects', 'logs']
 
@@ -57,7 +57,7 @@ def main():
         with gzip.GzipFile(filename='', mode='wb', fileobj=output, compresslevel=6, mtime=0) as gz:
             with tarfile.open(fileobj=gz, mode='w|', format=tarfile.PAX_FORMAT) as archive:
                 for path in files:
-                    info = archive.gettarinfo(str(path), arcname='dgVoodoo2_87_5_Decompiled/' + path.relative_to(ROOT).as_posix())
+                    info = archive.gettarinfo(str(path), arcname='dgVoodoo2_87_6_Decompiled/' + path.relative_to(ROOT).as_posix())
                     info.uid = info.gid = 0
                     info.uname = info.gname = ''
                     info.mtime = 0
@@ -65,7 +65,7 @@ def main():
                     with path.open('rb') as f:
                         archive.addfile(info, f)
     seen = set()
-    prefix = 'dgVoodoo2_87_5_Decompiled/'
+    prefix = 'dgVoodoo2_87_6_Decompiled/'
     with tarfile.open(temporary, 'r|gz') as archive:
         for member in archive:
             if not member.isfile() or not member.name.startswith(prefix):

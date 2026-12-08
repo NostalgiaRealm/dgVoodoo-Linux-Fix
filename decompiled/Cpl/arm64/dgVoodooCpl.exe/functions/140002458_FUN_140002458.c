@@ -20,7 +20,7 @@ undefined8 FUN_140002458(longlong param_1,int param_2)
   local_30.nPos = iVar1 - (param_2 * 10) / 0x78;
   iVar1 = SetScrollInfo(pHVar2,2,&local_30,1);
   if (*(longlong **)(param_1 + 0x68) != (longlong *)0x0) {
-    FUN_140010a60(*(longlong **)(param_1 + 0x68),iVar1);
+    FUN_140010e58(*(longlong **)(param_1 + 0x68),iVar1);
   }
   return 1;
 }

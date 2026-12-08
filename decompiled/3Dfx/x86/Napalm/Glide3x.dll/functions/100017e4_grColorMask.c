@@ -14,8 +14,8 @@ void grColorMask(int param_1,int param_2)
   undefined *this;
   
                     /* 0x17e4  20  _grColorMask@8 */
-  this = FUN_10005411();
-  FUN_10006b2e(this,param_1,param_2);
+  this = FUN_10005454();
+  FUN_10006b71(this,param_1,param_2);
   return;
 }
 

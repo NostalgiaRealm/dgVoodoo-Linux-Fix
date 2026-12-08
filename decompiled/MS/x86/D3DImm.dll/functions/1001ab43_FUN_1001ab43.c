@@ -17,14 +17,14 @@ undefined4 __fastcall FUN_1001ab43(int param_1)
   undefined4 extraout_ECX_00;
   undefined4 extraout_ECX_01;
   
-  bVar1 = FUN_1005338a(param_1,0x1e,0x100611b0,param_1 + 4);
+  bVar1 = FUN_100534ba(param_1,0x1e,0x100621b0,param_1 + 4);
   uVar2 = extraout_var;
   if (bVar1) {
-    bVar1 = FUN_1005338a(extraout_ECX,0,0x1006b7c8,param_1 + 0xb0);
+    bVar1 = FUN_100534ba(extraout_ECX,0,0x1006c7c8,param_1 + 0xb0);
     if (bVar1) {
-      bVar1 = FUN_1005338a(extraout_ECX_00,0xd,0x10061194,param_1 + 0x7c);
+      bVar1 = FUN_100534ba(extraout_ECX_00,0xd,0x10062194,param_1 + 0x7c);
       if (bVar1) {
-        bVar1 = FUN_1005338a(extraout_ECX_01,1,0x10061190,param_1 + 0xb8);
+        bVar1 = FUN_100534ba(extraout_ECX_01,1,0x10062190,param_1 + 0xb8);
         if (bVar1) {
           return CONCAT31(extraout_var_00,1);
         }

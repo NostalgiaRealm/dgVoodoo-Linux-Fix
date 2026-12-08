@@ -8,7 +8,7 @@
 void FUN_10001380(void)
 
 {
-  FUN_10055408(&DAT_100c2660);
+  FUN_100554d8(&DAT_100c2660);
   return;
 }
 

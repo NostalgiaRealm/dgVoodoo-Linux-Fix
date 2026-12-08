@@ -16,7 +16,7 @@ uint * FUN_1001354b(uint *param_1,uint *param_2)
   int iVar6;
   uint uVar7;
   
-  FUN_1003c306((int *)param_1);
+  FUN_1003c406((int *)param_1);
   uVar7 = 0;
   uVar4 = 1;
   uVar1 = *param_2;

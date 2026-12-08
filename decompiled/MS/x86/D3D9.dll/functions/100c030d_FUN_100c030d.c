@@ -1,0 +1,27 @@
+/*
+ * FUN_100c030d at 100c030d
+ * undefined4 * __thiscall FUN_100c030d(void * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)
+ * Address ranges: 100c030d-100c034e
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined4 * __thiscall
+FUN_100c030d(void *this,undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  *(undefined4 *)((int)this + 8) = param_1;
+  *(undefined4 *)((int)this + 0xc) = param_2;
+  *(undefined4 *)((int)this + 0x28) = param_3;
+  *(undefined4 *)((int)this + 0x10) = 0;
+  *(undefined4 *)((int)this + 0x18) = 0;
+  *(undefined4 *)((int)this + 0x1c) = 0;
+  *(undefined4 *)((int)this + 0x20) = 0;
+  *(undefined4 *)((int)this + 0x24) = 0;
+  *(undefined4 *)((int)this + 0x2c) = 0;
+  *(undefined4 *)((int)this + 0x30) = 0;
+  *(undefined1 *)((int)this + 0x34) = 0;
+  *(undefined ***)this = &PTR_FUN_100d9d18;
+  *(undefined ***)((int)this + 0x38) = &PTR_D3DPERF_GetStatus_100d9cc0;
+  return this;
+}
+

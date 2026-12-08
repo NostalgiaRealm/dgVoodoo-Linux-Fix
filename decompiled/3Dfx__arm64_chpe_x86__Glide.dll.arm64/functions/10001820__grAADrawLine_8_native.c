@@ -16,7 +16,7 @@ void _grAADrawLine_8_native(ulonglong param_1)
   undefined1 auVar5 [16];
   
   param_1 = param_1 & 0xffffffff;
-  iVar4 = FUN_1001beb0();
+  iVar4 = FUN_1001bf40();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

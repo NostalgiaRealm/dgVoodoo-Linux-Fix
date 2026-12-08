@@ -16,7 +16,7 @@ undefined4 grBufferNumPending(void)
   undefined4 uVar3;
   
                     /* 0x14a1  14  _grBufferNumPending@0 */
-  puVar2 = FUN_10012760();
+  puVar2 = FUN_100127a0();
   uVar3 = 0;
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);

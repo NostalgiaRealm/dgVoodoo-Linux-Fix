@@ -132,12 +132,12 @@ LAB_1000972c:
     bVar9 = false;
   }
   iVar25 = *(int *)(param_3 + 0xc);
-  FUN_1005c9cc(&local_120,0,0x40);
+  FUN_1005cb8c(&local_120,0,0x40);
   iVar17 = param_5 * iVar25;
   if (*(char *)(param_3 + 0x14) != -1) {
     local_ec = iVar17 + (uint)*(byte *)(param_3 + 0x17) * 4 + param_2;
   }
-  local_11c = (float *)&DAT_1005e608;
+  local_11c = (float *)&DAT_1005f608;
   local_103 = 2;
   local_114 = param_1[1];
   local_120 = local_114 * param_7 + *param_1;
@@ -169,11 +169,11 @@ LAB_1000972c:
   if (cVar1 != -1) {
     local_180 = (uint *)(iVar17 + (uint)*(byte *)(param_3 + 0x47) * 4 + param_2);
   }
-  if ((DAT_1006bbf4 & 1) == 0) {
-    DAT_1006bbf4 = DAT_1006bbf4 | 1;
-    _DAT_1006bbf8 = *(uint *)((int)this + 0x9d4) | 0xff000000;
+  if ((DAT_1006cbf4 & 1) == 0) {
+    DAT_1006cbf4 = DAT_1006cbf4 | 1;
+    _DAT_1006cbf8 = *(uint *)((int)this + 0x9d4) | 0xff000000;
   }
-  local_15c = (uint *)&DAT_1006bbf8;
+  local_15c = (uint *)&DAT_1006cbf8;
   local_174 = 0;
   if (param_1[0x12] != 0) {
     local_174 = param_1[0x13];

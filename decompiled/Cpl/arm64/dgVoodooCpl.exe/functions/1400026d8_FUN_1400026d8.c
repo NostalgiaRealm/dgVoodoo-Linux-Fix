@@ -25,7 +25,7 @@ undefined8 FUN_1400026d8(longlong param_1,int param_2)
   if (*(longlong *)(param_1 + -8) != 0) {
     pHVar2 = GetDlgItem(*(HWND *)(param_1 + -0x58),param_2);
     iVar1 = GetScrollPos(pHVar2,2);
-    FUN_140010a60(*(longlong **)(param_1 + -8),iVar1);
+    FUN_140010e58(*(longlong **)(param_1 + -8),iVar1);
   }
   return 1;
 }

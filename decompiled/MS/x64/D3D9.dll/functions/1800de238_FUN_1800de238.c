@@ -1,120 +1,84 @@
 /*
  * FUN_1800de238 at 1800de238
- * ulonglong __fastcall FUN_1800de238(ulonglong param_1)
- * Address ranges: 1800de238-1800de512
+ * undefined8 __fastcall FUN_1800de238(longlong * param_1, uint * param_2)
+ * Address ranges: 1800de238-1800de38e
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-ulonglong FUN_1800de238(ulonglong param_1)
+ulonglong FUN_1800de238(longlong *param_1,uint *param_2)
 
 {
-  LARGE_INTEGER *lpFrequency;
-  LPCSTR pCVar1;
+  undefined8 *puVar1;
   undefined8 *puVar2;
-  longlong lVar3;
-  ATOM AVar4;
-  int iVar5;
-  BOOL BVar6;
-  HMODULE pHVar7;
-  FARPROC pFVar8;
-  undefined8 uVar9;
-  undefined4 extraout_var;
-  ulonglong uVar10;
-  int local_res8 [2];
-  longlong *local_res10;
-  WNDCLASSEXA local_68;
+  ulonglong uVar3;
+  undefined8 uVar4;
+  ulonglong uVar5;
+  uint uVar6;
+  longlong lVar7;
+  longlong lVar8;
+  uint uVar9;
+  uint uVar10;
+  uint uVar11;
+  ulonglong uVar13;
+  longlong lVar14;
+  ulonglong uVar12;
   
-  if ((*(longlong *)(param_1 + 0x2a0) == 0) && (*(longlong *)(param_1 + 0x2d8) == 0)) {
-    pHVar7 = LoadLibraryA("DXGI.DLL");
-    *(HMODULE *)(param_1 + 0x2a0) = pHVar7;
-    uVar10 = 0;
-    if (pHVar7 == (HMODULE)0x0) goto LAB_1800de501;
-    pFVar8 = GetProcAddress(pHVar7,"CreateDXGIFactory1");
-    *(FARPROC *)(param_1 + 0x2b8) = pFVar8;
-    if (pFVar8 != (FARPROC)0x0) {
-      pHVar7 = LoadLibraryA(*(LPCSTR *)(*(longlong *)(param_1 + 0x680) + 0x10));
-      *(HMODULE *)(param_1 + 0x2d8) = pHVar7;
-      if (pHVar7 != (HMODULE)0x0) {
-        pFVar8 = GetProcAddress(pHVar7,*(LPCSTR *)(*(longlong *)(param_1 + 0x680) + 0x18));
-        *(FARPROC *)(param_1 + 0x2e0) = pFVar8;
-        if ((pFVar8 != (FARPROC)0x0) && (uVar9 = FUN_1800ec64c(param_1), (char)uVar9 != '\0')) {
-          pHVar7 = LoadLibraryA("winmm.dll");
-          *(HMODULE *)(param_1 + 0x2f8) = pHVar7;
-          if (pHVar7 != (HMODULE)0x0) {
-            pFVar8 = GetProcAddress(pHVar7,"timeBeginPeriod");
-            *(FARPROC *)(param_1 + 0x300) = pFVar8;
-            pFVar8 = GetProcAddress(*(HMODULE *)(param_1 + 0x2f8),"timeEndPeriod");
-            *(FARPROC *)(param_1 + 0x308) = pFVar8;
-            if ((*(longlong *)(param_1 + 0x300) == 0) || (pFVar8 == (FARPROC)0x0)) {
-              *(undefined8 *)(param_1 + 0x300) = 0;
-              *(undefined8 *)(param_1 + 0x308) = 0;
-            }
-          }
-          goto LAB_1800de35f;
-        }
-        FreeLibrary(*(HMODULE *)(param_1 + 0x2d8));
-        *(undefined8 *)(param_1 + 0x2d8) = 0;
+  uVar11 = *(uint *)((longlong)param_1 + 0xc);
+  uVar5 = (ulonglong)-param_2[2];
+  if (uVar11 != 0) {
+    lVar14 = *param_1;
+    uVar13 = (ulonglong)
+             (((*param_2 & 3) << 2 | -(uint)(param_2[9] != 0) & 0x100 |
+               -(uint)(param_2[8] != 0) & 0x80 | -(uint)(param_2[6] != 0) & 0x40 |
+               -(uint)(param_2[7] != 0) & 0x20 | -(uint)(param_2[2] != 0) & 0x10 | param_2[1] & 3) ^
+             param_2[5]) | ((ulonglong)param_2[4] ^ (longlong)(int)param_2[3]) << 0x20;
+    uVar6 = 0;
+    uVar10 = uVar11;
+    do {
+      uVar9 = uVar10 + uVar6 >> 1;
+      uVar12 = (ulonglong)uVar9;
+      uVar5 = uVar12 * 0x38;
+      uVar3 = *(ulonglong *)(lVar14 + uVar5);
+      if (uVar3 <= uVar13) {
+        if (uVar13 <= uVar3) break;
+        uVar6 = uVar9 + 1;
+        uVar12 = (ulonglong)uVar6;
+        uVar9 = uVar10;
       }
+      uVar10 = uVar9;
+    } while (uVar10 != uVar6);
+    if ((((uint)uVar12 != uVar11) &&
+        (lVar7 = uVar12 * 0x38, uVar5 = uVar12, *(ulonglong *)(lVar7 + lVar14) == uVar13)) &&
+       (uVar5 = FUN_1800ddd30(lVar7,param_2,(uint *)(lVar14 + 8 + lVar7)), (char)uVar5 == '\0')) {
+      uVar5 = FUN_1800ddd90((longlong)param_1,*(longlong **)(lVar7 + 0x30 + lVar14));
+      uVar11 = (uint)uVar12;
+      while( true ) {
+        uVar10 = uVar11 + 1;
+        if (*(uint *)((longlong)param_1 + 0xc) <= uVar10) break;
+        lVar14 = *param_1;
+        lVar8 = (ulonglong)uVar11 * 0x38;
+        uVar5 = (ulonglong)uVar10;
+        lVar7 = uVar5 * 0x38;
+        uVar4 = ((undefined8 *)(lVar7 + lVar14))[1];
+        *(undefined8 *)(lVar8 + lVar14) = *(undefined8 *)(lVar7 + lVar14);
+        ((undefined8 *)(lVar8 + lVar14))[1] = uVar4;
+        puVar1 = (undefined8 *)(lVar7 + 0x10 + lVar14);
+        uVar4 = puVar1[1];
+        puVar2 = (undefined8 *)(lVar8 + 0x10 + lVar14);
+        *puVar2 = *puVar1;
+        puVar2[1] = uVar4;
+        puVar1 = (undefined8 *)(lVar7 + 0x20 + lVar14);
+        uVar4 = puVar1[1];
+        puVar2 = (undefined8 *)(lVar8 + 0x20 + lVar14);
+        *puVar2 = *puVar1;
+        puVar2[1] = uVar4;
+        *(undefined8 *)(lVar8 + 0x30 + lVar14) = *(undefined8 *)(lVar7 + 0x30 + lVar14);
+        uVar11 = uVar10;
+      }
+      *(uint *)((longlong)param_1 + 0xc) = *(uint *)((longlong)param_1 + 0xc) - 1;
+      return CONCAT71((int7)(uVar5 >> 8),1);
     }
-    BVar6 = FreeLibrary(*(HMODULE *)(param_1 + 0x2a0));
-    uVar10 = CONCAT44(extraout_var,BVar6);
-    *(undefined8 *)(param_1 + 0x2a0) = 0;
   }
-  else {
-LAB_1800de35f:
-    local_68.cbSize = 0x50;
-    local_68.style = 0;
-    local_68.cbClsExtra = 0;
-    local_68.cbWndExtra = 0;
-    pCVar1 = (LPCSTR)**(undefined8 **)(param_1 + 0x680);
-    local_68.lpfnWndProc = (WNDPROC)(-(ulonglong)(param_1 != 0xfffffffffffffff8) & param_1);
-    local_68.hInstance = GetModuleHandleW((LPCWSTR)0x0);
-    local_68.hIcon = (HICON)0x0;
-    local_68.hCursor = (HCURSOR)0x0;
-    local_68.hbrBackground = (HBRUSH)0x0;
-    local_68.lpszMenuName = (LPCSTR)0x0;
-    local_68.hIconSm = (HICON)0x0;
-    local_68.lpszClassName = pCVar1;
-    AVar4 = RegisterClassExA(&local_68);
-    *(ATOM *)(param_1 + 0xc) = AVar4;
-    *(undefined8 *)(param_1 + 0x10) = 0;
-    if (AVar4 != 0) {
-      iVar5 = (**(code **)(param_1 + 0x2b8))(&DAT_1801067c8,(undefined8 *)(param_1 + 0x2e8));
-      if ((-1 < iVar5) && (uVar9 = FUN_1800e1130(param_1), (char)uVar9 != '\0')) {
-        InitializeCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x620));
-        puVar2 = *(undefined8 **)(param_1 + 0x2e8);
-        *(undefined8 *)(param_1 + 0x618) = 0;
-        *(undefined1 *)(param_1 + 0x313) = 0;
-        local_res10 = (longlong *)0x0;
-        iVar5 = (**(code **)*puVar2)(puVar2,&DAT_1800fd7f0,&local_res10);
-        if (-1 < iVar5) {
-          local_res8[0] = 0;
-          iVar5 = (**(code **)(*local_res10 + 0xe0))(local_res10,0,local_res8,4);
-          if (-1 < iVar5) {
-            *(bool *)(param_1 + 0x313) = local_res8[0] == 1;
-          }
-          (**(code **)(*local_res10 + 0x10))();
-        }
-        lpFrequency = (LARGE_INTEGER *)(param_1 + 0x6a0);
-        QueryPerformanceFrequency(lpFrequency);
-        *(undefined1 *)(param_1 + 0x314) = 0;
-        lVar3 = lpFrequency->QuadPart;
-        *(undefined1 *)(param_1 + 0x310) = 1;
-        lpFrequency->QuadPart = lpFrequency->QuadPart / 1000;
-        return CONCAT71((int7)((ulonglong)(lVar3 * 0x20c49ba5e353f7cf) >> 8),1);
-      }
-      if (*(short *)(param_1 + 0xc) != 0) {
-        pHVar7 = GetModuleHandleW((LPCWSTR)0x0);
-        UnregisterClassW((LPCWSTR)(ulonglong)*(ushort *)(param_1 + 0xc),pHVar7);
-        if (*(HMODULE *)(param_1 + 0x10) != (HMODULE)0x0) {
-          FreeLibrary(*(HMODULE *)(param_1 + 0x10));
-          *(undefined8 *)(param_1 + 0x10) = 0;
-        }
-      }
-    }
-    uVar10 = FUN_1800de0ec(param_1);
-  }
-LAB_1800de501:
-  return uVar10 & 0xffffffffffffff00;
+  return uVar5 & 0xffffffffffffff00;
 }
 

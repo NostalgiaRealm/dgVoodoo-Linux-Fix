@@ -16,7 +16,7 @@ bool _grSstVRetraceOn_0_native(void)
   undefined4 uVar6;
   code *extraout_w11;
   
-  iVar5 = FUN_1001beb0();
+  iVar5 = FUN_1001bf40();
   bVar3 = false;
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);

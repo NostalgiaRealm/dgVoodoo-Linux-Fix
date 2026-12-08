@@ -14,8 +14,8 @@ void grEnable(int param_1)
   undefined *this;
   
                     /* 0x1b3e  40  _grEnable@4 */
-  this = FUN_10005411();
-  FUN_10004d05(this,param_1);
+  this = FUN_10005454();
+  FUN_10004d48(this,param_1);
   return;
 }
 

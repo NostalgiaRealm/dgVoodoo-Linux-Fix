@@ -15,7 +15,7 @@ void grDepthBufferFunction(uint param_1)
   undefined *puVar2;
   
                     /* 0x18ec  21  _grDepthBufferFunction@4 */
-  puVar2 = FUN_1000504c();
+  puVar2 = FUN_1000508f();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

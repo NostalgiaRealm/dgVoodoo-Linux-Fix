@@ -19,15 +19,15 @@ void _grLfbEnd_0(void)
     do {
       iVar2 = (int)uVar3;
       if ((&DAT_18006c8c8)[uVar3] != 0) {
-        puVar1 = FUN_180015384();
-        FUN_18001683c((longlong)puVar1,0,iVar2);
+        puVar1 = FUN_1800153c4();
+        FUN_180016874((longlong)puVar1,0,iVar2);
         if (DAT_18006c8e0 != iVar2) {
           (&DAT_18006c8c8)[uVar3] = 0;
         }
       }
       if ((&DAT_18006c8b0)[uVar3] != 0) {
-        puVar1 = FUN_180015384();
-        FUN_18001683c((longlong)puVar1,1,iVar2);
+        puVar1 = FUN_1800153c4();
+        FUN_180016874((longlong)puVar1,1,iVar2);
         if (DAT_18006c8e4 != iVar2) {
           (&DAT_18006c8b0)[uVar3] = 0;
         }

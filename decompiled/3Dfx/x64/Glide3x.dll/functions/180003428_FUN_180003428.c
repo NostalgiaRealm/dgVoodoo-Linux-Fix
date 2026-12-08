@@ -9,7 +9,7 @@ undefined8 FUN_180003428(ulonglong param_1,ulonglong param_2,undefined8 param_3,
 
 {
   if ((int)param_2 == 0) {
-    FUN_180032ea0(param_1,param_2,param_3,param_4);
+    FUN_180032f24(param_1,param_2,param_3,param_4);
   }
   else if ((int)param_2 == 1) {
     DAT_18006d9d0 = param_1;

@@ -1,32 +1,31 @@
 /*
  * FUN_10097db6 at 10097db6
- * undefined4 __fastcall FUN_10097db6(undefined4 param_1)
- * Address ranges: 10097db6-10097dd3
+ * int __thiscall FUN_10097db6(void * this, uint * param_1, undefined4 * param_2)
+ * Address ranges: 10097db6-10097e27
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 __fastcall FUN_10097db6(undefined4 param_1)
+int __thiscall FUN_10097db6(void *this,uint *param_1,undefined4 *param_2)
 
 {
-  switch(param_1) {
-  default:
-    return 1;
-  case 0x46:
-  case 0x47:
-  case 0x48:
-  case 0x49:
-  case 0x4a:
-  case 0x4b:
-  case 0x4c:
-  case 0x4d:
-  case 0x4e:
-  case 0x4f:
-  case 0x50:
-  case 0x51:
-  case 0x52:
-  case 0x53:
-  case 0x54:
-    return 4;
+  uint uVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  int iVar5;
+  
+  uVar1 = *param_1;
+  uVar4 = (int)uVar1 >> 0x1f;
+  uVar3 = FUN_10007dd8(this,uVar1,uVar4);
+  iVar5 = uVar3 * 0x10;
+  if (((uVar3 == *(uint *)((int)this + 8)) ||
+      (iVar2 = *(int *)((int)this + 4), *(uint *)(iVar5 + iVar2) != uVar1)) ||
+     (*(uint *)(iVar5 + 4 + iVar2) != uVar4)) {
+    FUN_100616b8(this,uVar3,uVar1,uVar4,param_1,param_2);
   }
+  else {
+    *(undefined4 *)(iVar5 + 0xc + iVar2) = *param_2;
+  }
+  return *(int *)((int)this + 4) + iVar5 + 8;
 }
 

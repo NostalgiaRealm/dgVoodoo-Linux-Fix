@@ -1,47 +1,102 @@
 /*
  * FUN_1004251a at 1004251a
- * undefined4 __thiscall FUN_1004251a(void * this, undefined4 * param_1)
- * Address ranges: 1004251a-10042589
+ * undefined __thiscall FUN_1004251a(void * this, uint param_1, int param_2, int * param_3, uint param_4, undefined4 param_5)
+ * Address ranges: 1004251a-10042685
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 __thiscall FUN_1004251a(void *this,undefined4 *param_1)
+/* WARNING: Removing unreachable block (ram,0x10042555) */
+
+void __thiscall
+FUN_1004251a(void *this,uint param_1,int param_2,int *param_3,uint param_4,undefined4 param_5)
 
 {
-  SIZE_T SVar1;
-  undefined4 *puVar2;
-  int iVar3;
-  int iVar4;
-  uint uVar5;
+  uint uVar1;
+  int iVar2;
+  int *piVar3;
+  undefined4 uVar4;
+  int iVar5;
+  int iVar6;
+  undefined4 *puVar7;
+  ulonglong uVar8;
+  uint local_28;
+  int local_24;
+  uint local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  int *local_c [2];
   
-  iVar3 = *(int *)((int)this + 8);
-  if (*(int *)((int)this + 4) == iVar3) {
-    if (iVar3 == 0) {
-      uVar5 = 0x10;
-    }
-    else {
-      uVar5 = iVar3 * 2;
-    }
-    SVar1 = (SIZE_T)((ulonglong)uVar5 * 0x18);
-    if ((int)((ulonglong)uVar5 * 0x18 >> 0x20) != 0) {
-      SVar1 = 0xffffffff;
-    }
-    puVar2 = (undefined4 *)FUN_100556a3(SVar1);
-    if (puVar2 == (undefined4 *)0x0) {
-      return 0;
-    }
-    FUN_10055d40(puVar2,*(undefined4 **)this,*(int *)((int)this + 8) * 0x18);
-    iVar3 = thunk_FUN_10055686(*(LPVOID *)this);
-    *(undefined4 **)this = puVar2;
-    *(uint *)((int)this + 8) = uVar5;
+  if (param_1 == 0xffffffff) {
+    return;
   }
-  puVar2 = (undefined4 *)(*(int *)((int)this + 4) * 0x18 + *(int *)this);
-  for (iVar4 = 6; iVar4 != 0; iVar4 = iVar4 + -1) {
-    *puVar2 = *param_1;
-    param_1 = param_1 + 1;
-    puVar2 = puVar2 + 1;
+  EnterCriticalSection((LPCRITICAL_SECTION)((int)this + 0x1c));
+  piVar3 = param_3;
+  if ((param_3 == (int *)0x0) ||
+     (uVar8 = (**(code **)(*param_3 + 0x20))(param_3), CONCAT44(param_5,param_4) <= uVar8)) {
+    FUN_1004214e(this,param_1,param_2);
+    goto LAB_10042678;
   }
-  *(int *)((int)this + 4) = *(int *)((int)this + 4) + 1;
-  return CONCAT31((int3)((uint)iVar3 >> 8),1);
+  local_c[0] = piVar3;
+  uVar1 = FUN_1003ec4d((void *)((int)this + 0x40),(uint)piVar3,(int)piVar3 >> 0x1f);
+  if (uVar1 == *(uint *)((int)this + 0x48)) {
+LAB_10042594:
+    piVar3 = (int *)FUN_1005594f(0x14);
+    if (piVar3 == (int *)0x0) goto LAB_10042678;
+    piVar3[3] = -1;
+    *piVar3 = 0;
+    piVar3[1] = 0;
+    piVar3[2] = 0;
+    piVar3[4] = -1;
+    local_c[0] = piVar3;
+    FUN_1004272b((void *)((int)this + 0x40),(uint *)&param_3,local_c);
+    piVar3 = local_c[0];
+  }
+  else {
+    iVar6 = *(int *)((int)this + 0x44);
+    iVar2 = uVar1 * 0x10;
+    if (((*(int **)(iVar2 + iVar6) != local_c[0]) ||
+        (*(uint *)(iVar2 + 4 + iVar6) != (int)piVar3 >> 0x1f)) ||
+       (puVar7 = (undefined4 *)(iVar6 + 0xc + iVar2), puVar7 == (undefined4 *)0x0))
+    goto LAB_10042594;
+    piVar3 = (int *)*puVar7;
+  }
+  if (piVar3 != (int *)0x0) {
+    iVar6 = piVar3[4];
+    if (iVar6 != -1) {
+      iVar2 = *piVar3;
+      if (*(int *)(iVar6 * 0x18 + iVar2) != -1) {
+        iVar6 = *(int *)(iVar6 * 0x18 + 0x10 + iVar2);
+      }
+      if (iVar6 != -1) {
+        iVar5 = iVar6 * 0x18;
+        *(uint *)(iVar5 + iVar2) = param_1;
+        *(int *)(iVar5 + 4 + *piVar3) = param_2;
+        iVar2 = *piVar3;
+        *(uint *)(iVar5 + 8 + iVar2) = param_4;
+        *(undefined4 *)(iVar5 + 0xc + iVar2) = param_5;
+        piVar3[4] = iVar6;
+        goto LAB_10042678;
+      }
+    }
+    iVar6 = piVar3[1];
+    local_28 = param_1;
+    local_24 = param_2;
+    local_20 = param_4;
+    local_1c = param_5;
+    local_18 = 0xffffffff;
+    uVar4 = FUN_1004279d(piVar3,&local_28);
+    if ((char)uVar4 != '\0') {
+      if (piVar3[4] != -1) {
+        *(int *)(piVar3[4] * 0x18 + 0x10 + *piVar3) = iVar6;
+      }
+      piVar3[4] = iVar6;
+      if (piVar3[3] == -1) {
+        piVar3[3] = iVar6;
+      }
+    }
+  }
+LAB_10042678:
+  LeaveCriticalSection((LPCRITICAL_SECTION)((int)this + 0x1c));
+  return;
 }
 

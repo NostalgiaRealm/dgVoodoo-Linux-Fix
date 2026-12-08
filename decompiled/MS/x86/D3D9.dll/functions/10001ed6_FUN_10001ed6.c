@@ -20,12 +20,12 @@ undefined4 __thiscall FUN_10001ed6(void *this,uint param_1)
   }
   else {
     iVar3 = 0;
-    bVar2 = *(&PTR_DAT_100db444)[*(int *)((int)this + 8) * 100];
+    bVar2 = *(&PTR_DAT_100dc444)[*(int *)((int)this + 8) * 100];
     while (bVar2 != 0xff) {
-      pbVar1 = (&PTR_DAT_100db444)[*(int *)((int)this + 8) * 100] + iVar3;
+      pbVar1 = (&PTR_DAT_100dc444)[*(int *)((int)this + 8) * 100] + iVar3;
       uVar5 = (uint)*pbVar1;
-      if ((byte)(&DAT_100d4ab4)[uVar5] == param_1) {
-        return *(undefined4 *)(&DAT_100d4ae0 + uVar5 * 4);
+      if ((byte)(&DAT_100d5ab4)[uVar5] == param_1) {
+        return *(undefined4 *)(&DAT_100d5ae0 + uVar5 * 4);
       }
       iVar3 = iVar3 + 1;
       bVar2 = pbVar1[1];

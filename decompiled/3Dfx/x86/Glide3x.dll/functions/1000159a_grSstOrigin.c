@@ -14,8 +14,8 @@ void grSstOrigin(uint param_1)
   undefined *this;
   
                     /* 0x159a  65  _grSstOrigin@4 */
-  this = FUN_1000504c();
-  FUN_10005d93(this,param_1);
+  this = FUN_1000508f();
+  FUN_10005dd6(this,param_1);
   return;
 }
 

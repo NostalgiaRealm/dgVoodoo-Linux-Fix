@@ -12,14 +12,14 @@ longlong FUN_180001550(longlong *param_1,longlong param_2,longlong param_3)
   bool bVar2;
   longlong lVar3;
   
-  if ((DAT_18024d8a0 & 1) != 0) {
+  if ((DAT_18024d8b0 & 1) != 0) {
     lVar3 = *param_1;
     if (lVar3 == param_3) {
       *param_1 = param_2;
     }
     return lVar3;
   }
-  if (DAT_18024d8a0 != 0) {
+  if (DAT_18024d8b0 != 0) {
     do {
       lVar3 = *param_1;
       if (lVar3 != param_3) {

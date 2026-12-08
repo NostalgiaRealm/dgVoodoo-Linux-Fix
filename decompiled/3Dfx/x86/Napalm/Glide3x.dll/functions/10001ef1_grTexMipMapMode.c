@@ -12,7 +12,7 @@ void grTexMipMapMode(undefined4 param_1,uint param_2,int param_3)
 
 {
                     /* 0x1ef1  106  _grTexMipMapMode@12 */
-  FUN_1002d4e4(param_1,param_2,param_3);
+  FUN_1002d686(param_1,param_2,param_3);
   return;
 }
 

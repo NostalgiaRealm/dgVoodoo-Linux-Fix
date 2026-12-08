@@ -1,0 +1,73 @@
+START dgVoodooCpl.exe
+START Cpl/arm64/dgVoodooCpl.exe
+START MS/x86/D3DImm.dll
+START 3Dfx/x86/Glide2x.dll
+COMPLETE dgVoodooCpl.exe 21.2s 334 functions
+START 3Dfx/x86/Glide.dll
+COMPLETE Cpl/arm64/dgVoodooCpl.exe 26.3s 364 functions
+START MS/x86/DDraw.dll
+COMPLETE 3Dfx/x86/Glide2x.dll 33.79s 1594 functions
+START 3Dfx/x86/Glide3x.dll
+COMPLETE MS/x86/D3DImm.dll 37.9s 1394 functions
+START 3Dfx/arm64/Glide2x.dll
+COMPLETE 3Dfx/x86/Glide.dll 33.96s 1607 functions
+START 3Dfx/arm64/Glide.dll
+COMPLETE MS/x86/DDraw.dll 39.68s 1941 functions
+START 3Dfx/x86/Napalm/Glide3x.dll
+COMPLETE 3Dfx/x86/Glide3x.dll 33.6s 1619 functions
+START 3Dfx/x64/Glide2x.dll
+COMPLETE 3Dfx/arm64/Glide2x.dll 35.17s 1230 functions
+START 3Dfx/x64/Glide.dll
+COMPLETE 3Dfx/arm64/Glide.dll 36.55s 1237 functions
+START 3Dfx/arm64/Glide3x.dll
+COMPLETE 3Dfx/x64/Glide2x.dll 33.0s 1245 functions
+START 3Dfx/x64/Glide3x.dll
+COMPLETE 3Dfx/x86/Napalm/Glide3x.dll 37.63s 1689 functions
+START MS/x86/D3D8.dll
+COMPLETE 3Dfx/x64/Glide.dll 38.38s 1255 functions
+START MS/x86/D3D9.dll
+COMPLETE 3Dfx/arm64/Glide3x.dll 68.75s 1266 functions
+START MS/x64/D3D9.dll
+COMPLETE 3Dfx/x64/Glide3x.dll 68.97s 1271 functions
+START 3Dfx__arm64_chpe_x86__Glide.dll.arm64
+COMPLETE MS/x86/D3D8.dll 92.92s 2688 functions
+START 3Dfx__arm64_chpe_x86__Glide.dll.x86
+COMPLETE 3Dfx__arm64_chpe_x86__Glide.dll.x86 5.47s 166 functions
+START 3Dfx__arm64_chpe_x86__Glide2x.dll.arm64
+COMPLETE 3Dfx__arm64_chpe_x86__Glide.dll.arm64 35.18s 2318 functions
+START 3Dfx__arm64_chpe_x86__Glide2x.dll.x86
+COMPLETE 3Dfx__arm64_chpe_x86__Glide2x.dll.x86 5.59s 162 functions
+START 3Dfx__arm64_chpe_x86__Glide3x.dll.arm64
+COMPLETE MS/x86/D3D9.dll 102.57s 3061 functions
+START 3Dfx__arm64_chpe_x86__Glide3x.dll.x86
+COMPLETE 3Dfx__arm64_chpe_x86__Glide3x.dll.x86 5.77s 103 functions
+START 3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64
+COMPLETE MS/x64/D3D9.dll 69.61s 2309 functions
+START 3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86
+COMPLETE 3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86 6.14s 225 functions
+START MS__arm64_chpe_x86__D3D8.dll.arm64
+COMPLETE 3Dfx__arm64_chpe_x86__Glide2x.dll.arm64 35.48s 2305 functions
+START MS__arm64_chpe_x86__D3D8.dll.x86
+COMPLETE MS__arm64_chpe_x86__D3D8.dll.x86 5.11s 7 functions
+START MS__arm64_chpe_x86__D3D9.dll.arm64
+COMPLETE 3Dfx__arm64_chpe_x86__Glide3x.dll.arm64 36.3s 2303 functions
+START MS__arm64_chpe_x86__D3D9.dll.x86
+COMPLETE MS__arm64_chpe_x86__D3D9.dll.x86 5.36s 14 functions
+START MS__arm64_chpe_x86__D3DImm.dll.arm64
+COMPLETE 3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64 38.85s 2404 functions
+START MS__arm64_chpe_x86__D3DImm.dll.x86
+COMPLETE MS__arm64_chpe_x86__D3DImm.dll.x86 5.28s 5 functions
+START MS__arm64_chpe_x86__DDraw.dll.arm64
+COMPLETE MS__arm64_chpe_x86__DDraw.dll.arm64 43.59s 2861 functions
+START MS__arm64_chpe_x86__DDraw.dll.x86
+COMPLETE MS__arm64_chpe_x86__DDraw.dll.x86 4.85s 17 functions
+START MS__arm64x__D3D9.dll.arm64
+COMPLETE MS__arm64_chpe_x86__D3DImm.dll.arm64 66.62s 2303 functions
+START MS__arm64x__D3D9.dll.arm64ec
+COMPLETE MS__arm64_chpe_x86__D3D8.dll.arm64 93.93s 3998 functions
+START MS__arm64x__D3D9.dll.x64
+COMPLETE MS__arm64x__D3D9.dll.x64 5.62s 15 functions
+COMPLETE MS__arm64_chpe_x86__D3D9.dll.arm64 112.19s 4469 functions
+COMPLETE MS__arm64x__D3D9.dll.arm64 67.88s 2064 functions
+COMPLETE MS__arm64x__D3D9.dll.arm64ec 64.54s 2822 functions
+EXIT 0

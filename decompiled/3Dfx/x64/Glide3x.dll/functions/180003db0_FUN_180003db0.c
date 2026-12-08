@@ -53,7 +53,7 @@ undefined8 * FUN_180003db0(undefined8 *param_1)
   FUN_180003454((undefined8 *)((longlong)param_1 + 0x5dc));
   FUN_180003454(param_1 + 0x100);
   *(undefined2 *)((longlong)param_1 + 0xa0c) = 0x101;
-  FUN_180060f94((undefined1 *)((longlong)param_1 + 0x164),0,0x20c);
+  FUN_1800610d4((undefined1 *)((longlong)param_1 + 0x164),0,0x20c);
   param_1[0xfe] = 0;
   param_1[0xff] = 0;
   return param_1;

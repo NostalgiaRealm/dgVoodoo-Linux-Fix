@@ -8,6 +8,6 @@
 undefined8 FUN_10017700(void)
 
 {
-  return 0;
+  return 0x3f800000;
 }
 

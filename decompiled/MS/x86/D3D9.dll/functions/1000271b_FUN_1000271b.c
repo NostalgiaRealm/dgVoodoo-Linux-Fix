@@ -12,7 +12,7 @@ uint __fastcall FUN_1000271b(int param_1)
   
   uVar1 = 0;
   do {
-    if (param_1 == (&DAT_100d4920)[uVar1]) {
+    if (param_1 == (&DAT_100d5920)[uVar1]) {
       return CONCAT31((int3)(uVar1 >> 8),1);
     }
     uVar1 = uVar1 + 1;

@@ -1,30 +1,25 @@
 /*
  * FUN_10041960 at 10041960
- * undefined __thiscall FUN_10041960(void * this, uint param_1, float * param_2)
- * Address ranges: 10041960-10041aa6
+ * undefined __fastcall FUN_10041960(int param_1)
+ * Address ranges: 10041960-10041999
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_10041960(void *this,uint param_1,float *param_2)
+void __fastcall FUN_10041960(int param_1)
 
 {
   uint uVar1;
   
-  if (*(int *)((int)this + 0x4d0c) == 0) {
-    *param_2 = ((float)(param_1 >> 0x10 & 0xff) + 0.0) / 255.0;
-    param_2[1] = ((float)(param_1 >> 8 & 0xff) + 0.0) / 255.0;
-    uVar1 = 0xff;
-    param_2[2] = ((float)(param_1 & 0xff) + 0.0) / 255.0;
+  uVar1 = 0;
+  *(undefined1 *)(param_1 + 0x5957) = 0;
+  while (((*(uint *)(param_1 + 0x5210 + uVar1 * 0x10) & 0x30000) == 0 &&
+         (*(char *)(param_1 + 0x5218 + uVar1 * 0x10) == '\0'))) {
+    uVar1 = uVar1 + 1;
+    if (7 < uVar1) {
+      return;
+    }
   }
-  else {
-    *param_2 = ((float)(param_1 >> 0x10 & *(uint *)((int)this + 0x4d20)) + 0.0) / 255.0;
-    param_2[1] = ((float)(param_1 >> 8 & *(uint *)((int)this + 0x4d24)) + 0.0) / 255.0;
-    uVar1 = *(uint *)((int)this + 0x4d28) & param_1;
-    param_2[2] = (float)((double)(int)uVar1 + (double)(&DAT_100b5ce0)[-((int)uVar1 >> 0x1f)]) /
-                 255.0;
-    uVar1 = *(uint *)((int)this + 0x4d2c);
-  }
-  param_2[3] = ((float)(param_1 >> 0x18 & uVar1) + 0.0) / 255.0;
+  *(undefined1 *)(param_1 + 0x5957) = 1;
   return;
 }
 

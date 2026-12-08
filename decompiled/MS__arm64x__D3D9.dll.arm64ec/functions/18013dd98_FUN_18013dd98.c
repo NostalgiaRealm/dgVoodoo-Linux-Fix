@@ -10,7 +10,7 @@ undefined8 * FUN_18013dd98(undefined8 *param_1,ulonglong param_2)
 {
   *param_1 = &PTR_FUN_18022ae50;
   if ((param_2 & 1) != 0) {
-    FUN_1802229d8(param_1,8);
+    FUN_180222cb8(param_1,8);
   }
   return param_1;
 }

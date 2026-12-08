@@ -19,7 +19,7 @@ undefined8 FUN_180105750(void)
   longlong lVar3;
   
   lVar3 = 0x20;
-  puVar2 = &DAT_18024e840;
+  puVar2 = &DAT_18024e860;
   do {
     puVar2[0x2f] = 0;
     puVar2[0x30] = 0;
@@ -37,9 +37,9 @@ undefined8 FUN_180105750(void)
     puVar2[0x4a] = 0;
     puVar2 = puVar2 + 0x4b;
   } while (lVar3 != 0);
-  if (DAT_18024d8dc < DAT_18024d8d8) {
-    *(code **)(DAT_18024d8d0 + (ulonglong)DAT_18024d8dc * 8) = FUN_180224468;
-    DAT_18024d8dc = DAT_18024d8dc + 1;
+  if (DAT_18024d8fc < DAT_18024d8f8) {
+    *(code **)(DAT_18024d8f0 + (ulonglong)DAT_18024d8fc * 8) = FUN_180224748;
+    DAT_18024d8fc = DAT_18024d8fc + 1;
     uVar1 = 0;
   }
   else {

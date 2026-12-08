@@ -27,7 +27,7 @@ void _grTextureBufferExt_28_native
   code *extraout_w11;
   code *extraout_w11_00;
   
-  iVar10 = FUN_100093b8();
+  iVar10 = FUN_10009450();
   if (*(char *)(iVar10 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar10 + 0x38);
     do {
@@ -39,16 +39,16 @@ void _grTextureBufferExt_28_native
       }
     } while (cVar7 != '\0');
     DataMemoryBarrier(2,3);
-    uVar13 = FUN_10009ae0(iVar10);
+    uVar13 = FUN_10009b78(iVar10);
     if ((((uVar13 & 1) != 0) &&
-        (iVar11 = FUN_1000ae88(iVar10),
+        (iVar11 = FUN_1000af20(iVar10),
         (((&DAT_100a23f1)[iVar11 * 0x18] != '\0' && param_4 < 9) && param_3 < 9) && param_6 < 0x10))
        && (param_5 + 3U < 7)) {
       puVar2 = (uint *)(iVar10 + 0xc);
       uVar14 = (ulonglong)*puVar2;
-      iVar11 = FUN_10008338(param_7,param_3 + 1,param_4,param_5,param_6);
+      iVar11 = FUN_100083d0(param_7,param_3 + 1,param_4,param_5,param_6);
       uVar3 = iVar11 + *(int *)((int)uVar14 + param_1 * 0x4e8 + 0x31c) + param_2;
-      iVar11 = FUN_10008338(param_7,param_3,param_3,param_5,param_6);
+      iVar11 = FUN_100083d0(param_7,param_3,param_3,param_5,param_6);
       pcVar9 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
       uVar13 = (ulonglong)uVar3;
       uVar5 = *(uint *)(&DAT_100997a8 + param_3 * 4);

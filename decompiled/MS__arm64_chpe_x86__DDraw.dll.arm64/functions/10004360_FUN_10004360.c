@@ -21,8 +21,8 @@ void FUN_10004360(undefined4 *param_1)
   }
   uVar2 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
   (*extraout_w11)(uVar2);
-  *param_1 = &PTR_thunk_FUN_100925c0_100b1ab4;
-  FUN_100914d0(param_1[3]);
+  *param_1 = &PTR_thunk_FUN_10092710_100b1ab4;
+  FUN_10091620(param_1[3]);
   return;
 }
 

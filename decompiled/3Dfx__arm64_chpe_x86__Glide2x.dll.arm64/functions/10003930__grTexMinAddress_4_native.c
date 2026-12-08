@@ -8,7 +8,7 @@
 undefined8 _grTexMinAddress_4_native(void)
 
 {
-  FUN_1001ba50();
+  FUN_1001baf0();
   return 0;
 }
 

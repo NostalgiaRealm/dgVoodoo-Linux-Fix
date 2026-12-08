@@ -13,14 +13,14 @@ ulonglong FUN_180001510(uint *param_1,uint param_2,uint param_3)
   bool bVar3;
   ulonglong uVar4;
   
-  if ((DAT_18024d8a0 & 1) != 0) {
+  if ((DAT_18024d8b0 & 1) != 0) {
     uVar1 = *param_1;
     if (uVar1 == param_3) {
       *param_1 = param_2;
     }
     return (ulonglong)uVar1;
   }
-  if (DAT_18024d8a0 == 0) {
+  if (DAT_18024d8b0 == 0) {
     uVar4 = FUN_1800015c0();
     return uVar4;
   }

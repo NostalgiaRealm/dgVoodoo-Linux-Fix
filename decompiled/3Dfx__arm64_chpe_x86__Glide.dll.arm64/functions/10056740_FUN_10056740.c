@@ -1,27 +1,58 @@
 /*
  * FUN_10056740 at 10056740
  * undefined FUN_10056740(void)
- * Address ranges: 10056740-100567cb
+ * Address ranges: 10056740-1005682f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10056740(int param_1)
+ulonglong FUN_10056740(undefined8 param_1,undefined4 param_2)
 
 {
-  code *pcVar1;
-  undefined4 uVar2;
-  code *extraout_w11;
-  code *extraout_w11_00;
+  undefined4 uVar1;
+  int iVar2;
+  ulonglong uVar3;
+  undefined4 *puVar4;
+  ulonglong extraout_x11;
+  int extraout_w13;
+  undefined8 uVar5;
+  undefined1 auVar6 [16];
   
-  pcVar1 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
-  if (*(int *)(param_1 + 8) != 0) {
-    uVar2 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-    (*extraout_w11)(uVar2);
-    uVar2 = (*pcVar1)();
-    (*extraout_w11_00)(uVar2);
-    *(undefined4 *)(param_1 + 0xc) = 0;
-    *(int *)(param_1 + 8) = 0;
+  uVar1 = DAT_1009f7ac;
+  auVar6 = FUN_100562a8(param_2);
+  switch(*(undefined4 *)(extraout_w13 + 0xd2)) {
+  default:
+    uVar5 = 0;
+    break;
+  case 2:
+    uVar5 = 1;
+    break;
+  case 3:
+    uVar5 = 2;
+    break;
+  case 4:
+    uVar5 = 3;
   }
-  return;
+  iVar2 = FUN_1007a4b0(0x3bc);
+  if (iVar2 == 0) {
+    uVar3 = 0;
+  }
+  else {
+    FUN_10071418(iVar2,uVar1,uVar5);
+    puVar4 = (undefined4 *)extraout_x11;
+    *puVar4 = &PTR_FUN_10095020;
+    puVar4[0xea] = 0;
+    uVar3 = extraout_x11 & 0xffffffff;
+    *(undefined1 (*) [16])(puVar4 + 0xeb) = auVar6;
+    *(undefined8 *)(puVar4 + 0xda) = 0xffffffffffffffff;
+    *(undefined8 *)(puVar4 + 0xd8) = 0xffffffffffffffff;
+    *(undefined8 *)(puVar4 + 0xde) = 0xffffffffffffffff;
+    *(undefined8 *)(puVar4 + 0xdc) = 0xffffffffffffffff;
+    *(undefined8 *)(puVar4 + 0xe2) = 0xffffffffffffffff;
+    *(undefined8 *)(puVar4 + 0xe0) = 0xffffffffffffffff;
+    *(undefined8 *)(puVar4 + 0xe6) = 0xffffffffffffffff;
+    *(undefined8 *)(puVar4 + 0xe4) = 0xffffffffffffffff;
+    *(bool *)(puVar4 + 0xe9) = *(int *)*(undefined1 (*) [16])(puVar4 + 0xeb) == 5;
+  }
+  return uVar3;
 }
 

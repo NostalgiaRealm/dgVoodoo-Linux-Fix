@@ -17,12 +17,12 @@ undefined4 FUN_10002b10(int param_1,uint param_2)
   }
   else {
     uVar2 = 0;
-    pcVar1 = (&PTR_DAT_1016d454)[*(int *)(param_1 + 8) * 100];
+    pcVar1 = (&PTR_DAT_1016e454)[*(int *)(param_1 + 8) * 100];
     if (*pcVar1 != -1) {
       iVar3 = 0;
       do {
-        if (*(byte *)((byte)pcVar1[iVar3] + 0x101607d8) == param_2) {
-          return *(undefined4 *)(&DAT_10160810 + (uint)(byte)pcVar1[iVar3] * 4);
+        if (*(byte *)((byte)pcVar1[iVar3] + 0x101617e8) == param_2) {
+          return *(undefined4 *)(&DAT_10161820 + (uint)(byte)pcVar1[iVar3] * 4);
         }
         iVar3 = iVar3 + 1;
       } while (pcVar1[iVar3] != -1);

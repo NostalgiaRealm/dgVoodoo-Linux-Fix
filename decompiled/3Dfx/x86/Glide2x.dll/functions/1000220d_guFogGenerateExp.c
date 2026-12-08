@@ -15,13 +15,13 @@ void guFogGenerateExp(int param_1)
   longlong lVar2;
   
                     /* 0x220d  115  _guFogGenerateExp@8 */
-  FUN_10004ae1(0x3f);
-  FUN_10004e50();
+  FUN_10004b24(0x3f);
+  FUN_10004e90();
   uVar1 = 0;
   do {
-    FUN_10004ae1(uVar1);
-    FUN_10004e50();
-    lVar2 = FUN_10050550();
+    FUN_10004b24(uVar1);
+    FUN_10004e90();
+    lVar2 = FUN_10050820();
     *(char *)(uVar1 + param_1) = (char)lVar2;
     uVar1 = uVar1 + 1;
   } while (uVar1 < 0x40);

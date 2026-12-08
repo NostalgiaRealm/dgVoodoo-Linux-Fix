@@ -10,7 +10,7 @@ void _grLfbOrigin_4_native(int param_1)
 {
   if (DAT_1009f7c8 != param_1) {
     DAT_1009f7c8 = param_1;
-    FUN_100084d8();
+    FUN_10008570();
     return;
   }
   return;

@@ -16,7 +16,7 @@ void _grGetGammaTableExt_16(uint param_1,longlong param_2,longlong param_3,longl
   uVar4 = param_1;
                     /* 0x31d0  41  _grGetGammaTableExt@16
                        0x31d0  141  grGetGammaTableExt */
-  puVar1 = FUN_1800069ac();
+  puVar1 = FUN_1800069e8();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

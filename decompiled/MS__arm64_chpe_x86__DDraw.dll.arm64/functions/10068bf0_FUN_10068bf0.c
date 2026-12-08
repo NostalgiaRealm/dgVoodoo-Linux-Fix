@@ -1,13 +1,40 @@
 /*
  * FUN_10068bf0 at 10068bf0
  * undefined FUN_10068bf0(void)
- * Address ranges: 10068bf0-10068c03
+ * Address ranges: 10068bf0-10068c8b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_10068bf0(int param_1,int param_2)
+void FUN_10068bf0(undefined4 *param_1)
 
 {
-  return *(undefined4 *)(*(int *)(param_1 + 0x250) + param_2 * 4);
+  undefined4 *puVar1;
+  int iVar2;
+  
+  puVar1 = param_1 + 0x94;
+  *param_1 = &PTR_FUN_100b2d70;
+  FUN_10091620(*puVar1);
+  iVar2 = 0x10;
+  do {
+    puVar1 = puVar1 + -3;
+    iVar2 = iVar2 + -1;
+    FUN_10091620(*puVar1);
+  } while (iVar2 != 0);
+  iVar2 = 0x10;
+  puVar1 = param_1 + 100;
+  do {
+    puVar1 = puVar1 + -3;
+    iVar2 = iVar2 + -1;
+    FUN_10091620(*puVar1);
+  } while (iVar2 != 0);
+  iVar2 = 0x10;
+  puVar1 = param_1 + 0x34;
+  do {
+    puVar1 = puVar1 + -3;
+    iVar2 = iVar2 + -1;
+    FUN_10091620(*puVar1);
+  } while (iVar2 != 0);
+  *param_1 = &PTR_FUN_100b2d18;
+  return;
 }
 

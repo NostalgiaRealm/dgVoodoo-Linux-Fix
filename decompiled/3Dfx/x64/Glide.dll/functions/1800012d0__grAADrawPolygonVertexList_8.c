@@ -12,7 +12,7 @@ void _grAADrawPolygonVertexList_8(int param_1)
   
                     /* 0x12d0  8  _grAADrawPolygonVertexList@8
                        0x12d0  169  grAADrawPolygonVertexList */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

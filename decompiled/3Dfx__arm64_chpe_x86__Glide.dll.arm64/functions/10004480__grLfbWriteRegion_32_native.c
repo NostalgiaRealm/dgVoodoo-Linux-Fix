@@ -15,8 +15,8 @@ _grLfbWriteRegion_32_native
   ulonglong extraout_x11;
   undefined1 auVar2 [16];
   
-  auVar2 = FUN_1001beb0();
-  uVar1 = FUN_1001d858(auVar2._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar2._8_8_ & 0xffffffff
+  auVar2 = FUN_1001bf40();
+  uVar1 = FUN_1001d8e8(auVar2._0_8_ & 0xffffffff,extraout_x11 & 0xffffffff,auVar2._8_8_ & 0xffffffff
                        ,param_3 & 0xffffffff,param_4 & 0xffffffff,param_5 & 0xffffffff,
                        param_6 & 0xffffffff,param_7 & 0xffffffff,param_8);
   return uVar1;

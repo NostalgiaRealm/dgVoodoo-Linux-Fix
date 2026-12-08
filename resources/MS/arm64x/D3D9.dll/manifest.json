@@ -1,6 +1,6 @@
 {
   "binary": "MS/arm64x/D3D9.dll",
-  "sha256": "d213eea2478b312b9c5913759e301d9aeb3fb3ea9c05f8cc7ae8e592525dd21d",
+  "sha256": "c7b0543299758a326d6ab0a7ac60b7e8c2669bdc03e5a033ca6bace12d5ca48a",
   "resources": [
     {
       "type": "RT_CUSTOM",
@@ -1902,7 +1902,7 @@
       "file_offset": "0x2fc1a0",
       "size": 712,
       "code_page": 0,
-      "sha256": "a73226f7fbeaa33390f174abd704153f95cec788dbad342232f17b948979601b",
+      "sha256": "d4dd83e731ff920fef96b23ef906358fe712db8b696c4fa288efd761fbaff112",
       "file": "16__1__1038.bin"
     },
     {

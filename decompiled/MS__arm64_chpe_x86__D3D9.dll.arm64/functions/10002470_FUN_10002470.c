@@ -58,10 +58,10 @@ void FUN_10002470(int *param_1,ulonglong param_2,uint param_3,ulonglong param_4,
     uVar17 = uVar23;
   }
   iVar20 = uVar17 * 3;
-  cVar3 = *(char *)(iVar20 + 0x10160551);
-  cVar4 = *(char *)(iVar20 + 0x10160550);
+  cVar3 = *(char *)(iVar20 + 0x10161561);
+  cVar4 = *(char *)(iVar20 + 0x10161560);
   uVar16 = param_2 & 3;
-  cVar2 = *(char *)(iVar20 + 0x10160552);
+  cVar2 = *(char *)(iVar20 + 0x10161562);
   bVar24 = 0;
   if (uVar16 == 3) {
     bVar24 = 0x48;
@@ -138,7 +138,7 @@ LAB_10002678:
   do {
     uVar14 = param_2 >> (((ulonglong)(uVar18 + 5) & 0xf) << 2);
     if ((uVar14 & 0xf) != 0) {
-      bVar25 = *(byte *)(((uint)uVar14 & 0xf) + 0x10160547);
+      bVar25 = *(byte *)(((uint)uVar14 & 0xf) + 0x10161557);
       if (bVar25 == 0xf && bVar24 != 0) {
         local_50[uVar23] = bVar24;
         uVar23 = uVar23 + 1;
@@ -270,7 +270,7 @@ LAB_10002678:
     FUN_10002308(param_1,uVar23);
   }
   if (uVar23 != 0) {
-    FUN_101325a0(*piVar1,local_50,uVar23);
+    FUN_10132a10(*piVar1,local_50,uVar23);
   }
   *piVar1 = *piVar1 + uVar23;
   return;

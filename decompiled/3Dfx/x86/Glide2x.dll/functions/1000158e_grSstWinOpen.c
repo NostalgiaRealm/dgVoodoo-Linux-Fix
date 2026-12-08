@@ -22,7 +22,7 @@ bool grSstWinOpen(HWND param_1,uint param_2,uint param_3,undefined4 param_4,unde
                     /* 0x158e  80  _grSstWinOpen@28 */
   local_8 = "3DfxSpl2.dll";
   local_c = 0;
-  this = FUN_10012760();
+  this = FUN_100127a0();
   this[0x3d] = 1;
   piVar1 = (int *)(this + 0x34);
   LOCK();
@@ -30,9 +30,9 @@ bool grSstWinOpen(HWND param_1,uint param_2,uint param_3,undefined4 param_4,unde
   *piVar1 = *piVar1 + 1;
   UNLOCK();
   if (iVar3 == 0) {
-    cVar2 = FUN_10012926((int)this);
+    cVar2 = FUN_10012966((int)this);
     if ((cVar2 != '\0') && (*(int *)(this + 0x30) == 0)) {
-      iVar3 = FUN_10012ad6(this,param_1,param_2,param_3,param_4,0,param_5,param_6,param_7,
+      iVar3 = FUN_10012b16(this,param_1,param_2,param_3,param_4,0,param_5,param_6,param_7,
                            (undefined1 *)&local_c);
       goto LAB_100015f4;
     }

@@ -1,32 +1,54 @@
 /*
  * FUN_1800de6c4 at 1800de6c4
  * undefined __fastcall FUN_1800de6c4(longlong param_1)
- * Address ranges: 1800de6c4-1800de73d
+ * Address ranges: 1800de6c4-1800de80e
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 void FUN_1800de6c4(longlong param_1)
 
 {
-  HANDLE hThread;
-  HMODULE hInstance;
-  longlong lVar1;
+  HANDLE pvVar1;
+  HANDLE hObjectToSignal;
+  longlong lVar2;
+  longlong lVar3;
   
-  lVar1 = 0;
-  do {
-    hThread = *(HANDLE *)(param_1 + 0x318 + lVar1 * 0x60);
-    if (hThread != (HANDLE)0x0) {
-      TerminateThread(hThread,0);
-    }
-    lVar1 = lVar1 + 1;
-  } while (lVar1 != 8);
-  if (*(short *)(param_1 + 0xc) != 0) {
-    hInstance = GetModuleHandleW((LPCWSTR)0x0);
-    UnregisterClassW((LPCWSTR)(ulonglong)*(ushort *)(param_1 + 0xc),hInstance);
-    if (*(HMODULE *)(param_1 + 0x10) != (HMODULE)0x0) {
-      FreeLibrary(*(HMODULE *)(param_1 + 0x10));
-      *(undefined8 *)(param_1 + 0x10) = 0;
-    }
+  if (*(char *)(param_1 + 0x314) != '\0') {
+    (**(code **)(param_1 + 0x308))(1);
+  }
+  if (*(HMODULE *)(param_1 + 0x2f8) != (HMODULE)0x0) {
+    FreeLibrary(*(HMODULE *)(param_1 + 0x2f8));
+    *(undefined8 *)(param_1 + 0x2f8) = 0;
+  }
+  if (*(longlong *)(param_1 + 0x2b0) != 0) {
+    lVar3 = 0;
+    do {
+      lVar2 = lVar3 * 0x60;
+      pvVar1 = *(HANDLE *)(param_1 + 0x318 + lVar2);
+      if (pvVar1 != (HANDLE)0x0) {
+        SetThreadPriority(pvVar1,1);
+        pvVar1 = *(HANDLE *)(param_1 + 0x318 + lVar2);
+        hObjectToSignal = *(HANDLE *)(param_1 + 0x330 + lVar2);
+        *(undefined1 *)(lVar2 + 0x371 + param_1) = 1;
+        SignalObjectAndWait(hObjectToSignal,pvVar1,0xffffffff,0);
+        CloseHandle(*(HANDLE *)(param_1 + 0x330 + lVar2));
+        *(undefined8 *)(param_1 + 0x330 + lVar2) = 0;
+        DeleteCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x338 + lVar2));
+        CloseHandle(*(HANDLE *)(param_1 + 0x318 + lVar2));
+        *(undefined8 *)(param_1 + 0x318 + lVar2) = 0;
+      }
+      lVar3 = lVar3 + 1;
+    } while (lVar3 != 8);
+    FreeLibrary(*(HMODULE *)(param_1 + 0x2b0));
+    *(undefined8 *)(param_1 + 0x2b0) = 0;
+  }
+  if (*(HMODULE *)(param_1 + 0x2d8) != (HMODULE)0x0) {
+    FreeLibrary(*(HMODULE *)(param_1 + 0x2d8));
+    *(undefined8 *)(param_1 + 0x2d8) = 0;
+  }
+  if (*(HMODULE *)(param_1 + 0x2a0) != (HMODULE)0x0) {
+    FreeLibrary(*(HMODULE *)(param_1 + 0x2a0));
+    *(undefined8 *)(param_1 + 0x2a0) = 0;
   }
   return;
 }

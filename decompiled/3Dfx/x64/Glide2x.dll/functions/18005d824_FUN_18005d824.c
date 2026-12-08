@@ -8,7 +8,7 @@
 void FUN_18005d824(byte *param_1,undefined8 *param_2,uint param_3)
 
 {
-  FUN_18005d838(param_1,param_2,param_3,0);
+  FUN_18005da80(param_1,param_2,param_3,0);
   return;
 }
 

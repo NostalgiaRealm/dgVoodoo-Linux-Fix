@@ -72,7 +72,7 @@ void FUN_1800037d4(longlong param_1)
       GetModuleFileNameW(DAT_18006c878,local_b78,0x104);
       PathRemoveFileSpecW(local_b78);
       PathAppendW(local_b78,L"dgVoodoo.conf");
-      cVar5 = FUN_18000703c((int *)(param_1 + 0x800),local_b78,
+      cVar5 = FUN_18000707c((int *)(param_1 + 0x800),local_b78,
                             (undefined4 *)(-(ulonglong)(param_1 != 0) & (ulonglong)puVar1));
       if (cVar5 != '\0') goto LAB_180003b68;
     }
@@ -81,7 +81,7 @@ void FUN_1800037d4(longlong param_1)
     PathAppendW(local_968,L"dgVoodoo.conf");
     iVar7 = Ordinal_158(local_968,local_b78);
     if (((iVar7 == 0) ||
-        (cVar5 = FUN_18000703c((int *)(param_1 + 0x800),local_968,
+        (cVar5 = FUN_18000707c((int *)(param_1 + 0x800),local_968,
                                (undefined4 *)(-(ulonglong)(param_1 != 0) & (ulonglong)puVar1)),
         cVar5 == '\0')) && (iVar7 = SHGetFolderPathW(0,0x1a,0,0,local_d88), -1 < iVar7)) {
       PathAppendW(local_d88,L"dgVoodoo");
@@ -108,11 +108,11 @@ void FUN_1800037d4(longlong param_1)
       local_dc8 = 0;
       local_dc0 = 0;
       local_db8 = 0;
-      FUN_18005db90(local_758,local_d88);
+      FUN_18005dc40(local_758,local_d88);
       PathAppendW(local_758,L"dgVoodooSettings.ini");
       WideCharToMultiByte(0,0x200,local_758,-1,local_348,0x30a,(LPCSTR)0x0,(LPBOOL)0x0);
-      if ((code *)local_e58[3] == FUN_180008cfc) {
-        bVar6 = FUN_180008cfc((longlong)&local_e58,local_758,1);
+      if ((code *)local_e58[3] == FUN_180008d3c) {
+        bVar6 = FUN_180008d3c((longlong)&local_e58,local_758,1);
       }
       else {
         bVar6 = (*(code *)local_e58[3])();
@@ -122,7 +122,7 @@ void FUN_1800037d4(longlong param_1)
         local_d98 = 0x104;
         local_da0 = local_d88;
         while( true ) {
-          if ((code *)local_e58[5] == FUN_180008d78) {
+          if ((code *)local_e58[5] == FUN_180008db8) {
             uVar8 = (uint)local_dc0;
           }
           else {
@@ -130,8 +130,8 @@ void FUN_1800037d4(longlong param_1)
           }
           uVar15 = (uint)uVar16;
           if (uVar8 <= uVar15) goto LAB_180003b2e;
-          if ((code *)local_e58[6] == FUN_180008d80) {
-            lVar14 = FUN_180008d80((longlong)&local_e58,uVar16);
+          if ((code *)local_e58[6] == FUN_180008dc0) {
+            lVar14 = FUN_180008dc0((longlong)&local_e58,uVar16);
           }
           else {
             lVar14 = (*(code *)local_e58[6])();
@@ -139,13 +139,13 @@ void FUN_1800037d4(longlong param_1)
           if (lVar14 == 0) break;
           uVar16 = (ulonglong)(uVar15 + 1);
         }
-        FUN_180007458(&local_da8,uVar15);
+        FUN_180007498(&local_da8,uVar15);
       }
 LAB_180003b2e:
       PathAppendW(local_d88,L"dgVoodoo.conf");
-      FUN_18000703c((int *)(param_1 + 0x800),local_d88,
+      FUN_18000707c((int *)(param_1 + 0x800),local_d88,
                     (undefined4 *)(-(ulonglong)(param_1 != 0) & (ulonglong)puVar1));
-      FUN_1800079dc(&local_e58);
+      FUN_180007a1c(&local_e58);
     }
   }
   else {
@@ -190,8 +190,8 @@ LAB_180003b2e:
 LAB_180003b68:
   GetModuleFileNameA((HMODULE)0x0,local_548,0x200);
   pCVar10 = PathFindFileNameA(local_548);
-  if (((pCVar10 != local_548) && (FUN_18005d750(pCVar10), *(int *)(param_1 + 0x8be) == 0)) &&
-     (pcVar11 = FUN_18005d7d4(pCVar10,"dosbox"), pcVar11 != (char *)0x0)) {
+  if (((pCVar10 != local_548) && (FUN_18005d800(pCVar10), *(int *)(param_1 + 0x8be) == 0)) &&
+     (pcVar11 = FUN_18005d884(pCVar10,"dosbox"), pcVar11 != (char *)0x0)) {
     *(undefined4 *)(param_1 + 0x8be) = 1;
   }
   uVar8 = 2;

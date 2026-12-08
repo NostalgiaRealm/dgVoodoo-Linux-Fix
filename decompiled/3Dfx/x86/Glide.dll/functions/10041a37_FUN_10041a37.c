@@ -1,33 +1,32 @@
 /*
  * FUN_10041a37 at 10041a37
- * undefined __thiscall FUN_10041a37(void * this, int param_1, float * param_2)
- * Address ranges: 10041a37-10041ad6
+ * undefined __thiscall FUN_10041a37(void * this, int param_1, int * param_2)
+ * Address ranges: 10041a37-10041aa1
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_10041a37(void *this,int param_1,float *param_2)
+void __thiscall FUN_10041a37(void *this,int param_1,int *param_2)
 
 {
-  int *piVar1;
-  int iVar2;
-  float *pfVar3;
+  uint uVar1;
   
-  iVar2 = param_1 * 0x1510;
-  pfVar3 = (float *)((int)this + iVar2 + 2000);
-  if ((((*param_2 == *pfVar3) && (param_2[1] == *(float *)(iVar2 + 0x7d4 + (int)this))) &&
-      (param_2[2] == *(float *)(iVar2 + 0x7d8 + (int)this))) &&
-     (((param_2[3] == *(float *)(iVar2 + 0x7dc + (int)this) &&
-       (param_2[4] == *(float *)(iVar2 + 0x7e0 + (int)this))) &&
-      (param_2[5] == *(float *)(iVar2 + 0x7e4 + (int)this))))) {
-    return;
-  }
-  piVar1 = *(int **)(iVar2 + 0x514 + (int)this);
-  (**(code **)(*piVar1 + 0xb0))(piVar1,1,param_2);
-  for (iVar2 = 6; iVar2 != 0; iVar2 = iVar2 + -1) {
-    *pfVar3 = *param_2;
-    param_2 = param_2 + 1;
-    pfVar3 = pfVar3 + 1;
-  }
+  EnterCriticalSection((LPCRITICAL_SECTION)((int)this + 0x4a0));
+  uVar1 = 0;
+  do {
+    if (param_2 == *(int **)((int)this + uVar1 * 4 + param_1 * 0x1510 + 0x604)) {
+      *(undefined4 *)((int)this + uVar1 * 4 + param_1 * 0x1510 + 0x604) = 0;
+    }
+    uVar1 = uVar1 + 1;
+  } while (uVar1 < 0x40);
+  uVar1 = 0;
+  do {
+    if (param_2 == *(int **)((int)this + uVar1 * 4 + param_1 * 0x1510 + 0x5d4)) {
+      *(undefined4 *)((int)this + uVar1 * 4 + param_1 * 0x1510 + 0x5d4) = 0;
+    }
+    uVar1 = uVar1 + 1;
+  } while (uVar1 < 0xc);
+  (**(code **)(*param_2 + 8))(param_2);
+  LeaveCriticalSection((LPCRITICAL_SECTION)((int)this + 0x4a0));
   return;
 }
 

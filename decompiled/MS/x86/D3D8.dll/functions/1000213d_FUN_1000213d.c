@@ -27,13 +27,13 @@ bool __thiscall FUN_1000213d(void *this,int param_1)
     iVar5 = (**(code **)(*(int *)(&DAT_100ba720)[param_1 * 0x8a] + 0x1c))();
     if (iVar5 == 0) {
       uVar3 = (&DAT_100ba730)[param_1 * 0x8a];
-      pvVar6 = (void *)FUN_100ad475(0x154);
+      pvVar6 = (void *)FUN_100ad7d5(0x154);
       if (pvVar6 == (void *)0x0) {
 LAB_100021d8:
         puVar7 = (undefined4 *)0x0;
       }
       else {
-        puVar7 = FUN_10026add(pvVar6,uVar3);
+        puVar7 = FUN_10026b83(pvVar6,uVar3);
       }
 LAB_100021da:
       (&DAT_100ba728)[param_1 * 0x8a] = puVar7;
@@ -41,9 +41,9 @@ LAB_100021da:
     else if (iVar5 == 1) {
       uVar2 = *(undefined1 *)(DAT_100ba2b4 + 0x95d);
       uVar3 = (&DAT_100ba730)[param_1 * 0x8a];
-      pvVar6 = (void *)FUN_100ad475(0xf0);
+      pvVar6 = (void *)FUN_100ad7d5(0xf0);
       if (pvVar6 == (void *)0x0) goto LAB_100021d8;
-      puVar7 = FUN_1002eeaa(pvVar6,uVar3,uVar2);
+      puVar7 = FUN_1002ef4a(pvVar6,uVar3,uVar2);
       goto LAB_100021da;
     }
     if ((int *)(&DAT_100ba728)[param_1 * 0x8a] != (int *)0x0) {

@@ -16,7 +16,7 @@ void _grTexMultibase_8_native(void)
   int extraout_w1;
   int extraout_w11;
   
-  iVar5 = FUN_1000ae60();
+  iVar5 = FUN_1000aef8();
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);
     do {
@@ -32,7 +32,7 @@ void _grTexMultibase_8_native(void)
       pcVar2 = (char *)(*(int *)(iVar5 + 0xc) + extraout_w11 * 0x9d + 0x28e);
       if ((bool)*pcVar2 != (extraout_w1 != 0)) {
         *pcVar2 = extraout_w1 != 0;
-        FUN_1000a990(iVar5,extraout_w11,1);
+        FUN_1000aa28(iVar5,extraout_w11,1);
       }
     }
     do {

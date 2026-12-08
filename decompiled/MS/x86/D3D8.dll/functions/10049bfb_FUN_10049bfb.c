@@ -1,40 +1,53 @@
 /*
  * FUN_10049bfb at 10049bfb
- * undefined __stdcall FUN_10049bfb(int * param_1, int * param_2, undefined4 param_3, undefined4 param_4, uint param_5)
- * Address ranges: 10049bfb-10049e34
+ * undefined __stdcall FUN_10049bfb(int * param_1, int * param_2, undefined4 param_3, uint param_4)
+ * Address ranges: 10049bfb-10049d68
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10049bfb(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4,uint param_5)
+void FUN_10049bfb(int *param_1,int *param_2,undefined4 param_3,uint param_4)
 
 {
   uint uVar1;
   
-  if ((param_5 & 1) != 0) {
-    uVar1 = param_5 >> 1 & 3;
-    FUN_100a05ed((int)param_1,4,'\0');
-    if (uVar1 == 0) {
-      FUN_100a138c(param_1,param_2,0x2036);
-    }
-    else {
-      FUN_100a138c(param_1,param_2,0x37);
-      if ((uVar1 == 1) || (uVar1 == 2)) {
-        FUN_100a138c(param_1,param_2,0x38);
-        if (uVar1 == 2) {
-          FUN_100a138c(param_1,param_2,0x38);
-        }
-        FUN_100a138c(param_1,param_2,0x38);
-        FUN_100a138c(param_1,param_2,0x19);
-        FUN_100a138c(param_1,param_2,0x200e);
-      }
-      else if (uVar1 == 3) {
-        FUN_100a138c(param_1,param_2,0);
-        FUN_100a138c(param_1,param_2,0x200e);
-      }
-    }
-    FUN_100a138c(param_1,param_2,0);
-    FUN_100a138c(param_1,param_2,0x32);
+  uVar1 = param_4 >> 0x1b & 7;
+  if (uVar1 == 0) {
+switchD_10049c94_caseD_0:
+    FUN_100a15d8(param_1,param_2,0x4000d);
+    return;
   }
+  if (uVar1 != 7) {
+    FUN_100a0839((int)param_1,4,'\0');
+    FUN_100a15d8(param_1,param_2,0x32);
+    FUN_100a15d8(param_1,param_2,0x1c);
+  }
+  switch(uVar1) {
+  case 0:
+    goto switchD_10049c94_caseD_0;
+  case 1:
+    goto LAB_10049cab;
+  case 2:
+    uVar1 = 0x27;
+    break;
+  case 3:
+    goto LAB_10049d14;
+  case 4:
+LAB_10049cab:
+    uVar1 = 0x50;
+    break;
+  case 5:
+    uVar1 = 0x20;
+    break;
+  case 6:
+LAB_10049d14:
+    uVar1 = 0x4f;
+    break;
+  case 7:
+    goto switchD_10049c94_caseD_7;
+  }
+  FUN_100a15d8(param_1,param_2,uVar1);
+  FUN_100a15d8(param_1,param_2,0x4000d);
+switchD_10049c94_caseD_7:
   return;
 }
 

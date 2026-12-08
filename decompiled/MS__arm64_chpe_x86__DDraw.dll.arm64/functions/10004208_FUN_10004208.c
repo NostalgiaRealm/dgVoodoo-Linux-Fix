@@ -29,7 +29,7 @@ undefined8 FUN_10004208(int *param_1,uint param_2,undefined8 *param_3)
     if ((ulonglong)uVar4 * 0x18 >> 0x20 != 0) {
       uVar7 = 0xffffffff;
     }
-    puVar5 = (undefined8 *)FUN_100914b0(uVar7);
+    puVar5 = (undefined8 *)FUN_10091600(uVar7);
     uVar6 = uVar4;
     puVar3 = puVar5;
     if (puVar5 == (undefined8 *)0x0) {
@@ -41,8 +41,8 @@ undefined8 FUN_10004208(int *param_1,uint param_2,undefined8 *param_3)
       puVar3[2] = 0;
       puVar3 = puVar3 + 3;
     }
-    FUN_100917a0(puVar5,*param_1,((ulonglong)(*puVar1 * 3) & 0x1fffffff) << 3);
-    FUN_100914d0(*param_1);
+    FUN_100918f0(puVar5,*param_1,((ulonglong)(*puVar1 * 3) & 0x1fffffff) << 3);
+    FUN_10091620(*param_1);
     *param_1 = (int)puVar5;
     *puVar1 = uVar4;
   }

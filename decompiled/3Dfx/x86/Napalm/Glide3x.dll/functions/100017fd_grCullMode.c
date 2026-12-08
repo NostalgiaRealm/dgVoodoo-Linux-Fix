@@ -16,7 +16,7 @@ void grCullMode(uint param_1)
   undefined *puVar3;
   
                     /* 0x17fd  25  _grCullMode@4 */
-  puVar3 = FUN_10005411();
+  puVar3 = FUN_10005454();
   if (puVar3[0x3c] != '\0') {
     piVar1 = (int *)(puVar3 + 0x38);
     LOCK();

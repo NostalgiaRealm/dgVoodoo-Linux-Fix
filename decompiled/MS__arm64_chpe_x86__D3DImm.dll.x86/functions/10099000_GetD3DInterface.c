@@ -8,7 +8,7 @@
 void GetD3DInterface(void)
 
 {
-  func_0x1004bd90();
+  func_0x1004be10();
   return;
 }
 

@@ -14,8 +14,8 @@ void grAlphaCombine(uint param_1,uint param_2,uint param_3,uint param_4,uint par
   undefined *this;
   
                     /* 0x15cf  4  _grAlphaCombine@20 */
-  this = FUN_10005411();
-  FUN_10006a3d(this,param_1,param_2,param_3,param_4,param_5);
+  this = FUN_10005454();
+  FUN_10006a80(this,param_1,param_2,param_3,param_4,param_5);
   return;
 }
 

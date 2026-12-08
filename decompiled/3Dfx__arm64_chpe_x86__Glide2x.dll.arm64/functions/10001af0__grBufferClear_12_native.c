@@ -12,8 +12,8 @@ void _grBufferClear_12_native(void)
   ulonglong extraout_x11;
   ulonglong extraout_x12;
   
-  uVar1 = FUN_1001ba50();
-  FUN_1001d2d0(uVar1,extraout_x12 & 0xffffffff,extraout_x11 & 0xffffffff);
+  uVar1 = FUN_1001baf0();
+  FUN_1001d370(uVar1,extraout_x12 & 0xffffffff,extraout_x11 & 0xffffffff);
   return;
 }
 

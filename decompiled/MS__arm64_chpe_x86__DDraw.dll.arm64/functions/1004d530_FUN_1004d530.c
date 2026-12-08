@@ -1,7 +1,7 @@
 /*
  * FUN_1004d530 at 1004d530
  * undefined FUN_1004d530(void)
- * Address ranges: 1004d530-1004d5cb
+ * Address ranges: 1004d530-1004d5ff
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -10,36 +10,51 @@ int FUN_1004d530(undefined4 param_1)
 {
   undefined8 uVar1;
   int iVar2;
-  undefined4 uVar3;
-  int iVar4;
-  uint extraout_w11;
+  int iVar3;
+  ulonglong uVar4;
+  uint extraout_w10;
   uint uVar5;
+  int extraout_w11;
   uint extraout_w12;
-  int extraout_w13;
+  uint extraout_w12_00;
+  uint uVar6;
+  ulonglong extraout_x13;
+  ulonglong extraout_x13_00;
   int extraout_w14;
+  int extraout_w14_00;
   ulonglong extraout_x14;
   ulonglong extraout_x14_00;
+  ulonglong extraout_x14_01;
   
-  FUN_1004c408(param_1);
-  iVar2 = FUN_1004c308(extraout_x14 & 0xffffffff);
-  uVar3 = FUN_1004c3a8(extraout_x14_00 & 0xffffffff);
-  iVar4 = extraout_w13;
-  if (extraout_w13 == 0) {
-    iVar4 = 1;
-  }
-  iVar4 = FUN_100071e0(iVar4,*(undefined4 *)(extraout_w14 + 0x54),uVar3);
-  uVar5 = extraout_w11;
-  if (iVar2 != 0) {
-    if (extraout_w12 == 0) {
+  uVar4 = FUN_1004c478(param_1);
+  uVar4 = uVar4 & 0xffffffff;
+  FUN_1004c3d8(extraout_x14 & 0xffffffff);
+  iVar2 = FUN_10007270(extraout_x13 & 0xffffffff,*(undefined4 *)(extraout_w14 + 0x54));
+  if ((int)uVar4 != 0) {
+    FUN_1004c4d8(extraout_x14_00 & 0xffffffff);
+    iVar3 = FUN_1004c3d8(extraout_x14_01 & 0xffffffff);
+    uVar5 = *(uint *)(extraout_w14_00 + 8);
+    uVar6 = extraout_w12;
+    iVar2 = extraout_w11;
+    if (extraout_w11 == 0) {
+      iVar2 = FUN_10007270(extraout_x13_00 & 0xffffffff,0,uVar4 & 0xffffffff,iVar3,1);
+      uVar6 = extraout_w12_00;
+      uVar5 = extraout_w10;
+    }
+    if (iVar3 != 0) {
+      iVar3 = uVar5 + uVar6;
+      if (uVar6 == 0) {
                     /* WARNING: Does not return */
-      uVar1 = SoftwareBreakpoint(0xf004,0x1004d5b4);
-      (*(code *)uVar1)();
+        uVar1 = SoftwareBreakpoint(0xf004,0x1004d5e4);
+        (*(code *)uVar1)();
+      }
+      uVar5 = 0;
+      if (uVar6 != 0) {
+        uVar5 = (iVar3 - 1U & -uVar6) / uVar6;
+      }
     }
-    uVar5 = 0;
-    if (extraout_w12 != 0) {
-      uVar5 = ((extraout_w11 + extraout_w12) - 1 & -extraout_w12) / extraout_w12;
-    }
+    iVar2 = uVar5 * iVar2;
   }
-  return iVar4 * uVar5;
+  return iVar2;
 }
 

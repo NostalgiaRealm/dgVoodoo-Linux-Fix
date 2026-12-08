@@ -12,8 +12,8 @@ void _grTexClampMode_12(int param_1,uint param_2,uint param_3)
   
                     /* 0x20f8  84  _grTexClampMode@12
                        0x20f8  241  grTexClampMode */
-  puVar1 = FUN_180015044();
-  FUN_1800173e0((longlong)puVar1,param_1,param_2,param_3);
+  puVar1 = FUN_180015084();
+  FUN_180017418((longlong)puVar1,param_1,param_2,param_3);
   return;
 }
 

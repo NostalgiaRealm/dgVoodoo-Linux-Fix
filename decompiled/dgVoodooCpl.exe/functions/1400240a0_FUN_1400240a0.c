@@ -1,20 +1,16 @@
 /*
  * FUN_1400240a0 at 1400240a0
- * DWORD __fastcall FUN_1400240a0(longlong param_1)
- * Address ranges: 1400240a0-1400240cd
+ * bool __fastcall FUN_1400240a0(HINSTANCE param_1, UINT param_2, LPWSTR param_3, int param_4)
+ * Address ranges: 1400240a0-1400240b3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-DWORD FUN_1400240a0(longlong param_1)
+bool FUN_1400240a0(HINSTANCE param_1,UINT param_2,LPWSTR param_3,int param_4)
 
 {
-  BOOL BVar1;
-  LARGE_INTEGER local_res8 [4];
+  int iVar1;
   
-  BVar1 = GetFileSizeEx(*(HANDLE *)(param_1 + 8),local_res8);
-  if ((BVar1 != 0) && (local_res8[0].s.HighPart == 0)) {
-    return local_res8[0].s.LowPart;
-  }
-  return 0;
+  iVar1 = LoadStringW(param_1,param_2,param_3,param_4);
+  return iVar1 != 0;
 }
 

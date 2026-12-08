@@ -8,7 +8,7 @@
 void ReleaseDDThreadLock(void)
 
 {
-  func_0x10040210();
+  func_0x100402e0();
   return;
 }
 

@@ -34,10 +34,10 @@ void FUN_18013ce18(longlong param_1,int param_2,undefined8 param_3,longlong para
     lVar10 = lVar10 + 1;
   } while (lVar10 != 4);
   if (*(longlong *)(param_1 + 0xf9d0) != 0) {
-    uVar5 = (*(code *)puVar4)(0x180224000);
+    uVar5 = (*(code *)puVar4)(0x180225000);
     (*extraout_x11_00)(uVar5,*(undefined4 *)(param_1 + 0xf9f8),*(undefined4 *)(param_1 + 0xf9fc),0);
   }
-  FUN_180137af0(param_1,0,0,0);
+  FUN_180137ac0(param_1,0,0,0);
   uVar2 = *(undefined4 *)(param_1 + 0x1028);
   uVar3 = *(undefined4 *)(param_1 + 0x106c);
   uVar5 = *(undefined8 *)(param_1 + 0xfd60);
@@ -47,7 +47,7 @@ void FUN_18013ce18(longlong param_1,int param_2,undefined8 param_3,longlong para
       for (param_6 = param_6 - 2; param_6 != 0; param_6 = param_6 - uVar1) {
         iVar7 = *(int *)(param_1 + 0x94) + *(int *)(param_1 + 0x90);
         if (0x1000U - iVar7 < 0x10) {
-          FUN_180137af0(param_1,0,1,0);
+          FUN_180137ac0(param_1,0,1,0);
           iVar7 = 0;
         }
         uVar1 = (0x1000U - iVar7) / 3;
@@ -55,7 +55,7 @@ void FUN_18013ce18(longlong param_1,int param_2,undefined8 param_3,longlong para
           uVar1 = param_6;
         }
         if (param_4 == 0) {
-          FUN_180137c90(param_1,4,param_3);
+          FUN_180137c60(param_1,4,param_3);
         }
         else {
           FUN_18013b478(param_1,4,param_4 + -0x30,uVar5,*(undefined8 *)(param_1 + 0xf710),uVar3,
@@ -75,23 +75,23 @@ void FUN_18013ce18(longlong param_1,int param_2,undefined8 param_3,longlong para
         iVar9 = uVar1 + iVar9;
         *(uint *)(param_1 + 0x94) = *(int *)(param_1 + 0x94) + uVar1 * 3;
       }
-      FUN_180137af0(param_1,0,0,0);
+      FUN_180137ac0(param_1,0,0,0);
     }
   }
   else {
     if (param_4 == 0) {
-      FUN_180137c90(param_1,param_2,param_3);
+      FUN_180137c60(param_1,param_2,param_3);
     }
     else {
       FUN_18013b478(param_1,param_2,param_4 + -0x30,uVar5,*(undefined8 *)(param_1 + 0xfd68),uVar3,
                     uVar2,0,0,0,*(undefined1 *)(param_4 + 0x1c));
     }
-    uVar6 = FUN_1801336b0(param_1);
+    uVar6 = FUN_180133680(param_1);
     if ((uVar6 & 1) != 0) {
-      uVar5 = (*(code *)puVar4)(0x180224000);
+      uVar5 = (*(code *)puVar4)(0x180225000);
       (*extraout_x11_01)(uVar5,param_6,param_5);
     }
-    thunk_FUN_18022370c(*(longlong *)(param_1 + 0xf6d0) + 0x620);
+    thunk_FUN_1802239ec(*(longlong *)(param_1 + 0xf6d0) + 0x620);
   }
   return;
 }

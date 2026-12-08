@@ -8,7 +8,7 @@
 void DllGetClassObject(void)
 
 {
-  func_0x100404a0();
+  func_0x10040570();
   return;
 }
 

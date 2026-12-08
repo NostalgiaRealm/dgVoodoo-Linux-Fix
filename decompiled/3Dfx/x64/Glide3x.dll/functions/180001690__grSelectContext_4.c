@@ -12,7 +12,7 @@ bool _grSelectContext_4(int param_1)
   
                     /* 0x1690  62  _grSelectContext@4
                        0x1690  162  grSelectContext */
-  puVar1 = FUN_1800069ac();
+  puVar1 = FUN_1800069e8();
   return param_1 == *(int *)(puVar1 + 0x58);
 }
 

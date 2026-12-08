@@ -19,7 +19,7 @@ void _grBufferClearExt_16_native
   param_1 = param_1 & 0xffffffff;
   param_2 = param_2 & 0xff;
   param_4 = param_4 & 0xff;
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

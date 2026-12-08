@@ -16,7 +16,7 @@ void _grViewport_16_native(ulonglong param_1,undefined8 param_2,ulonglong param_
   undefined1 auVar5 [16];
   
   param_1 = param_1 & 0xffffffff;
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

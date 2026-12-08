@@ -14,15 +14,15 @@ void _grEnable_4_native(undefined4 param_1)
   int iVar4;
   ulonglong uVar5;
   
-  iVar3 = FUN_100093b8();
-  uVar5 = FUN_10009430(iVar3);
+  iVar3 = FUN_10009450();
+  uVar5 = FUN_100094c8(iVar3);
   if ((uVar5 & 1) != 0) {
     switch(param_1) {
     case 4:
       *(undefined1 *)(iVar3 + 0x58) = 1;
       break;
     case 6:
-      iVar4 = FUN_1000ae88(iVar3);
+      iVar4 = FUN_1000af20(iVar3);
       if (((&DAT_100a23f1)[iVar4 * 0x18] != '\0') && (piVar1 = (int *)(iVar3 + 0xc), *piVar1 != 0))
       {
         piVar2 = (int *)(iVar3 + 0x1c);

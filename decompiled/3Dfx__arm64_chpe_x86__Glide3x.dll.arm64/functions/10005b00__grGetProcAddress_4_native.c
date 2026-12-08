@@ -20,13 +20,13 @@ undefined * _grGetProcAddress_4_native(undefined4 param_1)
     if (puVar1 == (undefined *)0x0) {
       return (undefined *)0x0;
     }
-    uVar3 = FUN_1007de60(param_1,(&PTR_s_grGetGammaTableExt_100a1160)[iVar5 * 3]);
+    uVar3 = FUN_1007df50(param_1,(&PTR_s_grGetGammaTableExt_100a1160)[iVar5 * 3]);
     if ((int)uVar3 == 0) break;
     iVar5 = iVar5 + 1;
     puVar1 = (&PTR_s_grGetGammaTableExt_100a1160)[iVar5 * 3];
   }
-  uVar2 = FUN_100093b8(uVar3,(&DAT_100a1168)[iVar5 * 0xc]);
-  uVar4 = FUN_10008ea0(uVar2);
+  uVar2 = FUN_10009450(uVar3,(&DAT_100a1168)[iVar5 * 0xc]);
+  uVar4 = FUN_10008f38(uVar2);
   if ((uVar4 & 1) == 0) {
     return (undefined *)0x0;
   }

@@ -10,7 +10,7 @@ void FUN_18013e278(void)
 {
   code *extraout_x11;
   
-  (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+  (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
   (*extraout_x11)();
   return;
 }

@@ -20,10 +20,10 @@ void __thiscall FUN_1000343e(void *this,HWND param_1,undefined4 param_2,undefine
   undefined4 *puVar10;
   HWND *ppHVar11;
   bool bVar12;
-  HWND local_5c [5];
-  undefined4 local_48;
-  undefined4 *local_44;
-  uint local_3c;
+  HWND local_6c [5];
+  undefined4 local_58;
+  undefined4 *local_54;
+  uint local_4c;
   bool local_2f;
   uint *local_10;
   uint local_c;
@@ -37,12 +37,12 @@ void __thiscall FUN_1000343e(void *this,HWND param_1,undefined4 param_2,undefine
   if ((piVar4 != (int *)0x0) && (piVar4[5] != 0)) {
     FUN_10003414(param_1,piVar4[5]);
   }
-  FUN_10052de1((int *)local_5c,0,0x48);
-  local_5c[1] = (HWND)param_2;
-  local_5c[2] = (HWND)param_3;
+  FUN_100530c1((int *)local_6c,0,0x58);
+  local_6c[1] = (HWND)param_2;
+  local_6c[2] = (HWND)param_3;
   local_10 = (uint *)((int)this + 0xe8);
   local_c = ~*(uint *)((int)this + 0xe8);
-  local_5c[0] = param_1;
+  local_6c[0] = param_1;
   local_8 = 0;
   uVar7 = 0;
   bVar12 = local_c == 0;
@@ -50,7 +50,7 @@ void __thiscall FUN_1000343e(void *this,HWND param_1,undefined4 param_2,undefine
     for (; (local_c >> uVar7 & 1) == 0; uVar7 = uVar7 + 1) {
     }
   }
-  while (local_3c = 0xffffffff, bVar12) {
+  while (local_4c = 0xffffffff, bVar12) {
     local_8 = local_8 + 0x20;
     if (0x3f < local_8) goto LAB_10003500;
     local_c = ~(-(uint)(0x40 - local_8 < 0x20) | *(uint *)((int)this + (local_8 >> 5) * 4 + 0xe8));
@@ -63,18 +63,18 @@ void __thiscall FUN_1000343e(void *this,HWND param_1,undefined4 param_2,undefine
   }
   pbVar2 = (byte *)((int)&local_c + ((int)uVar7 >> 3));
   *pbVar2 = *pbVar2 & ~('\x01' << (uVar7 & 7));
-  local_3c = local_8 + uVar7;
+  local_4c = local_8 + uVar7;
 LAB_10003500:
-  pbVar2 = (byte *)((int)this + ((int)(local_3c & 0x1f) >> 3) + (local_3c >> 5) * 4 + 0xe8);
-  *pbVar2 = *pbVar2 | '\x01' << (local_3c & 7);
+  pbVar2 = (byte *)((int)this + ((int)(local_4c & 0x1f) >> 3) + (local_4c >> 5) * 4 + 0xe8);
+  *pbVar2 = *pbVar2 | '\x01' << (local_4c & 7);
   uVar1 = *(undefined4 *)((int)this + 0xb8);
-  puVar10 = (undefined4 *)(local_3c * DAT_1005a044 + *(int *)((int)this + 0xc0));
-  FUN_10052930(puVar10,(undefined4 *)PTR_LAB_1005a040,DAT_1005a044);
+  puVar10 = (undefined4 *)(local_4c * DAT_1005a044 + *(int *)((int)this + 0xc0));
+  FUN_10052c10(puVar10,(undefined4 *)PTR_LAB_1005a040,DAT_1005a044);
   *(undefined4 *)((int)puVar10 + DAT_1005a04c) = uVar1;
   *(code **)((int)puVar10 + DAT_1005a048) = FUN_100038e2;
   *(undefined4 *)((int)puVar10 + DAT_1005a050) = 0;
-  local_48 = FUN_10003414(param_1,(LONG)puVar10);
-  local_44 = puVar10;
+  local_58 = FUN_10003414(param_1,(LONG)puVar10);
+  local_54 = puVar10;
   pHVar3 = GetActiveWindow();
   iVar8 = *(int *)((int)this + 0xd8);
   local_2f = pHVar3 == param_1;
@@ -85,20 +85,20 @@ LAB_10003500:
     else {
       uVar7 = iVar8 * 2;
     }
-    SVar5 = (SIZE_T)((ulonglong)uVar7 * 0x48);
-    if ((int)((ulonglong)uVar7 * 0x48 >> 0x20) != 0) {
+    SVar5 = (SIZE_T)((ulonglong)uVar7 * 0x58);
+    if ((int)((ulonglong)uVar7 * 0x58 >> 0x20) != 0) {
       SVar5 = 0xffffffff;
     }
-    puVar10 = (undefined4 *)FUN_10052293(SVar5);
+    puVar10 = (undefined4 *)FUN_10052573(SVar5);
     if (puVar10 == (undefined4 *)0x0) goto LAB_10003606;
-    FUN_10052930(puVar10,*(undefined4 **)((int)this + 0xd0),*(int *)((int)this + 0xd8) * 0x48);
-    thunk_FUN_10052276(*(LPVOID *)((int)this + 0xd0));
+    FUN_10052c10(puVar10,*(undefined4 **)((int)this + 0xd0),*(int *)((int)this + 0xd8) * 0x58);
+    thunk_FUN_10052556(*(LPVOID *)((int)this + 0xd0));
     *(undefined4 **)((int)this + 0xd0) = puVar10;
     *(uint *)((int)this + 0xd8) = uVar7;
   }
-  ppHVar11 = local_5c;
-  puVar10 = (undefined4 *)(*(int *)((int)this + 0xd4) * 0x48 + *(int *)((int)this + 0xd0));
-  for (iVar8 = 0x12; iVar8 != 0; iVar8 = iVar8 + -1) {
+  ppHVar11 = local_6c;
+  puVar10 = (undefined4 *)(*(int *)((int)this + 0xd4) * 0x58 + *(int *)((int)this + 0xd0));
+  for (iVar8 = 0x16; iVar8 != 0; iVar8 = iVar8 + -1) {
     *puVar10 = *ppHVar11;
     ppHVar11 = ppHVar11 + 1;
     puVar10 = puVar10 + 1;

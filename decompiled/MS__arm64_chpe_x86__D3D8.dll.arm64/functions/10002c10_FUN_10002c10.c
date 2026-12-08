@@ -47,7 +47,7 @@ LAB_10002e34:
         puVar10 = (undefined4 *)0x0;
       }
       else {
-        *puVar10 = &PTR_FUN_101294c4;
+        *puVar10 = &PTR_FUN_101294d4;
         *(undefined8 *)(puVar10 + 0x4f) = 0;
         *(undefined8 *)(puVar10 + 0x51) = 0;
         puVar10[0x53] = uVar8;
@@ -103,7 +103,7 @@ LAB_10002e38:
       uVar8 = (&DAT_101387d0)[param_2 * 0x8a];
       puVar10 = (undefined4 *)FUN_100febf0(0xf0);
       if (puVar10 == (undefined4 *)0x0) goto LAB_10002e34;
-      *puVar10 = &PTR_FUN_101296f8;
+      *puVar10 = &PTR_FUN_10129708;
       *(undefined8 *)(puVar10 + 0x30) = 0xffffffff;
       puVar10[0x32] = uVar8;
       *(undefined8 *)(puVar10 + 0x33) = 0;

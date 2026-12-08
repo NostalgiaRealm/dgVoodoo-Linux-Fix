@@ -14,8 +14,8 @@ void grQueryResolutions(int *param_1,uint *param_2)
   undefined *this;
   
                     /* 0x1af0  68  _grQueryResolutions@8 */
-  this = FUN_10005411();
-  FUN_10004e13(this,param_1,param_2);
+  this = FUN_10005454();
+  FUN_10004e56(this,param_1,param_2);
   return;
 }
 

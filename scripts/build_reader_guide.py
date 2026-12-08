@@ -66,7 +66,7 @@ def main():
                     job['functions'][int(row['address'], 16)] = row
         by_source[job.get('source_relative_path', job.get('source_path'))].append(job)
     patch_manifest = load(ROOT / 'provenance/Wine-fix/patch-manifest.json')
-    patches = {x['path']: x for x in patch_manifest}
+    patches = {x['path']: x for x in patch_manifest['files']}
     index = ['# Binary and code index', '',
              'Each row identifies one supplied file. A hybrid file has multiple analysis views. Counts across views can include shared code; they are not a count of distinct original source functions.', '',
              '| Binary | Architecture | Analysis views complete | Functions producing C | Reading notes |',
@@ -114,12 +114,18 @@ def main():
         p = patches.get(rel)
         if p and p.get('patches'):
             lines += ['## Supplied Wine-fix locations', '',
-                      'These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The historical patch manifest supplies the predicate locations, and the current verification checks the expected patched bytes.', '',
+                      'These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The patch manifest supplies the patched instruction locations, and the current verification checks the expected patched bytes.', '',
                       '| Predicate RVA | Patched instruction RVA | Expected bytes | Decompiled entry |', '|---|---|---|---|']
             for patch in p['patches']:
-                va = metadata['image_base'] + int(patch['predicate_rva'], 16)
-                refs = [link(v['architecture'], v['out'] / v['functions'][va]['file'], parent) for v in views if va in v['functions']]
-                lines.append(f'| `{patch["predicate_rva"]}` | `{patch["rva"]}` | `{patch["after"]}` | {", ".join(refs) or "See assembly at this RVA"} |')
+                # The predicate is the recovered function that contains the patched instruction.
+                target = metadata['image_base'] + int(patch['rva'], 16)
+                refs = []; starts = set()
+                for v in views:
+                    below = [a for a in v['functions'] if a <= target]
+                    if below and target - max(below) < 0x100:
+                        starts.add(max(below)); refs.append(link(v['architecture'], v['out'] / v['functions'][max(below)]['file'], parent))
+                predicate = ', '.join(f'`{a - metadata["image_base"]:#x}`' for a in sorted(starts)) or 'not recovered as a function'
+                lines.append(f'| {predicate} | `{patch["rva"]}` | `{patch["after"]}` | {", ".join(refs) or "See assembly at this RVA"} |')
             lines.append('')
         exports = metadata['exports']
         hybrid_detail = None

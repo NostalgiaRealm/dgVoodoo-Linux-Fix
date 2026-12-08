@@ -15,8 +15,8 @@ void grAlphaBlendFunctionExt
   undefined *this;
   
                     /* 0x2435  3  _grAlphaBlendFunctionExt@24 */
-  this = FUN_10005411();
-  FUN_1000e536(this,param_1,param_2,param_3,param_4,param_5,param_6);
+  this = FUN_10005454();
+  FUN_1000e595(this,param_1,param_2,param_3,param_4,param_5,param_6);
   return;
 }
 

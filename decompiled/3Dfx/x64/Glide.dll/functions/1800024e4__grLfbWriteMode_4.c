@@ -12,7 +12,7 @@ void _grLfbWriteMode_4(int param_1)
                        0x24e4  224  grLfbWriteMode */
   if (DAT_18006c8a4 != param_1) {
     DAT_18006c8a4 = param_1;
-    FUN_180005c48();
+    FUN_180005c84();
   }
   return;
 }

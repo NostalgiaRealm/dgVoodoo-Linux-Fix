@@ -15,7 +15,7 @@ void grAlphaControlsITRGBLighting(int param_1)
   undefined *puVar2;
   
                     /* 0x15f1  6  _grAlphaControlsITRGBLighting@4 */
-  puVar2 = FUN_10005411();
+  puVar2 = FUN_10005454();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

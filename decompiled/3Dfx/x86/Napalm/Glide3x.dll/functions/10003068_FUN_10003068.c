@@ -105,7 +105,7 @@ LAB_100031a0:
       local_14 = *(HANDLE *)((int)param_1 + 0x33c);
       local_18 = &PTR_FUN_10059784;
       local_10 = '\0';
-      FUN_10036eee((undefined4 *)((int)param_1 + 0x764),(int *)&local_18);
+      FUN_1003715e((undefined4 *)((int)param_1 + 0x764),(int *)&local_18);
       local_18 = &PTR_FUN_10059784;
       if (local_14 == (HANDLE)0x0) {
         return 1;
@@ -121,7 +121,7 @@ LAB_100031a0:
     if ((*(HWND *)((int)param_1 + 0x330) == lParam) && (*(DWORD *)((int)param_1 + 0x334) == local_c)
        ) {
       EnterCriticalSection((LPCRITICAL_SECTION)((int)param_1 + 0x318));
-      FUN_1002f747((int *)((int)param_1 + 0x54c),*(HANDLE *)((int)param_1 + 0x338));
+      FUN_1002f9b7((int *)((int)param_1 + 0x54c),*(HANDLE *)((int)param_1 + 0x338));
       *(undefined1 *)((int)param_1 + 0x759) = 1;
       LeaveCriticalSection((LPCRITICAL_SECTION)((int)param_1 + 0x318));
       return 1;
@@ -141,13 +141,13 @@ LAB_100031a0:
     else {
       uVar3 = 0;
       do {
-        cVar1 = (**(code **)(**(int **)(*(int *)((int)param_1 + 0xd0) + 8 + uVar3 * 0x48) + 4))();
+        cVar1 = (**(code **)(**(int **)(*(int *)((int)param_1 + 0xd0) + 8 + uVar3 * 0x58) + 4))();
         uVar8 = uVar3;
         if (cVar1 != '\0') break;
         uVar3 = uVar3 + 1;
         uVar8 = 0;
       } while (uVar3 < *(uint *)((int)param_1 + 0xd4));
-      (**(code **)(**(int **)(uVar8 * 0x48 + 8 + *(int *)((int)param_1 + 0xd0)) + 0xc))
+      (**(code **)(**(int **)(uVar8 * 0x58 + 8 + *(int *)((int)param_1 + 0xd0)) + 0xc))
                 (local_41c,0x200);
     }
     SetWindowTextW(local_1c,local_41c);

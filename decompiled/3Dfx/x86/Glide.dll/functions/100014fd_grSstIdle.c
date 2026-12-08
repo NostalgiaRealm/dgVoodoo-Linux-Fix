@@ -15,7 +15,7 @@ void grSstIdle(void)
   undefined *puVar2;
   
                     /* 0x14fd  69  _grSstIdle@0 */
-  puVar2 = FUN_10012ab2();
+  puVar2 = FUN_10012af0();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

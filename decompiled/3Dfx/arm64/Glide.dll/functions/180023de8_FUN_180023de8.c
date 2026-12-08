@@ -1,39 +1,40 @@
 /*
  * FUN_180023de8 at 180023de8
- * uint __cdecl FUN_180023de8(longlong param_1)
- * Address ranges: 180023de8-180023e4b
+ * undefined __cdecl FUN_180023de8(longlong param_1, longlong param_2, longlong param_3, char param_4, char param_5)
+ * Address ranges: 180023de8-180023e7b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-uint FUN_180023de8(longlong param_1)
+void FUN_180023de8(longlong param_1,longlong param_2,longlong param_3,char param_4,char param_5)
 
 {
-  uint uVar1;
-  ulonglong uVar2;
-  longlong lVar3;
-  code *pcVar4;
-  longlong lVar5;
-  LARGE_INTEGER local_20 [2];
+  int iVar1;
+  code *pcVar2;
+  ulonglong uVar3;
   
-  QueryPerformanceCounter(local_20);
-  uVar2 = *(ulonglong *)(*(longlong *)(param_1 + 0x3180) + 0x18);
-  lVar5 = local_20[0].QuadPart - *(longlong *)(*(longlong *)(param_1 + 0x3180) + 0x20);
-  if (uVar2 == 0) {
+  if (param_2 != 0) {
+    uVar3 = (ulonglong)(uint)(*(int *)(param_2 + 0x24) * *(int *)(param_2 + 0x20));
+    if (uVar3 == 0) {
                     /* WARNING: Does not return */
-    pcVar4 = (code *)SoftwareBreakpoint(0xf004,0x180023e24);
-    (*pcVar4)();
+      pcVar2 = (code *)SoftwareBreakpoint(0xf004,0x180023e3c);
+      (*pcVar2)();
+    }
+    iVar1 = 0;
+    if (uVar3 != 0) {
+      iVar1 = (int)(((ulonglong)
+                     (uint)((*(int *)(param_1 + 0x29b0) - *(int *)(param_1 + 0x29a8)) *
+                           (*(int *)(param_1 + 0x29ac) - *(int *)(param_1 + 0x29a4))) *
+                    (ulonglong)(uint)(*(int *)(param_2 + 0x2c) * *(int *)(param_2 + 0x28))) / uVar3)
+      ;
+    }
+    *(int *)(param_1 + 0x2b9c) = iVar1 + *(int *)(param_1 + 0x2b9c);
+    if (param_4 != '\0') {
+      FUN_18002ac60(param_2);
+    }
   }
-  lVar3 = 0;
-  if (uVar2 != 0) {
-    lVar3 = lVar5 / (longlong)uVar2;
+  if (((param_3 != 0) && (param_5 != '\0')) && (*(char *)(param_3 + 0x48) != '\0')) {
+    FUN_18002ac60(param_3);
   }
-  uVar1 = 0;
-  if (uVar2 != 0) {
-    uVar1 = (uint)(((lVar5 - lVar3 * uVar2) * (ulonglong)(*(uint *)(param_1 + 0xac) + 1)) / uVar2);
-  }
-  if (*(uint *)(param_1 + 0xac) <= uVar1) {
-    uVar1 = 0;
-  }
-  return uVar1;
+  return;
 }
 

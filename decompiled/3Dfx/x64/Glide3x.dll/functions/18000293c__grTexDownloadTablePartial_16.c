@@ -12,8 +12,8 @@ void _grTexDownloadTablePartial_16(uint param_1,undefined8 *param_2,int param_3,
   
                     /* 0x293c  79  _grTexDownloadTablePartial@16
                        0x293c  179  grTexDownloadTablePartial */
-  pWVar1 = (WNDPROC)FUN_1800069ac();
-  FUN_180008e28(pWVar1,param_1,param_2,param_3,param_4);
+  pWVar1 = (WNDPROC)FUN_1800069e8();
+  FUN_180008e5c(pWVar1,param_1,param_2,param_3,param_4);
   return;
 }
 

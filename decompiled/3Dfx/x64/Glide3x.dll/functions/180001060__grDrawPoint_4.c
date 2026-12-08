@@ -13,12 +13,12 @@ void _grDrawPoint_4(undefined8 param_1)
   
                     /* 0x1060  29  _grDrawPoint@4
                        0x1060  129  grDrawPoint */
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;
     UNLOCK();
-    FUN_180009054(*(longlong *)(puVar2 + 0x18));
+    FUN_180009088(*(longlong *)(puVar2 + 0x18));
     plVar1 = *(longlong **)(puVar2 + 0x18);
     (**(code **)(*plVar1 + 0x210))(plVar1,*(undefined4 *)((longlong)plVar1 + 0x2a4),param_1);
     LOCK();

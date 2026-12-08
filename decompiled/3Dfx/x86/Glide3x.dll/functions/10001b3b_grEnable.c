@@ -16,16 +16,16 @@ void grEnable(int param_1)
   uint uVar3;
   
                     /* 0x1b3b  33  _grEnable@4 */
-  puVar2 = FUN_1000504c();
-  bVar1 = FUN_100050f9((int)puVar2);
+  puVar2 = FUN_1000508f();
+  bVar1 = FUN_1000513c((int)puVar2);
   if (bVar1) {
     if (param_1 == 4) {
       puVar2[0x58] = 1;
     }
     else if (param_1 == 6) {
-      uVar3 = FUN_10005e0b((int)puVar2);
+      uVar3 = FUN_10005e4e((int)puVar2);
       if ((&DAT_1005b1b9)[uVar3 * 0x18] != '\0') {
-        FUN_10005186((int)puVar2);
+        FUN_100051c9((int)puVar2);
       }
     }
   }

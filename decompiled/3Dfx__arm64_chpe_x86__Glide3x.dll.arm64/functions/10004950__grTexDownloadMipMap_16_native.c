@@ -33,7 +33,7 @@ void _grTexDownloadMipMap_16_native(int param_1)
   ulonglong extraout_x15;
   uint uVar16;
   
-  iVar12 = FUN_100093b8();
+  iVar12 = FUN_10009450();
   if (*(char *)(iVar12 + 0x3c) != '\0') {
     iVar2 = *extraout_w11;
     iVar3 = extraout_w11[4];
@@ -55,7 +55,7 @@ void _grTexDownloadMipMap_16_native(int param_1)
          uVar16 < *(uint *)(*(int *)(iVar12 + 0x1c) + 0x793) && (int)uVar5 < 9)) &&
         (iVar2 < 9 && uVar4 < 0x10)) &&
        ((iVar15 + 3U < 7 &&
-        (iVar13 = FUN_10008338(extraout_x15 & 0xffffffff,iVar2,uVar5,iVar15,uVar4),
+        (iVar13 = FUN_100083d0(extraout_x15 & 0xffffffff,iVar2,uVar5,iVar15,uVar4),
         pcVar11 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer, iVar13 != 0)))) {
       if (extraout_w15 == 3) {
         iVar2 = *(int *)(iVar12 + 0xc);
@@ -65,7 +65,7 @@ void _grTexDownloadMipMap_16_native(int param_1)
           iVar13 = uVar4 - uVar16;
         }
         iVar2 = *(int *)(iVar15 + 0x31c) + *(int *)(iVar2 + 0x318) + uVar16;
-        FUN_1007e4a0(iVar2,iVar3,iVar13);
+        FUN_1007e590(iVar2,iVar3,iVar13);
         iVar12 = *(int *)(iVar12 + 0xc);
         uVar14 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)
                            (iVar12,extraout_x1,*(int *)(iVar12 + param_1 * 0x4e8 + 0x31c) + uVar16);
@@ -73,7 +73,7 @@ void _grTexDownloadMipMap_16_native(int param_1)
       }
       else if (iVar2 <= (int)uVar5) {
         do {
-          iVar13 = FUN_10008338(3,uVar5,uVar5,iVar15,uVar4);
+          iVar13 = FUN_100083d0(3,uVar5,uVar5,iVar15,uVar4);
           if ((uVar5 & 1) == (uint)(extraout_w15 != 1)) {
             iVar6 = *(int *)(iVar12 + 0xc);
             iVar8 = iVar6 + param_1 * 0x4e8;
@@ -82,7 +82,7 @@ void _grTexDownloadMipMap_16_native(int param_1)
               iVar13 = uVar7 - uVar16;
             }
             iVar6 = *(int *)(iVar8 + 0x31c) + *(int *)(iVar6 + 0x318) + uVar16;
-            FUN_1007e4a0(iVar6,iVar3,iVar13);
+            FUN_1007e590(iVar6,iVar3,iVar13);
             iVar8 = *(int *)(iVar12 + 0xc);
             uVar14 = (*pcVar11)(iVar8,extraout_x1_00,
                                 *(int *)(iVar8 + param_1 * 0x4e8 + 0x31c) + uVar16);

@@ -1,38 +1,41 @@
 /*
  * FUN_18005dd40 at 18005dd40
- * undefined8 __fastcall FUN_18005dd40(HMODULE param_1, LPCWSTR param_2, LPCWSTR param_3, undefined8 * param_4)
- * Address ranges: 18005dd40-18005ddb1
+ * undefined8 * __fastcall FUN_18005dd40(HMODULE param_1, LPCWSTR param_2, LPCWSTR param_3)
+ * Address ranges: 18005dd40-18005ddef
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_18005dd40(HMODULE param_1,LPCWSTR param_2,LPCWSTR param_3,undefined8 *param_4)
+undefined8 * FUN_18005dd40(HMODULE param_1,LPCWSTR param_2,LPCWSTR param_3)
 
 {
   DWORD DVar1;
-  HRSRC hResInfo;
-  undefined4 extraout_var;
+  HRSRC pHVar2;
+  undefined8 *puVar3;
   HGLOBAL hResData;
-  undefined8 *puVar2;
-  ulonglong uVar3;
+  undefined8 *puVar4;
   
-  hResInfo = FindResourceW(param_1,param_2,param_3);
-  uVar3 = 0;
-  if (hResInfo != (HRSRC)0x0) {
-    DVar1 = SizeofResource(param_1,hResInfo);
-    uVar3 = CONCAT44(extraout_var,DVar1);
+  pHVar2 = FindResourceW(param_1,param_2,param_3);
+  if (pHVar2 != (HRSRC)0x0) {
+    DVar1 = SizeofResource(param_1,pHVar2);
     if (DVar1 != 0) {
-      hResData = LoadResource(param_1,hResInfo);
-      uVar3 = 0;
-      if (hResData != (HGLOBAL)0x0) {
-        puVar2 = LockResource(hResData);
-        uVar3 = 0;
-        if (puVar2 != (undefined8 *)0x0) {
-          puVar2 = FUN_18005ed10(param_4,puVar2,(ulonglong)DVar1);
-          return CONCAT71((int7)((ulonglong)puVar2 >> 8),1);
+      puVar3 = (undefined8 *)thunk_FUN_18005d7ac((ulonglong)DVar1);
+      pHVar2 = FindResourceW(param_1,param_2,param_3);
+      if (pHVar2 != (HRSRC)0x0) {
+        DVar1 = SizeofResource(param_1,pHVar2);
+        if (DVar1 != 0) {
+          hResData = LoadResource(param_1,pHVar2);
+          if (hResData != (HGLOBAL)0x0) {
+            puVar4 = LockResource(hResData);
+            if (puVar4 != (undefined8 *)0x0) {
+              FUN_18005ee50(puVar3,puVar4,(ulonglong)DVar1);
+              return puVar3;
+            }
+          }
         }
       }
+      FUN_18005d7d0(puVar3);
     }
   }
-  return uVar3 & 0xffffffffffffff00;
+  return (undefined8 *)0x0;
 }
 

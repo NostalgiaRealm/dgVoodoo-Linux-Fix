@@ -12,8 +12,8 @@ void _grAlphaTestFunction_4(uint param_1)
   
                     /* 0x1a14  13  _grAlphaTestFunction@4
                        0x1a14  174  grAlphaTestFunction */
-  puVar1 = FUN_180015384();
-  FUN_180016c20((longlong)puVar1,param_1);
+  puVar1 = FUN_1800153c4();
+  FUN_180016c58((longlong)puVar1,param_1);
   return;
 }
 

@@ -18,15 +18,15 @@ void _grEnable_4_native(undefined4 param_1)
   ulonglong uVar8;
   code *extraout_w11;
   
-  iVar5 = FUN_1000ae60();
-  uVar8 = FUN_1000af10(iVar5);
+  iVar5 = FUN_1000aef8();
+  uVar8 = FUN_1000afa8(iVar5);
   if ((uVar8 & 1) != 0) {
     switch(param_1) {
     case 4:
       *(undefined1 *)(iVar5 + 0x58) = 1;
       break;
     case 6:
-      iVar6 = FUN_1000cd68(iVar5);
+      iVar6 = FUN_1000ce00(iVar5);
       if (((&DAT_100aa5c1)[iVar6 * 0x18] != '\0') && (piVar2 = (int *)(iVar5 + 0xc), *piVar2 != 0))
       {
         piVar1 = (int *)(iVar5 + 0x1c);
@@ -54,9 +54,9 @@ void _grEnable_4_native(undefined4 param_1)
           }
         } while (cVar3 != '\0');
         DataMemoryBarrier(2,3);
-        uVar8 = FUN_1000b5c0(iVar5);
-        if (((((uVar8 & 1) != 0) && (uVar8 = FUN_1000af10(iVar5), (uVar8 & 1) != 0)) &&
-            (iVar6 = FUN_1000cd68(iVar5), iVar6 == 4)) &&
+        uVar8 = FUN_1000b658(iVar5);
+        if (((((uVar8 & 1) != 0) && (uVar8 = FUN_1000afa8(iVar5), (uVar8 & 1) != 0)) &&
+            (iVar6 = FUN_1000ce00(iVar5), iVar6 == 4)) &&
            (*(char *)(*(int *)(iVar5 + 0xc) + 0xf0) == '\0')) {
           uVar7 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
           (*extraout_w11)(uVar7,1);

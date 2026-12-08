@@ -220,7 +220,7 @@ void FUN_14000413c(longlong param_1)
     else {
       BVar4 = 0;
     }
-    pHVar3 = GetDlgItem(*(HWND *)(param_1 + 0x18),(uint)(ushort)(&DAT_140027340)[uVar6]);
+    pHVar3 = GetDlgItem(*(HWND *)(param_1 + 0x18),(uint)(ushort)(&DAT_140027350)[uVar6]);
     EnableWindow(pHVar3,BVar4);
     uVar5 = (uint)uVar6 + 1;
     uVar6 = (ulonglong)uVar5;

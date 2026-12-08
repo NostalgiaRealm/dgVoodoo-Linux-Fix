@@ -14,8 +14,8 @@ uint grTexTextureMemRequired(uint param_1,int *param_2)
   int iVar1;
   
                     /* 0x1c98  100  _grTexTextureMemRequired@8 */
-  FUN_10012760();
-  iVar1 = FUN_10014b19(param_1,*param_2,param_2[1],param_2[2],param_2[3]);
+  FUN_100127a0();
+  iVar1 = FUN_10014b59(param_1,*param_2,param_2[1],param_2[2],param_2[3]);
   return iVar1 + 7U & 0xfffffff8;
 }
 

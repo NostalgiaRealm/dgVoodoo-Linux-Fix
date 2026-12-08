@@ -12,7 +12,7 @@ void grGetString(int param_1)
 
 {
                     /* 0x1ae1  51  _grGetString@4 */
-  FUN_1002d5ec(param_1);
+  FUN_1002d78e(param_1);
   return;
 }
 

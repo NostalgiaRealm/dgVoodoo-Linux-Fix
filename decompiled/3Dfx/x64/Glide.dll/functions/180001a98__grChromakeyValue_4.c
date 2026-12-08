@@ -14,8 +14,8 @@ void _grChromakeyValue_4(uint param_1)
                     /* 0x1a98  20  _grChromakeyValue@4
                        0x1a98  181  grChromakeyValue */
   uVar2 = (ulonglong)param_1;
-  puVar1 = FUN_180015384();
-  FUN_180016cc8((longlong)puVar1,uVar2);
+  puVar1 = FUN_1800153c4();
+  FUN_180016d00((longlong)puVar1,uVar2);
   return;
 }
 

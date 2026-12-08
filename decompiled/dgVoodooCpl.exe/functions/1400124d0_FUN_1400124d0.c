@@ -1,41 +1,45 @@
 /*
  * FUN_1400124d0 at 1400124d0
- * undefined4 __fastcall FUN_1400124d0(longlong param_1, uint param_2, uint param_3, int param_4)
- * Address ranges: 1400124d0-140012576
+ * undefined __fastcall FUN_1400124d0(undefined8 * param_1)
+ * Address ranges: 1400124d0-140012566
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_1400124d0(longlong param_1,uint param_2,uint param_3,int param_4)
+void FUN_1400124d0(undefined8 *param_1)
 
 {
-  longlong lVar1;
-  uint uVar2;
-  ulonglong uVar3;
-  int iVar4;
-  ulonglong uVar5;
+  undefined8 *puVar1;
+  undefined8 *puVar2;
+  longlong lVar3;
+  longlong lVar4;
   
-  uVar5 = (ulonglong)param_3;
-  iVar4 = (param_4 != 1) + 2;
-  if (*(uint *)(param_1 + 0x328) != 0) {
-    uVar3 = 0;
-    do {
-      if (*(uint *)(*(longlong *)(param_1 + 800) + uVar3 * 4) == param_2) {
-        if ((int)uVar3 == -1) {
-          return 0;
-        }
-        if (*(uint *)(param_1 + 0x128 + uVar3 * 0x10) <= param_3) {
-          return 0;
-        }
-        lVar1 = *(longlong *)(param_1 + (uVar3 + 0x12) * 0x10);
-        if ((*(int *)(lVar1 + uVar5 * 8) == 0) || (*(int *)(lVar1 + 4 + uVar5 * 8) != iVar4)) {
-          FUN_140011c30(param_1,param_2,param_3,iVar4);
-        }
-        return *(undefined4 *)(*(longlong *)(param_1 + (uVar3 + 0x12) * 0x10) + uVar5 * 8);
-      }
-      uVar2 = (int)uVar3 + 1;
-      uVar3 = (ulonglong)uVar2;
-    } while (uVar2 < *(uint *)(param_1 + 0x328));
-  }
-  return 0;
+  puVar2 = param_1 + 100;
+  *param_1 = &PTR_FUN_140028d98;
+  FUN_140024510((LPVOID)*puVar2);
+  lVar4 = 0x10;
+  lVar3 = 0x10;
+  do {
+    puVar1 = puVar2 + -2;
+    puVar2 = puVar2 + -2;
+    FUN_140024510((LPVOID)*puVar1);
+    lVar3 = lVar3 + -1;
+  } while (lVar3 != 0);
+  lVar3 = 0x10;
+  puVar2 = param_1 + 0x44;
+  do {
+    puVar1 = puVar2 + -2;
+    puVar2 = puVar2 + -2;
+    FUN_140024510((LPVOID)*puVar1);
+    lVar3 = lVar3 + -1;
+  } while (lVar3 != 0);
+  puVar2 = param_1 + 0x24;
+  do {
+    puVar1 = puVar2 + -2;
+    puVar2 = puVar2 + -2;
+    FUN_140024510((LPVOID)*puVar1);
+    lVar4 = lVar4 + -1;
+  } while (lVar4 != 0);
+  *param_1 = &PTR_FUN_140028cf8;
+  return;
 }
 

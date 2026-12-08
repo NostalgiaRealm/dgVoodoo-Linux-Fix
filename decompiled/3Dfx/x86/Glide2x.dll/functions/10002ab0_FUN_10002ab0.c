@@ -24,7 +24,7 @@ int __fastcall FUN_10002ab0(void *param_1)
   uVar5 = extraout_var;
   if (bVar1) {
     *(undefined4 *)((int)param_1 + 200) = 0;
-    FUN_100501d1((int *)((int)param_1 + 0x308),0,0x454);
+    FUN_100504a1((int *)((int)param_1 + 0x308),0,0x454);
     FUN_10002841((int)param_1);
     hModule = LoadLibraryA("USER32.DLL");
     if (hModule != (HMODULE)0x0) {
@@ -44,14 +44,14 @@ int __fastcall FUN_10002ab0(void *param_1)
               *(LPVOID *)((int)param_1 + 0x78) = pvVar3;
               if (pvVar3 != (LPVOID)0x0) {
                 uVar6 = -(uint)(param_1 != (void *)0x0) & (int)param_1 + 0x9cU;
-                uVar4 = FUN_10005474(param_1,uVar6,uVar6);
+                uVar4 = FUN_100054b4(param_1,uVar6,uVar6);
                 if ((char)uVar4 != '\0') {
                   puVar8 = (undefined4 *)((int)param_1 + 0x7c);
                   for (iVar7 = 8; iVar7 != 0; iVar7 = iVar7 + -1) {
                     *puVar8 = 0;
                     puVar8 = puVar8 + 1;
                   }
-                  thunk_FUN_1004f626(*(LPVOID *)((int)param_1 + 0x60));
+                  thunk_FUN_1004f8f6(*(LPVOID *)((int)param_1 + 0x60));
                   *(undefined4 *)((int)param_1 + 0x60) = 0;
                   *(undefined4 *)((int)param_1 + 100) = 0;
                   *(undefined4 *)((int)param_1 + 0x68) = 0;

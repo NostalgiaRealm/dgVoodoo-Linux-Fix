@@ -38,7 +38,7 @@ void FUN_140001344(longlong param_1,LPSTR param_2,uint param_3,ulonglong param_4
     if (param_3 != 0 || uVar4 != 0) {
       uVar3 = (ulonglong)param_3;
       if (param_5 != 0) {
-        FUN_140024290(param_2,"%ux%u, %uHz",uVar3,param_4);
+        FUN_140024540(param_2,"%ux%u, %uHz",uVar3,param_4);
         return;
       }
       pcVar2 = "%ux%u";
@@ -46,7 +46,7 @@ void FUN_140001344(longlong param_1,LPSTR param_2,uint param_3,ulonglong param_4
     }
     uVar3 = (ulonglong)param_5;
     if (param_5 == 0) {
-      FUN_140024290(param_2,(LPCSTR)(param_1 + 0x38),0,param_4);
+      FUN_140024540(param_2,(LPCSTR)(param_1 + 0x38),0,param_4);
       return;
     }
     pCVar1 = (LPCSTR)(param_1 + 0xb8);
@@ -68,7 +68,7 @@ void FUN_140001344(longlong param_1,LPSTR param_2,uint param_3,ulonglong param_4
     local_a8 = "Max FHD ISF%s";
     local_a0 = "Max QHD%s";
     local_98 = "Max QHD ISF%s";
-    local_90 = &DAT_140026578;
+    local_90 = &DAT_140026588;
     local_88 = "Desktop%s";
     local_e8[0] = '\0';
     local_e8[1] = '\0';
@@ -103,29 +103,29 @@ void FUN_140001344(longlong param_1,LPSTR param_2,uint param_3,ulonglong param_4
     local_e8[0x1e] = '\0';
     local_e8[0x1f] = '\0';
     if (uVar4 - 2 < 0xfe) {
-      FUN_140024290(local_e8," %ux",param_4 & 0xffffffff,param_4);
+      FUN_140024540(local_e8," %ux",param_4 & 0xffffffff,param_4);
     }
     if (param_5 != 0) {
       pcVar2 = (char *)(&local_78)[-(longlong)(int)param_3];
       if (param_3 != 0xfffffff9) {
-        FUN_140024290(param_2,pcVar2,local_e8,(ulonglong)param_5);
+        FUN_140024540(param_2,pcVar2,local_e8,(ulonglong)param_5);
         return;
       }
       uVar3 = param_4 & 0xffffffff;
       param_4 = (ulonglong)param_5;
 LAB_140001512:
-      FUN_140024290(param_2,pcVar2,uVar3,param_4);
+      FUN_140024540(param_2,pcVar2,uVar3,param_4);
       return;
     }
     pCVar1 = (LPCSTR)(&local_c8)[-(longlong)(int)param_3];
     if (param_3 != 0xfffffff9) {
-      FUN_140024290(param_2,pCVar1,local_e8,0);
+      FUN_140024540(param_2,pCVar1,local_e8,0);
       return;
     }
     uVar3 = param_4 & 0xffffffff;
     param_4 = 0;
   }
-  FUN_140024290(param_2,pCVar1,uVar3,param_4);
+  FUN_140024540(param_2,pCVar1,uVar3,param_4);
   return;
 }
 

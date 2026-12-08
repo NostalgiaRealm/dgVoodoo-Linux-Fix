@@ -16,8 +16,8 @@ void grGlideSetState(undefined4 *param_1)
   
                     /* 0x218e  47  _grGlideSetState@4 */
   cVar1 = '\0';
-  this = FUN_1000504c();
-  FUN_10005e87(this,param_1,cVar1);
+  this = FUN_1000508f();
+  FUN_10005eca(this,param_1,cVar1);
   return;
 }
 

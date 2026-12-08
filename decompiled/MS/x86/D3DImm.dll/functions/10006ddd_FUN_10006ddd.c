@@ -51,17 +51,17 @@ uint __thiscall FUN_10006ddd(void *this,int param_1,int *param_2)
   }
   bVar12 = param_1 != 3;
   local_90 = *(int *)(*(int *)((int)this + 0x214) + local_7c * 4);
-  puVar3 = (undefined4 *)&DAT_1005f220;
+  puVar3 = (undefined4 *)&DAT_10060220;
   if (bVar12) {
-    puVar3 = &DAT_1005f280;
+    puVar3 = &DAT_10060280;
   }
   local_8c = 0x28;
   if (!bVar12) {
     local_8c = 0x18;
   }
-  local_a0 = &DAT_1005f320;
+  local_a0 = &DAT_10060320;
   if (bVar12) {
-    local_a0 = &DAT_1005f328;
+    local_a0 = &DAT_10060328;
   }
   local_94 = (void *)0x18;
   if (!bVar12) {

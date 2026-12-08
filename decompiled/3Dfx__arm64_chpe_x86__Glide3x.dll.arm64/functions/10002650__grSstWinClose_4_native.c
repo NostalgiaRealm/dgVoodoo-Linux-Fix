@@ -11,8 +11,8 @@ undefined1 _grSstWinClose_4_native(ulonglong param_1)
   undefined1 uVar1;
   undefined4 uVar2;
   
-  uVar2 = FUN_100093b8(param_1,param_1 & 0xffffffff);
-  uVar1 = FUN_1000ab08(uVar2);
+  uVar2 = FUN_10009450(param_1,param_1 & 0xffffffff);
+  uVar1 = FUN_1000aba0(uVar2);
   return uVar1;
 }
 

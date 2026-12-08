@@ -1,42 +1,37 @@
 /*
  * FUN_100ed1e0 at 100ed1e0
  * undefined FUN_100ed1e0(void)
- * Address ranges: 100ed1e0-100ed24f
+ * Address ranges: 100ed1e0-100ed23b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_100ed1e0(int param_1)
+void FUN_100ed1e0(int param_1,int param_2)
 
 {
   int *piVar1;
-  int iVar2;
+  int *piVar2;
   int iVar3;
   int iVar4;
   char cVar5;
   bool bVar6;
   
-  piVar1 = (int *)(param_1 + 4);
-  iVar4 = *(int *)(param_1 + -0xb4);
+  piVar2 = (int *)(param_1 + (param_2 + 0xe) * 4);
+  iVar4 = *piVar2;
+  piVar1 = (int *)(iVar4 + 0x98);
   do {
-    iVar2 = *piVar1 + -1;
+    iVar3 = *piVar1;
     cVar5 = '\x01';
     bVar6 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
     if (bVar6) {
-      *piVar1 = iVar2;
+      *piVar1 = iVar3 + -1;
       cVar5 = ExclusiveMonitorsStatus();
     }
   } while (cVar5 != '\0');
   DataMemoryBarrier(2,3);
-  if (*(int *)(param_1 + 8) + iVar2 == 0) {
-    FUN_100ece70(param_1 + -200);
+  if (*(int *)(iVar4 + 0x94) + iVar3 + -1 == 0) {
+    FUN_100ec708(iVar4);
   }
-  if (iVar2 == 0) {
-    iVar3 = 0x66b4;
-    if (iVar4 != 0) {
-      iVar3 = iVar4;
-    }
-    FUN_100d3450(iVar3);
-  }
-  return iVar2;
+  *piVar2 = 0;
+  return;
 }
 

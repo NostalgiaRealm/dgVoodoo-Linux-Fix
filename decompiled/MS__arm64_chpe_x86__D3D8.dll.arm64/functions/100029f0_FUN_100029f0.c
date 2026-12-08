@@ -21,8 +21,8 @@ undefined4 FUN_100029f0(int param_1,uint param_2)
     if (*pcVar1 != -1) {
       iVar3 = 0;
       do {
-        if (*(byte *)((byte)pcVar1[iVar3] + 0x1012af68) == param_2) {
-          return *(undefined4 *)(&DAT_1012af90 + (uint)(byte)pcVar1[iVar3] * 4);
+        if (*(byte *)((byte)pcVar1[iVar3] + 0x1012af78) == param_2) {
+          return *(undefined4 *)(&DAT_1012afa0 + (uint)(byte)pcVar1[iVar3] * 4);
         }
         iVar3 = iVar3 + 1;
       } while (pcVar1[iVar3] != -1);

@@ -3,7 +3,7 @@
  * undefined __fastcall _grGlideShutdown@0(ulonglong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)
  * Address ranges: 180002dfc-180002e00
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Thunk: forwards to FUN_180032ea0
+ * Thunk: forwards to FUN_180032f24
  */
 
 void _grGlideShutdown_0(ulonglong param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
@@ -15,17 +15,17 @@ void _grGlideShutdown_0(ulonglong param_1,undefined8 param_2,undefined8 param_3,
   
                     /* 0x2dfc  49  _grGlideShutdown@0
                        0x2dfc  149  grGlideShutdown */
-  pHVar3 = (HMODULE)FUN_1800069ac();
-  cVar2 = FUN_1800057b0(param_1);
+  pHVar3 = (HMODULE)FUN_1800069e8();
+  cVar2 = FUN_1800057ec(param_1);
   if (cVar2 == '\0') {
     *(undefined1 *)((longlong)&pHVar3[0x19].unused + 1) = 1;
     if ((char)pHVar3[0x19].unused != '\0') {
-      FUN_180007784(pHVar3,0,param_3,param_4);
+      FUN_1800077c0(pHVar3,0,param_3,param_4);
     }
     if (*(longlong **)(pHVar3 + 6) != (longlong *)0x0) {
       (**(code **)(**(longlong **)(pHVar3 + 6) + 0x20))();
       if (*(LPVOID *)(*(longlong *)(pHVar3 + 6) + 0x328) != (LPVOID)0x0) {
-        FUN_180060ac0(*(LPVOID *)(*(longlong *)(pHVar3 + 6) + 0x328));
+        FUN_180060c00(*(LPVOID *)(*(longlong *)(pHVar3 + 6) + 0x328));
       }
       (**(code **)(**(longlong **)(pHVar3 + 6) + 8))();
       *(undefined8 *)(pHVar3 + 6) = 0;

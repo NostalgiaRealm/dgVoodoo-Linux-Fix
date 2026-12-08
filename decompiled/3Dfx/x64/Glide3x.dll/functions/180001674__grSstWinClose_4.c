@@ -13,8 +13,8 @@ ulonglong _grSstWinClose_4(int param_1,undefined8 param_2,undefined8 param_3,und
   
                     /* 0x1674  67  _grSstWinClose@4
                        0x1674  167  grSstWinClose */
-  pHVar1 = (HMODULE)FUN_1800069ac();
-  uVar2 = FUN_180007784(pHVar1,param_1,param_3,param_4);
+  pHVar1 = (HMODULE)FUN_1800069e8();
+  uVar2 = FUN_1800077c0(pHVar1,param_1,param_3,param_4);
   return uVar2 & 0xff;
 }
 

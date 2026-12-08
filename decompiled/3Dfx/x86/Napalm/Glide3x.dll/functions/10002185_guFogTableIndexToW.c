@@ -12,7 +12,7 @@ void guFogTableIndexToW(uint param_1)
 
 {
                     /* 0x2185  121  _guFogTableIndexToW@4 */
-  FUN_1002dccf(param_1);
+  FUN_1002de71(param_1);
   return;
 }
 

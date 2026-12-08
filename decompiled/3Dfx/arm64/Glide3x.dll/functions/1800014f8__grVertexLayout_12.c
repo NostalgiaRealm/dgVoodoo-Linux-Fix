@@ -16,7 +16,7 @@ void _grVertexLayout_12(undefined8 param_1,undefined4 param_2,undefined4 param_3
   
                     /* 0x14f8  92  _grVertexLayout@12
                        0x14f8  192  grVertexLayout */
-  lVar1 = FUN_180008ce0();
+  lVar1 = FUN_180008d90();
   if (extraout_w11 == 1) {
     puVar2 = (undefined4 *)&DAT_18006f9e0;
     puVar4 = (undefined4 *)0x18006fa18;
@@ -91,10 +91,10 @@ void _grVertexLayout_12(undefined8 param_1,undefined4 param_2,undefined4 param_3
     uVar3 = 0xd;
   }
   if (*(char *)(lVar1 + 100) != '\0') {
-    FUN_1800643e0((uint *)(lVar1 + 0x60));
+    FUN_180064510((uint *)(lVar1 + 0x60));
     (**(code **)**(undefined8 **)(lVar1 + 0x18))
               (*(undefined8 **)(lVar1 + 0x18),uVar3,param_2,param_3);
-    FUN_1800643d0((uint *)(lVar1 + 0x60));
+    FUN_180064500((uint *)(lVar1 + 0x60));
   }
   *puVar2 = param_2;
   *puVar4 = param_3;

@@ -15,7 +15,7 @@ void _grGlideGetVertexLayout_4_native(void)
   undefined8 uVar3;
   undefined8 *extraout_w11;
   
-  FUN_100093b8();
+  FUN_10009450();
   uVar3 = uRam100a28c8;
   uVar2 = _DAT_100a28c0;
   uVar1 = _DAT_100a28b0;

@@ -21,7 +21,7 @@ void FUN_180003cd4(longlong param_1)
       uVar2 = (ulonglong)uVar1;
     } while (uVar1 < *(uint *)(param_1 + 0x10));
   }
-  FUN_180060ac0(*(LPVOID *)(param_1 + 8));
+  FUN_180060c00(*(LPVOID *)(param_1 + 8));
   *(undefined8 *)(param_1 + 8) = 0;
   *(undefined8 *)(param_1 + 0x10) = 0;
   uVar2 = 0;

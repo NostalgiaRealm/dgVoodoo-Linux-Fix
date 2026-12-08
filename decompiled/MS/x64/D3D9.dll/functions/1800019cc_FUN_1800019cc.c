@@ -61,11 +61,11 @@ void FUN_1800019cc(longlong *param_1,ulonglong param_2,uint param_3,int param_4,
   }
   lVar4 = uVar12 * 3;
   local_60 = (ulonglong)((uint)param_2 & 3);
-  cVar1 = (&DAT_180100b99)[lVar4];
+  cVar1 = (&DAT_180101b99)[lVar4];
   lVar21 = (longlong)cVar1;
-  cVar2 = (&DAT_180100b98)[lVar4];
+  cVar2 = (&DAT_180101b98)[lVar4];
   lVar24 = (longlong)cVar2;
-  cVar3 = (&UNK_180100b9a)[lVar4];
+  cVar3 = (&UNK_180101b9a)[lVar4];
   bVar16 = (local_60 != 3) - 1U & 0x48;
   if (((cVar1 != -1) && ((*(byte *)((longlong)&local_70 + lVar21 * 4) & 0xf8) != 0)) &&
      (*(byte *)((longlong)&local_70 + lVar21 * 4) < 0x10)) {
@@ -148,7 +148,7 @@ LAB_180001bce:
   do {
     uVar11 = param_2 >> ((char)uVar18 * '\x04' + 0x14U & 0x3f);
     if ((uVar11 & 0xf) != 0) {
-      bVar17 = (&DAT_180100b90)[((uint)uVar11 & 0xf) - 1];
+      bVar17 = (&DAT_180101b90)[((uint)uVar11 & 0xf) - 1];
       uVar11 = uVar12;
       if ((bVar17 == 0xf) && (bVar16 != 0)) {
         uVar11 = (ulonglong)((int)uVar12 + 1);

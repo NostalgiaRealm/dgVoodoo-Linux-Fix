@@ -13,8 +13,8 @@ void _grTexCombine_28(int param_1,uint param_2,uint param_3,uint param_4,uint pa
   
                     /* 0x211c  89  _grTexCombine@28
                        0x211c  250  grTexCombine */
-  puVar1 = FUN_180015384();
-  FUN_180017b80((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
+  puVar1 = FUN_1800153c4();
+  FUN_180017bb8((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
   return;
 }
 

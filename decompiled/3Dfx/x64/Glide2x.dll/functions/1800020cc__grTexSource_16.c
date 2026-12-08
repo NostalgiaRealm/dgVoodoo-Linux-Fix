@@ -12,8 +12,8 @@ void _grTexSource_16(int param_1,uint param_2,uint param_3,uint *param_4)
   
                     /* 0x20cc  101  _grTexSource@16
                        0x20cc  258  grTexSource */
-  puVar1 = FUN_180015044();
-  FUN_1800179cc((longlong)puVar1,param_1,0,param_2,param_3,param_4);
+  puVar1 = FUN_180015084();
+  FUN_180017a04((longlong)puVar1,param_1,0,param_2,param_3,param_4);
   return;
 }
 

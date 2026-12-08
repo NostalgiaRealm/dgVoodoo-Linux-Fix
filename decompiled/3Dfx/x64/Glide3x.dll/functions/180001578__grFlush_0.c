@@ -12,7 +12,7 @@ void _grFlush_0(void)
   
                     /* 0x1578  36  _grFlush@0
                        0x1578  136  grFlush */
-  puVar1 = FUN_1800069ac();
+  puVar1 = FUN_1800069e8();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

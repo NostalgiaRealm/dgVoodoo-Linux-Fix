@@ -17,18 +17,18 @@ char * _grGetString_4(int param_1)
                     /* 0x1f2c  43  _grGetString@4
                        0x1f2c  143  grGetString */
   if (param_1 == 0xa0) {
-    pWVar3 = (WNDPROC)FUN_1800069ac();
-    uVar2 = FUN_1800079d4(pWVar3);
+    pWVar3 = (WNDPROC)FUN_1800069e8();
+    uVar2 = FUN_180007a10(pWVar3);
     pcVar5 = (&PTR_s_GETGAMMA_18006d288)[(ulonglong)uVar2 * 4];
   }
   else if (param_1 == 0xa1) {
-    pWVar3 = (WNDPROC)FUN_1800069ac();
-    uVar2 = FUN_1800079d4(pWVar3);
+    pWVar3 = (WNDPROC)FUN_1800069e8();
+    uVar2 = FUN_180007a10(pWVar3);
     pcVar5 = (&PTR_s_Voodoo_Graphics__tm__18006d280)[(ulonglong)uVar2 * 4];
     iVar4 = 0;
     if (*pcVar5 == '\0') {
-      pWVar3 = (WNDPROC)FUN_1800069ac();
-      cVar1 = FUN_180006b64(pWVar3);
+      pWVar3 = (WNDPROC)FUN_1800069e8();
+      cVar1 = FUN_180006ba0(pWVar3);
       if (cVar1 != '\0') {
         iVar4 = *(int *)(*(longlong *)(pWVar3 + 0x30) + 0x8be);
       }

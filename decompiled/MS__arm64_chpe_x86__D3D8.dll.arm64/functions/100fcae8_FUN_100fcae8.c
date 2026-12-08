@@ -62,7 +62,7 @@ int FUN_100fcae8(int *param_1,undefined8 param_2,char *param_3,undefined4 param_
   undefined1 uStack_dd;
   
   iVar11 = 0;
-  iVar8 = (*(code *)PTR_FUN_10134094)(s_user32_dll_1012b948);
+  iVar8 = (*(code *)PTR_FUN_10134094)(s_user32_dll_1012b958);
   if (iVar8 != 0) {
     uVar15 = 0;
     iVar3 = *(int *)(*(int *)(iVar8 + 0x3c) + iVar8 + 0x78) + iVar8;
@@ -126,7 +126,7 @@ int FUN_100fcae8(int *param_1,undefined8 param_2,char *param_3,undefined4 param_
         pcVar14 = pcVar14 + 1;
         *pcVar14 = cVar7;
       }
-      pcVar14 = s_user32_dll_1012b948;
+      pcVar14 = s_user32_dll_1012b958;
       pcVar13 = &local_160;
       cVar7 = local_160;
       while (cVar7 != '\0') {
@@ -212,10 +212,10 @@ int FUN_100fcae8(int *param_1,undefined8 param_2,char *param_3,undefined4 param_
         iVar5 = param_1[6] + uVar16 * 0x120;
         uVar12 = FUN_100fd0a0(&local_160,param_5,iVar11,param_4);
         FUN_100ff660(iVar5,uVar12,0x120);
-        FUN_10121370(param_1,iVar3,iVar5,0);
+        FUN_101213c0(param_1,iVar3,iVar5,0);
         iVar8 = (*(code *)PTR_FUN_1013409c)(iVar8,param_3);
         if (iVar3 != iVar8) {
-          FUN_10121370(param_1,iVar8,iVar5,1);
+          FUN_101213c0(param_1,iVar8,iVar5,1);
         }
         *(undefined1 *)((int)param_1 + uVar16 + 0x1c) = 1;
       }

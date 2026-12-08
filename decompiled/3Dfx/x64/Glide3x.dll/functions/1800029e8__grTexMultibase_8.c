@@ -12,7 +12,7 @@ void _grTexMultibase_8(int param_1,int param_2)
   
                     /* 0x29e8  85  _grTexMultibase@8
                        0x29e8  185  grTexMultibase */
-  puVar1 = FUN_1800069ac();
+  puVar1 = FUN_1800069e8();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;
@@ -21,7 +21,7 @@ void _grTexMultibase_8(int param_1,int param_2)
       if ((bool)*(char *)((longlong)param_1 * 0x55 + 499 + *(longlong *)(puVar1 + 0x18)) !=
           (param_2 != 0)) {
         *(bool *)((longlong)param_1 * 0x55 + 499 + *(longlong *)(puVar1 + 0x18)) = param_2 != 0;
-        FUN_180006824((longlong)puVar1,param_1,'\x01');
+        FUN_180006860((longlong)puVar1,param_1,'\x01');
       }
     }
     LOCK();

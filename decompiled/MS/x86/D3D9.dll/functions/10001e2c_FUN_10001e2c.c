@@ -10,16 +10,16 @@ void FUN_10001e2c(void)
 {
   WCHAR local_20c [260];
   
-  if (DAT_100dea60 == (HMODULE)0x0) {
-    GetModuleFileNameW(DAT_100dea9c,local_20c,0x104);
+  if (DAT_100dfa60 == (HMODULE)0x0) {
+    GetModuleFileNameW(DAT_100dfa9c,local_20c,0x104);
     PathRemoveFileSpecW(local_20c);
     PathAppendW(local_20c,L"DDRAW.DLL");
-    DAT_100dea60 = LoadLibraryW(local_20c);
-    if (DAT_100dea60 == (HMODULE)0x0) {
+    DAT_100dfa60 = LoadLibraryW(local_20c);
+    if (DAT_100dfa60 == (HMODULE)0x0) {
       GetModuleFileNameW((HMODULE)0x0,local_20c,0x104);
       PathRemoveFileSpecW(local_20c);
       PathAppendW(local_20c,L"DDRAW.DLL");
-      DAT_100dea60 = LoadLibraryW(local_20c);
+      DAT_100dfa60 = LoadLibraryW(local_20c);
     }
   }
   return;

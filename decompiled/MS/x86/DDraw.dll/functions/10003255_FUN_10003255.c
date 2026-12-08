@@ -18,7 +18,7 @@ void FUN_10003255(void)
   bVar3 = DAT_1006c218 == 0;
   DAT_1006c218 = iVar1;
   if (bVar3) {
-    DAT_1006c204 = (undefined4 *)FUN_10060bca(0x5c);
+    DAT_1006c204 = (undefined4 *)FUN_10060eda(0x5c);
     if (DAT_1006c204 != (undefined4 *)0x0) {
       DAT_1006c204[1] = DAT_1006c210;
       *DAT_1006c204 = &PTR_FUN_100625f8;

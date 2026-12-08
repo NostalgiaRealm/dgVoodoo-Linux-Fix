@@ -29,7 +29,7 @@ void FUN_10006a00(int param_1)
       FUN_10006ab8(param_1,0);
       FUN_10005df0(param_1);
       FUN_10005f90(param_1);
-      FUN_1007a470(param_1,0x974);
+      FUN_1007a550(param_1,0x974);
     }
   }
   return;

@@ -1,57 +1,33 @@
 /*
  * FUN_18001dad0 at 18001dad0
  * undefined __cdecl FUN_18001dad0(longlong param_1)
- * Address ranges: 18001dad0-18001dc63
+ * Address ranges: 18001dad0-18001db6b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 void FUN_18001dad0(longlong param_1)
 
 {
-  longlong *plVar1;
-  undefined8 *puVar2;
-  bool bVar3;
-  int iVar4;
-  LARGE_INTEGER local_50;
-  LARGE_INTEGER local_48;
+  undefined8 *puVar1;
+  bool bVar2;
+  undefined8 extraout_x0;
+  longlong *plVar3;
   
-  FUN_18001d850(param_1);
-  do {
-    if (*(char *)(param_1 + 0x2beb) == '\0') break;
-    QueryPerformanceFrequency(&local_50);
-    local_50.QuadPart = local_50.QuadPart >> 0xc;
-    QueryPerformanceCounter(&local_48);
-    plVar1 = (longlong *)(param_1 + 0x31c0);
-    puVar2 = (undefined8 *)(param_1 + 0x3218);
-    if (*(char *)(param_1 + 0x2be6) == '\0') {
-      iVar4 = (**(code **)(**(longlong **)(*plVar1 + 8) + 0xe8))
-                        (*(longlong **)(*plVar1 + 8),*puVar2,0,0,0);
-      bVar3 = iVar4 == 1;
-      *(bool *)(param_1 + 0x2be6) = !bVar3;
-      if (iVar4 != 1) goto LAB_18001db84;
+  puVar1 = *(undefined8 **)(*(longlong *)(param_1 + 0x3180) + 0x10);
+  plVar3 = *(longlong **)(*(longlong *)(*(longlong *)(param_1 + 0x3180) + 8) + 0x2978);
+  EnterCriticalSection((LPCRITICAL_SECTION)(plVar3 + 0xc4));
+  bVar2 = FUN_180052080(extraout_x0,(longlong)puVar1);
+  if ((*(char *)((longlong)puVar1 + 0xd6e) != '\0') ||
+     (bVar2 != (bool)*(char *)((longlong)puVar1 + 0xd6d))) {
+    if (!bVar2) {
+      *(undefined4 *)((longlong)puVar1 + 0x3c) = 0;
     }
-    else {
-      bVar3 = false;
-LAB_18001db84:
-      if (local_50.QuadPart < local_48.QuadPart - *(longlong *)(param_1 + 0x2a50)) {
-        (**(code **)(**(longlong **)(*plVar1 + 8) + 0xe0))(*(longlong **)(*plVar1 + 8),*puVar2);
-        local_50.QuadPart = local_48.QuadPart + local_50.QuadPart;
-        if (local_48.QuadPart < local_50.QuadPart) {
-          do {
-            iVar4 = (**(code **)(**(longlong **)(*plVar1 + 8) + 0xe8))
-                              (*(longlong **)(*plVar1 + 8),*puVar2,0,0,0);
-            bVar3 = iVar4 == 1;
-            QueryPerformanceCounter(&local_48);
-          } while (iVar4 == 1 && local_48.QuadPart < local_50.QuadPart);
-        }
-        if (!bVar3) {
-          ((LARGE_INTEGER *)(param_1 + 0x2a50))->QuadPart = (LONGLONG)local_48;
-        }
-      }
-    }
-    *(bool *)(param_1 + 0x2be6) = !bVar3;
-  } while (bVar3);
-  LeaveCriticalSection((LPCRITICAL_SECTION)(*(longlong *)(param_1 + 0x31b0) + 0x620));
+    FUN_1800520f0(plVar3,puVar1,(longlong *)0x0,'\0');
+    *(bool *)((longlong)puVar1 + 0xd6d) = bVar2;
+    *(undefined1 *)((longlong)puVar1 + 0xd6e) = 0;
+    (**(code **)(*plVar3 + 0x70))(plVar3,puVar1);
+  }
+  LeaveCriticalSection((LPCRITICAL_SECTION)(plVar3 + 0xc4));
   return;
 }
 

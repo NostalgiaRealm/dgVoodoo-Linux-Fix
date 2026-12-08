@@ -14,8 +14,8 @@ void grClipWindow(int param_1,int param_2,int param_3,int param_4)
   undefined *this;
   
                     /* 0x179f  14  _grClipWindow@16 */
-  this = FUN_1000504c();
-  FUN_10006771(this,param_1,param_2,param_3,param_4);
+  this = FUN_1000508f();
+  FUN_100067b4(this,param_1,param_2,param_3,param_4);
   return;
 }
 

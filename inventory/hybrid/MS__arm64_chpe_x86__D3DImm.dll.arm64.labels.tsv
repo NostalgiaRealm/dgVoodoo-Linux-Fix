@@ -1,5 +1,5 @@
-1004bd80	GetD3DVersion_native
-1004bd90	GetD3DInterface_native
+1004be00	GetD3DVersion_native
+1004be10	GetD3DInterface_native
 10099000	GetD3DInterface
 10099010	GetD3DVersion
 1009a000	__imp_KERNEL32.dll_CloseHandle

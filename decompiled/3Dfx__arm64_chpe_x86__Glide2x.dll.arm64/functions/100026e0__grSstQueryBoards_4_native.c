@@ -10,8 +10,8 @@ undefined8 _grSstQueryBoards_4_native(undefined4 *param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_1001ba50();
-  FUN_1001bcf0(uVar1);
+  uVar1 = FUN_1001baf0();
+  FUN_1001bd90(uVar1);
   *(undefined8 *)(param_1 + 3) = 0;
   *(undefined8 *)(param_1 + 1) = 0;
   *(undefined8 *)(param_1 + 7) = 0;

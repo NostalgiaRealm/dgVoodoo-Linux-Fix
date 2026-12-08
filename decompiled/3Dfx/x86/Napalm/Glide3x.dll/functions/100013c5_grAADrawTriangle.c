@@ -16,13 +16,13 @@ void grAADrawTriangle(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
   undefined *puVar2;
   
                     /* 0x13c5  1  _grAADrawTriangle@24 */
-  puVar2 = FUN_10005411();
+  puVar2 = FUN_10005454();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();
-    FUN_1000786b(*(int *)(puVar2 + 0xc));
+    FUN_100078ae(*(int *)(puVar2 + 0xc));
     (**(code **)(**(int **)(puVar2 + 0xc) + 0x110))
               ((*(int **)(puVar2 + 0xc))[0xf4],param_1,param_2,param_3,param_4,param_5,param_6);
     LOCK();

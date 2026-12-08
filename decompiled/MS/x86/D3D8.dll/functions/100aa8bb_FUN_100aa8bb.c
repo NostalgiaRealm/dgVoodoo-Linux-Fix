@@ -1,0 +1,126 @@
+/*
+ * FUN_100aa8bb at 100aa8bb
+ * undefined __thiscall FUN_100aa8bb(void * this, HWND param_1, undefined4 param_2, undefined4 param_3)
+ * Address ranges: 100aa8bb-100aaaf1
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __thiscall FUN_100aa8bb(void *this,HWND param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  byte *pbVar2;
+  HWND pHVar3;
+  int *piVar4;
+  SIZE_T SVar5;
+  LONG LVar6;
+  uint uVar7;
+  int iVar8;
+  int iVar9;
+  undefined4 *puVar10;
+  HWND *ppHVar11;
+  bool bVar12;
+  HWND local_6c [5];
+  undefined4 local_58;
+  undefined4 *local_54;
+  uint local_4c;
+  bool local_2f;
+  uint *local_10;
+  uint local_c;
+  uint local_8;
+  
+  if (*(int *)((int)this + 0xd4) == 0) {
+    pHVar3 = GetActiveWindow();
+    *(bool *)((int)this + 0x970) = pHVar3 != (HWND)0x0;
+  }
+  piVar4 = FUN_100aad0e(this,(int)param_1);
+  if ((piVar4 != (int *)0x0) && (piVar4[5] != 0)) {
+    FUN_100aa891(param_1,piVar4[5]);
+  }
+  FUN_100addee((int *)local_6c,0,0x58);
+  local_6c[2] = (HWND)param_3;
+  local_10 = (uint *)((int)this + 0xe8);
+  local_c = ~*(uint *)((int)this + 0xe8);
+  local_6c[0] = param_1;
+  local_6c[1] = (HWND)0x0;
+  local_8 = 0;
+  uVar7 = 0;
+  bVar12 = local_c == 0;
+  if (!bVar12) {
+    for (; (local_c >> uVar7 & 1) == 0; uVar7 = uVar7 + 1) {
+    }
+  }
+  while (local_4c = 0xffffffff, bVar12) {
+    local_8 = local_8 + 0x20;
+    if (0x3f < local_8) goto LAB_100aa977;
+    local_c = ~(-(uint)(0x40 - local_8 < 0x20) | *(uint *)((int)this + (local_8 >> 5) * 4 + 0xe8));
+    uVar7 = 0;
+    bVar12 = local_c == 0;
+    if (!bVar12) {
+      for (; (local_c >> uVar7 & 1) == 0; uVar7 = uVar7 + 1) {
+      }
+    }
+  }
+  pbVar2 = (byte *)((int)&local_c + ((int)uVar7 >> 3));
+  *pbVar2 = *pbVar2 & ~('\x01' << (uVar7 & 7));
+  local_4c = local_8 + uVar7;
+LAB_100aa977:
+  pbVar2 = (byte *)((int)this + ((int)(local_4c & 0x1f) >> 3) + (local_4c >> 5) * 4 + 0xe8);
+  *pbVar2 = *pbVar2 | '\x01' << (local_4c & 7);
+  uVar1 = *(undefined4 *)((int)this + 0xb8);
+  puVar10 = (undefined4 *)(local_4c * DAT_100b7054 + *(int *)((int)this + 0xc0));
+  FUN_100ade20(puVar10,(undefined4 *)PTR_LAB_100b7050,DAT_100b7054);
+  *(undefined4 *)((int)puVar10 + DAT_100b705c) = uVar1;
+  *(code **)((int)puVar10 + DAT_100b7058) = FUN_100aad3d;
+  *(undefined4 *)((int)puVar10 + DAT_100b7060) = 0;
+  local_58 = FUN_100aa891(param_1,(LONG)puVar10);
+  local_54 = puVar10;
+  pHVar3 = GetActiveWindow();
+  iVar8 = *(int *)((int)this + 0xd8);
+  local_2f = pHVar3 == param_1;
+  if (*(int *)((int)this + 0xd4) == iVar8) {
+    if (iVar8 == 0) {
+      uVar7 = 0x10;
+    }
+    else {
+      uVar7 = iVar8 * 2;
+    }
+    SVar5 = (SIZE_T)((ulonglong)uVar7 * 0x58);
+    if ((int)((ulonglong)uVar7 * 0x58 >> 0x20) != 0) {
+      SVar5 = 0xffffffff;
+    }
+    puVar10 = (undefined4 *)FUN_100ad809(SVar5);
+    if (puVar10 == (undefined4 *)0x0) goto LAB_100aaa7d;
+    FUN_100ade20(puVar10,*(undefined4 **)((int)this + 0xd0),*(int *)((int)this + 0xd8) * 0x58);
+    thunk_FUN_100ad7ec(*(LPVOID *)((int)this + 0xd0));
+    *(undefined4 **)((int)this + 0xd0) = puVar10;
+    *(uint *)((int)this + 0xd8) = uVar7;
+  }
+  ppHVar11 = local_6c;
+  puVar10 = (undefined4 *)(*(int *)((int)this + 0xd4) * 0x58 + *(int *)((int)this + 0xd0));
+  for (iVar8 = 0x16; iVar8 != 0; iVar8 = iVar8 + -1) {
+    *puVar10 = *ppHVar11;
+    ppHVar11 = ppHVar11 + 1;
+    puVar10 = puVar10 + 1;
+  }
+  *(int *)((int)this + 0xd4) = *(int *)((int)this + 0xd4) + 1;
+LAB_100aaa7d:
+  iVar8 = FUN_100aacd7(this,(int)param_1);
+  if (iVar8 != -1) {
+    if (*(char *)(*(int *)((int)this + 0xdc) + 0xc + iVar8 * 0x10) == '\0') {
+      LVar6 = GetWindowLongA(param_1,-4);
+      iVar9 = 0xb4;
+    }
+    else {
+      LVar6 = GetWindowLongW(param_1,-4);
+      iVar9 = 0xb8;
+    }
+    puVar10 = FUN_100aa745(*(int *)((int)this + 0xbc),iVar8,*(undefined4 *)(iVar9 + (int)this),LVar6
+                          );
+    FUN_100aa891(param_1,(LONG)puVar10);
+  }
+  SetTimer(param_1,0xaaaa,2000,(TIMERPROC)0x0);
+  *(int *)((int)this + 0xcc) = *(int *)((int)this + 0xcc) + 1;
+  return;
+}
+

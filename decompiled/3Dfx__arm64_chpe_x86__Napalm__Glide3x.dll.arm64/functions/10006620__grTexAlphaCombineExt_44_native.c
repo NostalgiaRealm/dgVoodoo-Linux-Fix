@@ -20,7 +20,7 @@ void _grTexAlphaCombineExt_44_native
   ulonglong uVar7;
   code *extraout_w11;
   
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -32,9 +32,9 @@ void _grTexAlphaCombineExt_44_native
       }
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
-    uVar7 = FUN_1000b5c0(iVar4);
-    if (((((uVar7 & 1) != 0) && (uVar7 = FUN_1000af10(iVar4), (uVar7 & 1) != 0)) &&
-        (iVar5 = FUN_1000cd68(iVar4), iVar5 == 4)) &&
+    uVar7 = FUN_1000b658(iVar4);
+    if (((((uVar7 & 1) != 0) && (uVar7 = FUN_1000afa8(iVar4), (uVar7 & 1) != 0)) &&
+        (iVar5 = FUN_1000ce00(iVar4), iVar5 == 4)) &&
        (param_1 < *(int *)(*(int *)(iVar4 + 0x1c) + 0x797))) {
       if (2 < param_11) {
         param_11 = 0;
@@ -58,7 +58,7 @@ void _grTexAlphaCombineExt_44_native
         *(int *)(iVar5 + 0x212) = param_9;
         *(uint *)(iVar5 + 0x216) = param_11;
         *(int *)(iVar5 + 0x21a) = param_13;
-        FUN_1000cba8(iVar4);
+        FUN_1000cc40(iVar4);
         *(undefined4 *)(*(int *)(iVar4 + 0xc) + 0x3d0) = 0;
       }
     }

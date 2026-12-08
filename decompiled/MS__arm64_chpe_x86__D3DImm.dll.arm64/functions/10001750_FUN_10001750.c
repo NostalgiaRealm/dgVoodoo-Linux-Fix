@@ -8,7 +8,7 @@
 undefined4 FUN_10001750(undefined4 param_1)
 
 {
-  FUN_10096840(param_1);
+  FUN_10096870(param_1);
   return param_1;
 }
 

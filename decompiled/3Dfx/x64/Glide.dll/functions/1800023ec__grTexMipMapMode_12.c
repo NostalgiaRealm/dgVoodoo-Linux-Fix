@@ -12,8 +12,8 @@ void _grTexMipMapMode_12(int param_1,uint param_2,int param_3)
   
                     /* 0x23ec  101  _grTexMipMapMode@12
                        0x23ec  262  grTexMipMapMode */
-  puVar1 = FUN_180015384();
-  FUN_180017cb0((longlong)puVar1,param_1,param_2,param_3);
+  puVar1 = FUN_1800153c4();
+  FUN_180017ce8((longlong)puVar1,param_1,param_2,param_3);
   return;
 }
 

@@ -89,7 +89,7 @@ bool FUN_180141350(undefined8 param_1,undefined8 param_2,longlong param_3,undefi
   lVar19 = auVar27._0_8_;
   lVar4 = extraout_x15 * -0x10;
   *(undefined4 *)(&stack0xfffffffffffffff0 + lVar4) = param_4;
-  thunk_FUN_1802236f8(lVar19 + 0xb0);
+  thunk_FUN_1802239d8(lVar19 + 0xb0);
   uVar22 = *(uint *)(lVar19 + 0x98);
   if (uVar22 != 0) {
     uVar1 = *puVar8;
@@ -115,8 +115,8 @@ bool FUN_180141350(undefined8 param_1,undefined8 param_2,longlong param_3,undefi
 LAB_1801413fc:
   *(undefined **)(&stack0xffffffffffffffe8 + lVar4) = __hybrid_os_arm64x_dispatch_icall;
   if (puVar20 == (ulonglong *)0x0) {
-    FUN_180222c50(&stack0x00000050 + lVar4,0,0x2e0);
-    puVar7 = (undefined8 *)FUN_1802229a8(0x270);
+    FUN_180222f30(&stack0x00000050 + lVar4,0,0x2e0);
+    puVar7 = (undefined8 *)FUN_180222c88(0x270);
     if (puVar7 != (undefined8 *)0x0) {
       *puVar7 = 0;
       puVar7[1] = 0;
@@ -147,7 +147,7 @@ LAB_1801413fc:
         }
       }
       else {
-        iVar6 = FUN_180222c00(param_3,uVar11 * 0x50 +
+        iVar6 = FUN_180222ee0(param_3,uVar11 * 0x50 +
                                       *(longlong *)(&stack0xffffffffffffffc8 + lVar4),0x40);
         if (iVar6 == 0) {
           puVar7 = *(undefined8 **)(&stack0xffffffffffffffd0 + lVar4);
@@ -175,27 +175,27 @@ LAB_1801413fc:
         uVar22 = *(uint *)(lVar19 + -0x20);
         *(longlong *)(&stack0xffffffffffffffc0 + lVar4) = lVar16;
         *(ulonglong *)(&stack0xffffffffffffffc8 + lVar4) = lVar16 + (ulonglong)uVar22 * 0x18c0;
-        thunk_FUN_1802236f8(lVar16 + 0x620);
+        thunk_FUN_1802239d8(lVar16 + 0x620);
         if (lVar23 == *(longlong *)(*(longlong *)(&stack0xffffffffffffffc8 + lVar4) + 0xba0)) {
           *(undefined8 *)(*(longlong *)(&stack0xffffffffffffffc8 + lVar4) + 0xba0) = 0;
         }
         (**(code **)(&stack0xffffffffffffffe8 + lVar4))();
         (*extraout_x11)(lVar23);
-        thunk_FUN_18022370c(*(longlong *)(&stack0xffffffffffffffc0 + lVar4) + 0x620);
+        thunk_FUN_1802239ec(*(longlong *)(&stack0xffffffffffffffc0 + lVar4) + 0x620);
         lVar23 = *(longlong *)(lVar19 + -0x28);
         uVar22 = *(uint *)(lVar19 + -0x20);
         lVar16 = puVar26[4];
         *(longlong *)(&stack0xffffffffffffffd8 + lVar4) = lVar23;
         *(longlong *)(&stack0xffffffffffffffc0 + lVar4) = lVar16;
         *(ulonglong *)(&stack0xffffffffffffffc8 + lVar4) = lVar23 + (ulonglong)uVar22 * 0x18c0;
-        thunk_FUN_1802236f8(lVar23 + 0x620);
+        thunk_FUN_1802239d8(lVar23 + 0x620);
         if (lVar16 == *(longlong *)(*(longlong *)(&stack0xffffffffffffffc8 + lVar4) + 0xba0)) {
           *(undefined8 *)(*(longlong *)(&stack0xffffffffffffffc8 + lVar4) + 0xba0) = 0;
         }
         uVar24 = *(undefined8 *)(&stack0xffffffffffffffc0 + lVar4);
         (**(code **)(&stack0xffffffffffffffe8 + lVar4))();
         (*extraout_x11_00)(uVar24);
-        thunk_FUN_18022370c(*(longlong *)(&stack0xffffffffffffffd8 + lVar4) + 0x620);
+        thunk_FUN_1802239ec(*(longlong *)(&stack0xffffffffffffffd8 + lVar4) + 0x620);
       }
       uVar11 = 0;
       uVar22 = *(uint *)(puVar7 + 2);
@@ -216,7 +216,7 @@ LAB_1801413fc:
           lVar16 = uVar11 << 5;
           lVar23 = lVar25 + (ulonglong)*(byte *)(lVar25 + 0x214 + uVar11) * 8;
           uVar22 = (uint)*(byte *)(lVar23 + 0x19);
-          auVar28 = FUN_18018e3e8(*(byte *)(lVar23 + 0x19));
+          auVar28 = FUN_18018e4b8(*(byte *)(lVar23 + 0x19));
           cVar3 = *(char *)(lVar23 + 0x14);
           *(uint *)(&stack0x00000b38 + lVar16 + lVar4) = uVar22 & 0xf;
           bVar2 = *(byte *)(lVar23 + 0x18);
@@ -265,7 +265,7 @@ LAB_1801413fc:
           lVar16 = uVar11 << 5;
           lVar23 = lVar25 + (ulonglong)*(byte *)(lVar25 + 0x468 + uVar11) * 8;
           uVar22 = (uint)*(byte *)(lVar23 + 0x26d);
-          auVar28 = FUN_18018e3e8(*(byte *)(lVar23 + 0x26d));
+          auVar28 = FUN_18018e4b8(*(byte *)(lVar23 + 0x26d));
           cVar3 = *(char *)(lVar23 + 0x268);
           *(uint *)(&stack0x00001338 + lVar16 + lVar4) = uVar22 & 0xf;
           bVar2 = *(byte *)(lVar23 + 0x26c);
@@ -314,7 +314,7 @@ LAB_180141ca4:
       puVar17 = puVar17 + 1;
     } while (iVar6 != 0);
   }
-  thunk_FUN_18022370c(lVar19 + 0xb0);
+  thunk_FUN_1802239ec(lVar19 + 0xb0);
   return puVar7 != (undefined8 *)0x0;
 }
 

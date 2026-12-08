@@ -12,13 +12,13 @@ void _grFogTable_4(undefined8 *param_1)
   
                     /* 0x1ee4  43  _grFogTable@4
                        0x1ee4  204  grFogTable */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;
     UNLOCK();
     (**(code **)(**(longlong **)(puVar1 + 0x18) + 0x1b0))(*(longlong **)(puVar1 + 0x18),param_1);
-    FUN_18005f1b0((undefined8 *)(*(longlong *)(puVar1 + 0x18) + 0x22c),param_1,
+    FUN_18005f300((undefined8 *)(*(longlong *)(puVar1 + 0x18) + 0x22c),param_1,
                   (ulonglong)*(uint *)(*(longlong *)(puVar1 + 0x18) + 0xe8));
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + -1;

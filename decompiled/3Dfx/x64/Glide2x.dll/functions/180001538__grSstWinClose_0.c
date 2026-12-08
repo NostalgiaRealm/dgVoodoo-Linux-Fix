@@ -12,8 +12,8 @@ void _grSstWinClose_0(undefined8 param_1,undefined8 param_2,undefined8 param_3,u
   
                     /* 0x1538  81  _grSstWinClose@0
                        0x1538  238  grSstWinClose */
-  puVar1 = FUN_180015044();
-  FUN_180015e80((longlong)puVar1,param_2,param_3,param_4);
+  puVar1 = FUN_180015084();
+  FUN_180015ec0((longlong)puVar1,param_2,param_3,param_4);
   return;
 }
 

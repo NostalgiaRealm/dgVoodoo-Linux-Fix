@@ -15,7 +15,7 @@ void _grDepthRange_8_native(void)
   undefined4 uVar5;
   code *extraout_w11;
   
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

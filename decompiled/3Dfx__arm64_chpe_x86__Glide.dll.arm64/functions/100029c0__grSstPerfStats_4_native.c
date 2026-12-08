@@ -21,7 +21,7 @@ void _grSstPerfStats_4_native(uint *param_1)
   uint local_20;
   uint uStack_1c;
   
-  iVar4 = FUN_1001beb0();
+  iVar4 = FUN_1001bf40();
   if (*(char *)(iVar4 + 0x3c) == '\0') {
     param_1[2] = 0;
     param_1[3] = 0;

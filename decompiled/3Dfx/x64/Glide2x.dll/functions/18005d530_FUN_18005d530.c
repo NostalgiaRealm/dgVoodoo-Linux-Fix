@@ -1,16 +1,20 @@
 /*
  * FUN_18005d530 at 18005d530
- * undefined8 __fastcall FUN_18005d530(longlong param_1)
- * Address ranges: 18005d530-18005d53e
+ * undefined __fastcall FUN_18005d530(undefined8 * param_1)
+ * Address ranges: 18005d530-18005d553
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_18005d530(longlong param_1)
+void FUN_18005d530(undefined8 *param_1)
 
 {
-  ulonglong uVar1;
-  
-  uVar1 = *(longlong *)(param_1 + 8) - 1;
-  return CONCAT71((int7)(uVar1 >> 8),uVar1 < 0xfffffffffffffffe);
+  *param_1 = &PTR_FUN_180060440;
+  if (((HANDLE)param_1[1] != (HANDLE)0x0) && (*(char *)(param_1 + 2) != '\0')) {
+                    /* WARNING: Could not recover jumptable at 0x00018005d54c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    CloseHandle((HANDLE)param_1[1]);
+    return;
+  }
+  return;
 }
 

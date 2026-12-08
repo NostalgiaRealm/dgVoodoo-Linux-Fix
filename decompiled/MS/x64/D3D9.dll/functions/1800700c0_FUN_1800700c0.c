@@ -1,0 +1,23 @@
+/*
+ * FUN_1800700c0 at 1800700c0
+ * undefined __fastcall FUN_1800700c0(longlong param_1, uint param_2)
+ * Address ranges: 1800700c0-1800701c0
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_1800700c0(longlong param_1,uint param_2)
+
+{
+  uint uVar1;
+  uint in_stack_00000030;
+  
+  uVar1 = param_2;
+  if (in_stack_00000030 != 0) {
+    uVar1 = in_stack_00000030;
+  }
+  FUN_1800ee1f0(*(uint **)(param_1 + 8),*(longlong **)(param_1 + 0x10),0xe,(ulonglong)uVar1);
+  FUN_1800ee1f0(*(uint **)(param_1 + 8),*(longlong **)(param_1 + 0x10),1,(ulonglong)param_2);
+  FUN_1800ee1f0(*(uint **)(param_1 + 8),*(longlong **)(param_1 + 0x10),0x37,(ulonglong)param_2);
+  return;
+}
+

@@ -8,7 +8,7 @@
 void DllCanUnloadNow(void)
 
 {
-  func_0x10040710();
+  func_0x100407e0();
   return;
 }
 

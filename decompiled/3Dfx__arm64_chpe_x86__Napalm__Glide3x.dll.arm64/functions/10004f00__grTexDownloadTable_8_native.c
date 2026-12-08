@@ -14,7 +14,7 @@ void _grTexDownloadTable_8_native(undefined4 param_1,undefined4 param_2)
   int iVar4;
   int iVar5;
   
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -29,7 +29,7 @@ void _grTexDownloadTable_8_native(undefined4 param_1,undefined4 param_2)
     iVar5 = 0;
     if (0 < *(int *)(*(int *)(iVar4 + 0x1c) + 0x797)) {
       do {
-        FUN_1000e4a0(iVar4,iVar5,param_1,param_2);
+        FUN_1000e538(iVar4,iVar5,param_1,param_2);
         iVar5 = iVar5 + 1;
       } while (iVar5 < *(int *)(*(int *)(iVar4 + 0x1c) + 0x797));
     }

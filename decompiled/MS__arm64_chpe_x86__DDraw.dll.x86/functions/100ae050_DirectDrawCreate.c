@@ -8,7 +8,7 @@
 void DirectDrawCreate(void)
 
 {
-  func_0x1003f9b0();
+  func_0x1003fa80();
   return;
 }
 

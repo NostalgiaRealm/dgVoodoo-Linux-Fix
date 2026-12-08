@@ -36,7 +36,7 @@ void __thiscall FUN_100060dd(void *this,undefined4 param_1,int param_2,uint para
   }
                     /* WARNING (jumptable): Sanity check requires truncation of jumptable */
   (**(code **)(**(int **)((int)this + 0x14) + 0x58))
-            (param_1,*(undefined4 *)(&UNK_1005d2c0 + (param_2 + -0xc) * 4),param_3);
+            (param_1,*(undefined4 *)(&UNK_1005e2c0 + (param_2 + -0xc) * 4),param_3);
   return;
 }
 

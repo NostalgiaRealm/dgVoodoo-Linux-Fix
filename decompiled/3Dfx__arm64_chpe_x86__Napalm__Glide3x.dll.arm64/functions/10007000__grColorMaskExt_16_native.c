@@ -20,7 +20,7 @@ void _grColorMaskExt_16_native(int param_1,int param_2,int param_3,int param_4)
   ulonglong uVar10;
   code *extraout_w11;
   
-  iVar8 = FUN_1000ae60();
+  iVar8 = FUN_1000aef8();
   if (*(char *)(iVar8 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar8 + 0x38);
     do {
@@ -32,7 +32,7 @@ void _grColorMaskExt_16_native(int param_1,int param_2,int param_3,int param_4)
       }
     } while (cVar3 != '\0');
     DataMemoryBarrier(2,3);
-    uVar10 = FUN_1000b5c0(iVar8);
+    uVar10 = FUN_1000b658(iVar8);
     if ((uVar10 & 1) != 0) {
       piVar2 = (int *)(iVar8 + 0xc);
       bVar4 = param_1 != 0;

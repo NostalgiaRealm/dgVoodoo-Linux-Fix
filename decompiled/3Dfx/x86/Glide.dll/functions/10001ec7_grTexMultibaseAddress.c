@@ -14,8 +14,8 @@ void grTexMultibaseAddress(int param_1,int param_2,undefined4 param_3,uint param
   undefined *this;
   
                     /* 0x1ec7  101  _grTexMultibaseAddress@20 */
-  this = FUN_10012ab2();
-  FUN_10014824(this,param_1,param_2,param_3,param_4,*param_5,param_5[1],param_5[2],param_5[3]);
+  this = FUN_10012af0();
+  FUN_10014862(this,param_1,param_2,param_3,param_4,*param_5,param_5[1],param_5[2],param_5[3]);
   return;
 }
 

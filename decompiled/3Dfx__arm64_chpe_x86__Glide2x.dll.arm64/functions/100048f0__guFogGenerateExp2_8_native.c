@@ -22,16 +22,16 @@ void _guFogGenerateExp2_8_native(void)
   float extraout_s24;
   double extraout_d25;
   
-  dVar4 = (double)FUN_10008e98(0x4000000000000000,0x4033000000000000);
+  dVar4 = (double)FUN_10008f38(0x4000000000000000,0x4033000000000000);
   fVar5 = (float)(dVar4 * 0.125) * extraout_s23;
-  FUN_10008dd8((double)-(fVar5 * fVar5));
+  FUN_10008e78((double)-(fVar5 * fVar5));
   uVar3 = 0;
   uVar2 = 8;
   fVar5 = 3.0;
   do {
-    dVar4 = (double)FUN_10008e98(0x4000000000000000,(double)((float)((int)uVar3 >> 2) + fVar5));
+    dVar4 = (double)FUN_10008f38(0x4000000000000000,(double)((float)((int)uVar3 >> 2) + fVar5));
     fVar5 = (float)(dVar4 / (double)(int)((int)uVar2 - (extraout_w15 & 3))) * extraout_s23_00;
-    iVar1 = FUN_10008dd8((double)-(fVar5 * fVar5));
+    iVar1 = FUN_10008e78((double)-(fVar5 * fVar5));
     uVar3 = extraout_w15_00 + 1;
     *(char *)(extraout_w15_00 + iVar1) =
          (char)(int)((extraout_d22 - extraout_d0 * extraout_d22) / extraout_d25);

@@ -26,12 +26,12 @@ undefined8 FUN_100013d8(int *param_1,undefined4 *param_2)
     if (uVar4 >> 0x1e != 0) {
       iVar5 = -1;
     }
-    iVar5 = FUN_100914b0(iVar5);
+    iVar5 = FUN_10091600(iVar5);
     if (iVar5 == 0) {
       return 0;
     }
-    FUN_100917a0(iVar5,*param_1,((ulonglong)*puVar1 & 0x3fffffff) << 2);
-    FUN_100914d0(*param_1);
+    FUN_100918f0(iVar5,*param_1,((ulonglong)*puVar1 & 0x3fffffff) << 2);
+    FUN_10091620(*param_1);
     *param_1 = iVar5;
     *puVar1 = uVar4;
   }

@@ -17,7 +17,7 @@ bool grReset(undefined4 param_1)
   bool bVar4;
   
                     /* 0x1b09  70  _grReset@4 */
-  puVar3 = FUN_10005411();
+  puVar3 = FUN_10005454();
   bVar4 = false;
   if (puVar3[0x3c] != '\0') {
     piVar1 = (int *)(puVar3 + 0x38);

@@ -20,15 +20,15 @@ ulonglong FUN_180001ffc(longlong param_1,int param_2,int param_3,int param_4,int
   
   uVar8 = 0x8876086a;
   if (param_2 == 2) {
-    puVar7 = &DAT_18010e2a8;
-    puVar9 = &DAT_18010e280;
-    puVar6 = &DAT_18010e290;
+    puVar7 = &DAT_18010f2a8;
+    puVar9 = &DAT_18010f280;
+    puVar6 = &DAT_18010f290;
   }
   else {
     lVar4 = (ulonglong)*(uint *)(param_1 + 0x10) * 0x1b0;
-    puVar7 = (undefined8 *)(&DAT_18010e458 + lVar4);
-    puVar9 = (undefined8 *)(&DAT_18010e430 + lVar4);
-    puVar6 = (undefined8 *)(&DAT_18010e440 + lVar4);
+    puVar7 = (undefined8 *)(&DAT_18010f458 + lVar4);
+    puVar9 = (undefined8 *)(&DAT_18010f430 + lVar4);
+    puVar6 = (undefined8 *)(&DAT_18010f440 + lVar4);
   }
   uVar3 = FUN_18000223c(param_3);
   pcVar2 = (char *)*puVar7;

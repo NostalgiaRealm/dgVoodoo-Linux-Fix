@@ -1,8 +1,8 @@
 address	length	type	value
 1000004d	47	string	!This program cannot be run in DOS mode.   $
-1000028f	9	string	`.rdata
-100002e0	8	string	.pdata
-1000032f	9	string	@.reloc
+10000297	9	string	`.rdata
+100002e8	8	string	.pdata
+10000337	9	string	@.reloc
 1009d4e0	9	string	POSITION
 1009d4f0	9	string	TEXCOORD
 1009ddf0	24	string	an upload heap buffer
@@ -39,7 +39,7 @@ address	length	type	value
 1009eb50	18	string	D3D12CreateDevice
 1009eb68	28	string	D3D12SerializeRootSignature
 1009ebbc	40	string	Hb$Ea resource descriptor ring buffer
-1009edb8	44	string	D:\Dev\Stuffs\Bin\CHPE\Release\D3DImm.pdb
+1009edb8	44	string	d:\Dev\Stuffs\Bin\CHPE\Release\D3DImm.pdb
 1009ee54	32	string	_os_wowa64_exception_handler
 1009eec8	8	string	.rdata
 1009ef14	8	string	.edata
@@ -254,7 +254,7 @@ address	length	type	value
 10105cca	30	unicode	StringFileInfo
 10105d06	26	unicode	CompanyName
 10105d32	34	unicode	FileDescription
-10105d54	56	unicode	dgVoodoo 2.87.5 - Direct3D
+10105d54	56	unicode	dgVoodoo 2.87.6 - Direct3D
 10105d92	26	unicode	FileVersion
 10105dca	26	unicode	InternalName
 10105e02	30	unicode	LegalCopyright

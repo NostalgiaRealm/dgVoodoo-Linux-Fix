@@ -1,42 +1,42 @@
 /*
  * FUN_180064f30 at 180064f30
- * undefined __fastcall FUN_180064f30(undefined8 param_1, uint * param_2, longlong * param_3, uint param_4, ulonglong param_5)
- * Address ranges: 180064f30-180065286
+ * undefined8 __fastcall FUN_180064f30(undefined8 param_1, longlong * param_2, longlong param_3)
+ * Address ranges: 180064f30-180064fc9
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180064f30(undefined8 param_1,uint *param_2,longlong *param_3,uint param_4,ulonglong param_5
-                  )
+ulonglong FUN_180064f30(undefined8 param_1,longlong *param_2,longlong param_3)
 
 {
-  uint uVar1;
-  uint uVar2;
+  longlong lVar1;
+  ulonglong uVar2;
+  uint uVar3;
+  undefined4 local_38;
+  undefined8 local_34;
+  undefined8 uStack_2c;
+  undefined8 local_24;
+  undefined8 local_1c;
+  undefined8 local_14;
   
-  if ((param_5 >> 0x39 & 1) != 0) {
-    uVar1 = FUN_1800ec8c0((longlong)param_2,4,'\0');
-    uVar2 = (uint)(param_5 >> 0x3a) & 3;
-    if (uVar2 == 0) {
-      FUN_1800edbe0(param_2,param_3,0x2036,(ulonglong)uVar1);
+  local_38 = 0x43425844;
+  local_24 = 1;
+  local_1c = 3;
+  local_14 = 0;
+  local_34 = 0;
+  uStack_2c = 0;
+  FUN_1800ee3a0(param_2,(undefined8 *)&local_38,0x2c);
+  lVar1 = *param_2;
+  *(int *)(lVar1 + 0x20) = (int)param_2[1] - (int)lVar1;
+  uVar2 = FUN_180064a2c(lVar1,param_2,param_3);
+  if ((char)uVar2 != '\0') {
+    uVar3 = (int)param_2[1] - (int)*param_2;
+    *(uint *)(*param_2 + 0x24) = uVar3;
+    uVar2 = FUN_180064d8c((ulonglong)uVar3,param_2,param_3);
+    if ((char)uVar2 != '\0') {
+      *(int *)(*param_2 + 0x28) = (int)param_2[1] - (int)*param_2;
+      return CONCAT71((int7)(uVar2 >> 8),1);
     }
-    else {
-      FUN_1800edbe0(param_2,param_3,0x37,(ulonglong)uVar1);
-      if ((uVar2 == 1) || (uVar2 == 2)) {
-        FUN_1800edbe0(param_2,param_3,0x38,(ulonglong)uVar1);
-        if (uVar2 == 2) {
-          FUN_1800edbe0(param_2,param_3,0x38,(ulonglong)uVar1);
-        }
-        FUN_1800edbe0(param_2,param_3,0x38,(ulonglong)uVar1);
-        FUN_1800edbe0(param_2,param_3,0x19,(ulonglong)uVar1);
-        FUN_1800edbe0(param_2,param_3,0x200e,(ulonglong)uVar1);
-      }
-      else if (uVar2 == 3) {
-        FUN_1800edbe0(param_2,param_3,0,(ulonglong)uVar1);
-        FUN_1800edbe0(param_2,param_3,0x200e,(ulonglong)uVar1);
-      }
-    }
-    FUN_1800edbe0(param_2,param_3,0,(ulonglong)uVar1);
-    FUN_1800edbe0(param_2,param_3,0x32,(ulonglong)param_4);
   }
-  return;
+  return uVar2 & 0xffffffffffffff00;
 }
 

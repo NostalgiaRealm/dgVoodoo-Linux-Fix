@@ -40,7 +40,7 @@ void FUN_100ab320(void)
 void AcquireDDThreadLock(void)
 
 {
-  func_0x100401a0();
+  func_0x10040270();
   return;
 }
 
@@ -56,7 +56,7 @@ void AcquireDDThreadLock(void)
 void CompleteCreateSysmemSurface(void)
 
 {
-  func_0x10040390();
+  func_0x10040460();
   return;
 }
 
@@ -72,7 +72,7 @@ void CompleteCreateSysmemSurface(void)
 void D3DParseUnknownCommand(void)
 
 {
-  func_0x10040410();
+  func_0x100404e0();
   return;
 }
 
@@ -88,7 +88,7 @@ void D3DParseUnknownCommand(void)
 void DDInternalLock(void)
 
 {
-  func_0x10040280();
+  func_0x10040350();
   return;
 }
 
@@ -104,7 +104,7 @@ void DDInternalLock(void)
 void DDInternalUnlock(void)
 
 {
-  func_0x10040310();
+  func_0x100403e0();
   return;
 }
 
@@ -120,7 +120,7 @@ void DDInternalUnlock(void)
 void DirectDrawCreate(void)
 
 {
-  func_0x1003f9b0();
+  func_0x1003fa80();
   return;
 }
 
@@ -136,7 +136,7 @@ void DirectDrawCreate(void)
 void DirectDrawCreateClipper(void)
 
 {
-  func_0x1003fb00();
+  func_0x1003fbd0();
   return;
 }
 
@@ -152,7 +152,7 @@ void DirectDrawCreateClipper(void)
 void DirectDrawCreateEx(void)
 
 {
-  func_0x1003fa40();
+  func_0x1003fb10();
   return;
 }
 
@@ -168,7 +168,7 @@ void DirectDrawCreateEx(void)
 void DirectDrawEnumerateA(void)
 
 {
-  func_0x1003fca0();
+  func_0x1003fd70();
   return;
 }
 
@@ -184,7 +184,7 @@ void DirectDrawEnumerateA(void)
 void DirectDrawEnumerateExA(void)
 
 {
-  func_0x1003fe20();
+  func_0x1003fef0();
   return;
 }
 
@@ -200,7 +200,7 @@ void DirectDrawEnumerateExA(void)
 void DirectDrawEnumerateExW(void)
 
 {
-  func_0x10040100();
+  func_0x100401d0();
   return;
 }
 
@@ -216,7 +216,7 @@ void DirectDrawEnumerateExW(void)
 void DirectDrawEnumerateW(void)
 
 {
-  func_0x10040080();
+  func_0x10040150();
   return;
 }
 
@@ -232,7 +232,7 @@ void DirectDrawEnumerateW(void)
 void DllCanUnloadNow(void)
 
 {
-  func_0x10040710();
+  func_0x100407e0();
   return;
 }
 
@@ -248,7 +248,7 @@ void DllCanUnloadNow(void)
 void DllGetClassObject(void)
 
 {
-  func_0x100404a0();
+  func_0x10040570();
   return;
 }
 
@@ -264,7 +264,7 @@ void DllGetClassObject(void)
 void ReleaseDDThreadLock(void)
 
 {
-  func_0x10040210();
+  func_0x100402e0();
   return;
 }
 

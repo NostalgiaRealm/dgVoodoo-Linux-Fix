@@ -1,34 +1,38 @@
 /*
  * FUN_10040c00 at 10040c00
  * undefined FUN_10040c00(void)
- * Address ranges: 10040c00-10040c9b
+ * Address ranges: 10040c00-10040d3b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10040c00(int param_1,int param_2,char param_3)
+void FUN_10040c00(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5,
+                 undefined4 param_6,undefined4 param_7)
 
 {
-  undefined4 uVar1;
+  code *pcVar1;
   undefined4 uVar2;
+  code *extraout_w11;
+  code *extraout_w11_00;
+  int local_50;
+  undefined4 local_4c;
+  undefined4 uStack_48;
   
-  FUN_1003c678(param_1,0,0,0);
-  if (*(int *)(param_1 + 0xdbd4) == *(int *)(param_1 + 0xdbcc)) {
-    *(undefined4 *)(param_1 + 0xdbcc) = 0;
+  pcVar1 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
+  local_4c = param_3;
+  uStack_48 = param_2;
+  if (*(int *)(param_1 + 0xdacc) != 0) {
+    uVar2 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+    (*extraout_w11)(uVar2,*(undefined4 *)(param_1 + 0xdae0),*(undefined4 *)(param_1 + 0xdaf0),0);
   }
-  if (param_2 == 0) {
-    uVar2 = 0;
+  if (*(int *)(param_1 + 0xdadc) != 0) {
+    uVar2 = (*pcVar1)();
+    (*extraout_w11_00)(uVar2,*(undefined4 *)(param_1 + 0xdb00),*(undefined4 *)(param_1 + 0xdb04),0);
   }
-  else {
-    uVar2 = *(undefined4 *)(param_2 + 0x10);
+  local_50 = 0;
+  if (param_4 != 0) {
+    local_50 = param_4 + -0x18;
   }
-  *(int *)(param_1 + 0xdbdc) = param_2;
-  uVar1 = 0x2a;
-  if (param_3 == '\0') {
-    uVar1 = 0x39;
-  }
-  *(undefined4 *)(param_1 + 0xdbd4) = uVar2;
-  *(undefined4 *)(param_1 + 0xdbd8) = uVar1;
-  *(undefined1 *)(param_1 + 0xd980) = 1;
+  FUN_10065548(param_1,uStack_48,local_4c,0,&local_50,param_5,0,param_6,param_7);
   return;
 }
 

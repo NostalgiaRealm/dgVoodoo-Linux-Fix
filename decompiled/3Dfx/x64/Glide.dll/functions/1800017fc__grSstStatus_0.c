@@ -12,7 +12,7 @@ void _grSstStatus_0(void)
   
                     /* 0x17fc  83  _grSstStatus@0
                        0x17fc  244  grSstStatus */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

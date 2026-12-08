@@ -12,7 +12,7 @@ void _grDrawPoint_4(void)
   
                     /* 0x1060  36  _grDrawPoint@4
                        0x1060  197  grDrawPoint */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

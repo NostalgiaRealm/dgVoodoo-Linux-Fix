@@ -12,8 +12,8 @@ void _grGlideSetVertexLayout_4(undefined8 *param_1)
   
                     /* 0x2e94  48  _grGlideSetVertexLayout@4
                        0x2e94  148  grGlideSetVertexLayout */
-  puVar1 = FUN_1800069ac();
-  FUN_180005bcc((longlong)puVar1,param_1);
+  puVar1 = FUN_1800069e8();
+  FUN_180005c08((longlong)puVar1,param_1);
   return;
 }
 

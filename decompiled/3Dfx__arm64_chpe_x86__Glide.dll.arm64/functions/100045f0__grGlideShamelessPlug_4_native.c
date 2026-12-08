@@ -11,7 +11,7 @@ void _grGlideShamelessPlug_4_native(void)
   int iVar1;
   undefined1 extraout_w11;
   
-  iVar1 = FUN_1001beb0();
+  iVar1 = FUN_1001bf40();
   *(undefined1 *)(iVar1 + 0x58) = extraout_w11;
   return;
 }

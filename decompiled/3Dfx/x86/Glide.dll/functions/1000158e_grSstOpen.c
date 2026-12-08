@@ -15,7 +15,7 @@ void grSstOpen(undefined4 param_1,uint param_2,undefined4 param_3,undefined1 par
   undefined4 in_ECX;
   
                     /* 0x158e  71  _grSstOpen@24 */
-  FUN_1000434a(param_1,param_2,param_3,param_4,in_ECX,param_6);
+  FUN_1000438d(param_1,param_2,param_3,param_4,in_ECX,param_6);
   return;
 }
 

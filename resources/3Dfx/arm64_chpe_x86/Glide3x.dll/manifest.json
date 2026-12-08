@@ -1,6 +1,6 @@
 {
   "binary": "3Dfx/arm64_chpe_x86/Glide3x.dll",
-  "sha256": "6e0541c8363d9f8307185175eb43ea517c803eeddb5cba2c626e88dac83380bf",
+  "sha256": "67fb1ce81fe344687853c7154ffcea505b80262945f9a107bacd9d138024f2e1",
   "resources": [
     {
       "type": "RT_CUSTOM",
@@ -1726,7 +1726,7 @@
       "file_offset": "0x125970",
       "size": 920,
       "code_page": 0,
-      "sha256": "968685e374d562030be9c36afa08305d4a968c98b348fb6c628264ab302e2981",
+      "sha256": "97279d1ee5f8b82a8d86332400182a55f5fbfc6a70697c51ff18fad96adfabbb",
       "file": "16__1__1038.bin"
     },
     {

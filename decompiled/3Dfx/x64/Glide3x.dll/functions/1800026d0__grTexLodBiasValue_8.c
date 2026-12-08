@@ -17,7 +17,7 @@ void _grTexLodBiasValue_8(int param_1,float param_2)
                     /* 0x26d0  81  _grTexLodBiasValue@8
                        0x26d0  181  grTexLodBiasValue */
   uVar4 = (ulonglong)param_1;
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

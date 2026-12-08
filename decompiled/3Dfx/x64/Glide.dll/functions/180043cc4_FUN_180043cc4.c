@@ -1,47 +1,46 @@
 /*
  * FUN_180043cc4 at 180043cc4
- * longlong __fastcall FUN_180043cc4(longlong param_1, uint * param_2)
- * Address ranges: 180043cc4-180043d2d
+ * undefined8 __fastcall FUN_180043cc4(longlong * param_1, ulonglong * param_2)
+ * Address ranges: 180043cc4-180043d41
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-longlong FUN_180043cc4(longlong param_1,uint *param_2)
+undefined8 FUN_180043cc4(longlong *param_1,ulonglong *param_2)
 
 {
   uint uVar1;
-  longlong lVar2;
-  ulonglong uVar3;
+  ulonglong uVar2;
+  uint uVar3;
   uint uVar4;
   uint uVar5;
-  uint uVar6;
+  ulonglong uVar6;
   uint uVar7;
-  ulonglong uVar8;
   
-  uVar1 = *(uint *)(param_1 + 0x10);
+  uVar2 = *param_2;
+  uVar1 = *(uint *)((longlong)param_1 + 0xc);
+  uVar4 = 0;
   if (uVar1 != 0) {
-    uVar8 = (ulonglong)*param_2;
-    lVar2 = *(longlong *)(param_1 + 8);
-    uVar6 = 0;
-    uVar7 = uVar1;
+    uVar7 = 0;
+    uVar5 = uVar1;
     do {
-      uVar5 = uVar7 + uVar6 >> 1;
-      uVar3 = *(ulonglong *)(lVar2 + (ulonglong)uVar5 * 0x30);
-      uVar4 = uVar5;
-      if (uVar3 <= uVar8) {
-        if (uVar8 <= uVar3) break;
-        uVar6 = uVar5 + 1;
+      uVar4 = uVar5 + uVar7 >> 1;
+      uVar6 = *(ulonglong *)(*param_1 + (ulonglong)uVar4 * 0x18);
+      uVar3 = uVar4;
+      if (uVar6 <= uVar2) {
+        if (uVar2 <= uVar6) break;
+        uVar7 = uVar4 + 1;
+        uVar3 = uVar5;
         uVar4 = uVar7;
-        uVar5 = uVar6;
       }
-      uVar7 = uVar4;
-    } while (uVar7 != uVar6);
-    if (uVar5 != uVar1) {
-      if (*(ulonglong *)((ulonglong)uVar5 * 0x30 + lVar2) != uVar8) {
-        return 0;
-      }
-      return lVar2 + 0x10 + (ulonglong)uVar5 * 0x30;
-    }
+      uVar5 = uVar3;
+    } while (uVar5 != uVar7);
+    if ((uVar4 != uVar1) &&
+       (uVar6 = (ulonglong)uVar4, *(ulonglong *)(*param_1 + uVar6 * 0x18) == uVar2))
+    goto LAB_180043d2b;
   }
-  return 0;
+  FUN_1800440b0(param_1,uVar4,uVar2,param_2);
+  uVar6 = (ulonglong)uVar4;
+LAB_180043d2b:
+  return *(undefined8 *)(*param_1 + 0x10 + uVar6 * 0x18);
 }
 

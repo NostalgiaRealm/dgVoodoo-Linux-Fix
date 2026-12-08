@@ -14,8 +14,8 @@ uint grTexCalcMemRequired(int param_1,int param_2,int param_3,uint param_4)
   int iVar1;
   
                     /* 0x1c6b  69  _grTexCalcMemRequired@16 */
-  FUN_1000504c();
-  iVar1 = FUN_100041c6(3,param_1,param_2,param_3,param_4);
+  FUN_1000508f();
+  iVar1 = FUN_10004209(3,param_1,param_2,param_3,param_4);
   return iVar1 + 7U & 0xfffffff8;
 }
 

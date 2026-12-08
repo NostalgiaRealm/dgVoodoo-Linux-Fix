@@ -35,7 +35,7 @@ void FUN_10004408(int param_1)
   *(undefined1 *)(param_1 + 0x65) = 0;
   iVar2 = *(int *)(param_1 + 4);
   local_50 = *(undefined4 *)(param_1 + 0x6c);
-  local_44 = FUN_1008e100(iVar2 + 4);
+  local_44 = FUN_1008e1b0(iVar2 + 4);
   local_40 = 0x200000002;
   uStack_38 = 0;
   piVar1 = (int *)0x0;
@@ -45,7 +45,7 @@ void FUN_10004408(int param_1)
   local_60 = CONCAT44(*(int *)(param_1 + 0x1c),*(undefined4 *)(param_1 + 0x70));
   local_58 = *(undefined4 *)(param_1 + 0x74);
   iStack_54 = *(int *)(param_1 + 0x20);
-  FUN_10006d50(*(undefined4 *)(param_1 + 0x68),&local_50,iVar2,piVar1,0,0,0,0,param_1 + 0x78);
+  FUN_10006de0(*(undefined4 *)(param_1 + 0x68),&local_50,iVar2,piVar1,0,0,0,0,param_1 + 0x78);
   return;
 }
 

@@ -63,7 +63,7 @@ FUN_10018770(void *this,uint param_1,int *param_2,uint param_3,uint param_4,floa
       if (param_2[3] == uVar4) {
         FUN_10017820(this,0,0,0);
         if (((param_3 & 1) != 0) &&
-           (FUN_10029340(this,param_4,afStack_18), *(int *)((int)this + 0x1eb4) != 0)) {
+           (FUN_10029440(this,param_4,afStack_18), *(int *)((int)this + 0x1eb4) != 0)) {
           piVar2 = *(int **)((int)this + 0x1e58);
           uStack_28 = 0;
           uStack_24 = 0;
@@ -112,7 +112,7 @@ FUN_10018770(void *this,uint param_1,int *param_2,uint param_3,uint param_4,floa
     }
   }
   FUN_100179e0(this,param_1 * 6,param_3,param_4,param_6,iStack_38);
-  FUN_1002d17c(this,param_1,(int)param_2,(byte)param_3,param_4,param_5,(char)param_6);
+  FUN_1002d27c(this,param_1,(int)param_2,(byte)param_3,param_4,param_5,(char)param_6);
   return;
 }
 

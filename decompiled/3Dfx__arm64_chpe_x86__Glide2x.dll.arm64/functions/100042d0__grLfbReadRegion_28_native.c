@@ -21,7 +21,7 @@ bool _grLfbReadRegion_28_native
   uint uVar8;
   undefined1 auVar9 [16];
   
-  iVar4 = FUN_1001ba50();
+  iVar4 = FUN_1001baf0();
   cVar3 = '\0';
   cVar6 = '\0';
   if (*(char *)(iVar4 + 0x3c) != '\0') {

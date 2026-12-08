@@ -20,7 +20,7 @@ bool _grSstOpen_24_native
   ulonglong uVar6;
   undefined1 extraout_w11;
   
-  iVar4 = FUN_1001beb0();
+  iVar4 = FUN_1001bf40();
   piVar1 = (int *)(iVar4 + 0x34);
   *(undefined1 *)(iVar4 + 0x3d) = extraout_w11;
   do {
@@ -33,9 +33,9 @@ bool _grSstOpen_24_native
     }
   } while (cVar2 != '\0');
   DataMemoryBarrier(2,3);
-  if (((iVar5 + 1 == 1) && (uVar6 = FUN_1001c150(iVar4), (uVar6 & 1) != 0)) &&
+  if (((iVar5 + 1 == 1) && (uVar6 = FUN_1001c1e0(iVar4), (uVar6 & 1) != 0)) &&
      (*(int *)(iVar4 + 0x30) == 0)) {
-    iVar5 = FUN_1001c468(iVar4,0,param_1,param_2,param_3,0,param_4,param_6,0);
+    iVar5 = FUN_1001c4f8(iVar4,0,param_1,param_2,param_3,0,param_4,param_6,0);
   }
   else {
     iVar5 = 0;

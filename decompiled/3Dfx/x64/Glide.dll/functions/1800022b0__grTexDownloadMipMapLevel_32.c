@@ -14,8 +14,8 @@ void _grTexDownloadMipMapLevel_32
   
                     /* 0x22b0  93  _grTexDownloadMipMapLevel@32
                        0x22b0  254  grTexDownloadMipMapLevel */
-  puVar1 = FUN_180015384();
-  FUN_1800175f0((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8);
+  puVar1 = FUN_1800153c4();
+  FUN_180017628((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8);
   return;
 }
 

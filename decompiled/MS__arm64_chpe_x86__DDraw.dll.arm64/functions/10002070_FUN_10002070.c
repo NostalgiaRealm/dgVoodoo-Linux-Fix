@@ -22,7 +22,7 @@ void FUN_10002070(void)
       (*extraout_w11_00)(uVar2,1);
     }
     DAT_100be0cc = 0;
-    FUN_1008d9d0(DAT_100be0c0);
+    FUN_1008da80(DAT_100be0c0);
     DAT_100be0c0 = 0;
   }
   return;

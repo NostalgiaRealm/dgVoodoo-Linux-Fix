@@ -15,7 +15,7 @@ void grGlideGetVertexLayout(undefined4 *param_1)
   undefined4 *puVar2;
   
                     /* 0x21a6  45  _grGlideGetVertexLayout@4 */
-  FUN_1000504c();
+  FUN_1000508f();
   puVar2 = &DAT_1005b830;
   for (iVar1 = 0x1c; iVar1 != 0; iVar1 = iVar1 + -1) {
     *param_1 = *puVar2;

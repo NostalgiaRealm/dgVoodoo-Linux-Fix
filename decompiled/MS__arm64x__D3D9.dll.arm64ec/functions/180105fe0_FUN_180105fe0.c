@@ -42,7 +42,7 @@ void FUN_180105fe0(longlong *param_1,undefined8 *param_2,ulonglong param_3)
     param_1[1] = param_1[1] + (param_3 & 0xffffffff);
     return;
   }
-  uVar4 = FUN_1802229a8(uVar5 + *(uint *)(param_1 + 2) * 2);
+  uVar4 = FUN_180222c88(uVar5 + *(uint *)(param_1 + 2) * 2);
                     /* WARNING: Subroutine does not return */
   thunk_FUN_180104c48(param_1[1],uVar4,*param_1,(int)param_1[2]);
 }

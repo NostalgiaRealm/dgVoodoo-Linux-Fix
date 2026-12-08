@@ -22,7 +22,7 @@ void FUN_100032b7(void)
     puVar2 = DAT_1006c204;
     if (DAT_1006c204 != (undefined4 *)0x0) {
       FUN_100013fb(DAT_1006c204);
-      FUN_10060be1(puVar2);
+      FUN_10060ef1(puVar2);
     }
     DAT_1006c204 = (undefined4 *)0x0;
   }

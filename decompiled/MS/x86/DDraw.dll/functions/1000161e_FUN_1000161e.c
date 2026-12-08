@@ -16,31 +16,31 @@ void __fastcall FUN_1000161e(uint param_1)
   piVar3 = (int *)(param_1 + 0x14);
   piVar1 = (int *)(param_1 + 4);
   if (*piVar3 != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*piVar3,param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*piVar3,param_1);
   }
   if (*(int *)(param_1 + 0x18) != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x18),param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x18),param_1);
   }
   if (*(int *)(param_1 + 0x1c) != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x1c),param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x1c),param_1);
   }
   if (*(int *)(param_1 + 0x20) != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x20),param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x20),param_1);
   }
   if (*(int *)(param_1 + 0x24) != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x24),param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x24),param_1);
   }
   if (*(int *)(param_1 + 0x28) != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x28),param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x28),param_1);
   }
   if (*(int *)(param_1 + 0x2c) != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x2c),param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x2c),param_1);
   }
   if (*(int *)(param_1 + 0x30) != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x30),param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x30),param_1);
   }
   if (*(int *)(param_1 + 0x34) != 0) {
-    FUN_1005d805((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x34),param_1);
+    FUN_1005da01((void *)(*piVar1 + 0x60),*(int *)(param_1 + 0x34),param_1);
   }
   for (iVar2 = 9; iVar2 != 0; iVar2 = iVar2 + -1) {
     *piVar3 = 0;

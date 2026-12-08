@@ -14,8 +14,8 @@ void grChromaRangeExt(uint param_1,uint param_2)
   undefined *this;
   
                     /* 0x1709  10  _grChromaRangeExt@12 */
-  this = FUN_1000504c();
-  FUN_10004e8a(this,param_1,param_2);
+  this = FUN_1000508f();
+  FUN_10004ecd(this,param_1,param_2);
   return;
 }
 

@@ -8,7 +8,7 @@
 void Direct3DCreate9(void)
 
 {
-  func_0x0001801bdc78();
+  func_0x0001801bdc40();
   return;
 }
 

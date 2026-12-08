@@ -16,8 +16,8 @@ void grTextureAuxBufferExt
   undefined *this;
   
                     /* 0x14d2  90  _grTextureAuxBufferExt@28 */
-  this = FUN_1000504c();
-  FUN_1000445f(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
+  this = FUN_1000508f();
+  FUN_100044a2(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
   return;
 }
 

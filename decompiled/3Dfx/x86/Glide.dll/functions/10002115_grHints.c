@@ -15,7 +15,7 @@ void grHints(uint param_1,uint param_2)
   undefined *puVar2;
   
                     /* 0x2115  49  _grHints@8 */
-  puVar2 = FUN_10012ab2();
+  puVar2 = FUN_10012af0();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

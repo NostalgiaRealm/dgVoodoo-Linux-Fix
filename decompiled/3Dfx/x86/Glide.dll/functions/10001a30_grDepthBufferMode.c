@@ -14,8 +14,8 @@ void grDepthBufferMode(uint param_1)
   undefined *this;
   
                     /* 0x1a30  27  _grDepthBufferMode@4 */
-  this = FUN_10012ab2();
-  FUN_10013cbc(this,param_1);
+  this = FUN_10012af0();
+  FUN_10013cfa(this,param_1);
   return;
 }
 

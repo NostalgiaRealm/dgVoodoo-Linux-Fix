@@ -304,7 +304,7 @@ address	length	type	value
 100b5ea6	16	TerminatedCString	Direct3DCreate8
 100b5eb6	20	TerminatedCString	ValidatePixelShader
 100b5eca	21	TerminatedCString	ValidateVertexShader
-100b5f10	44	string	D:\Dev\Stuffs\Bin\Win32\Release\D3D8.pdb
+100b5f10	44	string	d:\Dev\Stuffs\Bin\Win32\Release\D3D8.pdb
 100b5fbc	8	string	.rdata
 100b5fcc	8	string	.edata
 100b5fdc	16	string	.rdata$voltmd
@@ -495,7 +495,7 @@ address	length	type	value
 1016a23e	24	TerminatedUnicode	CompanyName
 1016a258	10	TerminatedUnicode	Dégé
 1016a26a	32	TerminatedUnicode	FileDescription
-1016a28c	56	TerminatedUnicode	dgVoodoo 2.87.5 - Direct3D8
+1016a28c	56	TerminatedUnicode	dgVoodoo 2.87.6 - Direct3D8
 1016a2ca	24	TerminatedUnicode	FileVersion
 1016a2e4	20	TerminatedUnicode	4.8.2.134
 1016a2fe	26	TerminatedUnicode	InternalName
@@ -507,7 +507,7 @@ address	length	type	value
 1016a3c2	24	TerminatedUnicode	ProductName
 1016a3dc	18	TerminatedUnicode	dgVoodoo
 1016a3f6	30	TerminatedUnicode	ProductVersion
-1016a414	16	TerminatedUnicode	2.8.7.5
+1016a414	16	TerminatedUnicode	2.8.7.6
 1016a42a	24	TerminatedUnicode	VarFileInfo
 1016a44a	24	TerminatedUnicode	Translation
 10170278	382	TerminatedCString	<?xml version='1.0' encoding='UTF-8' standalone='yes'?>  <assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>    <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">      <security>        <requestedPrivileges>          <requestedExecutionLevel level='asInvoker' uiAccess='false' />        </requestedPrivileges>      </security>    </trustInfo>  </assembly>  

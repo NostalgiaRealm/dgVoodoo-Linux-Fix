@@ -14,7 +14,7 @@ undefined4 __fastcall FUN_1000266b(int param_1)
   uVar2 = 0;
   uVar1 = 0;
   do {
-    if (param_1 == (&DAT_100d4a70)[uVar1]) {
+    if (param_1 == (&DAT_100d5a70)[uVar1]) {
       uVar2 = 1;
       break;
     }

@@ -16,13 +16,13 @@ void grTexChromaModeExt(int param_1,int param_2)
   undefined *this;
   
                     /* 0x1723  91  _grTexChromaModeExt@8 */
-  this = FUN_10005411();
+  this = FUN_10005454();
   if (this[0x3c] != '\0') {
     piVar1 = (int *)(this + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();
-    bVar2 = FUN_100051b3(this,2);
+    bVar2 = FUN_100051f6(this,2);
     if (bVar2) {
       if (param_2 != *(int *)(param_1 * 0x9d + 0x261 + (int)*(int **)(this + 0xc))) {
         (**(code **)(**(int **)(this + 0xc) + 0x134))(param_1,param_2);

@@ -16,8 +16,8 @@ void guTexChangeAttributes
   undefined *this;
   
                     /* 0x2310  130  _guTexChangeAttributes@48 */
-  this = FUN_10012ab2();
-  FUN_1001509b(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10
+  this = FUN_10012af0();
+  FUN_100150d9(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10
                ,param_11,param_12);
   return;
 }

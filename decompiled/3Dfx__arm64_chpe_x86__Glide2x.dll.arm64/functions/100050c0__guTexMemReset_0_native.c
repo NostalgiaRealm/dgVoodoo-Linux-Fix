@@ -10,7 +10,7 @@ void _guTexMemReset_0_native(void)
 {
   int iVar1;
   
-  iVar1 = FUN_1001ba50();
+  iVar1 = FUN_1001baf0();
   *(undefined8 *)(iVar1 + 0x60) = 0;
   *(undefined8 *)(iVar1 + 0x68) = 0;
   *(undefined4 *)(iVar1 + 0x78) = 0xffffffff;

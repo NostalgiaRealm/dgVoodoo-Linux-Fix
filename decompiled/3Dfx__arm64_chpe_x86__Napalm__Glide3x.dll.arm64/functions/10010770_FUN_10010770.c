@@ -1,0 +1,23 @@
+/*
+ * FUN_10010770 at 10010770
+ * undefined FUN_10010770(void)
+ * Address ranges: 10010770-100107e7
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_10010770(int param_1,uint param_2)
+
+{
+  uint *puVar1;
+  code *extraout_w11;
+  
+  puVar1 = (uint *)(*(int *)(param_1 + 0x3660) + 0xf0);
+  if (*puVar1 != (param_2 & 0xff)) {
+    *puVar1 = param_2 & 0xff;
+    (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+    (*extraout_w11)(param_1);
+    *(undefined1 *)(param_1 + 0x2dac) = 1;
+  }
+  return;
+}
+

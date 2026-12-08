@@ -13,7 +13,7 @@ void _grLfbConstantDepth_4(short param_1)
   
                     /* 0x2610  53  _grLfbConstantDepth@4
                        0x2610  210  grLfbConstantDepth */
-  puVar2 = FUN_180015044();
+  puVar2 = FUN_180015084();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

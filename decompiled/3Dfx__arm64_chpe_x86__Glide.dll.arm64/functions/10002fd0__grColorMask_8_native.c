@@ -11,8 +11,8 @@ void _grColorMask_8_native(undefined8 param_1,ulonglong param_2)
   undefined4 uVar1;
   ulonglong extraout_x11;
   
-  uVar1 = FUN_1001beb0(param_1,param_2,param_2 & 0xffffffff);
-  FUN_1001e308(uVar1,extraout_x11 & 0xffffffff);
+  uVar1 = FUN_1001bf40(param_1,param_2,param_2 & 0xffffffff);
+  FUN_1001e398(uVar1,extraout_x11 & 0xffffffff);
   return;
 }
 

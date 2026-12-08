@@ -17,7 +17,7 @@ void _grAuxBufferExt_4_native(undefined4 param_1)
   ulonglong uVar7;
   code *extraout_w11;
   
-  iVar4 = FUN_100093b8();
+  iVar4 = FUN_10009450();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -29,8 +29,8 @@ void _grAuxBufferExt_4_native(undefined4 param_1)
       }
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
-    uVar7 = FUN_10009ae0(iVar4);
-    if (((uVar7 & 1) != 0) && (iVar5 = FUN_1000ae88(iVar4), (&DAT_100a23f1)[iVar5 * 0x18] != '\0'))
+    uVar7 = FUN_10009b78(iVar4);
+    if (((uVar7 & 1) != 0) && (iVar5 = FUN_1000af20(iVar4), (&DAT_100a23f1)[iVar5 * 0x18] != '\0'))
     {
       uVar6 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
       (*extraout_w11)(uVar6,param_1);

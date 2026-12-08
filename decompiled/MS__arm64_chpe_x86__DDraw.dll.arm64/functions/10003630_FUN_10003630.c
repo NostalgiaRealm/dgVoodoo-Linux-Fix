@@ -48,7 +48,7 @@ void FUN_10003630(void)
       cVar2 = FUN_10002d50((&DAT_100be2a8)[uVar12 * 0x8a],0);
       (&DAT_100be338)[uVar12 * 0x228] = cVar2;
       if (((&DAT_100be150)[uVar12 * 0x8a] == 0) && (cVar2 == '\0')) {
-        FUN_100917d0(&DAT_100be150 + uVar12 * 0x8a,0,0x228);
+        FUN_10091920(&DAT_100be150 + uVar12 * 0x8a,0,0x228);
       }
       uVar12 = uVar12 + 1;
     } while (uVar12 < 0x20);
@@ -93,7 +93,7 @@ void FUN_10003630(void)
                       (&DAT_100be154)[uVar12 * 0x8a] = 0;
                       (&DAT_100be160)[uVar12 * 0x8a] = iVar7;
                       (&DAT_100be164)[uVar12 * 0x8a] = uVar11;
-                      FUN_100917a0(&DAT_100be168 + uVar12 * 0x228,auStack_198,0x14c);
+                      FUN_100918f0(&DAT_100be168 + uVar12 * 0x228,auStack_198,0x14c);
                       *(undefined8 *)(&DAT_100be320 + iVar8) = 0;
                       (&DAT_100be33a)[iVar8] = 0;
                       (&DAT_100be2bc)[uVar12 * 0x45] = uStack_1d8;

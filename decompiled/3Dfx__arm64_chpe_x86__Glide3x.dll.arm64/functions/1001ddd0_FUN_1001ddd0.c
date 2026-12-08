@@ -13,12 +13,12 @@ void FUN_1001ddd0(int param_1,undefined8 param_2,undefined4 param_3,undefined4 p
   
   (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
   (*extraout_w11)(param_1);
-  FUN_1001bf60(*(undefined4 *)(param_1 + 0x32dc),0,0);
-  *(undefined4 *)(param_1 + 0x2a2c) = param_5;
-  *(undefined4 *)(param_1 + 0x2a30) = param_6;
-  *(undefined4 *)(param_1 + 0x2a34) = param_3;
-  *(undefined4 *)(param_1 + 0x2a38) = param_4;
-  *(undefined4 *)(param_1 + 0x2a3c) = param_7;
+  FUN_1001c028(*(undefined4 *)(param_1 + 0x32dc),0,0);
+  *(undefined4 *)(param_1 + 0x2a18) = param_5;
+  *(undefined4 *)(param_1 + 0x2a1c) = param_6;
+  *(undefined4 *)(param_1 + 0x2a20) = param_3;
+  *(undefined4 *)(param_1 + 0x2a24) = param_4;
+  *(undefined4 *)(param_1 + 0x2a28) = param_7;
   return;
 }
 

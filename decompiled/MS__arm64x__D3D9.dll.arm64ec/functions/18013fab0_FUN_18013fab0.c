@@ -49,7 +49,7 @@ ulonglong FUN_18013fab0(longlong param_1,ulonglong param_2,ulonglong param_3)
   if (((((uint)uVar8 == uVar4) ||
        (puVar1 = (ulonglong *)(*(longlong *)(param_1 + 0x18) + uVar8 * 0x18), *puVar1 != param_2))
       || (puVar1[1] != param_3)) || (puVar1 + 2 == (ulonglong *)0x0)) {
-    (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+    (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
     uVar8 = (*extraout_x11)(param_1);
     if (uVar8 != 0) {
       uVar4 = *(uint *)(param_1 + 0x20);
@@ -86,7 +86,7 @@ ulonglong FUN_18013fab0(longlong param_1,ulonglong param_2,ulonglong param_3)
         if (uVar5 != 0) {
           uVar4 = uVar5 << 1;
         }
-        lVar11 = FUN_1802229a8((ulonglong)uVar4 * 0x18);
+        lVar11 = FUN_180222c88((ulonglong)uVar4 * 0x18);
         if (lVar11 != 0) {
           uVar9 = 0;
           if (*(int *)(param_1 + 0x20) != 0) {
@@ -101,7 +101,7 @@ ulonglong FUN_18013fab0(longlong param_1,ulonglong param_2,ulonglong param_3)
               uVar9 = (ulonglong)uVar5;
             } while (uVar5 < *(uint *)(param_1 + 0x20));
           }
-          FUN_1802229d8(*(undefined8 *)(param_1 + 0x10));
+          FUN_180222cb8(*(undefined8 *)(param_1 + 0x10));
           *(longlong *)(param_1 + 0x10) = lVar11;
           *(longlong *)(param_1 + 0x18) = lVar11;
           *(uint *)(param_1 + 0x24) = uVar4;

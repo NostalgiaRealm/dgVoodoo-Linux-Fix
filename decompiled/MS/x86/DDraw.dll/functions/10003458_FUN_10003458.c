@@ -24,12 +24,12 @@ undefined4 FUN_10003458(undefined4 *param_1)
     if ((int)((ulonglong)uVar4 * 4 >> 0x20) != 0) {
       SVar2 = 0xffffffff;
     }
-    puVar3 = (undefined4 *)FUN_10060bfe(SVar2);
+    puVar3 = (undefined4 *)FUN_10060f0e(SVar2);
     if (puVar3 == (undefined4 *)0x0) {
       return 0;
     }
-    FUN_10060d80(puVar3,DAT_1006c2a0,DAT_1006c2a8 << 2);
-    thunk_FUN_10060be1(DAT_1006c2a0);
+    FUN_10061090(puVar3,DAT_1006c2a0,DAT_1006c2a8 << 2);
+    thunk_FUN_10060ef1(DAT_1006c2a0);
     DAT_1006c2a0 = puVar3;
     DAT_1006c2a8 = uVar4;
   }

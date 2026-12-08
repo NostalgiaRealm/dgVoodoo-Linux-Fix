@@ -23,7 +23,7 @@ void __fastcall FUN_10002be1(int param_1)
       local_8 = local_8 + 1;
     } while (local_8 < *(uint *)(param_1 + 8));
   }
-  thunk_FUN_1004f626((LPVOID)*piVar1);
+  thunk_FUN_1004f8f6((LPVOID)*piVar1);
   uVar3 = 0;
   *piVar1 = 0;
   *(undefined4 *)(param_1 + 8) = 0;

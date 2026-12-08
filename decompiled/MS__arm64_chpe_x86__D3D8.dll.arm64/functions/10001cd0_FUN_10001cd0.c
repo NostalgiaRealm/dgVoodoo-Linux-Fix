@@ -29,7 +29,7 @@ void FUN_10001cd0(int param_1,int param_2)
   uVar4 = DAT_1013ceec;
   pcVar3 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
   (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-  uVar5 = (*extraout_w11)(uVar4,&DAT_10129050);
+  uVar5 = (*extraout_w11)(uVar4,&DAT_10129060);
   if (uVar5 != 0) {
     (*pcVar3)();
     uVar6 = (*extraout_w11_00)(param_2);
@@ -42,7 +42,7 @@ void FUN_10001cd0(int param_1,int param_2)
       if (((*puVar1 & 0x203) == 0) && (uVar8 = 0, uVar5 != 0)) {
         do {
           (*pcVar3)();
-          iVar7 = (*extraout_w11_01)(uVar4,&DAT_10129050,uVar8);
+          iVar7 = (*extraout_w11_01)(uVar4,&DAT_10129060,uVar8);
           if (iVar7 != 0) {
             iVar2 = 0;
             if (*(int *)(param_1 + 0xacc) != 0) {
@@ -63,7 +63,7 @@ void FUN_10001cd0(int param_1,int param_2)
       if (((*puVar1 & 0x203) == 0) && (uVar8 = 0, uVar5 != 0)) {
         do {
           (*pcVar3)();
-          iVar7 = (*extraout_w11_03)(uVar4,&DAT_10129050,uVar8);
+          iVar7 = (*extraout_w11_03)(uVar4,&DAT_10129060,uVar8);
           if (iVar7 != 0) {
             iVar2 = 0;
             if (*(int *)(param_1 + 0xacc) != 0) {
@@ -84,7 +84,7 @@ void FUN_10001cd0(int param_1,int param_2)
       if (((*puVar1 >> 9 & 1) == 0) && (uVar8 = 0, uVar5 != 0)) {
         do {
           (*pcVar3)();
-          iVar7 = (*extraout_w11_05)(uVar4,&DAT_10129050,uVar8);
+          iVar7 = (*extraout_w11_05)(uVar4,&DAT_10129060,uVar8);
           if (iVar7 != 0) {
             iVar2 = 0;
             if (*(int *)(param_1 + 0xacc) != 0) {

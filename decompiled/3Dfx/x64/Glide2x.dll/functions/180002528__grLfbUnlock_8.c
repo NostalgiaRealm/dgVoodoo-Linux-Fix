@@ -21,7 +21,7 @@ bool _grLfbUnlock_8(undefined4 param_1,ulonglong param_2)
                        0x2528  213  grLfbUnlock */
   iVar5 = (int)param_2;
   uVar7 = param_2 & 0xffffffff;
-  puVar3 = FUN_180015044();
+  puVar3 = FUN_180015084();
   bVar8 = false;
   if (puVar3[100] != '\0') {
     LOCK();

@@ -1,20 +1,19 @@
 /*
  * FUN_10004f80 at 10004f80
- * undefined4 * __thiscall FUN_10004f80(void * this, byte param_1)
- * Address ranges: 10004f80-10004fb7
+ * undefined4 * __thiscall FUN_10004f80(void * this, LPCWSTR param_1)
+ * Address ranges: 10004f80-10004fb4
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 * __thiscall FUN_10004f80(void *this,byte param_1)
+undefined4 * __thiscall FUN_10004f80(void *this,LPCWSTR param_1)
 
 {
+  HANDLE pvVar1;
+  
   *(undefined ***)this = &PTR_FUN_10051748;
-  if ((*(HANDLE *)((int)this + 4) != (HANDLE)0x0) && (*(char *)((int)this + 8) != '\0')) {
-    CloseHandle(*(HANDLE *)((int)this + 4));
-  }
-  if ((param_1 & 1) != 0) {
-    FUN_1004f9b6(this);
-  }
+  *(undefined1 *)((int)this + 8) = 1;
+  pvVar1 = CreateFileW(param_1,0x80000000,1,(LPSECURITY_ATTRIBUTES)0x0,3,0x80,(HANDLE)0x0);
+  *(HANDLE *)((int)this + 4) = pvVar1;
   return this;
 }
 

@@ -12,7 +12,7 @@ void _grLfbOrigin_4(int param_1)
                        0x24c8  220  grLfbOrigin */
   if (DAT_18006c8a8 != param_1) {
     DAT_18006c8a8 = param_1;
-    FUN_180005c48();
+    FUN_180005c84();
   }
   return;
 }

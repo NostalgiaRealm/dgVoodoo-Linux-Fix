@@ -1,18 +1,25 @@
 /*
  * FUN_18010f108 at 18010f108
  * undefined FUN_18010f108(void)
- * Address ranges: 18010f108-18010f133
+ * Address ranges: 18010f108-18010f143
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_18010f108(longlong param_1,uint param_2)
+bool FUN_18010f108(longlong param_1,uint param_2)
 
 {
-  if (-1 < (int)param_2) {
-    *(byte *)(param_1 + 0x14 + (longlong)((int)param_2 >> 3)) =
-         *(byte *)(param_1 + 0x14 + (longlong)((int)param_2 >> 3)) &
-         ((byte)(1 << (ulonglong)(param_2 & 7)) ^ 0xff);
+  byte bVar1;
+  bool bVar2;
+  
+  if ((int)param_2 < 0) {
+    bVar2 = false;
   }
-  return;
+  else {
+    bVar1 = *(byte *)(param_1 + 0x14 + (longlong)((int)param_2 >> 3));
+    *(byte *)(param_1 + 0x14 + (longlong)((int)param_2 >> 3)) =
+         bVar1 | (byte)(1 << (ulonglong)(param_2 & 7));
+    bVar2 = (bVar1 >> (ulonglong)(param_2 & 7) & 1) != 0;
+  }
+  return bVar2;
 }
 

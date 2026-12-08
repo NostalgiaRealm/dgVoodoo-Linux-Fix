@@ -8,7 +8,7 @@
 void FUN_10001780(undefined4 param_1)
 
 {
-  FUN_10096790(param_1);
+  FUN_100967c0(param_1);
   return;
 }
 

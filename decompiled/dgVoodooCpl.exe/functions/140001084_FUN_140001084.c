@@ -17,10 +17,10 @@ undefined4 FUN_140001084(longlong param_1)
   lParam = LoadImageW(hInst,(LPCWSTR)0x70,1,0,0,0x8040);
   SendMessageW(*(HWND *)(param_1 + 0x18),0x80,1,(LPARAM)lParam);
   SendMessageW(*(HWND *)(param_1 + 0x18),0x80,0,(LPARAM)lParam);
-  iVar1 = FUN_14000f670((undefined8 *)(param_1 + 0x70));
+  iVar1 = FUN_14000f8a0((undefined8 *)(param_1 + 0x70));
   if (iVar1 != *(int *)(param_1 + 0x100)) {
     GetWindowRect(*(HWND *)(param_1 + 0x18),&local_18);
-    iVar1 = FUN_14000f960(param_1 + 0x70,iVar1,&local_18.left);
+    iVar1 = FUN_14000fb90(param_1 + 0x70,iVar1,&local_18.left);
   }
   return CONCAT31((int3)((uint)iVar1 >> 8),1);
 }

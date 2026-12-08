@@ -20,8 +20,8 @@ FUN_1400012dc(undefined8 *param_1,undefined8 param_2,undefined4 param_3,undefine
   uVar1 = param_5[1];
   param_1[5] = *param_5;
   param_1[6] = uVar1;
-  FUN_140024290((LPSTR)(param_1 + 7),"%s",*param_5,param_4);
-  FUN_140024290((LPSTR)(param_1 + 0x17),"%s, %%uHz",*param_5,param_4);
+  FUN_140024540((LPSTR)(param_1 + 7),"%s",*param_5,param_4);
+  FUN_140024540((LPSTR)(param_1 + 0x17),"%s, %%uHz",*param_5,param_4);
   return param_1;
 }
 

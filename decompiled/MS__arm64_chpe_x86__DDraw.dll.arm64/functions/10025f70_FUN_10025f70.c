@@ -8,12 +8,14 @@
 undefined4 FUN_10025f70(int param_1)
 
 {
-  int iVar1;
+  undefined4 uVar1;
   
-  iVar1 = 0x14;
-  if (*(char *)(param_1 + 0x1bd) != '\0') {
-    iVar1 = 0x130;
+  if (*(char *)(param_1 + 0x1bd) == '\0') {
+    uVar1 = 1;
   }
-  return *(undefined4 *)(iVar1 + param_1);
+  else {
+    uVar1 = *(undefined4 *)(param_1 + 0x138);
+  }
+  return uVar1;
 }
 

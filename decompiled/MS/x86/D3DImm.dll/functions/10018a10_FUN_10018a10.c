@@ -14,7 +14,7 @@ void __thiscall FUN_10018a10(void *this,int *param_1)
   if (piVar1 == (int *)0x0) {
     piVar1 = *(int **)((int)this + 0x1e68);
   }
-  FUN_10029490(this,(int)this + 0x80,(int)this + 0x1d30,param_1,piVar1);
+  FUN_10029590(this,(int)this + 0x80,(int)this + 0x1d30,param_1,piVar1);
   return;
 }
 

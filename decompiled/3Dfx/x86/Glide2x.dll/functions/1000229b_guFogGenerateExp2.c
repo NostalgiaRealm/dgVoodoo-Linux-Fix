@@ -12,7 +12,7 @@ void guFogGenerateExp2(int param_1)
 
 {
                     /* 0x229b  114  _guFogGenerateExp2@8 */
-  FUN_10004b4e(param_1);
+  FUN_10004b91(param_1);
   return;
 }
 

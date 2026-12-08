@@ -12,8 +12,8 @@ void _grTexLodBiasValue_8(int param_1,float param_2)
   
                     /* 0x2244  98  _grTexLodBiasValue@8
                        0x2244  259  grTexLodBiasValue */
-  puVar1 = FUN_180015384();
-  FUN_1800178fc((longlong)puVar1,param_1,param_2);
+  puVar1 = FUN_1800153c4();
+  FUN_180017934((longlong)puVar1,param_1,param_2);
   return;
 }
 

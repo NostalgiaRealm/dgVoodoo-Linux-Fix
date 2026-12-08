@@ -1,14 +1,38 @@
 /*
  * FUN_1800608b0 at 1800608b0
- * undefined __cdecl FUN_1800608b0(uint * param_1)
- * Address ranges: 1800608b0-1800608b7
+ * ulonglong __cdecl FUN_1800608b0(uint * param_1, int param_2)
+ * Address ranges: 1800608b0-1800608eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1800608b0(uint *param_1)
+ulonglong FUN_1800608b0(uint *param_1,int param_2)
 
 {
-  FUN_1800607a0(param_1,1);
-  return;
+  char cVar1;
+  bool bVar2;
+  uint uVar3;
+  ulonglong uVar4;
+  
+  if ((DAT_18006b840 & 1) != 0) {
+    LOAcquire();
+    uVar3 = *param_1;
+    *param_1 = uVar3 + param_2;
+    LORelease();
+    return (ulonglong)(uVar3 + param_2);
+  }
+  if (DAT_18006b840 != 0) {
+    do {
+      uVar3 = *param_1;
+      cVar1 = '\x01';
+      bVar2 = (bool)ExclusiveMonitorPass(param_1,0x10);
+      if (bVar2) {
+        *param_1 = uVar3 + param_2;
+        cVar1 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar1 != '\0');
+    return (ulonglong)(uVar3 + param_2);
+  }
+  uVar4 = FUN_180060a30();
+  return uVar4;
 }
 

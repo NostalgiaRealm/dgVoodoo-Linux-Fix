@@ -16,13 +16,13 @@ void grDrawVertexArrayContiguous
   undefined *puVar2;
   
                     /* 0x137f  32  _grDrawVertexArrayContiguous@16 */
-  puVar2 = FUN_1000504c();
+  puVar2 = FUN_1000508f();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();
-    FUN_1000732c(*(int *)(puVar2 + 0xc));
+    FUN_1000736f(*(int *)(puVar2 + 0xc));
     (**(code **)(**(int **)(puVar2 + 0xc) + 0x118))
               ((*(int **)(puVar2 + 0xc))[0xa5],param_1,param_2,param_3,param_4);
     LOCK();

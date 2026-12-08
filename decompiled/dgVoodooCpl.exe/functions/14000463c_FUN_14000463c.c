@@ -26,48 +26,48 @@ void FUN_14000463c(longlong param_1)
   byte local_428 [1024];
   undefined7 uVar5;
   
-  iVar2 = FUN_14000e460(param_1,0x3f6);
+  iVar2 = FUN_14000e690(param_1,0x3f6);
   if (iVar2 == -1) {
-    FUN_14002511c(local_828,0,0x100);
-    FUN_14000e1c0(param_1,0x3f6,(LPARAM)local_828,0x100);
+    FUN_1400253cc(local_828,0,0x100);
+    FUN_14000e3f0(param_1,0x3f6,(LPARAM)local_828,0x100);
     local_res18[0] = 0xffffffff;
-    iVar2 = FUN_1400242b4(local_828,(byte *)" %d %c",local_res18,local_res10);
+    iVar2 = FUN_140024564(local_828,(byte *)" %d %c",local_res18,local_res10);
     if ((((iVar2 == 1) ||
-         (iVar2 = FUN_1400242b4(local_828,(byte *)" 0x%x %c",local_res18,local_res10), iVar2 == 1))
-        || (iVar2 = FUN_1400242b4(local_828,(byte *)" 0X%x %c",local_res18,local_res10), iVar2 == 1)
+         (iVar2 = FUN_140024564(local_828,(byte *)" 0x%x %c",local_res18,local_res10), iVar2 == 1))
+        || (iVar2 = FUN_140024564(local_828,(byte *)" 0X%x %c",local_res18,local_res10), iVar2 == 1)
         ) || (local_828[0] == 0)) {
       *(undefined4 *)(*(longlong *)(param_1 + 0x88) + 0xfb) = local_res18[0];
     }
   }
   local_res18[0] = 0xffffffff;
-  FUN_14000e1c0(param_1,0x416,(LPARAM)local_828,0x100);
-  iVar2 = FUN_1400242b4(local_828,(byte *)" 0x%x %c",local_res18,local_res10);
+  FUN_14000e3f0(param_1,0x416,(LPARAM)local_828,0x100);
+  iVar2 = FUN_140024564(local_828,(byte *)" 0x%x %c",local_res18,local_res10);
   if (((iVar2 == 1) ||
-      (iVar2 = FUN_1400242b4(local_828,(byte *)" 0X%x %c",local_res18,local_res10), iVar2 == 1)) ||
-     ((iVar2 = FUN_1400242b4(local_828,(byte *)" %d %c",local_res18,local_res10), iVar2 == 1 ||
+      (iVar2 = FUN_140024564(local_828,(byte *)" 0X%x %c",local_res18,local_res10), iVar2 == 1)) ||
+     ((iVar2 = FUN_140024564(local_828,(byte *)" %d %c",local_res18,local_res10), iVar2 == 1 ||
       (local_828[0] == 0)))) {
     *(undefined4 *)(*(longlong *)(param_1 + 0x88) + 0xff) = local_res18[0];
   }
   local_res18[0] = 0xffffffff;
-  FUN_14000e1c0(param_1,0x417,(LPARAM)local_828,0x100);
-  iVar2 = FUN_1400242b4(local_828,(byte *)" 0x%x %c",local_res18,local_res10);
+  FUN_14000e3f0(param_1,0x417,(LPARAM)local_828,0x100);
+  iVar2 = FUN_140024564(local_828,(byte *)" 0x%x %c",local_res18,local_res10);
   if (((iVar2 == 1) ||
-      (iVar2 = FUN_1400242b4(local_828,(byte *)" 0X%x %c",local_res18,local_res10), iVar2 == 1)) ||
-     ((iVar2 = FUN_1400242b4(local_828,(byte *)" %d %c",local_res18,local_res10), iVar2 == 1 ||
+      (iVar2 = FUN_140024564(local_828,(byte *)" 0X%x %c",local_res18,local_res10), iVar2 == 1)) ||
+     ((iVar2 = FUN_140024564(local_828,(byte *)" %d %c",local_res18,local_res10), iVar2 == 1 ||
       (local_828[0] == 0)))) {
     *(undefined4 *)(*(longlong *)(param_1 + 0x88) + 0x103) = local_res18[0];
   }
   local_res18[0] = 0xffffffff;
-  FUN_14000e1c0(param_1,0x418,(LPARAM)local_828,0x100);
-  iVar2 = FUN_1400242b4(local_828,(byte *)" 0x%x %c",local_res18,local_res10);
+  FUN_14000e3f0(param_1,0x418,(LPARAM)local_828,0x100);
+  iVar2 = FUN_140024564(local_828,(byte *)" 0x%x %c",local_res18,local_res10);
   if ((((iVar2 == 1) ||
-       (iVar2 = FUN_1400242b4(local_828,(byte *)" 0X%x %c",local_res18,local_res10), iVar2 == 1)) ||
-      (iVar2 = FUN_1400242b4(local_828,(byte *)" %d %c",local_res18,local_res10), iVar2 == 1)) ||
+       (iVar2 = FUN_140024564(local_828,(byte *)" 0X%x %c",local_res18,local_res10), iVar2 == 1)) ||
+      (iVar2 = FUN_140024564(local_828,(byte *)" %d %c",local_res18,local_res10), iVar2 == 1)) ||
      (local_828[0] == 0)) {
     *(undefined4 *)(*(longlong *)(param_1 + 0x88) + 0x107) = local_res18[0];
   }
   lVar4 = param_1;
-  FUN_14000e1c0(param_1,0x415,(LPARAM)local_428,0x400);
+  FUN_14000e3f0(param_1,0x415,(LPARAM)local_428,0x400);
   pbVar7 = local_428;
   uVar11 = 0;
   uVar9 = 0;
@@ -108,12 +108,12 @@ void FUN_14000463c(longlong param_1)
     *(undefined8 *)(lVar4 + 0x10b + uVar10 * 0xc) = 0;
     *(undefined4 *)(lVar4 + 0x113 + uVar10 * 0xc) = 0;
   }
-  iVar2 = FUN_14000e460(param_1,0x41c);
+  iVar2 = FUN_14000e690(param_1,0x41c);
   if (iVar2 == -1) {
-    FUN_14002511c(local_828,0,0x100);
-    FUN_14000e1c0(param_1,0x41c,(LPARAM)local_828,0x100);
+    FUN_1400253cc(local_828,0,0x100);
+    FUN_14000e3f0(param_1,0x41c,(LPARAM)local_828,0x100);
     local_res18[0] = 0;
-    iVar2 = FUN_1400242b4(local_828,(byte *)" %d %c",local_res18,local_res10);
+    iVar2 = FUN_140024564(local_828,(byte *)" %d %c",local_res18,local_res10);
     if (iVar2 == 1) {
       *(undefined4 *)(*(longlong *)(param_1 + 0x88) + 0x1d3) = local_res18[0];
     }

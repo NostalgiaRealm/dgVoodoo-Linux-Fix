@@ -18,7 +18,7 @@ void FUN_1800015c0(void)
     uVar1 = id_aa64isar0_el1;
     bVar2 = 1 < (uVar1 >> 0x14 & 0xf);
   }
-  DAT_18024d8a0 = bVar2 | 0x80000000;
+  DAT_18024d8b0 = bVar2 | 0x80000000;
                     /* WARNING: Could not recover jumptable at 0x0001800015f4. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*UNRECOVERED_JUMPTABLE)();

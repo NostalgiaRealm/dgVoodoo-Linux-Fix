@@ -19,7 +19,7 @@ undefined4 * __thiscall FUN_10001771(void *this,undefined4 *param_1)
   iVar3 = *(int *)((int)this + -0x18);
   *param_1 = uVar2;
   param_1[3] = (uint)uVar1;
-  param_1[4] = *(undefined4 *)(&DAT_100d1648 + iVar3 * 4);
+  param_1[4] = *(undefined4 *)(&DAT_100d2648 + iVar3 * 4);
   return param_1;
 }
 

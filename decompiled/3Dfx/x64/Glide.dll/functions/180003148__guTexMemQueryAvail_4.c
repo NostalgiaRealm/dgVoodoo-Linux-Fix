@@ -13,14 +13,14 @@ int _guTexMemQueryAvail_4(int param_1)
   
                     /* 0x3148  139  _guTexMemQueryAvail@4
                        0x3148  300  guTexMemQueryAvail */
-  puVar2 = FUN_180015384();
+  puVar2 = FUN_1800153c4();
   iVar1 = 0;
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;
     UNLOCK();
     if (param_1 < *(int *)(*(longlong *)(puVar2 + 0x30) + 0x833)) {
-      iVar1 = FUN_18001706c((longlong)puVar2,param_1);
+      iVar1 = FUN_1800170a4((longlong)puVar2,param_1);
       iVar1 = iVar1 - *(int *)(puVar2 + (longlong)param_1 * 4 + 0xac);
     }
     LOCK();

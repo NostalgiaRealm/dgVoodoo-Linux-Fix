@@ -16,7 +16,7 @@ int _guTexMemQueryAvail_4_native(ulonglong param_1)
   int iVar6;
   int extraout_w1;
   
-  iVar5 = FUN_1001beb0(param_1,param_1 & 0xffffffff);
+  iVar5 = FUN_1001bf40(param_1,param_1 & 0xffffffff);
   iVar6 = 0;
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);
@@ -31,7 +31,7 @@ int _guTexMemQueryAvail_4_native(ulonglong param_1)
     DataMemoryBarrier(2,3);
     if (extraout_w1 < *(int *)(*(int *)(iVar5 + 0x1c) + 0x797)) {
       iVar2 = *(int *)(iVar5 + extraout_w1 * 4 + 100);
-      iVar6 = FUN_1001e690(iVar5,extraout_w1);
+      iVar6 = FUN_1001e720(iVar5,extraout_w1);
       iVar6 = iVar6 - iVar2;
     }
     do {

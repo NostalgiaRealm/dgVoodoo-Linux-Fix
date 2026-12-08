@@ -13,7 +13,7 @@ void _grTexDownloadTable_8(uint param_1,undefined8 *param_2)
   
                     /* 0x28e0  78  _grTexDownloadTable@8
                        0x28e0  178  grTexDownloadTable */
-  pWVar1 = (WNDPROC)FUN_1800069ac();
+  pWVar1 = (WNDPROC)FUN_1800069e8();
   if (pWVar1[100] != (WNDPROC)0x0) {
     LOCK();
     *(int *)(pWVar1 + 0x60) = *(int *)(pWVar1 + 0x60) + 1;
@@ -21,7 +21,7 @@ void _grTexDownloadTable_8(uint param_1,undefined8 *param_2)
     iVar2 = 0;
     if (0 < *(int *)(*(longlong *)(pWVar1 + 0x30) + 0x833)) {
       do {
-        FUN_180008d60(pWVar1,iVar2,param_1,param_2);
+        FUN_180008d94(pWVar1,iVar2,param_1,param_2);
         iVar2 = iVar2 + 1;
       } while (iVar2 < *(int *)(*(longlong *)(pWVar1 + 0x30) + 0x833));
     }

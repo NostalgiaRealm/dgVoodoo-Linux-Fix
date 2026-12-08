@@ -35,7 +35,7 @@ void _grBufferSwap_4_native(int param_1)
   undefined4 uStack_454;
   undefined1 auStack_440 [1024];
   
-  iVar10 = FUN_1001beb0();
+  iVar10 = FUN_1001bf40();
   if (*(char *)(iVar10 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar10 + 0x38);
     do {
@@ -53,7 +53,7 @@ void _grBufferSwap_4_native(int param_1)
       if ((*(char *)(iVar11 + 0x971) == '\0') &&
          ((iVar13 = *(int *)(*(int *)(iVar10 + 0xc) + 0x94), iVar13 != 0 ||
           (((*(int *)(iVar11 + 0xd4) != 0 &&
-            (piVar6 = (int *)(*(int *)(iVar11 + 0xd0) + *(int *)(iVar11 + 0xd4) * 0x48 + -0x48),
+            (piVar6 = (int *)(*(int *)(iVar11 + 0xd0) + *(int *)(iVar11 + 0xd4) * 0x58 + -0x58),
             piVar6 != (int *)0x0)) && (iVar13 = *piVar6, iVar13 != 0)))))) {
         iVar11 = (*(code *)PTR_FUN_1009d1c0)(auStack_460,iVar13,0x400,0x7fff,1);
         while (iVar11 != 0) {
@@ -68,7 +68,7 @@ void _grBufferSwap_4_native(int param_1)
       }
       iVar11 = *(int *)(*piVar2 + 0xd4);
       if ((iVar11 != 0) &&
-         (puVar7 = (undefined4 *)(*(int *)(*piVar2 + 0xd0) + iVar11 * 0x48 + -0x48),
+         (puVar7 = (undefined4 *)(*(int *)(*piVar2 + 0xd0) + iVar11 * 0x58 + -0x58),
          puVar7 != (undefined4 *)0x0)) {
         (*(code *)PTR_FUN_1009d1dc)(*puVar7,0x402,0x44454745,0x45474544);
       }
@@ -94,20 +94,20 @@ void _grBufferSwap_4_native(int param_1)
       (*pcVar9)();
       iVar11 = (*extraout_w11_01)(&local_470,&iStack_46c,&local_468,&uStack_464);
       if (iVar11 != 0) {
-        FUN_1001d1d8(iVar10,auStack_440);
-        FUN_1001e198(iVar10,3,8,1,1,0);
-        FUN_1001dff8(iVar10,3,8,1,1,0,0);
-        FUN_1001dc78(iVar10,1,5,4,0);
-        FUN_1001db00(iVar10,0);
-        FUN_1001ddb0(iVar10,7);
-        FUN_1001e5d8(iVar10,0);
-        FUN_1001e308(iVar10,1,0);
-        FUN_1001e3f0(iVar10,2);
-        FUN_1001df30(iVar10,0);
-        FUN_1001de70(iVar10,1);
-        FUN_1001d5f0(iVar10,0);
-        FUN_1001d538(iVar10,0x40);
-        FUN_1001e4a8(iVar10,0,0,*(undefined4 *)(*piVar6 + 0x98),*(undefined4 *)(*piVar6 + 0x9c));
+        FUN_1001d268(iVar10,auStack_440);
+        FUN_1001e228(iVar10,3,8,1,1,0);
+        FUN_1001e088(iVar10,3,8,1,1,0,0);
+        FUN_1001dd08(iVar10,1,5,4,0);
+        FUN_1001db90(iVar10,0);
+        FUN_1001de40(iVar10,7);
+        FUN_1001e668(iVar10,0);
+        FUN_1001e398(iVar10,1,0);
+        FUN_1001e480(iVar10,2);
+        FUN_1001dfc0(iVar10,0);
+        FUN_1001df00(iVar10,1);
+        FUN_1001d680(iVar10,0);
+        FUN_1001d5c8(iVar10,0x40);
+        FUN_1001e538(iVar10,0,0,*(undefined4 *)(*piVar6 + 0x98),*(undefined4 *)(*piVar6 + 0x9c));
         iVar3 = *piVar6;
         iVar8 = *(int *)(iVar3 + 0x98) - local_470;
         iVar13 = *(int *)(iVar3 + 0x9c) - iStack_46c;
@@ -117,9 +117,9 @@ void _grBufferSwap_4_native(int param_1)
         if (iVar8 < 1) {
           iVar8 = 0;
         }
-        FUN_1001d858(iVar10,*(undefined1 *)(iVar3 + 0xe0),iVar8,iVar13,uStack_464,local_470,
+        FUN_1001d8e8(iVar10,*(undefined1 *)(iVar3 + 0xe0),iVar8,iVar13,uStack_464,local_470,
                      iStack_46c,local_468,iVar11);
-        FUN_1001d290(iVar10,auStack_440,0);
+        FUN_1001d320(iVar10,auStack_440,0);
       }
     }
     if (4 < param_1) {

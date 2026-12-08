@@ -1,7 +1,7 @@
 /*
  * FUN_1800041ec at 1800041ec
  * ulonglong __fastcall FUN_1800041ec(longlong param_1, HWND param_2, ulonglong param_3, WPARAM param_4, HWND param_5)
- * Address ranges: 1800041ec-1800046d3
+ * Address ranges: 1800041ec-1800046cf
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -152,7 +152,7 @@ ulonglong FUN_1800041ec(longlong param_1,HWND param_2,ulonglong param_3,WPARAM p
     {
       hTargetProcessHandle = OpenProcess(0x40,0,(DWORD)param_4);
       hSourceHandle = *(HANDLE *)(param_1 + 0x3c0);
-      goto LAB_1800044f7;
+      goto LAB_1800044f3;
     }
   }
   else {
@@ -164,9 +164,9 @@ ulonglong FUN_1800041ec(longlong param_1,HWND param_2,ulonglong param_3,WPARAM p
         if (*(DWORD *)(param_1 + 0x3b8) != local_res18[0]) {
           return 0;
         }
-        FUN_180060700(local_440,*(undefined8 *)(param_1 + 0x3c8));
-        FUN_18003c828((undefined8 *)(param_1 + 0x800),local_440,uVar11);
-        FUN_180060820(local_440);
+        FUN_180060840(local_440,*(undefined8 *)(param_1 + 0x3c8));
+        FUN_18003c8a8((undefined8 *)(param_1 + 0x800),local_440,uVar11);
+        FUN_180060960(local_440);
       }
       else if (Msg == 0x406) {
         if (*(HWND *)(param_1 + 0x3b0) != param_5) {
@@ -176,7 +176,7 @@ ulonglong FUN_1800041ec(longlong param_1,HWND param_2,ulonglong param_3,WPARAM p
           return 0;
         }
         EnterCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x388));
-        FUN_180034488((int *)(param_1 + 0x5dc),*(undefined8 *)(param_1 + 0x3c0));
+        FUN_180034508((int *)(param_1 + 0x5dc),*(undefined8 *)(param_1 + 0x3c0));
         *(undefined1 *)(param_1 + 0x7e9) = 1;
         LeaveCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x388));
       }
@@ -190,14 +190,14 @@ ulonglong FUN_1800041ec(longlong param_1,HWND param_2,ulonglong param_3,WPARAM p
           uVar11 = 0;
           do {
             cVar8 = (**(code **)(**(longlong **)
-                                   (*(longlong *)(param_1 + 0x130) + 0x10 + uVar11 * 0x60) + 8))();
-            if (cVar8 != '\0') goto LAB_18000437d;
+                                   (*(longlong *)(param_1 + 0x130) + 0x10 + uVar11 * 0x70) + 8))();
+            if (cVar8 != '\0') goto LAB_18000437b;
             uVar14 = (int)uVar11 + 1;
             uVar11 = (ulonglong)uVar14;
           } while (uVar14 < *(uint *)(param_1 + 0x138));
           uVar11 = 0;
-LAB_18000437d:
-          plVar1 = *(longlong **)(uVar11 * 0x60 + 0x10 + *(longlong *)(param_1 + 0x130));
+LAB_18000437b:
+          plVar1 = *(longlong **)(uVar11 * 0x70 + 0x10 + *(longlong *)(param_1 + 0x130));
           (**(code **)(*plVar1 + 0x18))(plVar1,&local_428,0x200);
         }
         SetWindowTextW(param_2,&local_428);
@@ -267,7 +267,7 @@ LAB_18000437d:
     {
       hTargetProcessHandle = OpenProcess(0x40,0,(DWORD)param_4);
       hSourceHandle = *(HANDLE *)(param_1 + 0x3c8);
-LAB_1800044f7:
+LAB_1800044f3:
       local_448 = (HANDLE)0x0;
       hSourceProcessHandle = GetCurrentProcess();
       DuplicateHandle(hSourceProcessHandle,hSourceHandle,hTargetProcessHandle,&local_448,0,0,2);

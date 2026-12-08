@@ -18,10 +18,10 @@ void FUN_1007dd4c(void)
   if (-1 < in_w5) {
     (*DAT_10093020)();
   }
-  _grBufferSwap_4_native(unaff_w28[1]);
+  _grAADrawPolygonVertexList_8_native(unaff_w28[1],unaff_w28[2]);
                     /* WARNING: Could not recover jumptable at 0x1007dd7c. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(8);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(0xc);
   return;
 }
 

@@ -18,7 +18,7 @@ bool grLfbLock(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefine
   bool bVar4;
   
                     /* 0x1f69  52  _grLfbLock@24 */
-  puVar3 = FUN_10012760();
+  puVar3 = FUN_100127a0();
   bVar4 = false;
   if (puVar3[0x3c] != '\0') {
     piVar1 = (int *)(puVar3 + 0x38);

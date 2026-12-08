@@ -15,13 +15,13 @@ void grDrawVertexArray(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   undefined *puVar2;
   
                     /* 0x133c  31  _grDrawVertexArray@12 */
-  puVar2 = FUN_1000504c();
+  puVar2 = FUN_1000508f();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();
-    FUN_1000732c(*(int *)(puVar2 + 0xc));
+    FUN_1000736f(*(int *)(puVar2 + 0xc));
     (**(code **)(**(int **)(puVar2 + 0xc) + 0x114))
               ((*(int **)(puVar2 + 0xc))[0xa5],param_1,param_2,param_3);
     LOCK();

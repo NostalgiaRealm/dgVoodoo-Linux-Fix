@@ -1,39 +1,29 @@
 /*
  * FUN_18000a370 at 18000a370
- * undefined4 __cdecl FUN_18000a370(longlong param_1, byte * param_2)
+ * undefined8 __cdecl FUN_18000a370(undefined8 param_1, HMODULE param_2, LPCWSTR param_3, LPCWSTR param_4, undefined8 * param_5)
  * Address ranges: 18000a370-18000a377
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_18000a370(longlong param_1,byte *param_2)
+undefined8
+FUN_18000a370(undefined8 param_1,HMODULE param_2,LPCWSTR param_3,LPCWSTR param_4,undefined8 *param_5
+             )
 
 {
-  int iVar1;
-  undefined4 uVar2;
+  DWORD DVar1;
+  HRSRC hResInfo;
+  HGLOBAL hResData;
+  undefined8 *puVar2;
   
-  iVar1 = FUN_180061160(param_2,&DAT_180062440,0x10);
-  if (iVar1 == 0) {
-    uVar2 = *(undefined4 *)(param_1 + 0x30);
-  }
-  else {
-    iVar1 = FUN_180061160(param_2,&DAT_180062450,0x10);
-    if (iVar1 == 0) {
-      uVar2 = *(undefined4 *)(param_1 + 0x40);
-    }
-    else {
-      iVar1 = FUN_180061160(param_2,&DAT_180062460,0x10);
-      if (iVar1 == 0) {
-        uVar2 = *(undefined4 *)(param_1 + 0x50);
-      }
-      else {
-        uVar2 = 0;
-        iVar1 = FUN_180061160(param_2,&DAT_180062470,0x10);
-        if (iVar1 == 0) {
-          uVar2 = *(undefined4 *)(param_1 + 0x60);
-        }
-      }
+  hResInfo = FindResourceW(param_2,param_3,param_4);
+  if (hResInfo != (HRSRC)0x0) {
+    DVar1 = SizeofResource(param_2,hResInfo);
+    if (((DVar1 != 0) && (hResData = LoadResource(param_2,hResInfo), hResData != (HGLOBAL)0x0)) &&
+       (puVar2 = LockResource(hResData), puVar2 != (undefined8 *)0x0)) {
+      thunk_FUN_180001218(param_5,puVar2,(ulonglong)DVar1);
+      return 1;
     }
   }
-  return uVar2;
+  return 0;
 }
 

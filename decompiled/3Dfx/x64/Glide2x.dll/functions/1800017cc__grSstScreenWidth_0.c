@@ -13,7 +13,7 @@ int _grSstScreenWidth_0(void)
   
                     /* 0x17cc  75  _grSstScreenWidth@0
                        0x17cc  232  grSstScreenWidth */
-  puVar2 = FUN_180015044();
+  puVar2 = FUN_180015084();
   if (puVar2[100] != '\0') {
     return *(int *)(*(longlong *)(puVar2 + 0x18) + 0xa8);
   }

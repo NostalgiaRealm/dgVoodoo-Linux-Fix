@@ -8,7 +8,7 @@
 int * __fastcall FUN_10013705(int *param_1)
 
 {
-  FUN_1005c9cc(param_1,0,0x40);
+  FUN_1005cb8c(param_1,0,0x40);
   param_1[0xf] = 0x3f800000;
   param_1[10] = 0x3f800000;
   param_1[5] = 0x3f800000;

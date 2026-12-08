@@ -17,12 +17,12 @@ undefined8 _gu3dfLoad_8(LPCSTR param_1,uint *param_2)
   
                     /* 0x34c8  105  _gu3dfLoad@8
                        0x34c8  262  gu3dfLoad */
-  FUN_18005d380(local_28,param_1,'\0');
-  iVar2 = FUN_180005e7c(local_28,param_2);
+  FUN_18005d430(local_28,param_1,'\0');
+  iVar2 = FUN_180005eb8(local_28,param_2);
   if (iVar2 != 0) {
-    FUN_18005d5c0((longlong)local_28,iVar2,0,(DWORD *)0x0);
+    FUN_18005d670((longlong)local_28,iVar2,0,(DWORD *)0x0);
     local_res18[0] = 0;
-    FUN_18005d540((longlong)local_28,param_2[0x108],*(LPVOID *)(param_2 + 0x106),local_res18);
+    FUN_18005d5f0((longlong)local_28,param_2[0x108],*(LPVOID *)(param_2 + 0x106),local_res18);
     if ((int)(param_2[0x108] - 7) <= (int)local_res18[0]) {
       uVar3 = param_2[5];
       if ((((uVar3 == 8) || (uVar3 == 9)) || (uVar3 == 10)) ||
@@ -41,11 +41,11 @@ undefined8 _gu3dfLoad_8(LPCSTR param_1,uint *param_2)
           } while (uVar3 < param_2[0x108] >> 2);
         }
       }
-      FUN_18005d480(local_28);
+      FUN_18005d530(local_28);
       return 1;
     }
   }
-  FUN_18005d480(local_28);
+  FUN_18005d530(local_28);
   return 0;
 }
 

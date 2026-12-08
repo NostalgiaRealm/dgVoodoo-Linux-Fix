@@ -17,7 +17,7 @@ void _grTriStats_8(undefined4 *param_1,undefined4 *param_2)
   puVar2 = param_2;
                     /* 0x190c  107  _grTriStats@8
                        0x190c  268  grTriStats */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   *param_1 = 0;
   *puVar2 = 0;
   if (puVar1[100] != '\0') {

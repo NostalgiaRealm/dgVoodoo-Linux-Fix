@@ -9,7 +9,7 @@ void __fastcall FUN_10001667(undefined4 *param_1)
 
 {
   if ((*(byte *)(param_1 + 6) & 1) == 0) {
-    thunk_FUN_100cfd6c((int *)param_1[4]);
+    thunk_FUN_100d019c((int *)param_1[4]);
   }
   else {
     (**(code **)(*(int *)param_1[4] + 8))();

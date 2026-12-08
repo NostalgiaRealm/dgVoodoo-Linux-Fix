@@ -58,7 +58,7 @@ void FUN_10122370(void)
 void DebugSetMute(void)
 
 {
-  func_0x100b04d0();
+  func_0x100b03f0();
   return;
 }
 
@@ -74,7 +74,7 @@ void DebugSetMute(void)
 void Direct3DCreate8(void)
 
 {
-  func_0x100afd10();
+  func_0x100afc30();
   return;
 }
 
@@ -90,7 +90,7 @@ void Direct3DCreate8(void)
 void ValidatePixelShader(void)
 
 {
-  func_0x100b0540();
+  func_0x100b0460();
   return;
 }
 
@@ -106,7 +106,7 @@ void ValidatePixelShader(void)
 void ValidateVertexShader(void)
 
 {
-  func_0x100b0650();
+  func_0x100b0570();
   return;
 }
 

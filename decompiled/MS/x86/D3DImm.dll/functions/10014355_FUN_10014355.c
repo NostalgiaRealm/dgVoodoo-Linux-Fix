@@ -29,7 +29,7 @@ uint __fastcall FUN_10014355(int param_1)
   uint local_c;
   byte local_5;
   
-  pWVar6 = FUN_1005104f(DAT_1006bbd4,&PTR_s_DGD3D11ROOT_10061c50);
+  pWVar6 = FUN_1005114e(DAT_1006cbd4,&PTR_s_DGD3D11ROOT_10062c50);
   *(WNDPROC *)(param_1 + 0x130) = pWVar6;
   uVar7 = 0;
   if (pWVar6 != (WNDPROC)0x0) {
@@ -38,37 +38,37 @@ uint __fastcall FUN_10014355(int param_1)
     if ((char)uVar7 != '\0') {
       this = *(void **)(param_1 + 0x130);
       iVar2 = *(int *)(*(int *)(param_1 + 0x134) * 0x1510 + 0x520 + (int)this);
-      puVar8 = &DAT_100610e8;
+      puVar8 = &DAT_100620e8;
       if (iVar2 != 0xa000) {
-        puVar8 = &DAT_100610ac;
+        puVar8 = &DAT_100620ac;
       }
-      bVar4 = FUN_1004f630(this,*(int *)(param_1 + 0x134),this,this,(int)puVar8,
+      bVar4 = FUN_1004f72f(this,*(int *)(param_1 + 0x134),this,this,(int)puVar8,
                            (int *)(param_1 + 0x6c));
       if (bVar4) {
-        puVar12 = (undefined2 *)&DAT_10061090;
+        puVar12 = (undefined2 *)&DAT_10062090;
         if (iVar2 < 0xb000) {
-          puVar12 = &DAT_10061074;
+          puVar12 = &DAT_10062074;
         }
-        bVar4 = FUN_1004f812(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),extraout_ECX,
+        bVar4 = FUN_1004f911(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),extraout_ECX,
                              extraout_ECX,(int)puVar12,(int *)(param_1 + 0xe4));
         uVar11 = extraout_ECX_00;
         if (bVar4) {
-          cVar5 = FUN_1004f718(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134));
+          cVar5 = FUN_1004f817(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134));
           uVar11 = extraout_ECX_01;
           if (cVar5 != '\0') {
             uVar11 = CONCAT31((int3)((uint)extraout_ECX_01 >> 8),1);
             local_5 = 1;
             local_c = 0;
             do {
-              pHVar3 = DAT_1006bbd4;
+              pHVar3 = DAT_1006cbd4;
               uVar1 = puVar12[local_c];
               if (uVar1 == 0) {
                 *(undefined4 *)(param_1 + 4 + local_c * 4) = 0;
                 *(undefined4 *)(param_1 + 0x38 + local_c * 4) = 0;
               }
               else {
-                DVar9 = FUN_1005c3a0(DAT_1006bbd4,(LPCWSTR)(uint)uVar1);
-                puVar10 = FUN_1005c3d0(pHVar3,(LPCWSTR)(uint)uVar1);
+                DVar9 = FUN_1005c560(DAT_1006cbd4,(LPCWSTR)(uint)uVar1);
+                puVar10 = FUN_1005c590(pHVar3,(LPCWSTR)(uint)uVar1);
                 if (puVar10 == (undefined4 *)0x0) {
                   DVar9 = 0;
                 }
@@ -84,18 +84,18 @@ uint __fastcall FUN_10014355(int param_1)
             if ((char)uVar11 != '\0') {
               return CONCAT31((int3)(local_c >> 8),1);
             }
-            FUN_1004f7df(uVar11,uVar11,(int *)(param_1 + 0x120),(int *)(param_1 + 0x11c));
+            FUN_1004f8de(uVar11,uVar11,(int *)(param_1 + 0x120),(int *)(param_1 + 0x11c));
             uVar11 = extraout_ECX_02;
           }
-          FUN_1004f8d0(uVar11,uVar11,param_1 + 0xe4);
+          FUN_1004f9cf(uVar11,uVar11,param_1 + 0xe4);
           uVar11 = extraout_ECX_03;
         }
-        FUN_1004f6ee(uVar11,uVar11,param_1 + 0x6c);
+        FUN_1004f7ed(uVar11,uVar11,param_1 + 0x6c);
       }
-      FUN_1004f9b0(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),*(int **)(param_1 + 0x124))
+      FUN_1004faaf(*(void **)(param_1 + 0x130),*(int *)(param_1 + 0x134),*(int **)(param_1 + 0x124))
       ;
     }
-    uVar7 = FUN_1004f60d(*(int **)(param_1 + 0x130));
+    uVar7 = FUN_1004f70c(*(int **)(param_1 + 0x130));
     *(undefined4 *)(param_1 + 0x130) = 0;
     *(undefined4 *)(param_1 + 0x138) = 0;
   }

@@ -1,6 +1,6 @@
 {
   "binary": "MS/arm64_chpe_x86/DDraw.dll",
-  "sha256": "e48e007fe9b4fc141fa42574acdf5733cca87761f7eb6eefd168e55f70d456c5",
+  "sha256": "a6ff78de7ae83d94a5ce27eed4e911560ec764a3032fd4e98cab7641fc1ab571",
   "resources": [
     {
       "type": "RT_CUSTOM",
@@ -1572,7 +1572,7 @@
       "file_offset": "0x127998",
       "size": 720,
       "code_page": 0,
-      "sha256": "0203b67a13d9b42c5ff46e98ffdb0315eea751888b48fa4dde27c6b7535d64ae",
+      "sha256": "07279f77ce8b6dd31b7653442b01cc3282e8ed144da07c5ae5dd6e979c9295e8",
       "file": "16__1__1038.bin"
     },
     {

@@ -18,7 +18,7 @@ void FUN_10081614(void)
   if (-1 < in_w5) {
     (*DAT_10097020)();
   }
-  _grBufferClear_12_native(unaff_w28[1],unaff_w28[2],unaff_w28[3]);
+  _grDrawVertexArray_12_native(unaff_w28[1],unaff_w28[2],unaff_w28[3]);
                     /* WARNING: Could not recover jumptable at 0x10081648. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*__hybrid_WowA64DispatchRetFunctionPointer)(0x10);

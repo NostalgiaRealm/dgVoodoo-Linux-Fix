@@ -15,13 +15,13 @@ void _grConstantColorValue_4(uint param_1)
                     /* 0x1ba0  25  _grConstantColorValue@4
                        0x1ba0  181  grConstantColorValue */
   uVar2 = (ulonglong)param_1;
-  puVar1 = FUN_180015044();
+  puVar1 = FUN_180015084();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;
     UNLOCK();
     plVar3 = *(longlong **)(puVar1 + 0x18);
-    uVar2 = FUN_18001e1d4((longlong)plVar3,uVar2);
+    uVar2 = FUN_18001e220((longlong)plVar3,uVar2);
     if ((int)uVar2 != *(int *)((longlong)plVar3 + 0xf6)) {
       (**(code **)(*plVar3 + 0x160))(plVar3,uVar2 & 0xffffffff);
       *(int *)(*(longlong *)(puVar1 + 0x18) + 0xf6) = (int)uVar2;

@@ -23,7 +23,7 @@ void __thiscall FUN_1001a11b(void *this,uint param_1,undefined4 *param_2,undefin
     else {
       iVar3 = iVar3 * 2;
     }
-    iVar1 = FUN_1005c789(iVar3 << 6);
+    iVar1 = FUN_1005c949(iVar3 << 6);
     if (iVar1 != 0) {
       uVar4 = 0;
       if (*(int *)((int)this + 8) != 0) {
@@ -38,7 +38,7 @@ void __thiscall FUN_1001a11b(void *this,uint param_1,undefined4 *param_2,undefin
           uVar4 = uVar4 + 1;
         } while (uVar4 < *(uint *)((int)this + 8));
       }
-      thunk_FUN_1005c76c(*(LPVOID *)this);
+      thunk_FUN_1005c92c(*(LPVOID *)this);
       *(int *)this = iVar1;
       *(int *)((int)this + 4) = iVar1;
       *(int *)((int)this + 0xc) = iVar3;

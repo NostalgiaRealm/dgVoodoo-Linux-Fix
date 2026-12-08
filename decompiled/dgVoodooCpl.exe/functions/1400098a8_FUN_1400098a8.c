@@ -66,7 +66,7 @@ undefined8 * FUN_1400098a8(undefined8 *param_1)
   *(undefined4 *)((longlong)param_1 + 0x1ef) = 0xffffffff;
   *(undefined4 *)((longlong)param_1 + 499) = 0x10100;
   *(undefined4 *)((longlong)param_1 + 0x1f7) = 0x10000;
-  FUN_14002511c((undefined1 *)((longlong)param_1 + 0x10b),0,0xc0);
+  FUN_1400253cc((undefined1 *)((longlong)param_1 + 0x10b),0,0xc0);
   *(undefined1 *)((longlong)param_1 + 0x20b) = 0;
   *(undefined4 *)((longlong)param_1 + 0x1fb) = 1;
   *(undefined4 *)((longlong)param_1 + 0x1ff) = 1;

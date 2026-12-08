@@ -17,7 +17,7 @@ void _grStencilMaskExt_4_native(char param_1)
   ulonglong uVar7;
   code *extraout_w11;
   
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -29,9 +29,9 @@ void _grStencilMaskExt_4_native(char param_1)
       }
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
-    uVar7 = FUN_1000b5c0(iVar4);
-    if (((((uVar7 & 1) != 0) && (uVar7 = FUN_1000af10(iVar4), (uVar7 & 1) != 0)) &&
-        (iVar5 = FUN_1000cd68(iVar4), iVar5 == 4)) &&
+    uVar7 = FUN_1000b658(iVar4);
+    if (((((uVar7 & 1) != 0) && (uVar7 = FUN_1000afa8(iVar4), (uVar7 & 1) != 0)) &&
+        (iVar5 = FUN_1000ce00(iVar4), iVar5 == 4)) &&
        (param_1 != *(char *)(*(int *)(iVar4 + 0xc) + 0xf7))) {
       uVar6 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
       (*extraout_w11)(uVar6,param_1);

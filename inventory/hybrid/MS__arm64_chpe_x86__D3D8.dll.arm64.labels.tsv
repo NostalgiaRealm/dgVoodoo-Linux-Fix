@@ -1,7 +1,7 @@
-100afd10	Direct3DCreate8_native
-100b04d0	DebugSetMute_native
-100b0540	ValidatePixelShader_native
-100b0650	ValidateVertexShader_native
+100afc30	Direct3DCreate8_native
+100b03f0	DebugSetMute_native
+100b0460	ValidatePixelShader_native
+100b0570	ValidateVertexShader_native
 10125000	DebugSetMute
 10125010	Direct3DCreate8
 10125020	ValidatePixelShader

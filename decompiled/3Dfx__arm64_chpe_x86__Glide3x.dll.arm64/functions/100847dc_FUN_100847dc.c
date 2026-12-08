@@ -18,7 +18,7 @@ void FUN_100847dc(undefined4 param_1)
   if (-1 < in_w5) {
     param_1 = (*DAT_10097020)();
   }
-  FUN_10019310(param_1,unaff_w28[1]);
+  FUN_10019260(param_1,unaff_w28[1]);
                     /* WARNING: Could not recover jumptable at 0x10084810. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*__hybrid_WowA64DispatchRetFunctionPointer)(8);

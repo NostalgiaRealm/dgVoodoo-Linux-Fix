@@ -69,13 +69,13 @@ float * FUN_10008ec8(float *param_1,int *param_2)
   param_1[0x11] = fVar3;
   param_1[0x12] = fVar8;
   param_1[0x13] = fVar1;
-  auVar6 = FUN_1005c722(fVar2 * 0.5);
+  auVar6 = FUN_1005c8e2(fVar2 * 0.5);
   fVar8 = (float)(float10)auVar6;
   param_1[0x18] = fVar8;
   param_1[0x19] = fVar8;
   param_1[0x1a] = fVar8;
   param_1[0x1b] = fVar8;
-  auVar6 = FUN_1005c722((float)param_2[0x18] * 0.5);
+  auVar6 = FUN_1005c8e2((float)param_2[0x18] * 0.5);
   fVar1 = (float)(float10)auVar6;
   fVar8 = fVar1 - fVar8;
   param_1[0x1c] = fVar1;

@@ -94,7 +94,7 @@ void FUN_18013b478(longlong param_1,int param_2,longlong param_3,longlong param_
   uVar8 = *(uint *)(lVar18 + 0x10);
   if (uVar8 == 0) {
 LAB_18013b69c:
-    (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180224000);
+    (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
     (*extraout_x11)(param_3,&local_50,uVar22);
     plVar20 = *(longlong **)(param_3 + 0x18);
     uVar16 = 0;
@@ -124,7 +124,7 @@ LAB_18013b69c:
         if (uVar17 != 0) {
           uVar8 = uVar17 << 1;
         }
-        lVar18 = FUN_1802229a8((ulonglong)uVar8 << 5);
+        lVar18 = FUN_180222c88((ulonglong)uVar8 << 5);
         if (lVar18 != 0) {
           uVar15 = 0;
           if ((int)plVar20[2] != 0) {
@@ -142,7 +142,7 @@ LAB_18013b69c:
               uVar15 = (ulonglong)uVar17;
             } while (uVar17 < *(uint *)(plVar20 + 2));
           }
-          FUN_1802229d8(*plVar20);
+          FUN_180222cb8(*plVar20);
           *plVar20 = lVar18;
           plVar20[1] = lVar18;
           *(uint *)((longlong)plVar20 + 0x14) = uVar8;
@@ -239,7 +239,7 @@ LAB_18013b8e4:
     if (param_4 != *(longlong *)(param_1 + 0xf718)) {
       iVar7 = 0;
     }
-    FUN_180137af0(param_1,uVar11 < param_8,uVar12 < param_9,iVar7);
+    FUN_180137ac0(param_1,uVar11 < param_8,uVar12 < param_9,iVar7);
     local_cc = param_6;
     if (param_4 == *(longlong *)(param_1 + 0xf718)) {
       local_cc = *(int *)(param_1 + 0x7c);
@@ -300,7 +300,7 @@ LAB_18013b8e4:
     *(byte *)(param_1 + 0xf688) = *(byte *)(param_1 + 0xf688) | bVar9;
     if (bVar9 != 0) {
       *(undefined1 *)(param_1 + 0x7662) = 0;
-      FUN_180164290();
+      FUN_180164360();
     }
   }
   return;

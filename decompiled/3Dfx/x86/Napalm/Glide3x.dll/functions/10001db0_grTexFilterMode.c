@@ -14,8 +14,8 @@ void grTexFilterMode(int param_1,uint param_2,uint param_3)
   undefined *this;
   
                     /* 0x1db0  102  _grTexFilterMode@12 */
-  this = FUN_10005411();
-  FUN_1000741a(this,param_1,param_2,param_3);
+  this = FUN_10005454();
+  FUN_1000745d(this,param_1,param_2,param_3);
   return;
 }
 

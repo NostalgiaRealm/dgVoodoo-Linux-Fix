@@ -23,14 +23,14 @@ void __thiscall FUN_100383e4(void *this,int *param_1)
     while (uVar4 != 0) {
       iVar3 = uVar4 * 0x74;
       uVar4 = uVar4 - 1;
-      if (*(int *)(*this_00 + -0x48 + iVar3) == *param_1) {
-        FUN_10039498(*(void **)this,*(uint *)(*this_00 + -4 + iVar3),FUN_100380d0,'\x01');
-        FUN_100388d6(this_00,uVar4);
+      if (*(int *)(*this_00 + -0x5c + iVar3) == *param_1) {
+        FUN_100396e8(*(void **)this,*(uint *)(*this_00 + -4 + iVar3),FUN_10038320,'\x01');
+        FUN_10038b26(this_00,uVar4);
         *(int *)((int)this + 0x18) = *(int *)((int)this + 0x18) + -1;
       }
     }
     if (this_00[1] == 0) {
-      FUN_100384c8((void *)((int)this + 0xc),(uint *)(iVar2 + 8 + iVar1 * 0x18));
+      FUN_10038718((void *)((int)this + 0xc),(uint *)(iVar2 + 8 + iVar1 * 0x18));
     }
   }
   return;

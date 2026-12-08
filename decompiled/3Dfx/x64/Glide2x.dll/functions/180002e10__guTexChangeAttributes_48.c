@@ -14,8 +14,8 @@ void _guTexChangeAttributes_48
   
                     /* 0x2e10  128  _guTexChangeAttributes@48
                        0x2e10  285  guTexChangeAttributes */
-  puVar1 = FUN_180015044();
-  FUN_180017b04((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,
+  puVar1 = FUN_180015084();
+  FUN_180017b3c((longlong)puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,
                 param_9,param_10,param_11,param_12);
   return;
 }

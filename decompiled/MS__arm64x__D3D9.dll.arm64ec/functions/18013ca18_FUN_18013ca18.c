@@ -28,7 +28,7 @@ void FUN_18013ca18(longlong param_1,undefined4 param_2,undefined8 param_3,longlo
     lVar4 = lVar4 + 1;
   } while (lVar4 != 4);
   if (*(longlong *)(param_1 + 0xf9d0) != 0) {
-    uVar3 = (*(code *)puVar2)(0x180224000);
+    uVar3 = (*(code *)puVar2)(0x180225000);
     (*extraout_x11_00)(uVar3,*(undefined4 *)(param_1 + 0xf9f8),*(undefined4 *)(param_1 + 0xf9fc),0);
   }
   local_48 = 0;
@@ -39,7 +39,7 @@ void FUN_18013ca18(longlong param_1,undefined4 param_2,undefined8 param_3,longlo
   if (param_4 != 0) {
     puVar1 = (undefined1 *)(param_4 + 0x1c);
   }
-  FUN_180168ce0(param_1,param_2,param_3,0,&local_48,param_5,0,param_6,1,0,*puVar1);
+  FUN_180168db0(param_1,param_2,param_3,0,&local_48,param_5,0,param_6,1,0,*puVar1);
   return;
 }
 

@@ -1,6 +1,6 @@
 {
   "binary": "3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
-  "sha256": "c1290149d935ab9d84295ee58904d6aa5f1e187c04d102b8b73158613c506fac",
+  "sha256": "5a22dcb1a7882932f9f45173fba69dff954b44b2b91f824f804ebb4babb92927",
   "resources": [
     {
       "type": "RT_CUSTOM",
@@ -1792,7 +1792,7 @@
       "file_offset": "0x13a658",
       "size": 936,
       "code_page": 0,
-      "sha256": "1f419b8d629c5d1f5b672c61bc2c15c5ba48ad8d39275f06ef6879ce2e477baa",
+      "sha256": "23b98d050fdf4aafcb7e097857f154220004c16a7f21a9e24ec273ab64bd66cf",
       "file": "16__1__1038.bin"
     },
     {

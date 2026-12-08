@@ -16,8 +16,8 @@ void grTexColorCombineExt
   undefined *this;
   
                     /* 0x23b4  94  _grTexColorCombineExt@44 */
-  this = FUN_10005411();
-  FUN_1000e1ca(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10
+  this = FUN_10005454();
+  FUN_1000e229(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10
                ,param_11);
   return;
 }

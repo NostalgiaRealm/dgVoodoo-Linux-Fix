@@ -1,0 +1,14 @@
+/*
+ * FUN_100678f0 at 100678f0
+ * undefined FUN_100678f0(void)
+ * Address ranges: 100678f0-100678ff
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined4 * FUN_100678f0(undefined8 param_1,undefined4 *param_2)
+
+{
+  *param_2 = 0;
+  return param_2;
+}
+

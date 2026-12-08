@@ -5,9 +5,9 @@ DirectDraw API front door. Useful roots are `DirectDrawCreate`, `DirectDrawCreat
 ## Identity
 
 - Machine/format: x86, PE32.
-- Preferred image base: `0x10000000`; entry RVA: `0x60cd4`.
-- Supplied SHA-256: `2ed78bef2eb5935f81a122d8cf5707516d5b6c65094c51b253b6569fadd96454`.
-- Prepared SHA-256: `2ed78bef2eb5935f81a122d8cf5707516d5b6c65094c51b253b6569fadd96454`.
+- Preferred image base: `0x10000000`; entry RVA: `0x60fe4`.
+- Supplied SHA-256: `7e7c4a8ece3f5e5067fc60f078c40bd0ad46839150f352e4741028d69e25f7d0`.
+- Prepared SHA-256: `7e7c4a8ece3f5e5067fc60f078c40bd0ad46839150f352e4741028d69e25f7d0`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../../../inventory/metadata/MS/x86/DDraw.dll.json).
 
@@ -17,7 +17,7 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [x86](../../../../decompiled/MS/x86/DDraw.dll/full_decompilation.c) | 1,936 | 1,936 | 0 | 3,123 | 1,562 |
+| [x86](../../../../decompiled/MS/x86/DDraw.dll/full_decompilation.c) | 1,941 | 1,941 | 0 | 3,132 | 1,794 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
 
@@ -33,11 +33,11 @@ The import table describes static imports only. Calls through `LoadLibrary*`/`Ge
 
 ## Supplied Wine-fix locations
 
-These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The historical patch manifest supplies the predicate locations, and the current verification checks the expected patched bytes.
+These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The patch manifest supplies the patched instruction locations, and the current verification checks the expected patched bytes.
 
 | Predicate RVA | Patched instruction RVA | Expected bytes | Decompiled entry |
 |---|---|---|---|
-| `0x4aa36` | `0x4aa81` | `b000` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/1004aa36_FUN_1004aa36.c) |
+| `0x4abe0` | `0x4ac2b` | `b000` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/1004abe0_FUN_1004abe0.c) |
 
 ## Export map
 
@@ -45,18 +45,18 @@ This table preserves the original PE export names and aliases. Links use the fun
 
 | Ordinal | Export | RVA | Function/view |
 |---:|---|---|---|
-| 1 | `AcquireDDThreadLock` | `0x28d8d` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028d8d_AcquireDDThreadLock.c) |
-| 2 | `CompleteCreateSysmemSurface` | `0x28e17` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028e17_CompleteCreateSysmemSurface.c) |
-| 3 | `D3DParseUnknownCommand` | `0x28e3d` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028e3d_D3DParseUnknownCommand.c) |
-| 4 | `DDInternalLock` | `0x28dcb` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028dcb_DDInternalLock.c) |
-| 5 | `DDInternalUnlock` | `0x28df1` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028df1_DDInternalUnlock.c) |
-| 6 | `DirectDrawCreate` | `0x28bd9` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028bd9_DirectDrawCreate.c) |
-| 7 | `DirectDrawCreateClipper` | `0x28c53` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028c53_DirectDrawCreateClipper.c) |
-| 8 | `DirectDrawCreateEx` | `0x28c08` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028c08_DirectDrawCreateEx.c) |
-| 9 | `DirectDrawEnumerateA` | `0x28d05` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028d05_DirectDrawEnumerateA.c) |
-| 10 | `DirectDrawEnumerateExA` | `0x28d17` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028d17_DirectDrawEnumerateExA.c) |
-| 11 | `DirectDrawEnumerateExW` | `0x28d56` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028d56_DirectDrawEnumerateExW.c) |
-| 12 | `DirectDrawEnumerateW` | `0x28d2d` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028d2d_DirectDrawEnumerateW.c) |
-| 13 | `DllCanUnloadNow` | `0x28e8a` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028e8a_DllCanUnloadNow.c) |
-| 14 | `DllGetClassObject` | `0x28e63` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028e63_DllGetClassObject.c) |
-| 15 | `ReleaseDDThreadLock` | `0x28dac` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028dac_ReleaseDDThreadLock.c) |
+| 1 | `AcquireDDThreadLock` | `0x28f07` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028f07_AcquireDDThreadLock.c) |
+| 2 | `CompleteCreateSysmemSurface` | `0x28f91` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028f91_CompleteCreateSysmemSurface.c) |
+| 3 | `D3DParseUnknownCommand` | `0x28fb7` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028fb7_D3DParseUnknownCommand.c) |
+| 4 | `DDInternalLock` | `0x28f45` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028f45_DDInternalLock.c) |
+| 5 | `DDInternalUnlock` | `0x28f6b` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028f6b_DDInternalUnlock.c) |
+| 6 | `DirectDrawCreate` | `0x28d53` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028d53_DirectDrawCreate.c) |
+| 7 | `DirectDrawCreateClipper` | `0x28dcd` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028dcd_DirectDrawCreateClipper.c) |
+| 8 | `DirectDrawCreateEx` | `0x28d82` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028d82_DirectDrawCreateEx.c) |
+| 9 | `DirectDrawEnumerateA` | `0x28e7f` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028e7f_DirectDrawEnumerateA.c) |
+| 10 | `DirectDrawEnumerateExA` | `0x28e91` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028e91_DirectDrawEnumerateExA.c) |
+| 11 | `DirectDrawEnumerateExW` | `0x28ed0` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028ed0_DirectDrawEnumerateExW.c) |
+| 12 | `DirectDrawEnumerateW` | `0x28ea7` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028ea7_DirectDrawEnumerateW.c) |
+| 13 | `DllCanUnloadNow` | `0x29004` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10029004_DllCanUnloadNow.c) |
+| 14 | `DllGetClassObject` | `0x28fdd` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028fdd_DllGetClassObject.c) |
+| 15 | `ReleaseDDThreadLock` | `0x28f26` | [x86](../../../../decompiled/MS/x86/DDraw.dll/functions/10028f26_ReleaseDDThreadLock.c) |

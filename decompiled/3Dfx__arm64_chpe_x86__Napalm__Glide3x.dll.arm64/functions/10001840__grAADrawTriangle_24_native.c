@@ -18,7 +18,7 @@ void _grAADrawTriangle_24_native
   undefined4 *extraout_w8;
   code *extraout_w11;
   
-  iVar4 = FUN_1000ae60();
+  iVar4 = FUN_1000aef8();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -30,7 +30,7 @@ void _grAADrawTriangle_24_native
       }
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
-    FUN_1000e758(*(undefined4 *)(iVar4 + 0xc));
+    FUN_1000e7f0(*(undefined4 *)(iVar4 + 0xc));
     uVar5 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
     (*extraout_w11)(uVar5,*extraout_w8,param_1,param_2,param_3,param_4 & 0xffffffff,
                     param_5 & 0xffffffff,param_6 & 0xffffffff);

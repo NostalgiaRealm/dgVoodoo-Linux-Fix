@@ -1,39 +1,30 @@
 /*
  * FUN_100318f0 at 100318f0
  * undefined FUN_100318f0(void)
- * Address ranges: 100318f0-1003197b
+ * Address ranges: 100318f0-10031953
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_100318f0(int param_1)
+void FUN_100318f0(void)
 
 {
-  undefined4 *puVar1;
-  uint uVar2;
+  int iVar1;
+  char cVar2;
+  bool bVar3;
   
-  uVar2 = 0;
-  if (DAT_101387ac != 0) {
-    do {
-      if (*(int *)(DAT_101387a8 + uVar2 * 4) == param_1) {
-        if (uVar2 == 0xffffffff) {
-          return;
-        }
-        if (DAT_101387ac <= uVar2) {
-          return;
-        }
-        uVar2 = uVar2 + 1;
-        if (uVar2 < DAT_101387ac) {
-          do {
-            puVar1 = (undefined4 *)(DAT_101387a8 + uVar2 * 4);
-            uVar2 = uVar2 + 1;
-            puVar1[-1] = *puVar1;
-          } while (uVar2 < DAT_101387ac);
-        }
-        DAT_101387ac = DAT_101387ac - 1;
-        return;
-      }
-      uVar2 = uVar2 + 1;
-    } while (uVar2 < DAT_101387ac);
+  do {
+    iVar1 = DAT_1013cef0 + -1;
+    cVar2 = '\x01';
+    bVar3 = (bool)ExclusiveMonitorPass(0x1013cef0,0x10);
+    if (bVar3) {
+      cVar2 = ExclusiveMonitorsStatus();
+      DAT_1013cef0 = iVar1;
+    }
+  } while (cVar2 != '\0');
+  DataMemoryBarrier(2,3);
+  if ((iVar1 == 0) && (DAT_1013cef8 != 0)) {
+    (*(code *)PTR_FUN_101340f4)(DAT_1013cef8);
+    (*(code *)PTR_FUN_101340f0)(DAT_1013cefc);
   }
   return;
 }

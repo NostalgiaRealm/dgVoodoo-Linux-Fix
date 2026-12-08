@@ -12,7 +12,7 @@ void _guDrawPolygonVertexListWithClip_8(int param_1)
   
                     /* 0x3430  109  _guDrawPolygonVertexListWithClip@8
                        0x3430  266  guDrawPolygonVertexListWithClip */
-  puVar1 = FUN_180015044();
+  puVar1 = FUN_180015084();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

@@ -1,36 +1,31 @@
 /*
  * FUN_1002baa0 at 1002baa0
- * undefined __stdcall FUN_1002baa0(void)
- * Address ranges: 1002baa0-1002bb68
+ * undefined4 __thiscall FUN_1002baa0(void * this, DWORD param_1, LPCVOID param_2, DWORD * param_3)
+ * Address ranges: 1002baa0-1002baff
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1002baa0(void)
+undefined4 __thiscall FUN_1002baa0(void *this,DWORD param_1,LPCVOID param_2,DWORD *param_3)
 
 {
-  double dVar1;
-  int iVar2;
-  double in_XMM0_Qa;
-  double dVar3;
+  HANDLE hFile;
+  BOOL BVar1;
+  DWORD local_8;
   
-  dVar3 = ABS(in_XMM0_Qa);
-  if (DAT_1005b220 * 4.0 < dVar3) {
-    return;
-  }
-  iVar2 = 0;
-  dVar1 = DAT_1005b220;
-  while (dVar1 != 0.0) {
-    dVar1 = (&DAT_1005b220)[iVar2 * 2];
-    while (dVar3 < dVar1) {
-      dVar1 = (double)(&DAT_1005b230)[iVar2 * 2];
-      iVar2 = iVar2 + 1;
+  hFile = *(HANDLE *)((int)this + 4);
+  local_8 = 0;
+  if ((hFile != (HANDLE)0x0) && (hFile != (HANDLE)0xffffffff)) {
+    BVar1 = WriteFile(hFile,param_2,param_1,&local_8,(LPOVERLAPPED)0x0);
+    if (BVar1 == 1) {
+      if (param_3 != (DWORD *)0x0) {
+        *param_3 = local_8;
+        return 0;
+      }
+      if (local_8 == param_1) {
+        return 0;
+      }
     }
-    dVar1 = (&DAT_1005b220)[iVar2 * 2];
-    dVar3 = dVar3 - dVar1;
   }
-  if (0.0 <= in_XMM0_Qa) {
-    return;
-  }
-  return;
+  return 1;
 }
 

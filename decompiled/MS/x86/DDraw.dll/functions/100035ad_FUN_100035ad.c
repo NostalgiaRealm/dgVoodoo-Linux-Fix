@@ -28,7 +28,7 @@ undefined4 __thiscall FUN_100035ad(void *this,uint param_1,undefined4 *param_2)
     if ((int)((ulonglong)uVar5 * 0x18 >> 0x20) != 0) {
       SVar2 = 0xffffffff;
     }
-    puVar3 = (undefined4 *)FUN_10060bfe(SVar2);
+    puVar3 = (undefined4 *)FUN_10060f0e(SVar2);
     puVar6 = puVar3;
     uVar1 = uVar5;
     if (puVar3 == (undefined4 *)0x0) {
@@ -43,8 +43,8 @@ undefined4 __thiscall FUN_100035ad(void *this,uint param_1,undefined4 *param_2)
       puVar6[5] = 0;
       puVar6 = puVar6 + 6;
     }
-    FUN_10060d80(puVar3,*(undefined4 **)this,*(int *)((int)this + 8) * 0x18);
-    thunk_FUN_10060be1(*(LPVOID *)this);
+    FUN_10061090(puVar3,*(undefined4 **)this,*(int *)((int)this + 8) * 0x18);
+    thunk_FUN_10060ef1(*(LPVOID *)this);
     *(undefined4 **)this = puVar3;
     *(uint *)((int)this + 8) = uVar5;
   }

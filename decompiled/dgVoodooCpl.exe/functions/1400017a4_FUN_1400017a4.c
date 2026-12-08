@@ -34,26 +34,26 @@ void FUN_1400017a4(longlong *param_1,undefined4 param_2,int param_3,undefined4 p
   }
   hWnd = GetDlgItem(*(HWND *)(param_1[1] + 0x18),(int)param_1[2]);
   SendMessageW(hWnd,0x14b,0,0);
-  FUN_14000e340(param_1[1],(int)param_1[2],param_1[5],-1);
+  FUN_14000e570(param_1[1],(int)param_1[2],param_1[5],-1);
   if ((char)param_1[6] != '\0') {
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026604,-0xe);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026608,-0xf);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x14002660c,-0x10);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026610,-8);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026618,-9);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026620,-10);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026628,-0xb);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026638,-0xc);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026640,-0xd);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x14002664c,-0x12);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026658,-0x13);
-    FUN_14000e340(param_1[1],(int)param_1[2],0x140026668,-0x11);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026614,-0xe);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026618,-0xf);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x14002661c,-0x10);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026620,-8);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026628,-9);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026630,-10);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026638,-0xb);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026648,-0xc);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026650,-0xd);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x14002665c,-0x12);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026668,-0x13);
+    FUN_14000e570(param_1[1],(int)param_1[2],0x140026678,-0x11);
   }
   iVar2 = *(int *)(*param_1 + 600);
   if (iVar2 != -1) {
     plVar3 = *(longlong **)(*param_1 + 0x210 + (longlong)iVar2 * 8);
     uVar7 = (**(code **)(*plVar3 + 0x60))(plVar3,param_2,iVar13,param_4);
-    FUN_140024260((LPVOID)param_1[3]);
+    FUN_140024510((LPVOID)param_1[3]);
     uVar14 = 0;
     param_1[3] = 0;
     param_1[4] = 0;
@@ -79,7 +79,7 @@ void FUN_1400017a4(longlong *param_1,undefined4 param_2,int param_3,undefined4 p
           }
           FUN_140001344((longlong)param_1,local_b8,(uint)local_d8,(ulonglong)local_d8._4_4_,
                         -(uint)(param_5 != '\0') & local_c8);
-          FUN_14000e340(param_1[1],(int)param_1[2],(LPARAM)local_b8,
+          FUN_14000e570(param_1[1],(int)param_1[2],(LPARAM)local_b8,
                         (ulonglong)*(uint *)(param_1 + 4));
           iVar2 = *(int *)((longlong)param_1 + 0x24);
           if ((int)param_1[4] == iVar2) {
@@ -96,7 +96,7 @@ void FUN_1400017a4(longlong *param_1,undefined4 param_2,int param_3,undefined4 p
             if (SUB168(ZEXT816(0x14) * auVar5,8) != 0) {
               uVar8 = 0xffffffffffffffff;
             }
-            puVar9 = (undefined8 *)thunk_FUN_14002423c(uVar8);
+            puVar9 = (undefined8 *)thunk_FUN_1400244ec(uVar8);
             if (puVar9 == (undefined8 *)0x0) goto LAB_140001af2;
             puVar11 = puVar9;
             if (uVar10 != 0) {
@@ -108,9 +108,9 @@ void FUN_1400017a4(longlong *param_1,undefined4 param_2,int param_3,undefined4 p
                 uVar12 = uVar12 - 1;
               } while (uVar12 != 0);
             }
-            FUN_140024620(puVar9,(undefined8 *)param_1[3],
+            FUN_1400248d0(puVar9,(undefined8 *)param_1[3],
                           (ulonglong)*(uint *)((longlong)param_1 + 0x24) * 0x14);
-            FUN_140024260((LPVOID)param_1[3]);
+            FUN_140024510((LPVOID)param_1[3]);
             param_1[3] = (longlong)puVar9;
             *(uint *)((longlong)param_1 + 0x24) = uVar10;
           }

@@ -10,8 +10,8 @@ void _grDepthBufferMode_4_native(ulonglong param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_100093b8(param_1,param_1 & 0xffffffff);
-  FUN_1000b6a8(uVar1);
+  uVar1 = FUN_10009450(param_1,param_1 & 0xffffffff);
+  FUN_1000b740(uVar1);
   return;
 }
 

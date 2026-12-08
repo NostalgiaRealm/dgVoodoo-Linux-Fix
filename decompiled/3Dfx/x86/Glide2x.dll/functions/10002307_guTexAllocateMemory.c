@@ -18,8 +18,8 @@ void guTexAllocateMemory(int param_1,uint param_2,undefined4 param_3,undefined4 
   undefined4 extraout_var;
   
                     /* 0x2307  125  _guTexAllocateMemory@60 */
-  this = FUN_10012760();
-  FUN_10014bdc(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10
+  this = FUN_100127a0();
+  FUN_10014c1c(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10
                ,param_11,param_12,extraout_var,param_14,param_15);
   return;
 }

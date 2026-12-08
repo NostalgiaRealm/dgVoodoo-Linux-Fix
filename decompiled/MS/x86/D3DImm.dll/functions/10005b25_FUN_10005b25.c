@@ -15,7 +15,7 @@ FUN_10005b25(void *this,undefined4 param_1,undefined4 *param_2,undefined4 param_
   undefined4 *puVar3;
   
   *(undefined4 *)((int)this + 0xc) = param_1;
-  *(undefined ***)this = &PTR_FUN_1005d2f8;
+  *(undefined ***)this = &PTR_FUN_1005e2f8;
   *(undefined4 *)((int)this + 4) = 0;
   *(undefined4 *)((int)this + 8) = 0;
   *(undefined4 *)((int)this + 0x14) = 0;
@@ -32,7 +32,7 @@ FUN_10005b25(void *this,undefined4 param_1,undefined4 *param_2,undefined4 param_
   *(undefined4 *)((int)this + 0x160) = 0;
   *(undefined4 *)((int)this + 0x164) = 0;
   *(undefined4 *)((int)this + 0x168) = 0;
-  uVar1 = FUN_1005c789(0xc00);
+  uVar1 = FUN_1005c949(0xc00);
   *(undefined4 *)((int)this + 0x16c) = uVar1;
   *(undefined4 *)((int)this + 0x170) = 0x10;
   *(undefined4 *)((int)this + 0x174) = 0;
@@ -60,7 +60,7 @@ FUN_10005b25(void *this,undefined4 param_1,undefined4 *param_2,undefined4 param_
   *(undefined4 *)((int)this + 0x934) = 0xff;
   *(undefined4 *)((int)this + 0x938) = 0xff;
   *(undefined4 *)((int)this + 0x93c) = 0;
-  uVar1 = FUN_1005c789(0x6000);
+  uVar1 = FUN_1005c949(0x6000);
   *(undefined4 *)((int)this + 0x940) = uVar1;
   *(undefined4 *)((int)this + 0x944) = 0x80;
   *(undefined4 *)((int)this + 0x948) = 0;
@@ -80,7 +80,7 @@ FUN_10005b25(void *this,undefined4 param_1,undefined4 *param_2,undefined4 param_
   *(undefined2 *)((int)this + 0x9d9) = 0;
   *(undefined1 *)((int)this + 0x9db) = 0;
   *(undefined1 *)((int)this + 0x10) = 0;
-  FUN_1003c306((int *)((int)this + 0x44));
+  FUN_1003c406((int *)((int)this + 0x44));
   *(undefined4 *)((int)this + 0x8f4) = 0;
   *(undefined4 *)((int)this + 0x8f8) = 0;
   *(undefined4 *)((int)this + 0x8fc) = 0;

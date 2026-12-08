@@ -26,13 +26,13 @@ LAB_18013ff74:
       if (puVar4 != (undefined8 *)0x0) {
         *puVar4 = &PTR_D3DPERF_GetStatus_native_18022af30;
         FUN_18013f9b8(puVar4 + 2);
-        FUN_1802229d8(puVar4,0x88);
+        FUN_180222cb8(puVar4,0x88);
       }
       uVar1 = (int)uVar3 + 1;
       uVar3 = (ulonglong)uVar1;
     } while (uVar1 < *(uint *)(param_1 + 0x20));
   }
-  FUN_1802229d8(*(undefined8 *)(param_1 + 0x10));
+  FUN_180222cb8(*(undefined8 *)(param_1 + 0x10));
   *(undefined8 *)(param_1 + 0x10) = 0;
   *(undefined8 *)(param_1 + 0x18) = 0;
   *(undefined4 *)(param_1 + 0x20) = 0;

@@ -16,7 +16,7 @@ void grAADrawPolygonVertexList(int param_1,undefined4 param_2)
   int iVar3;
   
                     /* 0x1444  6  _grAADrawPolygonVertexList@8 */
-  puVar2 = FUN_10012760();
+  puVar2 = FUN_100127a0();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

@@ -1,14 +1,43 @@
 /*
  * FUN_1012afb0 at 1012afb0
  * undefined FUN_1012afb0(void)
- * Address ranges: 1012afb0-1012afcf
+ * Address ranges: 1012afb0-1012b0df
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1012afb0(int param_1,int param_2,undefined4 param_3)
+undefined8 FUN_1012afb0(int param_1,int param_2,uint param_3,undefined8 *param_4)
 
 {
-  FUN_1011adc8(*(int *)(param_1 + 4) + param_2 * 0x16c0 + 0x1d00,param_3);
-  return;
+  int *piVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 uVar4;
+  ulonglong uVar5;
+  undefined1 auStack_40 [16];
+  
+  param_4[1] = 0;
+  *param_4 = 0;
+  *(undefined4 *)(param_4 + 2) = 0;
+  if (param_3 < 2) {
+    piVar1 = (int *)(param_1 + 4);
+    uVar5 = FUN_101106b8(*piVar1,param_2,param_3 + 1);
+    if ((uVar5 & 1) != 0) {
+      iVar2 = *piVar1 + *(int *)(param_2 + 8) * 0x1700;
+      *(undefined4 *)param_4 = *(undefined4 *)(param_2 + param_3 * 4 + 0xd7c);
+      puVar3 = (undefined4 *)
+               FUN_10112b10(*(undefined4 *)(iVar2 + 0x1cd8),auStack_40,
+                            *(undefined4 *)(param_2 + 0xd84),param_3);
+      *(undefined4 *)(param_4 + 1) = *puVar3;
+      puVar3 = (undefined4 *)
+               FUN_10112b10(*(undefined4 *)(iVar2 + 0x1cdc),auStack_40,
+                            *(undefined4 *)(param_2 + 0xd88),param_3);
+      *(undefined4 *)((int)param_4 + 0xc) = *puVar3;
+      uVar4 = FUN_1011f4a8(*(undefined4 *)(*piVar1 + 0x176c0),*(undefined4 *)param_4);
+      *(undefined4 *)((int)param_4 + 4) = uVar4;
+      *(undefined4 *)(param_4 + 2) = *(undefined4 *)(&DAT_10166890 + *(int *)(param_2 + 0x2c) * 4);
+      return 1;
+    }
+  }
+  return 0;
 }
 

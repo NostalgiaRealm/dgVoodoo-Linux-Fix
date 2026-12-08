@@ -8,7 +8,7 @@
 undefined4 * FUN_100fdb50(undefined4 *param_1,ulonglong param_2)
 
 {
-  *param_1 = &PTR_FUN_1012ad50;
+  *param_1 = &PTR_FUN_1012ad60;
   if ((param_1[1] != 0) && (*(char *)(param_1 + 2) != '\0')) {
     (*(code *)PTR_FUN_10134044)(param_1[1]);
   }

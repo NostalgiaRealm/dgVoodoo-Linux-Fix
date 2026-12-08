@@ -12,8 +12,8 @@ void _grTexMultibaseAddress_20(int param_1,uint param_2,uint param_3,uint param_
   
                     /* 0x2a48  86  _grTexMultibaseAddress@20
                        0x2a48  186  grTexMultibaseAddress */
-  puVar1 = FUN_1800069ac();
-  FUN_18000686c((longlong)puVar1,param_1,param_2,param_3,param_4,param_5);
+  puVar1 = FUN_1800069e8();
+  FUN_1800068a8((longlong)puVar1,param_1,param_2,param_3,param_4,param_5);
   return;
 }
 

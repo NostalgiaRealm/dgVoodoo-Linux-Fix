@@ -12,7 +12,7 @@ void FUN_18013ccd0(longlong param_1,uint param_2,longlong param_3,undefined4 par
   longlong lVar1;
   undefined8 uVar2;
   
-  FUN_180137af0(param_1,0,0,0);
+  FUN_180137ac0(param_1,0,0,0);
   if (param_2 == 0) {
     if (param_3 == 0) {
       uVar2 = 0;

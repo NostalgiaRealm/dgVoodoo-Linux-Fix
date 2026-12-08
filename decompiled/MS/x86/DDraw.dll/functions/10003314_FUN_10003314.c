@@ -39,7 +39,7 @@ uint * __fastcall FUN_10003314(uint *param_1,int param_2,uint *param_3)
   local_18 = local_1c;
   local_14 = local_20;
   local_c = uVar5;
-  cVar3 = FUN_10036cfb(*(uint *)(DAT_1006c210 + 0x7c8),*(uint *)(DAT_1006c210 + 0x7cc));
+  cVar3 = FUN_10036e7e(*(uint *)(DAT_1006c210 + 0x7c8),*(uint *)(DAT_1006c210 + 0x7cc));
   if (cVar3 == '\0') {
     if ((extraout_ECX != 0) && (local_c = uVar5, extraout_EDX != 0)) {
       *param_3 = extraout_ECX;
@@ -51,7 +51,7 @@ uint * __fastcall FUN_10003314(uint *param_1,int param_2,uint *param_3)
   else {
     local_10 = uVar6;
     local_c = uVar5;
-    FUN_1005da5d((void *)((&DAT_1006c2b0)[param_2 * 0x8a] + 4),&local_28,&local_20,&local_10);
+    FUN_1005dc59((void *)((&DAT_1006c2b0)[param_2 * 0x8a] + 4),&local_28,&local_20,&local_10);
     *param_3 = local_28;
     local_c = local_24;
     param_3[1] = local_24;

@@ -98,14 +98,14 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
   }
   iVar8 = *piVar17;
   iVar9 = piVar17[1];
-  dVar3 = (double)(&DAT_100601f0)[-(iVar8 >> 0x1f)];
-  dVar4 = (double)(&DAT_100601f0)[-(iVar9 >> 0x1f)];
+  dVar3 = (double)(&DAT_100611f0)[-(iVar8 >> 0x1f)];
+  dVar4 = (double)(&DAT_100611f0)[-(iVar9 >> 0x1f)];
   fVar1 = (float)piVar17[4];
   iVar10 = param_1[0xb];
   fVar55 = (float)((double)(piVar17[2] + iVar8) +
-                  (double)(&DAT_100601f0)[-(piVar17[2] + iVar8 >> 0x1f)]);
+                  (double)(&DAT_100611f0)[-(piVar17[2] + iVar8 >> 0x1f)]);
   fVar46 = (float)((double)(piVar17[3] + iVar9) +
-                  (double)(&DAT_100601f0)[-(piVar17[3] + iVar9 >> 0x1f)]);
+                  (double)(&DAT_100611f0)[-(piVar17[3] + iVar9 >> 0x1f)]);
   fVar2 = (float)piVar17[5];
   auVar45._0_8_ = CONCAT44(*(undefined4 *)(iVar10 + 0x10),*(undefined4 *)(iVar10 + 8));
   auVar45._8_4_ = *(undefined4 *)(iVar10 + 0x18);
@@ -134,11 +134,11 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
           auVar35._8_4_ = -(uint)(fVar2 <= auVar58._8_4_);
           auVar35._12_4_ = -(uint)(0.0 <= auVar58._12_4_);
           uVar20 = movmskps(piVar17,auVar35);
-          uVar21 = *(uint *)(&DAT_1005d360 + (((uVar20 & 2) * 2 | uVar23 & 3) * 2 | uVar20 & 1) * 4)
+          uVar21 = *(uint *)(&DAT_1005e360 + (((uVar20 & 2) * 2 | uVar23 & 3) * 2 | uVar20 & 1) * 4)
           ;
           *(uint *)param_1[0xb] = *(uint *)param_1[0xb] | uVar21;
           *(uint *)(param_1[0xb] + 4) = *(uint *)(param_1[0xb] + 4) & (uVar21 | 0x2a);
-          uVar21 = *(uint *)(&DAT_1005d34c + (((uVar20 & 7) >> 1 | uVar23 & 4) >> 1) * 4);
+          uVar21 = *(uint *)(&DAT_1005e34c + (((uVar20 & 7) >> 1 | uVar23 & 4) >> 1) * 4);
           *(uint *)param_1[0xb] = *(uint *)param_1[0xb] | uVar21;
           *(uint *)(param_1[0xb] + 4) = *(uint *)(param_1[0xb] + 4) & (uVar21 | 0x15);
         }
@@ -152,18 +152,18 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
   fVar72 = (float)piVar17[5];
   fVar63 = (float)piVar17[4];
   *(ulonglong *)(param_1 + 0x10) =
-       CONCAT44((float)((double)piVar17[3] + (double)(&DAT_100601f0)[-(piVar17[3] >> 0x1f)]) * -0.5,
-                (float)((double)piVar17[2] + (double)(&DAT_100601f0)[-(piVar17[2] >> 0x1f)]) * 0.5);
+       CONCAT44((float)((double)piVar17[3] + (double)(&DAT_100611f0)[-(piVar17[3] >> 0x1f)]) * -0.5,
+                (float)((double)piVar17[2] + (double)(&DAT_100611f0)[-(piVar17[2] >> 0x1f)]) * 0.5);
   param_1[0x12] = (int)(fVar72 - fVar63);
   param_1[0x13] = 0x3f800000;
   iVar18 = piVar17[1];
-  dVar5 = (double)(&DAT_100601f0)[-(iVar18 >> 0x1f)];
+  dVar5 = (double)(&DAT_100611f0)[-(iVar18 >> 0x1f)];
   iVar11 = piVar17[3];
-  dVar6 = (double)(&DAT_100601f0)[-(iVar11 >> 0x1f)];
+  dVar6 = (double)(&DAT_100611f0)[-(iVar11 >> 0x1f)];
   iVar22 = piVar17[4];
   param_1[0x14] =
-       (int)((float)((double)piVar17[2] + (double)(&DAT_100601f0)[-(piVar17[2] >> 0x1f)]) * 0.5 +
-            (float)((double)*piVar17 + (double)(&DAT_100601f0)[-(*piVar17 >> 0x1f)]));
+       (int)((float)((double)piVar17[2] + (double)(&DAT_100611f0)[-(piVar17[2] >> 0x1f)]) * 0.5 +
+            (float)((double)*piVar17 + (double)(&DAT_100611f0)[-(*piVar17 >> 0x1f)]));
   param_1[0x15] = (int)((float)((double)iVar11 + dVar6) * 0.5 + (float)((double)iVar18 + dVar5));
   param_1[0x16] = iVar22;
   param_1[0x17] = 0;
@@ -385,18 +385,18 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
             auVar54._8_8_ = 0;
             uVar20 = movmskps(pfVar19,auVar50);
             uVar21 = movmskps(uVar20 & 0xf,auVar54);
-            local_18 = *(uint *)(&DAT_1005d3b0 + (uVar20 & 0xf) * 4) |
-                       *(uint *)(&DAT_1005d3a0 + (uVar21 & 3) * 4);
-            uVar21 = *(uint *)(&DAT_1005d3a0 + (uVar21 & 3) * 4) | 0x3ff;
+            local_18 = *(uint *)(&DAT_1005e3b0 + (uVar20 & 0xf) * 4) |
+                       *(uint *)(&DAT_1005e3a0 + (uVar21 & 3) * 4);
+            uVar21 = *(uint *)(&DAT_1005e3a0 + (uVar21 & 3) * 4) | 0x3ff;
             puVar12[1] = puVar12[1] &
-                         (*(uint *)(&DAT_1005d3b0 + (uVar20 & 0xf) * 4) | 0xc3f) & uVar21;
+                         (*(uint *)(&DAT_1005e3b0 + (uVar20 & 0xf) * 4) | 0xc3f) & uVar21;
           }
           auVar30._4_4_ = -(uint)(fVar70 * 1.0 + fVar72 < 0.0);
           auVar30._0_4_ = -(uint)(fVar70 * -1.0 + fVar72 < 0.0);
           auVar30._8_4_ = -(uint)(fVar71 * -1.0 + fVar72 < 0.0);
           auVar30._12_4_ = -(uint)(fVar71 * 1.0 + fVar72 < 0.0);
           uVar21 = movmskps(uVar21,auVar30);
-          uVar21 = *(uint *)(&DAT_1005d360 + (uVar21 & 0xf) * 4);
+          uVar21 = *(uint *)(&DAT_1005e360 + (uVar21 & 0xf) * 4);
           uVar23 = (uVar21 | 0x30) & puVar12[1];
           puVar12[1] = uVar23;
           auVar31._4_4_ = -(uint)(fVar60 * 1.0 < 0.0);
@@ -404,8 +404,8 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
           auVar31._8_4_ = -(uint)(fVar60 * -1.0 < 0.0);
           auVar31._12_4_ = -(uint)(fVar60 * 1.0 < 0.0);
           uVar20 = movmskps(puVar12,auVar31);
-          local_18 = local_18 | *(uint *)(&DAT_1005d34c + (uVar20 & 3) * 4) | uVar21;
-          puVar12[1] = (*(uint *)(&DAT_1005d34c + (uVar20 & 3) * 4) | 0xf) & uVar23;
+          local_18 = local_18 | *(uint *)(&DAT_1005e34c + (uVar20 & 3) * 4) | uVar21;
+          puVar12[1] = (*(uint *)(&DAT_1005e34c + (uVar20 & 3) * 4) | 0xf) & uVar23;
           *puVar12 = *puVar12 | local_18;
         }
         if (param_1[0xe] != 0) {
@@ -619,18 +619,18 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
               auVar53._8_8_ = 0;
               uVar20 = movmskps(pfVar19,auVar49);
               uVar21 = movmskps(uVar20 & 0xf,auVar53);
-              local_18 = *(uint *)(&DAT_1005d3b0 + (uVar20 & 0xf) * 4) |
-                         *(uint *)(&DAT_1005d3a0 + (uVar21 & 3) * 4);
-              uVar21 = *(uint *)(&DAT_1005d3a0 + (uVar21 & 3) * 4) | 0x3ff;
+              local_18 = *(uint *)(&DAT_1005e3b0 + (uVar20 & 0xf) * 4) |
+                         *(uint *)(&DAT_1005e3a0 + (uVar21 & 3) * 4);
+              uVar21 = *(uint *)(&DAT_1005e3a0 + (uVar21 & 3) * 4) | 0x3ff;
               puVar12[1] = puVar12[1] &
-                           (*(uint *)(&DAT_1005d3b0 + (uVar20 & 0xf) * 4) | 0xc3f) & uVar21;
+                           (*(uint *)(&DAT_1005e3b0 + (uVar20 & 0xf) * 4) | 0xc3f) & uVar21;
             }
             auVar28._4_4_ = -(uint)(fVar63 * 1.0 + fVar70 < 0.0);
             auVar28._0_4_ = -(uint)(fVar63 * -1.0 + fVar70 < 0.0);
             auVar28._8_4_ = -(uint)(fVar64 * -1.0 + fVar70 < 0.0);
             auVar28._12_4_ = -(uint)(fVar64 * 1.0 + fVar70 < 0.0);
             uVar21 = movmskps(uVar21,auVar28);
-            uVar21 = *(uint *)(&DAT_1005d360 + (uVar21 & 0xf) * 4);
+            uVar21 = *(uint *)(&DAT_1005e360 + (uVar21 & 0xf) * 4);
             uVar23 = (uVar21 | 0x30) & puVar12[1];
             puVar12[1] = uVar23;
             auVar29._4_4_ = -(uint)(fVar65 * 1.0 < 0.0);
@@ -638,8 +638,8 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
             auVar29._8_4_ = -(uint)(fVar65 * -1.0 < 0.0);
             auVar29._12_4_ = -(uint)(fVar65 * 1.0 < 0.0);
             uVar20 = movmskps(puVar12,auVar29);
-            local_18 = local_18 | *(uint *)(&DAT_1005d34c + (uVar20 & 3) * 4) | uVar21;
-            puVar12[1] = (*(uint *)(&DAT_1005d34c + (uVar20 & 3) * 4) | 0xf) & uVar23;
+            local_18 = local_18 | *(uint *)(&DAT_1005e34c + (uVar20 & 3) * 4) | uVar21;
+            puVar12[1] = (*(uint *)(&DAT_1005e34c + (uVar20 & 3) * 4) | 0xf) & uVar23;
             *puVar12 = *puVar12 | local_18;
           }
           if (param_1[0xe] != 0) {
@@ -887,18 +887,18 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
                 auVar52._8_8_ = 0;
                 uVar20 = movmskps(pfVar19,auVar48);
                 uVar21 = movmskps(uVar20 & 0xf,auVar52);
-                local_18 = *(uint *)(&DAT_1005d3a0 + (uVar21 & 3) * 4) |
-                           *(uint *)(&DAT_1005d3b0 + (uVar20 & 0xf) * 4);
-                uVar21 = *(uint *)(&DAT_1005d3a0 + (uVar21 & 3) * 4) | 0x3ff;
+                local_18 = *(uint *)(&DAT_1005e3a0 + (uVar21 & 3) * 4) |
+                           *(uint *)(&DAT_1005e3b0 + (uVar20 & 0xf) * 4);
+                uVar21 = *(uint *)(&DAT_1005e3a0 + (uVar21 & 3) * 4) | 0x3ff;
                 puVar12[1] = puVar12[1] &
-                             (*(uint *)(&DAT_1005d3b0 + (uVar20 & 0xf) * 4) | 0xc3f) & uVar21;
+                             (*(uint *)(&DAT_1005e3b0 + (uVar20 & 0xf) * 4) | 0xc3f) & uVar21;
               }
               auVar26._4_4_ = -(uint)(fVar71 * 1.0 + fVar62 < 0.0);
               auVar26._0_4_ = -(uint)(fVar71 * -1.0 + fVar62 < 0.0);
               auVar26._8_4_ = -(uint)(fVar60 * -1.0 + fVar62 < 0.0);
               auVar26._12_4_ = -(uint)(fVar60 * 1.0 + fVar62 < 0.0);
               uVar21 = movmskps(uVar21,auVar26);
-              uVar21 = *(uint *)(&DAT_1005d360 + (uVar21 & 0xf) * 4);
+              uVar21 = *(uint *)(&DAT_1005e360 + (uVar21 & 0xf) * 4);
               uVar23 = (uVar21 | 0x30) & puVar12[1];
               puVar12[1] = uVar23;
               auVar27._4_4_ = -(uint)(fVar61 * 1.0 < 0.0);
@@ -906,8 +906,8 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
               auVar27._8_4_ = -(uint)(fVar61 * -1.0 < 0.0);
               auVar27._12_4_ = -(uint)(fVar61 * 1.0 < 0.0);
               uVar20 = movmskps(puVar12,auVar27);
-              local_18 = local_18 | *(uint *)(&DAT_1005d34c + (uVar20 & 3) * 4) | uVar21;
-              puVar12[1] = (*(uint *)(&DAT_1005d34c + (uVar20 & 3) * 4) | 0xf) & uVar23;
+              local_18 = local_18 | *(uint *)(&DAT_1005e34c + (uVar20 & 3) * 4) | uVar21;
+              puVar12[1] = (*(uint *)(&DAT_1005e34c + (uVar20 & 3) * 4) | 0xf) & uVar23;
               *puVar12 = *puVar12 | local_18;
             }
             if (param_1[0xe] != 0) {
@@ -1191,18 +1191,18 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
                 auVar51._8_8_ = 0;
                 uVar20 = movmskps(pfVar19,auVar47);
                 uVar21 = movmskps(uVar20 & 0xf,auVar51);
-                local_20 = *(uint *)(&DAT_1005d3a0 + (uVar21 & 3) * 4) |
-                           *(uint *)(&DAT_1005d3b0 + (uVar20 & 0xf) * 4);
-                uVar21 = *(uint *)(&DAT_1005d3a0 + (uVar21 & 3) * 4) | 0x3ff;
+                local_20 = *(uint *)(&DAT_1005e3a0 + (uVar21 & 3) * 4) |
+                           *(uint *)(&DAT_1005e3b0 + (uVar20 & 0xf) * 4);
+                uVar21 = *(uint *)(&DAT_1005e3a0 + (uVar21 & 3) * 4) | 0x3ff;
                 puVar12[1] = puVar12[1] &
-                             (*(uint *)(&DAT_1005d3b0 + (uVar20 & 0xf) * 4) | 0xc3f) & uVar21;
+                             (*(uint *)(&DAT_1005e3b0 + (uVar20 & 0xf) * 4) | 0xc3f) & uVar21;
               }
               auVar24._4_4_ = -(uint)(fVar56 * 1.0 + fVar62 < 0.0);
               auVar24._0_4_ = -(uint)(fVar56 * -1.0 + fVar62 < 0.0);
               auVar24._8_4_ = -(uint)(fVar60 * -1.0 + fVar62 < 0.0);
               auVar24._12_4_ = -(uint)(fVar60 * 1.0 + fVar62 < 0.0);
               uVar21 = movmskps(uVar21,auVar24);
-              uVar21 = *(uint *)(&DAT_1005d360 + (uVar21 & 0xf) * 4);
+              uVar21 = *(uint *)(&DAT_1005e360 + (uVar21 & 0xf) * 4);
               uVar23 = (uVar21 | 0x30) & puVar12[1];
               puVar12[1] = uVar23;
               auVar25._4_4_ = -(uint)(fVar61 * 1.0 < 0.0);
@@ -1210,8 +1210,8 @@ void __thiscall FUN_10011755(void *this,int *param_1,int param_2,uint param_3)
               auVar25._8_4_ = -(uint)(fVar61 * -1.0 < 0.0);
               auVar25._12_4_ = -(uint)(fVar61 * 1.0 < 0.0);
               uVar20 = movmskps(puVar12,auVar25);
-              local_20 = local_20 | *(uint *)(&DAT_1005d34c + (uVar20 & 3) * 4) | uVar21;
-              puVar12[1] = (*(uint *)(&DAT_1005d34c + (uVar20 & 3) * 4) | 0xf) & uVar23;
+              local_20 = local_20 | *(uint *)(&DAT_1005e34c + (uVar20 & 3) * 4) | uVar21;
+              puVar12[1] = (*(uint *)(&DAT_1005e34c + (uVar20 & 3) * 4) | 0xf) & uVar23;
               *puVar12 = *puVar12 | local_20;
             }
             if (param_1[0xe] != 0) {

@@ -15,8 +15,8 @@ void grTexCombineFunction(int param_1,undefined4 param_2)
   
                     /* 0x2347  88  _grTexCombineFunction@8
                        0x2347  131  _guTexCombineFunction@8 */
-  this = FUN_10012ab2();
-  FUN_10015485(this,param_1,param_2);
+  this = FUN_10012af0();
+  FUN_100154c3(this,param_1,param_2);
   return;
 }
 

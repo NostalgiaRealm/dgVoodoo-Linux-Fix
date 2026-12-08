@@ -25,16 +25,16 @@ void _grLfbBegin_0(void)
     do {
       iVar3 = (int)uVar4;
       if ((&DAT_18006c8c8)[uVar4] != 0) {
-        puVar2 = FUN_180015384();
-        bVar1 = FUN_1800167d8((longlong)puVar2,0,iVar3,(ulonglong)DAT_18006c8a4,DAT_18006c8a8,
+        puVar2 = FUN_1800153c4();
+        bVar1 = FUN_180016810((longlong)puVar2,0,iVar3,(ulonglong)DAT_18006c8a4,DAT_18006c8a8,
                               DAT_18006c8a0,local_28);
         if ((int)CONCAT71(extraout_var,bVar1) != 0) {
           (&DAT_18006c8c8)[uVar4] = local_20;
         }
       }
       if ((&DAT_18006c8b0)[uVar4] != 0) {
-        puVar2 = FUN_180015384();
-        bVar1 = FUN_1800167d8((longlong)puVar2,1,iVar3,(ulonglong)DAT_18006c8a4,DAT_18006c8a8,
+        puVar2 = FUN_1800153c4();
+        bVar1 = FUN_180016810((longlong)puVar2,1,iVar3,(ulonglong)DAT_18006c8a4,DAT_18006c8a8,
                               DAT_18006c8a0,local_28);
         if ((int)CONCAT71(extraout_var_00,bVar1) != 0) {
           (&DAT_18006c8b0)[uVar4] = local_20;

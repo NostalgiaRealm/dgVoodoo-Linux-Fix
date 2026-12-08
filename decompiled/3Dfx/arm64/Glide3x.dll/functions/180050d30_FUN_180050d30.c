@@ -1,0 +1,17 @@
+/*
+ * FUN_180050d30 at 180050d30
+ * undefined __cdecl FUN_180050d30(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4)
+ * Address ranges: 180050d30-180050d37
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_180050d30(longlong param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  FUN_18004e450(param_1);
+  FUN_18004e4f0(param_1);
+  (**(code **)(**(longlong **)(param_1 + 0x688) + 0x238))
+            (*(longlong **)(param_1 + 0x688),param_2,param_3,param_4);
+  return;
+}
+

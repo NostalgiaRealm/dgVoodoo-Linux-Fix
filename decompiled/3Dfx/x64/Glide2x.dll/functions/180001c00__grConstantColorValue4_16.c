@@ -13,7 +13,7 @@ void _grConstantColorValue4_16(int param_1,int param_2,int param_3,int param_4)
   
                     /* 0x1c00  24  _grConstantColorValue4@16
                        0x1c00  182  grConstantColorValue4 */
-  puVar2 = FUN_180015044();
+  puVar2 = FUN_180015084();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

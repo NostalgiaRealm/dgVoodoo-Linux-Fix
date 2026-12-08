@@ -19,7 +19,7 @@ int * __fastcall FUN_1000179c(int param_1)
     puVar2 = puVar2 + -8;
     FUN_100017d7(puVar2);
   }
-  FUN_100ad4b7(piVar1);
+  FUN_100ad817(piVar1);
   return piVar1;
 }
 

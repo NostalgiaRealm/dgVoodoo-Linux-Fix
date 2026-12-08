@@ -1,34 +1,55 @@
 /*
  * FUN_180005fb8 at 180005fb8
  * undefined FUN_180005fb8(void)
- * Address ranges: 180005fb8-180006037
+ * Address ranges: 180005fb8-180006047
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180005fb8(longlong param_1,longlong param_2)
+undefined8 * FUN_180005fb8(longlong param_1,undefined8 *param_2)
 
 {
   uint uVar1;
-  ulonglong uVar2;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  int iVar5;
+  longlong lVar6;
+  ulonglong uVar7;
+  longlong lVar8;
   
-  if ((((param_2 != *(longlong *)(param_1 + 0x30)) && (param_2 != *(longlong *)(param_1 + 0x38))) &&
-      (param_2 != *(longlong *)(param_1 + 0x40))) &&
-     ((param_2 != *(longlong *)(param_1 + 0x48) && (param_2 != *(longlong *)(param_1 + 0x50))))) {
-    if (*(longlong *)(param_2 + 0x30) != 0) {
-      uVar2 = 0;
-      do {
-        if (*(longlong *)(param_2 + 0x30) == *(longlong *)(param_1 + 0x1338 + uVar2 * 8))
-        goto LAB_180006024;
-        uVar1 = (int)uVar2 + 1;
-        uVar2 = (ulonglong)uVar1;
-      } while (uVar1 < 0x10);
+  iVar5 = *(int *)(param_1 + 0xe38);
+  param_2[1] = 0x100000001;
+  *param_2 = 0x100000001;
+  if (iVar5 != 0) {
+    if (*(char *)(param_1 + 0xe60) == '\0') {
+      uVar2 = *(undefined4 *)(param_1 + 0xe40);
+      uVar3 = *(undefined4 *)(param_1 + 0xe44);
+      uVar4 = *(undefined4 *)(param_1 + 0xe5c);
+      *(undefined4 *)param_2 = *(undefined4 *)(param_1 + 0xe58);
+      *(undefined4 *)((longlong)param_2 + 4) = uVar2;
+      *(undefined4 *)(param_2 + 1) = uVar4;
+      *(undefined4 *)((longlong)param_2 + 0xc) = uVar3;
     }
-    return;
+    else if (*(uint *)(param_1 + 0xeb8) != 0) {
+      uVar7 = 0;
+      do {
+        lVar8 = *(longlong *)(*(longlong *)(param_1 + 0xeb0) + uVar7 * 8);
+        if (*(char *)(lVar8 + 0xf9) == '\0') {
+          lVar6 = (ulonglong)*(uint *)(param_1 + 0xea8) * 600;
+          uVar3 = *(undefined4 *)(&DAT_180253a20 + lVar6);
+          uVar2 = *(undefined4 *)(lVar8 + 0x90);
+          uVar4 = *(undefined4 *)(lVar8 + 0x94);
+          *(undefined4 *)param_2 = *(undefined4 *)(&DAT_180253a1c + lVar6);
+          *(undefined4 *)((longlong)param_2 + 4) = uVar2;
+          *(undefined4 *)(param_2 + 1) = uVar3;
+          *(undefined4 *)((longlong)param_2 + 0xc) = uVar4;
+          return param_2;
+        }
+        uVar1 = (int)uVar7 + 1;
+        uVar7 = (ulonglong)uVar1;
+      } while (uVar1 < *(uint *)(param_1 + 0xeb8));
+    }
   }
-LAB_180006024:
-                    /* WARNING: Could not recover jumptable at 0x000180006030. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (**(code **)(**(longlong **)(param_1 + 0x28) + 0x28))();
-  return;
+  return param_2;
 }
 

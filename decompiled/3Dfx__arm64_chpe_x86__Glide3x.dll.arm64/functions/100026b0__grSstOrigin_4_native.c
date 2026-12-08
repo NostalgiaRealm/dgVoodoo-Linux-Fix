@@ -19,7 +19,7 @@ void _grSstOrigin_4_native(uint param_1)
   code *extraout_w11_00;
   code *extraout_w11_01;
   
-  iVar6 = FUN_100093b8();
+  iVar6 = FUN_10009450();
   if (*(char *)(iVar6 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar6 + 0x38);
     do {

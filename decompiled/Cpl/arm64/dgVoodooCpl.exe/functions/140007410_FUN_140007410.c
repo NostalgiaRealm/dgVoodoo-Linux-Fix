@@ -23,14 +23,14 @@ BOOL FUN_140007410(longlong param_1,undefined8 param_2,undefined8 param_3,undefi
   }
   else {
     if (uVar1 != 400) {
-      FUN_140024880(aCStack_90,"%d%%",(ulonglong)uVar1,param_4,param_5,param_6,param_7,param_8);
+      FUN_140024c78(aCStack_90,"%d%%",(ulonglong)uVar1,param_4,param_5,param_6,param_7,param_8);
       goto LAB_140007474;
     }
     pCVar3 = "Full";
   }
-  FUN_140024880(aCStack_90,pCVar3,(ulonglong)uVar1,param_4,param_5,param_6,param_7,param_8);
+  FUN_140024c78(aCStack_90,pCVar3,(ulonglong)uVar1,param_4,param_5,param_6,param_7,param_8);
 LAB_140007474:
-  BVar2 = FUN_14000fc58(param_1,0x400,aCStack_90);
+  BVar2 = FUN_140010050(param_1,0x400,aCStack_90);
   return BVar2;
 }
 

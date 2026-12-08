@@ -11,7 +11,7 @@ undefined4 * __thiscall FUN_1001af83(void *this,undefined4 param_1,undefined4 pa
   undefined4 *puVar1;
   undefined4 uVar2;
   
-  puVar1 = (undefined4 *)FUN_1005c755(0x3c);
+  puVar1 = (undefined4 *)FUN_1005c915(0x3c);
   if (puVar1 == (undefined4 *)0x0) {
     puVar1 = (undefined4 *)0x0;
   }
@@ -30,12 +30,12 @@ undefined4 * __thiscall FUN_1001af83(void *this,undefined4 param_1,undefined4 pa
     puVar1[0xc] = 0;
     puVar1[0xd] = 0;
     puVar1[0xe] = 0;
-    *puVar1 = &PTR_FUN_1005ed50;
-    puVar1[1] = &PTR_LAB_1005ebf8;
+    *puVar1 = &PTR_FUN_1005fd50;
+    puVar1[1] = &PTR_LAB_1005fbf8;
     uVar2 = FUN_1001b0cf((int)(puVar1 + 1));
     if ((char)uVar2 == '\0') {
-      FUN_10027d19(puVar1);
-      FUN_1005c76c(puVar1);
+      FUN_10027e1b(puVar1);
+      FUN_1005c92c(puVar1);
       puVar1 = (undefined4 *)0x0;
     }
   }

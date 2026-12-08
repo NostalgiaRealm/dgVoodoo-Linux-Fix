@@ -8,7 +8,7 @@
 void __fastcall FUN_10008e40(int param_1)
 
 {
-  thunk_FUN_1005c76c(*(LPVOID *)(param_1 + 0x9a8));
+  thunk_FUN_1005c92c(*(LPVOID *)(param_1 + 0x9a8));
   *(undefined4 *)(param_1 + 0x9a8) = 0;
   *(undefined4 *)(param_1 + 0x9a4) = 0;
   *(undefined4 *)(param_1 + 0x9b0) = 0;

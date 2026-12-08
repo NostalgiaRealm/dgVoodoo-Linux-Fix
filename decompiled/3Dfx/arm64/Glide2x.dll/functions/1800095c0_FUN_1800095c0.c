@@ -1,0 +1,39 @@
+/*
+ * FUN_1800095c0 at 1800095c0
+ * undefined8 __cdecl FUN_1800095c0(longlong param_1, byte * param_2, uint param_3)
+ * Address ranges: 1800095c0-1800095c7
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined8 FUN_1800095c0(longlong param_1,byte *param_2,uint param_3)
+
+{
+  int iVar1;
+  longlong lVar2;
+  
+  iVar1 = FUN_180060420(param_2,&DAT_180061440,0x10);
+  if (iVar1 == 0) {
+    lVar2 = *(longlong *)(param_1 + 0x28);
+  }
+  else {
+    iVar1 = FUN_180060420(param_2,&DAT_180061450,0x10);
+    if (iVar1 == 0) {
+      lVar2 = *(longlong *)(param_1 + 0x38);
+    }
+    else {
+      iVar1 = FUN_180060420(param_2,&DAT_180061460,0x10);
+      if (iVar1 == 0) {
+        lVar2 = *(longlong *)(param_1 + 0x48);
+      }
+      else {
+        iVar1 = FUN_180060420(param_2,&DAT_180061470,0x10);
+        if (iVar1 != 0) {
+          return 0;
+        }
+        lVar2 = *(longlong *)(param_1 + 0x58);
+      }
+    }
+  }
+  return *(undefined8 *)(lVar2 + (ulonglong)param_3 * 8);
+}
+

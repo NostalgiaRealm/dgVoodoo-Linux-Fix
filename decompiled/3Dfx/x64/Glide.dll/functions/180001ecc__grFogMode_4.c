@@ -12,8 +12,8 @@ void _grFogMode_4(uint param_1)
   
                     /* 0x1ecc  42  _grFogMode@4
                        0x1ecc  203  grFogMode */
-  puVar1 = FUN_180015384();
-  FUN_180017020((longlong)puVar1,param_1);
+  puVar1 = FUN_1800153c4();
+  FUN_180017058((longlong)puVar1,param_1);
   return;
 }
 

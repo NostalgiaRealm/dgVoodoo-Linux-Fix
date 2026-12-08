@@ -15,7 +15,7 @@ void grTexMultibase(int param_1,int param_2)
   undefined *this;
   
                     /* 0x1f07  107  _grTexMultibase@8 */
-  this = FUN_10005411();
+  this = FUN_10005454();
   if (this[0x3c] != '\0') {
     piVar1 = (int *)(this + 0x38);
     LOCK();
@@ -24,7 +24,7 @@ void grTexMultibase(int param_1,int param_2)
     if (param_1 < *(int *)(*(int *)(this + 0x1c) + 0x797)) {
       if ((bool)*(char *)(param_1 * 0x9d + 0x28e + *(int *)(this + 0xc)) != (param_2 != 0)) {
         *(bool *)(param_1 * 0x9d + 0x28e + *(int *)(this + 0xc)) = param_2 != 0;
-        FUN_100053d5(this,param_1,'\x01');
+        FUN_10005418(this,param_1,'\x01');
       }
     }
     LOCK();

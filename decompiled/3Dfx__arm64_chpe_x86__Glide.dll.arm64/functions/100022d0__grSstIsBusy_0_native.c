@@ -16,7 +16,7 @@ undefined1 _grSstIsBusy_0_native(void)
   undefined4 uVar6;
   code *extraout_w11;
   
-  iVar5 = FUN_1001beb0();
+  iVar5 = FUN_1001bf40();
   uVar4 = 0;
   if (*(char *)(iVar5 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar5 + 0x38);

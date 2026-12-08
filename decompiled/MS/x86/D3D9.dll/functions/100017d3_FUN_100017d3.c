@@ -12,11 +12,11 @@ void __thiscall FUN_100017d3(void *this,int param_1)
   int iVar2;
   undefined4 *puVar3;
   
-  puVar3 = (undefined4 *)FUN_100cfd89(param_1 + *(int *)((int)this + 8) * 2);
+  puVar3 = (undefined4 *)FUN_100d01b9(param_1 + *(int *)((int)this + 8) * 2);
   iVar1 = *(int *)((int)this + 4);
   iVar2 = *(int *)this;
-  FUN_100cff00(puVar3,*(undefined4 **)this,*(uint *)((int)this + 8));
-  thunk_FUN_100cfd6c(*(LPVOID *)this);
+  FUN_100d0330(puVar3,*(undefined4 **)this,*(uint *)((int)this + 8));
+  thunk_FUN_100d019c(*(LPVOID *)this);
   *(int *)((int)this + 4) = (iVar1 - iVar2) + (int)puVar3;
   *(undefined4 **)this = puVar3;
   *(int *)((int)this + 8) = param_1 + *(int *)((int)this + 8) * 2;

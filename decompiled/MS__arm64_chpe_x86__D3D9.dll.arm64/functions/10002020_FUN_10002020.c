@@ -12,7 +12,7 @@ void FUN_10002020(undefined8 *param_1)
   code *extraout_w11;
   
   if ((*(uint *)(param_1 + 3) & 1) == 0) {
-    FUN_101322d0(*(undefined4 *)(param_1 + 2));
+    FUN_10132740(*(undefined4 *)(param_1 + 2));
   }
   else {
     uVar1 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();

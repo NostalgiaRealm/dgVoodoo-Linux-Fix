@@ -1,67 +1,81 @@
 /*
  * FUN_100abfbd at 100abfbd
- * int * __thiscall FUN_100abfbd(void * this, int * param_1)
- * Address ranges: 100abfbd-100ac087
+ * undefined4 __thiscall FUN_100abfbd(void * this, undefined4 * param_1)
+ * Address ranges: 100abfbd-100ac0ac
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int * __thiscall FUN_100abfbd(void *this,int *param_1)
+uint __thiscall FUN_100abfbd(void *this,undefined4 *param_1)
 
 {
-  int iVar1;
-  SIZE_T SVar2;
-  uint *puVar3;
-  uint uVar4;
-  uint *puVar5;
-  uint uVar6;
+  uint *puVar1;
+  int iVar2;
+  SIZE_T SVar3;
+  uint *puVar4;
+  int *piVar5;
+  uint *puVar6;
+  uint uVar7;
+  undefined4 *puVar8;
+  uint uVar9;
+  uint local_8;
   
-  if (*(int *)this != 0) {
-    FUN_100abf86(*(int *)this);
-  }
-  puVar5 = (uint *)0x0;
-  *(undefined4 *)this = 0;
-  *(undefined4 *)((int)this + 4) = 0;
-  *(undefined4 *)((int)this + 8) = 0;
-  if (param_1[1] != 0) {
-    uVar4 = param_1[2];
-    uVar6 = (uint)((ulonglong)uVar4 * 0x1c);
-    if ((int)((ulonglong)uVar4 * 0x1c >> 0x20) != 0) {
-      uVar6 = 0xffffffff;
+  iVar2 = *(int *)((int)this + 8);
+  if (*(int *)((int)this + 4) == iVar2) {
+    if (iVar2 == 0) {
+      local_8 = 0x10;
     }
-    SVar2 = uVar6 + 4;
-    if (0xfffffffb < uVar6) {
-      SVar2 = 0xffffffff;
+    else {
+      local_8 = iVar2 * 2;
     }
-    puVar3 = (uint *)FUN_100cfd89(SVar2);
-    if (puVar3 != (uint *)0x0) {
-      puVar5 = puVar3 + 1;
-      *puVar3 = uVar4;
-      puVar3 = puVar5;
-      for (; uVar4 != 0; uVar4 = uVar4 - 1) {
-        puVar3[1] = 0;
-        puVar3[2] = 0;
-        puVar3[3] = 0;
-        puVar3[4] = 0;
-        puVar3[5] = 0;
-        puVar3[6] = 0;
-        puVar3 = puVar3 + 7;
+    uVar7 = (uint)((ulonglong)local_8 * 0x10);
+    if ((int)((ulonglong)local_8 * 0x10 >> 0x20) != 0) {
+      uVar7 = 0xffffffff;
+    }
+    SVar3 = uVar7 + 4;
+    if (0xfffffffb < uVar7) {
+      SVar3 = 0xffffffff;
+    }
+    puVar4 = (uint *)FUN_100d01b9(SVar3);
+    puVar6 = (uint *)0x0;
+    if (puVar4 != (uint *)0x0) {
+      puVar1 = puVar4 + 1;
+      *puVar4 = local_8;
+      puVar6 = puVar1;
+      for (uVar7 = local_8; uVar7 != 0; uVar7 = uVar7 - 1) {
+        puVar6[1] = 0;
+        puVar6[2] = 0;
+        puVar6[3] = 0;
+        puVar6 = puVar6 + 4;
+      }
+      if (puVar1 != (uint *)0x0) {
+        uVar7 = *(uint *)((int)this + 8);
+        iVar2 = *(int *)this;
+        if (uVar7 != 0) {
+          uVar9 = 0;
+          do {
+            puVar1[uVar9 * 4] = *(uint *)(iVar2 + uVar9 * 0x10);
+            FUN_100ac278(puVar1 + uVar9 * 4 + 1,(int *)(iVar2 + 4 + uVar9 * 0x10));
+            uVar9 = uVar9 + 1;
+          } while (uVar9 < uVar7);
+        }
+        if (*(int *)this != 0) {
+          FUN_100ac18c(*(int *)this);
+        }
+        *(uint **)this = puVar1;
+        *(uint *)((int)this + 8) = local_8;
+        goto LAB_100ac07f;
       }
     }
-    *(uint **)this = puVar5;
-    if (puVar5 != (uint *)0x0) {
-      uVar4 = param_1[1];
-      iVar1 = *param_1;
-      if (uVar4 != 0) {
-        uVar6 = 0;
-        do {
-          FUN_100abf10(puVar5 + uVar6 * 7,(undefined4 *)(uVar6 * 0x1c + iVar1));
-          uVar6 = uVar6 + 1;
-        } while (uVar6 < uVar4);
-      }
-      *(int *)((int)this + 4) = param_1[1];
-      *(int *)((int)this + 8) = param_1[2];
-    }
+    uVar7 = (uint)puVar6 & 0xffffff00;
   }
-  return this;
+  else {
+LAB_100ac07f:
+    puVar8 = (undefined4 *)(*(int *)((int)this + 4) * 0x10 + *(int *)this);
+    *(int *)((int)this + 4) = *(int *)((int)this + 4) + 1;
+    *puVar8 = *param_1;
+    piVar5 = FUN_100ac278(puVar8 + 1,param_1 + 1);
+    uVar7 = CONCAT31((int3)((uint)piVar5 >> 8),1);
+  }
+  return uVar7;
 }
 

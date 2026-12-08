@@ -5,9 +5,9 @@ Glide API implementation. Useful roots include initialization/shutdown, context/
 ## Identity
 
 - Machine/format: x86, PE32.
-- Preferred image base: `0x10000000`; entry RVA: `0x5562d`.
-- Supplied SHA-256: `d651809ad4bd748644de4e104f0ecfdbdd8610f0683b35efe88141650effe248`.
-- Prepared SHA-256: `d651809ad4bd748644de4e104f0ecfdbdd8610f0683b35efe88141650effe248`.
+- Preferred image base: `0x10000000`; entry RVA: `0x5590d`.
+- Supplied SHA-256: `239e79baf5bfc7d35be9da27a54a8c94c1a993d4f77182f64818754d8e82a216`.
+- Prepared SHA-256: `239e79baf5bfc7d35be9da27a54a8c94c1a993d4f77182f64818754d8e82a216`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../../../../inventory/metadata/3Dfx/x86/Napalm/Glide3x.dll.json).
 
@@ -17,7 +17,7 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [x86](../../../../../decompiled/3Dfx/x86/Napalm/Glide3x.dll/full_decompilation.c) | 1,689 | 1,689 | 0 | 1,679 | 1,678 |
+| [x86](../../../../../decompiled/3Dfx/x86/Napalm/Glide3x.dll/full_decompilation.c) | 1,689 | 1,689 | 0 | 1,688 | 1,943 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
 
@@ -33,11 +33,11 @@ The import table describes static imports only. Calls through `LoadLibrary*`/`Ge
 
 ## Supplied Wine-fix locations
 
-These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The historical patch manifest supplies the predicate locations, and the current verification checks the expected patched bytes.
+These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The patch manifest supplies the patched instruction locations, and the current verification checks the expected patched bytes.
 
 | Predicate RVA | Patched instruction RVA | Expected bytes | Decompiled entry |
 |---|---|---|---|
-| `0x52589` | `0x525d4` | `b000` | [x86](../../../../../decompiled/3Dfx/x86/Napalm/Glide3x.dll/functions/10052589_FUN_10052589.c) |
+| `0x52870` | `0x528bb` | `b000` | [x86](../../../../../decompiled/3Dfx/x86/Napalm/Glide3x.dll/functions/10052870_FUN_10052870.c) |
 
 ## Export map
 

@@ -15,8 +15,8 @@ void FUN_1800016bc(longlong param_1,undefined8 *param_2)
   longlong *plVar5;
   uint uVar6;
   
-  plVar1 = DAT_180111f20;
-  uVar2 = (**(code **)(*DAT_180111f20 + 0x50))(DAT_180111f20,&DAT_1800fd590);
+  plVar1 = DAT_180112f20;
+  uVar2 = (**(code **)(*DAT_180112f20 + 0x50))(DAT_180112f20,&DAT_1800fe590);
   if (uVar2 != 0) {
     iVar3 = (**(code **)*param_2)(param_2);
     if (iVar3 == 0) {
@@ -26,7 +26,7 @@ void FUN_1800016bc(longlong param_1,undefined8 *param_2)
       }
       if (((*puVar4 & 0x203) == 0) && (uVar6 = 0, uVar2 != 0)) {
         do {
-          plVar5 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fd590,uVar6);
+          plVar5 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fe590,uVar6);
           if (plVar5 != (longlong *)0x0) {
             (**(code **)(*plVar5 + 0x18))
                       (plVar5,-(ulonglong)(*(longlong *)(param_1 + 0xe28) != 0) &
@@ -43,7 +43,7 @@ void FUN_1800016bc(longlong param_1,undefined8 *param_2)
       }
       if (((*puVar4 & 0x203) == 0) && (uVar6 = 0, uVar2 != 0)) {
         do {
-          plVar5 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fd590,uVar6);
+          plVar5 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fe590,uVar6);
           if (plVar5 != (longlong *)0x0) {
             (**(code **)(*plVar5 + 0x20))
                       (plVar5,-(ulonglong)(*(longlong *)(param_1 + 0xe28) != 0) &
@@ -60,7 +60,7 @@ void FUN_1800016bc(longlong param_1,undefined8 *param_2)
       }
       if (((*puVar4 & 0x200) == 0) && (uVar6 = 0, uVar2 != 0)) {
         do {
-          plVar5 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fd590,uVar6);
+          plVar5 = (longlong *)(**(code **)(*plVar1 + 0x58))(plVar1,&DAT_1800fe590,uVar6);
           if (plVar5 != (longlong *)0x0) {
             (**(code **)(*plVar5 + 0x28))
                       (plVar5,-(ulonglong)(*(longlong *)(param_1 + 0xe28) != 0) &

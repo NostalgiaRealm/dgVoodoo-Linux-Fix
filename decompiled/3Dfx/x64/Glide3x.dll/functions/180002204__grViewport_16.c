@@ -14,7 +14,7 @@ void _grViewport_16(uint param_1,undefined4 param_2,undefined4 param_3,undefined
                     /* 0x2204  93  _grViewport@16
                        0x2204  193  grViewport */
   uVar2 = (ulonglong)param_1;
-  puVar1 = FUN_1800069ac();
+  puVar1 = FUN_1800069e8();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

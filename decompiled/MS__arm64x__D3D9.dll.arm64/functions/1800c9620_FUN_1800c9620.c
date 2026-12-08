@@ -1,17 +1,30 @@
 /*
  * FUN_1800c9620 at 1800c9620
  * undefined FUN_1800c9620(void)
- * Address ranges: 1800c9620-1800c9647
+ * Address ranges: 1800c9620-1800c9673
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1800c9620(undefined8 *param_1)
+undefined4 FUN_1800c9620(longlong param_1,longlong param_2,uint *param_3)
 
 {
-  param_1[0x18] = &PTR_FUN_180236c88;
-  param_1[0xd] = &PTR_thunk_EXT_FUN_00242ff2_1802339d8;
-  *param_1 = &PTR_D3DPERF_GetStatus_18022a8e0;
-  FUN_18000b538(param_1 + 0xe);
-  return;
+  uint uVar1;
+  undefined4 uVar2;
+  
+  uVar2 = 0x8876086c;
+  if (param_3 != (uint *)0x0) {
+    uVar1 = *(int *)(param_1 + 0x28) << 2;
+    if (param_2 == 0) {
+      *param_3 = uVar1;
+    }
+    else {
+      if (*param_3 < uVar1) {
+        return 0x8876086c;
+      }
+      thunk_FUN_180001218(param_2,*(undefined8 *)(param_1 + 0x20),uVar1);
+    }
+    uVar2 = 0;
+  }
+  return uVar2;
 }
 

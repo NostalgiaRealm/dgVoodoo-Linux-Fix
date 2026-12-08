@@ -16,8 +16,8 @@ void grBufferClear(uint param_1,undefined4 param_2,ushort param_3)
   
                     /* 0x1483  13  _grBufferClear@12 */
   uVar1 = (uint)param_3;
-  this = FUN_10012760();
-  FUN_10013637(this,param_1,param_2,uVar1);
+  this = FUN_100127a0();
+  FUN_10013677(this,param_1,param_2,uVar1);
   return;
 }
 

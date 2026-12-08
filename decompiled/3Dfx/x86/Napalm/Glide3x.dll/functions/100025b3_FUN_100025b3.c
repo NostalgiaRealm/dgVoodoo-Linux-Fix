@@ -25,7 +25,7 @@ undefined4 * __fastcall FUN_100025b3(undefined4 *param_1)
   param_1[0x3d] = 0;
   param_1[0x3f] = 0x10100;
   param_1[0x40] = 0x10000;
-  FUN_100561f1(param_1 + 5,0,0xc0);
+  FUN_100564d1(param_1 + 5,0,0xc0);
   return param_1;
 }
 

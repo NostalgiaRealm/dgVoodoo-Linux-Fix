@@ -1,14 +1,35 @@
 /*
  * FUN_100bb4cf at 100bb4cf
- * undefined __stdcall FUN_100bb4cf(int param_1, undefined4 param_2, undefined4 param_3)
- * Address ranges: 100bb4cf-100bb4ea
+ * undefined __thiscall FUN_100bb4cf(void * this, undefined4 param_1, undefined4 param_2)
+ * Address ranges: 100bb4cf-100bb54a
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_100bb4cf(int param_1,undefined4 param_2,undefined4 param_3)
+void __thiscall FUN_100bb4cf(void *this,undefined4 param_1,undefined4 param_2)
 
 {
-  (**(code **)(**(int **)(param_1 + 0x638) + 0x14))(*(int **)(param_1 + 0x638),param_2,param_3);
+  int iVar1;
+  int *piVar2;
+  longlong local_2c;
+  undefined4 local_24;
+  longlong local_1c;
+  undefined4 local_14;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  FUN_100bab49((int)this);
+  FUN_100bac42((int)this);
+  iVar1 = *(int *)((int)this + 0x910);
+  piVar2 = *(int **)(*(int *)((int)this + 0x900) + 8);
+  local_2c = (**(code **)(*piVar2 + 0x2c))(piVar2);
+  local_2c = local_2c + (ulonglong)(uint)(iVar1 * 8);
+  local_24 = param_1;
+  local_1c = local_2c + 4;
+  local_14 = param_2;
+  local_c = 2;
+  local_8 = 2;
+  (**(code **)(**(int **)((int)this + 0x638) + 0x108))
+            (*(int **)((int)this + 0x638),2,&local_2c,&local_c);
   return;
 }
 

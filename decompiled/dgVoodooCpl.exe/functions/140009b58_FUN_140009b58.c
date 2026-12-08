@@ -15,9 +15,9 @@ longlong FUN_140009b58(ulonglong param_1,byte *param_2)
   char local_408 [1024];
   
   local_res8 = param_1;
-  FUN_14002511c(local_408,0,0x400);
+  FUN_1400253cc(local_408,0,0x400);
   local_res8 = local_res8 & 0xffffffff00000000;
-  iVar2 = FUN_1400242b4(param_2,(byte *)"%d %s",&local_res8,local_408);
+  iVar2 = FUN_140024564(param_2,(byte *)"%d %s",&local_res8,local_408);
   if (iVar2 != 1) {
     if (iVar2 != 2) {
       return 0;
@@ -25,7 +25,7 @@ longlong FUN_140009b58(ulonglong param_1,byte *param_2)
     pcVar3 = local_408;
     cVar1 = local_408[0];
     while (cVar1 != '\0') {
-      iVar2 = FUN_140024604((int)*pcVar3);
+      iVar2 = FUN_1400248b4((int)*pcVar3);
       *pcVar3 = (char)iVar2;
       pcVar3 = pcVar3 + 1;
       cVar1 = *pcVar3;

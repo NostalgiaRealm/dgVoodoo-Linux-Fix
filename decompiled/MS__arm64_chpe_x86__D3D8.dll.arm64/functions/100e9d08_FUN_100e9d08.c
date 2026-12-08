@@ -1,47 +1,56 @@
 /*
  * FUN_100e9d08 at 100e9d08
  * undefined FUN_100e9d08(void)
- * Address ranges: 100e9d08-100e9d93
+ * Address ranges: 100e9d08-100e9ddf
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-ulonglong * FUN_100e9d08(int param_1,ulonglong *param_2)
+void FUN_100e9d08(int param_1,ulonglong *param_2)
 
 {
-  ulonglong *puVar1;
-  uint uVar2;
+  uint *puVar1;
+  undefined8 *puVar2;
   uint uVar3;
-  ulonglong uVar4;
+  uint uVar4;
   uint uVar5;
-  uint uVar6;
+  ulonglong uVar6;
   uint uVar7;
-  ulonglong uVar8;
+  uint uVar8;
+  ulonglong uVar9;
   
-  uVar2 = *(uint *)(param_1 + 8);
-  if (uVar2 != 0) {
-    uVar8 = *param_2;
-    uVar7 = 0;
-    uVar6 = uVar2;
+  puVar1 = (uint *)(param_1 + 8);
+  uVar3 = *puVar1;
+  if (uVar3 != 0) {
+    uVar9 = *param_2;
+    uVar8 = 0;
+    uVar7 = uVar3;
     do {
-      uVar5 = uVar6 + uVar7 >> 1;
-      uVar4 = *(ulonglong *)(*(int *)(param_1 + 4) + uVar5 * 0x18);
-      uVar3 = uVar5;
-      if (uVar4 <= uVar8) {
-        if (uVar8 <= uVar4) break;
-        uVar7 = uVar5 + 1;
-        uVar5 = uVar7;
-        uVar3 = uVar6;
+      uVar5 = uVar7 + uVar8 >> 1;
+      uVar6 = *(ulonglong *)(*(int *)(param_1 + 4) + uVar5 * 0x18);
+      uVar4 = uVar5;
+      if (uVar6 <= uVar9) {
+        if (uVar9 <= uVar6) break;
+        uVar8 = uVar5 + 1;
+        uVar5 = uVar8;
+        uVar4 = uVar7;
       }
-      uVar6 = uVar3;
-    } while (uVar6 != uVar7);
-    if (uVar5 != uVar2) {
-      puVar1 = (ulonglong *)(*(int *)(param_1 + 4) + uVar5 * 0x18);
-      if (*puVar1 == uVar8) {
-        return puVar1 + 2;
+      uVar7 = uVar4;
+    } while (uVar7 != uVar8);
+    if ((uVar5 != uVar3) && (*(ulonglong *)(*(int *)(param_1 + 4) + uVar5 * 0x18) == uVar9)) {
+      uVar5 = uVar5 + 1;
+      if (uVar5 < uVar3) {
+        do {
+          uVar3 = uVar5 + 1;
+          puVar2 = (undefined8 *)(*(int *)(param_1 + 4) + uVar5 * 0x18);
+          puVar2[-2] = puVar2[1];
+          puVar2[-3] = *puVar2;
+          puVar2[-1] = puVar2[2];
+          uVar5 = uVar3;
+        } while (uVar3 < *puVar1);
       }
-      return (ulonglong *)0x0;
+      *puVar1 = *puVar1 - 1;
     }
   }
-  return (ulonglong *)0x0;
+  return;
 }
 

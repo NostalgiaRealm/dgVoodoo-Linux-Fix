@@ -8,7 +8,7 @@
 void Direct3DShaderValidatorCreate9(void)
 
 {
-  func_0x0001801c11c0();
+  func_0x0001801c1188();
   return;
 }
 

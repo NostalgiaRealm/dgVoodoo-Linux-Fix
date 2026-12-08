@@ -22,7 +22,7 @@ bool _grSstOpen_24(uint param_1,uint param_2,undefined4 param_3,undefined1 param
                        0x1474  234  grSstOpen */
   local_38[0] = 1;
   local_30 = "3DfxSpl.dll";
-  puVar4 = FUN_180015384();
+  puVar4 = FUN_1800153c4();
   puVar4[0x65] = 1;
   LOCK();
   piVar1 = (int *)(puVar4 + 0x5c);
@@ -30,9 +30,9 @@ bool _grSstOpen_24(uint param_1,uint param_2,undefined4 param_3,undefined1 param
   *piVar1 = *piVar1 + 1;
   UNLOCK();
   if (iVar3 == 0) {
-    cVar2 = FUN_180015564((longlong)puVar4);
+    cVar2 = FUN_1800155a4((longlong)puVar4);
     if ((cVar2 != '\0') && (*(int *)(puVar4 + 0x58) == 0)) {
-      iVar3 = FUN_180015798(puVar4,0,param_1,param_2,param_3,
+      iVar3 = FUN_1800157d8(puVar4,0,param_1,param_2,param_3,
                             (ulonglong)in_stack_ffffffffffffffa4 << 0x20,param_4,param_6,
                             (ulonglong)in_stack_ffffffffffffffbc << 0x20,local_38);
       goto LAB_18000150f;
@@ -45,7 +45,7 @@ LAB_18000150f:
   UNLOCK();
   puVar4[0x65] = 0;
   if (iVar3 != 0) {
-    FUN_18005f814((undefined1 *)&DAT_18006c8a0,0,0x50);
+    FUN_18005f964((undefined1 *)&DAT_18006c8a0,0,0x50);
     DAT_18006c8e4 = 1;
     DAT_18006c8e0 = 1;
   }

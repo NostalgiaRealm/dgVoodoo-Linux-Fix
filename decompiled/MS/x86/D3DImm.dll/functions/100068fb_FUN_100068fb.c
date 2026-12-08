@@ -11,11 +11,11 @@ void __thiscall FUN_100068fb(void *this,uint param_1)
   LPVOID pvVar1;
   uint uVar2;
   
-  FUN_1005c76c(*(LPVOID *)(*(int *)(*(int *)((int)this + 0x214) + param_1 * 4) + 4));
+  FUN_1005c92c(*(LPVOID *)(*(int *)(*(int *)((int)this + 0x214) + param_1 * 4) + 4));
   pvVar1 = *(LPVOID *)(*(int *)((int)this + 0x214) + param_1 * 4);
   if (pvVar1 != (LPVOID)0x0) {
     FUN_10008257((undefined4 *)((int)pvVar1 + 0x9cc));
-    FUN_1005c76c(pvVar1);
+    FUN_1005c92c(pvVar1);
   }
   if (param_1 == *(int *)((int)this + 0x218) - 1U) {
     uVar2 = *(uint *)((int)this + 0x218);

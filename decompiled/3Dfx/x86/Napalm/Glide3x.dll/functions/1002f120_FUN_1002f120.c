@@ -1,122 +1,35 @@
 /*
  * FUN_1002f120 at 1002f120
- * undefined __thiscall FUN_1002f120(void * this, byte * param_1, int param_2)
- * Address ranges: 1002f120-1002f281
+ * undefined __stdcall FUN_1002f120(void)
+ * Address ranges: 1002f120-1002f1e8
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_1002f120(void *this,byte *param_1,int param_2)
+void FUN_1002f120(void)
 
 {
-  uint uVar1;
+  double dVar1;
   int iVar2;
-  uint uVar3;
+  double in_XMM0_Qa;
+  double dVar3;
   
-  iVar2 = FUN_100561c2(param_1,&DAT_10057220,0x10);
-  if (iVar2 == 0) {
-    uVar1 = *(uint *)((int)this + 0x1c);
-    uVar3 = 0;
-    if (uVar1 != 0) {
-      do {
-        if (*(int *)(*(int *)((int)this + 0x18) + uVar3 * 4) == param_2) {
-          if (uVar3 == 0xffffffff) {
-            return;
-          }
-          uVar3 = uVar3 + 1;
-          if (uVar3 < uVar1) {
-            do {
-              *(undefined4 *)(*(int *)((int)this + 0x18) + -4 + uVar3 * 4) =
-                   *(undefined4 *)(*(int *)((int)this + 0x18) + uVar3 * 4);
-              uVar3 = uVar3 + 1;
-            } while (uVar3 < *(uint *)((int)this + 0x1c));
-          }
-          *(int *)((int)this + 0x1c) = *(int *)((int)this + 0x1c) + -1;
-          return;
-        }
-        uVar3 = uVar3 + 1;
-      } while (uVar3 < uVar1);
-    }
+  dVar3 = ABS(in_XMM0_Qa);
+  if (DAT_1005f3f8 * 4.0 < dVar3) {
+    return;
   }
-  else {
-    iVar2 = FUN_100561c2(param_1,&DAT_10057230,0x10);
-    if (iVar2 == 0) {
-      uVar1 = *(uint *)((int)this + 0x28);
-      uVar3 = 0;
-      if (uVar1 != 0) {
-        do {
-          if (*(int *)(*(int *)((int)this + 0x24) + uVar3 * 4) == param_2) {
-            if (uVar3 == 0xffffffff) {
-              return;
-            }
-            uVar3 = uVar3 + 1;
-            if (uVar3 < uVar1) {
-              do {
-                *(undefined4 *)(*(int *)((int)this + 0x24) + -4 + uVar3 * 4) =
-                     *(undefined4 *)(*(int *)((int)this + 0x24) + uVar3 * 4);
-                uVar3 = uVar3 + 1;
-              } while (uVar3 < *(uint *)((int)this + 0x28));
-            }
-            *(int *)((int)this + 0x28) = *(int *)((int)this + 0x28) + -1;
-            return;
-          }
-          uVar3 = uVar3 + 1;
-        } while (uVar3 < uVar1);
-      }
+  iVar2 = 0;
+  dVar1 = DAT_1005f3f8;
+  while (dVar1 != 0.0) {
+    dVar1 = (&DAT_1005f3f8)[iVar2 * 2];
+    while (dVar3 < dVar1) {
+      dVar1 = (double)(&DAT_1005f408)[iVar2 * 2];
+      iVar2 = iVar2 + 1;
     }
-    else {
-      iVar2 = FUN_100561c2(param_1,&DAT_10057240,0x10);
-      if (iVar2 == 0) {
-        uVar1 = *(uint *)((int)this + 0x34);
-        uVar3 = 0;
-        if (uVar1 != 0) {
-          do {
-            if (*(int *)(*(int *)((int)this + 0x30) + uVar3 * 4) == param_2) {
-              if (uVar3 == 0xffffffff) {
-                return;
-              }
-              uVar3 = uVar3 + 1;
-              if (uVar3 < uVar1) {
-                do {
-                  *(undefined4 *)(*(int *)((int)this + 0x30) + -4 + uVar3 * 4) =
-                       *(undefined4 *)(*(int *)((int)this + 0x30) + uVar3 * 4);
-                  uVar3 = uVar3 + 1;
-                } while (uVar3 < *(uint *)((int)this + 0x34));
-              }
-              *(int *)((int)this + 0x34) = *(int *)((int)this + 0x34) + -1;
-              return;
-            }
-            uVar3 = uVar3 + 1;
-          } while (uVar3 < uVar1);
-        }
-      }
-      else {
-        iVar2 = FUN_100561c2(param_1,&DAT_10057250,0x10);
-        if (iVar2 == 0) {
-          uVar1 = *(uint *)((int)this + 0x40);
-          uVar3 = 0;
-          if (uVar1 != 0) {
-            do {
-              if (*(int *)(*(int *)((int)this + 0x3c) + uVar3 * 4) == param_2) {
-                if (uVar3 == 0xffffffff) {
-                  return;
-                }
-                uVar3 = uVar3 + 1;
-                if (uVar3 < uVar1) {
-                  do {
-                    *(undefined4 *)(*(int *)((int)this + 0x3c) + -4 + uVar3 * 4) =
-                         *(undefined4 *)(*(int *)((int)this + 0x3c) + uVar3 * 4);
-                    uVar3 = uVar3 + 1;
-                  } while (uVar3 < *(uint *)((int)this + 0x40));
-                }
-                *(int *)((int)this + 0x40) = *(int *)((int)this + 0x40) + -1;
-                return;
-              }
-              uVar3 = uVar3 + 1;
-            } while (uVar3 < uVar1);
-          }
-        }
-      }
-    }
+    dVar1 = (&DAT_1005f3f8)[iVar2 * 2];
+    dVar3 = dVar3 - dVar1;
+  }
+  if (0.0 <= in_XMM0_Qa) {
+    return;
   }
   return;
 }

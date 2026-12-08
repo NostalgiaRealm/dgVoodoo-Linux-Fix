@@ -1,19 +1,21 @@
 /*
  * FUN_10051ee1 at 10051ee1
- * undefined __fastcall FUN_10051ee1(int param_1)
- * Address ranges: 10051ee1-10051f2c
+ * uint __thiscall FUN_10051ee1(void * this, int param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4, undefined4 param_5, undefined4 param_6, undefined4 param_7, undefined4 param_8)
+ * Address ranges: 10051ee1-10051f10
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __fastcall FUN_10051ee1(int param_1)
+uint __thiscall
+FUN_10051ee1(void *this,int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+            undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8)
 
 {
-  FUN_1005c9cc((int *)(param_1 + 0x10),0,0x620);
-  *(undefined4 *)(param_1 + 0x61c) = 0xffffffff;
-  *(undefined4 *)(param_1 + 0x618) = 0x7ff00000;
-  *(undefined4 *)(param_1 + 0x614) = 0x7ff00000;
-  *(undefined4 *)(param_1 + 0x610) = 0x7ff00000;
-  *(undefined4 *)(param_1 + 0x60c) = 0x7ff00000;
-  return;
+  int *piVar1;
+  uint uVar2;
+  
+  piVar1 = *(int **)(param_1 * 0x18 + (int)this);
+  uVar2 = (**(code **)(*piVar1 + 0x6c))
+                    (piVar1,param_2,param_3,param_4,param_5,0,&DAT_10060cdc,param_8);
+  return uVar2 >> 0x1f ^ 1;
 }
 

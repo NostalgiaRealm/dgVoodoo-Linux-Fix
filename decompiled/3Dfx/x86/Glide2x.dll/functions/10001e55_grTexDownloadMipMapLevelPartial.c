@@ -16,8 +16,8 @@ void grTexDownloadMipMapLevelPartial
   undefined *this;
   
                     /* 0x1e55  88  _grTexDownloadMipMapLevelPartial@40 */
-  this = FUN_10012760();
-  FUN_10014336(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10
+  this = FUN_100127a0();
+  FUN_10014376(this,param_1,param_2,param_3,param_4,param_5,param_6,param_7,param_8,param_9,param_10
               );
   return;
 }

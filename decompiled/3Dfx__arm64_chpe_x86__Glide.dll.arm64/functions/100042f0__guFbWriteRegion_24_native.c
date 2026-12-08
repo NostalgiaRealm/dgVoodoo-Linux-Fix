@@ -11,8 +11,8 @@ void _guFbWriteRegion_24_native(undefined8 param_1,undefined8 param_2,ulonglong 
   ulonglong extraout_x11;
   undefined1 auVar1 [16];
   
-  auVar1 = FUN_1001beb0();
-  FUN_1001d858(auVar1._0_8_ & 0xffffffff,DAT_1009f7e4._4_4_,extraout_x11 & 0xffffffff,
+  auVar1 = FUN_1001bf40();
+  FUN_1001d8e8(auVar1._0_8_ & 0xffffffff,DAT_1009f7e4._4_4_,extraout_x11 & 0xffffffff,
                auVar1._8_8_ & 0xffffffff,DAT_1009f7c4,param_3 & 0xffffffff);
   return;
 }

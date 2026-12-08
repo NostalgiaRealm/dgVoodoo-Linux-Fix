@@ -29,11 +29,11 @@ _grSstWinOpen_28(ulonglong param_1,uint param_2,undefined8 param_3,undefined8 pa
   local_38[0] = 0;
   uVar6 = param_3;
   uVar7 = param_4;
-  pHVar5 = (HMODULE)FUN_1800069ac();
+  pHVar5 = (HMODULE)FUN_1800069e8();
   *(undefined1 *)((longlong)&pHVar5[0x19].unused + 1) = 1;
-  cVar3 = FUN_1800057b0(param_1);
+  cVar3 = FUN_1800057ec(param_1);
   if ((cVar3 != '\0') && ((char)pHVar5[0x19].unused != '\0')) {
-    FUN_180007784(pHVar5,0,uVar6,uVar7);
+    FUN_1800077c0(pHVar5,0,uVar6,uVar7);
   }
   LOCK();
   pHVar1 = pHVar5 + 0x17;
@@ -41,9 +41,9 @@ _grSstWinOpen_28(ulonglong param_1,uint param_2,undefined8 param_3,undefined8 pa
   pHVar1->unused = pHVar1->unused + 1;
   UNLOCK();
   if (iVar2 == 0) {
-    cVar3 = FUN_180006b64((WNDPROC)pHVar5);
+    cVar3 = FUN_180006ba0((WNDPROC)pHVar5);
     if ((cVar3 != '\0') && (pHVar5[0x16].unused == 0)) {
-      uVar4 = FUN_180006d48((WNDPROC)pHVar5,uVar8,param_2,(uint)param_3,(int)param_4,
+      uVar4 = FUN_180006d84((WNDPROC)pHVar5,uVar8,param_2,(uint)param_3,(int)param_4,
                             (ulonglong)in_stack_ffffffffffffffa4 << 0x20,param_5,param_6,param_7,
                             local_38);
       goto LAB_18000165f;

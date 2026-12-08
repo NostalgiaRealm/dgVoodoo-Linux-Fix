@@ -30,7 +30,7 @@ void FUN_18013c068(longlong param_1,uint *param_2)
     uVar8 = (ulonglong)uVar4;
     if ((*(ulonglong *)(*(longlong *)(param_1 + 0xf750) + uVar8 * 0x20) & 0x7fffffff) ==
         ((ulonglong)uVar3 & 0x7fffffff)) {
-      (*(code *)puVar5)(0x180224000);
+      (*(code *)puVar5)(0x180225000);
       (*extraout_x11)();
       while( true ) {
         uVar6 = (uint)uVar7;

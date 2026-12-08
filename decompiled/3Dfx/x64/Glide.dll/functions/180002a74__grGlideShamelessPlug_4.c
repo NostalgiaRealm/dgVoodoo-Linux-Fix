@@ -14,7 +14,7 @@ void _grGlideShamelessPlug_4(int param_1)
                     /* 0x2a74  49  _grGlideShamelessPlug@4
                        0x2a74  210  grGlideShamelessPlug */
   uVar2 = param_1 != 0;
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   puVar1[0x98] = uVar2;
   return;
 }

@@ -25,7 +25,7 @@ void _guFogGenerateLinear_12_native(float param_1)
   uVar2 = 8;
   uVar3 = 0xff;
   do {
-    iVar1 = FUN_10046758(0x4000000000000000,(double)((float)((int)uVar5 >> 2) + fVar6));
+    iVar1 = FUN_10046868(0x4000000000000000,(double)((float)((int)uVar5 >> 2) + fVar6));
     iVar4 = (int)((((float)(extraout_d0 / (double)(int)((int)uVar2 - (extraout_w15 & 3))) - param_1)
                   * extraout_s22) / extraout_s24);
     if (iVar4 < 0) {

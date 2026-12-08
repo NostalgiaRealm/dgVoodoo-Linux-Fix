@@ -10,7 +10,7 @@ void _grLfbBypassMode_4_native(int param_1)
 {
   if (DAT_1009f7c0 != (param_1 != 1)) {
     DAT_1009f7c0 = (uint)(param_1 != 1);
-    FUN_100084d8();
+    FUN_10008570();
     return;
   }
   return;

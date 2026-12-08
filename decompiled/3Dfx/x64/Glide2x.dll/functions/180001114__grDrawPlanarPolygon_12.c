@@ -14,7 +14,7 @@ void _grDrawPlanarPolygon_12(int param_1,undefined8 param_2,undefined8 param_3)
                        0x1114  37  _grDrawPolygon@12
                        0x1114  191  grDrawPlanarPolygon
                        0x1114  194  grDrawPolygon */
-  puVar1 = FUN_180015044();
+  puVar1 = FUN_180015084();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

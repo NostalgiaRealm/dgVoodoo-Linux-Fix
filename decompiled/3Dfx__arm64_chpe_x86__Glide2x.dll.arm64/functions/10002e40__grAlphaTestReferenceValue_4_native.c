@@ -15,7 +15,7 @@ void _grAlphaTestReferenceValue_4_native(char param_1)
   undefined4 uVar5;
   code *extraout_w11;
   
-  iVar4 = FUN_1001ba50();
+  iVar4 = FUN_1001baf0();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

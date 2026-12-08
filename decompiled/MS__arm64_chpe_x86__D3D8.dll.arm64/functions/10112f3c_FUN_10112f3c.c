@@ -1,7 +1,7 @@
 /*
  * FUN_10112f3c at 10112f3c
  * undefined FUN_10112f3c(void)
- * Address ranges: 10112f3c-10112f7f
+ * Address ranges: 10112f3c-10112f83
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -18,10 +18,10 @@ void FUN_10112f3c(void)
   if (-1 < in_w5) {
     (*DAT_10127028)();
   }
-  DebugSetMute_native();
-                    /* WARNING: Could not recover jumptable at 0x10112f6c. Too many branches */
+  Direct3DCreate8_native(unaff_w28[1]);
+                    /* WARNING: Could not recover jumptable at 0x10112f70. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(4);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(8);
   return;
 }
 

@@ -1,7 +1,7 @@
 /*
  * FUN_100a93a0 at 100a93a0
  * undefined FUN_100a93a0(void)
- * Address ranges: 100a93a0-100a944b
+ * Address ranges: 100a93a0-100a9443
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 

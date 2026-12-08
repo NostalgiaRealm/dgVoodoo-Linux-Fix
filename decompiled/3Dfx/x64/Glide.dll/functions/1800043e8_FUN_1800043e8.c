@@ -21,7 +21,7 @@ void FUN_1800043e8(undefined8 *param_1)
       FUN_18000445c((longlong)param_1,'\0');
       FUN_1800040b4((longlong)param_1);
       FUN_180004190(param_1);
-      FUN_18005dbc0(param_1);
+      FUN_18005dc80(param_1);
     }
   }
   return;

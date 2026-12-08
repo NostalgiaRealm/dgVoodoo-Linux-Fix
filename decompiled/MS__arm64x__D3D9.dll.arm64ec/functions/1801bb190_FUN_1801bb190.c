@@ -1,21 +1,19 @@
 /*
  * FUN_1801bb190 at 1801bb190
  * undefined FUN_1801bb190(void)
- * Address ranges: 1801bb190-1801bb1d7
+ * Address ranges: 1801bb190-1801bb1a3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ * Analysis note: Recovered candidate function at an already-decoded orphan instruction range referenced by aligned pointer(s) in non-executable PE data. Exact pointer locations are in inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences; instruction bytes unchanged.
  */
 
-uint FUN_1801bb190(longlong param_1,uint param_2,uint param_3)
+/* Recovered candidate function at an already-decoded orphan instruction range referenced by aligned
+   pointer(s) in non-executable PE data. Exact pointer locations are in
+   inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences;
+   instruction bytes unchanged. */
+
+undefined1 FUN_1801bb190(longlong param_1)
 
 {
-  param_2 = param_2 >> (ulonglong)(param_3 & 0x1f);
-  if (param_2 == 0) {
-    param_2 = 1;
-  }
-  if ((&DAT_18022db28)[*(uint *)(param_1 + 0x2c)] != '\0') {
-    param_2 = ((byte)(&DAT_18022dc38)[*(uint *)(param_1 + 0x2c)] + param_2) - 1 &
-              -(uint)(byte)(&DAT_18022dc38)[*(uint *)(param_1 + 0x2c)];
-  }
-  return param_2;
+  return (&DAT_18022da48)[*(uint *)(param_1 + 0x2c)];
 }
 

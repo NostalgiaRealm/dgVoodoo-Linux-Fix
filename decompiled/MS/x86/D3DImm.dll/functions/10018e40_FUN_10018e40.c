@@ -13,11 +13,11 @@ undefined4 * __fastcall FUN_10018e40(undefined4 param_1,int param_2)
   int iVar3;
   undefined4 *this;
   
-  iVar1 = FUN_1005c755(0x2294);
+  iVar1 = FUN_1005c915(0x2294);
   this = (undefined4 *)(iVar1 + 0x13U & 0xfffffff0);
   this[-1] = iVar1;
-  FUN_10028590(this,param_1,0xb4);
-  *this = &PTR_FUN_1005e85c;
+  FUN_10028690(this,param_1,0xb4);
+  *this = &PTR_FUN_1005f85c;
   this[0x754] = 0;
   this[0x755] = 0;
   this[0x756] = param_2;
@@ -35,7 +35,7 @@ undefined4 * __fastcall FUN_10018e40(undefined4 param_1,int param_2)
   this[0x762] = 0;
   this[0x763] = 0;
   this[0x764] = 0;
-  iVar1 = FUN_1005c789(0xc00);
+  iVar1 = FUN_1005c949(0xc00);
   if (iVar1 == 0) {
     iVar1 = 0;
   }
@@ -66,7 +66,7 @@ undefined4 * __fastcall FUN_10018e40(undefined4 param_1,int param_2)
   this[0x772] = 0;
   this[0x773] = 0;
   this[0x774] = 0xa000;
-  FUN_1005c9cc(this + 0x775,0,0x4a0);
+  FUN_1005cb8c(this + 0x775,0,0x4a0);
   return this;
 }
 

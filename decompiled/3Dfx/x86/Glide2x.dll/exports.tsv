@@ -121,4 +121,4 @@ address	name
 100024b6	guTexSource
 100025dc	pciFindCardMulti
 100025df	pciGetConfigData
-1004f5cd	entry
+1004f89d	entry

@@ -15,8 +15,8 @@ int _grTexMaxAddress_4_native(int param_1)
   ulonglong uVar5;
   int iVar6;
   
-  iVar4 = FUN_100093b8();
-  uVar5 = FUN_10009ae0(iVar4);
+  iVar4 = FUN_10009450();
+  uVar5 = FUN_10009b78(iVar4);
   if ((uVar5 & 1) == 0) {
     iVar6 = 0;
   }

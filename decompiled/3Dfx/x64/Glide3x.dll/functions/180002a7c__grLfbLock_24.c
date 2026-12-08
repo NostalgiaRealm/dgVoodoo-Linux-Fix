@@ -17,7 +17,7 @@ bool _grLfbLock_24(undefined4 param_1,undefined4 param_2,uint param_3,undefined4
                     /* 0x2a7c  52  _grLfbLock@24
                        0x2a7c  152  grLfbLock */
   uVar3 = (ulonglong)param_3;
-  puVar2 = FUN_1800069ac();
+  puVar2 = FUN_1800069e8();
   bVar4 = false;
   if (puVar2[100] != '\0') {
     LOCK();

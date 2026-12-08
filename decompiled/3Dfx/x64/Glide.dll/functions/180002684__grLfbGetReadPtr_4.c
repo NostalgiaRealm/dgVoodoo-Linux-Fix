@@ -20,15 +20,15 @@ longlong _grLfbGetReadPtr_4(int param_1)
     DAT_18006c8e0 = param_1;
     if (lVar3 == 0) {
       local_48[0] = 0x20;
-      puVar2 = FUN_180015384();
-      bVar1 = FUN_1800167d8((longlong)puVar2,0,param_1,(ulonglong)DAT_18006c8a4,DAT_18006c8a8,
+      puVar2 = FUN_1800153c4();
+      bVar1 = FUN_180016810((longlong)puVar2,0,param_1,(ulonglong)DAT_18006c8a4,DAT_18006c8a8,
                             DAT_18006c8a0,local_48);
       if ((int)CONCAT71(extraout_var,bVar1) != 0) {
         (&DAT_18006c8c8)[param_1] = local_40;
         lVar3 = local_40;
         if (DAT_18006c8e8 == '\0') {
-          puVar2 = FUN_180015384();
-          FUN_18001683c((longlong)puVar2,0,param_1);
+          puVar2 = FUN_1800153c4();
+          FUN_180016874((longlong)puVar2,0,param_1);
         }
       }
     }

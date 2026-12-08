@@ -15,13 +15,13 @@ void _grFogColorValue_4(uint param_1)
                     /* 0x1e6c  41  _grFogColorValue@4
                        0x1e6c  202  grFogColorValue */
   uVar2 = (ulonglong)param_1;
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;
     UNLOCK();
     plVar3 = *(longlong **)(puVar1 + 0x18);
-    uVar2 = FUN_18001e67c((longlong)plVar3,uVar2);
+    uVar2 = FUN_18001e6c8((longlong)plVar3,uVar2);
     if ((int)uVar2 != *(int *)((longlong)plVar3 + 0x143)) {
       (**(code **)(*plVar3 + 0x1a0))(plVar3,uVar2 & 0xffffffff);
       *(int *)(*(longlong *)(puVar1 + 0x18) + 0x143) = (int)uVar2;

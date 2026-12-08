@@ -14,7 +14,7 @@ undefined4 __fastcall FUN_10001e91(undefined4 param_1)
   undefined4 *puVar4;
   
   if (DAT_100ba2ac == (undefined4 *)0x0) {
-    DAT_100ba2ac = (undefined4 *)FUN_100ad4a9(0x100);
+    DAT_100ba2ac = (undefined4 *)FUN_100ad809(0x100);
     DAT_100ba2a4 = 0x40;
     if (DAT_100ba2ac != (undefined4 *)0x0) goto LAB_10001ec9;
 LAB_10001ebf:
@@ -28,10 +28,10 @@ LAB_10001ec9:
       if ((int)((ulonglong)lVar1 >> 0x20) != 0) {
         SVar3 = 0xffffffff;
       }
-      puVar4 = (undefined4 *)FUN_100ad4a9(SVar3);
+      puVar4 = (undefined4 *)FUN_100ad809(SVar3);
       if (puVar4 == (undefined4 *)0x0) goto LAB_10001ebf;
-      FUN_100adac0(puVar4,DAT_100ba2ac,DAT_100ba2a4 << 2);
-      thunk_FUN_100ad48c(DAT_100ba2ac);
+      FUN_100ade20(puVar4,DAT_100ba2ac,DAT_100ba2a4 << 2);
+      thunk_FUN_100ad7ec(DAT_100ba2ac);
       DAT_100ba2a4 = DAT_100ba2a4 * 2;
       DAT_100ba2ac = puVar4;
       puVar4[DAT_100ba2a8] = param_1;

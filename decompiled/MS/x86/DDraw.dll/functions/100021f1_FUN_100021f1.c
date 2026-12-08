@@ -50,11 +50,11 @@ bool FUN_100021f1(int param_1)
   iVar10 = param_1 * 0x228;
   this_00 = (undefined4 *)(&DAT_1006c4b0 + iVar10);
   local_28 = this_00;
-  thunk_FUN_10060be1((LPVOID)*this_00);
+  thunk_FUN_10060ef1((LPVOID)*this_00);
   *this_00 = 0;
   *(undefined4 *)(&DAT_1006c4b4 + iVar10) = 0;
   *(undefined4 *)(&DAT_1006c4b8 + iVar10) = 0;
-  thunk_FUN_10060be1(*(LPVOID *)(&DAT_1006c4bc + iVar10));
+  thunk_FUN_10060ef1(*(LPVOID *)(&DAT_1006c4bc + iVar10));
   *(undefined4 *)(&DAT_1006c4bc + iVar10) = 0;
   *(undefined4 *)(&DAT_1006c4c0 + iVar10) = 0;
   *(undefined4 *)(&DAT_1006c4c4 + iVar10) = 0;
@@ -73,7 +73,7 @@ bool FUN_100021f1(int param_1)
                      *(undefined4 *)(DAT_1006c210 + 0x77c),uVar8);
           if (((local_78[0] != 0) && (local_78[1] != 0)) &&
              (uVar1 = FUN_1000351b(this_00,local_78), (char)uVar1 == '\0')) {
-            thunk_FUN_10060be1((LPVOID)*this_00);
+            thunk_FUN_10060ef1((LPVOID)*this_00);
             *this_00 = 0;
             *(undefined4 *)(&DAT_1006c4b4 + iVar10) = 0;
             *(undefined4 *)(&DAT_1006c4b8 + iVar10) = 0;
@@ -85,7 +85,7 @@ bool FUN_100021f1(int param_1)
       iVar9 = 0;
       if (*(int *)(&DAT_1006c4b4 + iVar10) != 0) {
         if (local_1c == (int *)0x1) {
-          thunk_FUN_10060be1((LPVOID)*this_00);
+          thunk_FUN_10060ef1((LPVOID)*this_00);
           *this_00 = 0;
           iVar9 = 0;
           *(undefined4 *)(&DAT_1006c4b4 + iVar10) = 0;
@@ -174,7 +174,7 @@ LAB_10002461:
                 puVar5 = local_48;
                 local_48[1] = 9;
               }
-              uVar13 = FUN_1005d9f0(puVar5,local_48 + 4,'\0');
+              uVar13 = FUN_1005dbec(puVar5,local_48 + 4,'\0');
               uVar8 = (uint)uVar13;
             }
             local_10 = (int *)((ulonglong)uVar13 >> 0x20);
@@ -361,11 +361,11 @@ LAB_10002883:
         uVar1 = FUN_1000351b(this,&local_60);
         this_00 = local_28;
         if ((char)uVar1 == '\0') {
-          thunk_FUN_10060be1((LPVOID)*local_28);
+          thunk_FUN_10060ef1((LPVOID)*local_28);
           *this_00 = 0;
           this_00[1] = 0;
           this_00[2] = 0;
-          thunk_FUN_10060be1((LPVOID)*this);
+          thunk_FUN_10060ef1((LPVOID)*this);
           *this = 0;
           *(undefined4 *)(&DAT_1006c4c0 + iVar10) = 0;
           *(undefined4 *)(&DAT_1006c4c4 + iVar10) = 0;

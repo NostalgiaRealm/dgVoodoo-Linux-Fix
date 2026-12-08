@@ -1,7 +1,7 @@
 /*
  * FUN_10106b00 at 10106b00
  * undefined FUN_10106b00(void)
- * Address ranges: 10106b00-10106caf
+ * Address ranges: 10106b00-10106c9b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -10,50 +10,50 @@ ulonglong FUN_10106b00(int param_1,undefined4 param_2)
 {
   uint *puVar1;
   code *pcVar2;
-  int iVar3;
-  undefined4 uVar4;
-  int iVar5;
-  ulonglong uVar6;
+  undefined4 uVar3;
+  int iVar4;
+  ulonglong uVar5;
   code *extraout_w11;
   code *extraout_w11_00;
   ulonglong extraout_x11;
-  uint uVar7;
-  undefined4 local_58;
-  uint uStack_54;
-  undefined8 local_50;
+  uint uVar6;
+  int local_50;
+  int local_4c;
+  undefined4 local_48;
+  undefined4 *local_44;
   
-  iVar3 = FUN_10106d00(param_1,param_2);
-  uVar6 = extraout_x11;
-  if (iVar3 != -1) {
-    puVar1 = (uint *)(param_1 + (iVar3 + 0xd8) * 4);
+  local_4c = FUN_101070d0(param_1,param_2);
+  uVar5 = extraout_x11;
+  if (local_4c != -1) {
+    puVar1 = (uint *)(param_1 + (local_4c + 0xd8) * 4);
     if (*puVar1 == 0xffffffff) {
       *puVar1 = 0;
-      uVar6 = FUN_101261d0(*(undefined4 *)(param_1 + 0x3a8),param_2,*(undefined4 *)(param_1 + 0x3ac)
-                          );
+      uVar5 = FUN_1010b930(*(undefined4 *)(param_1 + 0x3a8),param_2,*(undefined4 *)(param_1 + 0x3ac)
+                           ,*(undefined4 *)(param_1 + 0x3b4),*(undefined4 *)(param_1 + 0x3b0),
+                           *(undefined1 *)(param_1 + 0x3b8));
       pcVar2 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
-      if ((uVar6 & 1) != 0) {
-        uVar7 = 2;
+      if ((uVar5 & 1) != 0) {
+        uVar6 = 2;
+        local_48 = param_2;
+        local_44 = (undefined4 *)(param_1 + 0x3a8);
         do {
-          local_58 = 0x1c;
-          local_50 = 0;
-          uStack_54 = uVar7;
-          uVar4 = (*pcVar2)();
-          iVar5 = (*extraout_w11)(uVar4,4,&local_58,0x10);
-          if ((iVar5 == 0) && (local_58 = 0x39, local_50._4_4_ != 0)) {
-            uVar4 = (*pcVar2)();
-            iVar5 = (*extraout_w11_00)(uVar4,4,&local_58,0x10);
-            if ((iVar5 == 0) && (local_50._4_4_ != 0)) {
-              *(char *)(iVar3 + (*puVar1 + 0x26) * 0x10 + param_1) = (char)uVar7;
+          uVar3 = (*pcVar2)();
+          iVar4 = (*extraout_w11)(uVar3,0x1c,uVar6,&local_50);
+          if ((iVar4 == 0) && (local_50 != 0)) {
+            uVar3 = (*pcVar2)();
+            iVar4 = (*extraout_w11_00)(uVar3,0x39,uVar6,&local_50);
+            if ((iVar4 == 0) && (local_50 != 0)) {
+              *(char *)(local_4c + (*puVar1 + 0x26) * 0x10 + param_1) = (char)uVar6;
               *puVar1 = *puVar1 + 1;
             }
           }
-          uVar7 = uVar7 + 1;
-        } while (uVar7 < 0x11);
-        FUN_10127718(*(undefined4 *)(param_1 + 0x3a8),param_2);
+          uVar6 = uVar6 + 1;
+        } while (uVar6 < 0x21);
+        FUN_1010c038(*local_44,local_48);
       }
     }
-    uVar6 = (ulonglong)*puVar1;
+    uVar5 = (ulonglong)*puVar1;
   }
-  return uVar6 & 0xffffffff;
+  return uVar5 & 0xffffffff;
 }
 

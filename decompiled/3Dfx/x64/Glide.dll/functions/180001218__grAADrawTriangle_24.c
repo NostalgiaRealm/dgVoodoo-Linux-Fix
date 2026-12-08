@@ -14,7 +14,7 @@ void _grAADrawTriangle_24
   
                     /* 0x1218  9  _grAADrawTriangle@24
                        0x1218  170  grAADrawTriangle */
-  puVar1 = FUN_180015384();
+  puVar1 = FUN_1800153c4();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

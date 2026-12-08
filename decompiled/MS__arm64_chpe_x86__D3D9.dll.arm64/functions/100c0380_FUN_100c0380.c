@@ -1,19 +1,70 @@
 /*
  * FUN_100c0380 at 100c0380
  * undefined FUN_100c0380(void)
- * Address ranges: 100c0380-100c03d3
+ * Address ranges: 100c0380-100c04c7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_100c0380(int *param_1)
+void FUN_100c0380(int param_1,undefined1 param_2)
 
 {
-  undefined4 uVar1;
-  code *extraout_w11;
+  int *piVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  char cVar4;
+  int iVar5;
+  char cVar6;
+  bool bVar7;
+  bool bVar8;
+  undefined4 *puVar9;
   
-  if (*(int *)(*param_1 + 0x28) != 0) {
-    uVar1 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-    (*extraout_w11)(uVar1,0,0);
+  iVar5 = *(int *)(param_1 + -0x7c);
+  puVar2 = (undefined4 *)(iVar5 + 0x11c0);
+  FUN_10130d38(puVar2);
+  cVar4 = *(char *)(iVar5 + 0x1328);
+  bVar8 = true;
+  if (cVar4 == '\0') {
+LAB_100c046c:
+    if (cVar4 != '\0') goto LAB_100c048c;
+  }
+  else {
+    puVar9 = (undefined4 *)FUN_10130be8(puVar2,8);
+    if (puVar9 != (undefined4 *)0x0) {
+      piVar1 = (int *)(iVar5 + 0x1200);
+      do {
+        cVar6 = '\x01';
+        bVar7 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
+        if (bVar7) {
+          *piVar1 = *piVar1 + 1;
+          cVar6 = ExclusiveMonitorsStatus();
+        }
+      } while (cVar6 != '\0');
+      DataMemoryBarrier(2,3);
+      puVar9[1] = 8;
+      puVar9[2] = param_1 + -0xc0;
+      *(undefined1 *)(puVar9 + 3) = param_2;
+      puVar3 = (undefined4 *)((int)puVar9 + 0x13U & 0xfffffffc);
+      *puVar3 = 0;
+      *puVar9 = FUN_100c04d0;
+      puVar2[*(int *)(iVar5 + 0x1324) * 5 + 0x2a] = puVar3;
+      if (*(char *)(iVar5 + 0x1329) != '\0') {
+        *puVar2 = 0;
+        (*(code *)PTR_FUN_1016d0fc)(*(undefined4 *)(iVar5 + 0x1260));
+        bVar8 = false;
+      }
+      goto LAB_100c046c;
+    }
+    *puVar2 = 0;
+    (*(code *)PTR_FUN_1016d114)(100);
+    FUN_10130d38(puVar2);
+  }
+  piVar1 = *(int **)(iVar5 + 0x1310);
+  *piVar1 = param_1 + -0xc0;
+  *(undefined1 *)(piVar1 + 1) = param_2;
+  FUN_100c04d0(piVar1);
+LAB_100c048c:
+  if (bVar8) {
+    *puVar2 = 0;
   }
   return;
 }

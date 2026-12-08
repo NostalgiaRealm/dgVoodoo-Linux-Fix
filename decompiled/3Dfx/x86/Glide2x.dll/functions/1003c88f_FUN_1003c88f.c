@@ -1,36 +1,47 @@
 /*
  * FUN_1003c88f at 1003c88f
- * undefined __fastcall FUN_1003c88f(undefined4 * param_1)
- * Address ranges: 1003c88f-1003c91c
+ * undefined4 __thiscall FUN_1003c88f(void * this, undefined4 * param_1)
+ * Address ranges: 1003c88f-1003c8fe
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __fastcall FUN_1003c88f(undefined4 *param_1)
+undefined4 __thiscall FUN_1003c88f(void *this,undefined4 *param_1)
 
 {
-  byte *pbVar1;
-  uint uVar2;
+  SIZE_T SVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
   
-  uVar2 = param_1[0x244];
-  *param_1 = &PTR_FUN_10054460;
-  param_1[1] = &PTR_LAB_10054434;
-  if (uVar2 != 0xffffffff) {
-    pbVar1 = (byte *)(param_1[0x240] + 0xc + ((int)uVar2 >> 3));
-    *pbVar1 = *pbVar1 & ~('\x01' << (uVar2 & 7));
+  iVar3 = *(int *)((int)this + 8);
+  if (*(int *)((int)this + 4) == iVar3) {
+    if (iVar3 == 0) {
+      uVar5 = 0x10;
+    }
+    else {
+      uVar5 = iVar3 * 2;
+    }
+    SVar1 = (SIZE_T)((ulonglong)uVar5 * 0x18);
+    if ((int)((ulonglong)uVar5 * 0x18 >> 0x20) != 0) {
+      SVar1 = 0xffffffff;
+    }
+    puVar2 = (undefined4 *)FUN_1004f913(SVar1);
+    if (puVar2 == (undefined4 *)0x0) {
+      return 0;
+    }
+    FUN_1004fff0(puVar2,*(undefined4 **)this,*(int *)((int)this + 8) * 0x18);
+    iVar3 = thunk_FUN_1004f8f6(*(LPVOID *)this);
+    *(undefined4 **)this = puVar2;
+    *(uint *)((int)this + 8) = uVar5;
   }
-  (**(code **)(*(int *)param_1[0x18e] + 8))((int *)param_1[0x18e]);
-  uVar2 = 0;
-  param_1[0x18e] = 0;
-  if (param_1[0x249] != 0) {
-    do {
-      (**(code **)(*(int *)param_1[uVar2 + 399] + 8))((int *)param_1[uVar2 + 399]);
-      param_1[uVar2 + 399] = 0;
-      uVar2 = uVar2 + 1;
-    } while (uVar2 < (uint)param_1[0x249]);
+  puVar2 = (undefined4 *)(*(int *)((int)this + 4) * 0x18 + *(int *)this);
+  for (iVar4 = 6; iVar4 != 0; iVar4 = iVar4 + -1) {
+    *puVar2 = *param_1;
+    param_1 = param_1 + 1;
+    puVar2 = puVar2 + 1;
   }
-  thunk_FUN_1004f626((LPVOID)param_1[0x255]);
-  thunk_FUN_1004f626((LPVOID)param_1[0x23d]);
-  thunk_FUN_1004f626((LPVOID)param_1[0x23a]);
-  return;
+  *(int *)((int)this + 4) = *(int *)((int)this + 4) + 1;
+  return CONCAT31((int3)((uint)iVar3 >> 8),1);
 }
 

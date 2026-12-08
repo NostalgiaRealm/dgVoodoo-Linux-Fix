@@ -12,8 +12,8 @@ uint _grTexCalcMemRequired_16_native(undefined8 param_1,undefined8 param_2,ulong
   ulonglong extraout_x1;
   ulonglong extraout_x11;
   
-  FUN_1000ae60();
-  iVar1 = FUN_10009b30(3,extraout_x11 & 0xffffffff,extraout_x1 & 0xffffffff,param_3 & 0xffffffff);
+  FUN_1000aef8();
+  iVar1 = FUN_10009bc8(3,extraout_x11 & 0xffffffff,extraout_x1 & 0xffffffff,param_3 & 0xffffffff);
   return iVar1 + 7U & 0xfffffff8;
 }
 

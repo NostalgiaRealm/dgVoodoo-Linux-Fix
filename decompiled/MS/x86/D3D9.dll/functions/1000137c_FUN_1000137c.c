@@ -18,9 +18,9 @@ byte __thiscall FUN_1000137c(void *this,undefined4 *param_1)
   uint uVar8;
   byte local_5;
   
-  piVar1 = DAT_100dea74;
+  piVar1 = DAT_100dfa74;
   local_5 = 1;
-  uVar3 = (**(code **)(*DAT_100dea74 + 0x28))(&DAT_100d12e0);
+  uVar3 = (**(code **)(*DAT_100dfa74 + 0x28))(&DAT_100d22e0);
   if (uVar3 != 0) {
     iVar4 = (**(code **)*param_1)();
     uVar8 = 0;
@@ -31,7 +31,7 @@ byte __thiscall FUN_1000137c(void *this,undefined4 *param_1)
       }
       if (((*puVar5 & 0x203) == 0) && (uVar3 != 0)) {
         do {
-          puVar7 = (undefined4 *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d12e0,uVar8);
+          puVar7 = (undefined4 *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d22e0,uVar8);
           if (puVar7 != (undefined4 *)0x0) {
             bVar2 = (**(code **)*puVar7)
                               (-(uint)(*(int *)((int)this + 0xd90) != 0) &
@@ -49,7 +49,7 @@ byte __thiscall FUN_1000137c(void *this,undefined4 *param_1)
       }
       if (((*puVar5 & 0x203) == 0) && (uVar3 != 0)) {
         do {
-          piVar6 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d12e0,uVar8);
+          piVar6 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d22e0,uVar8);
           if (piVar6 != (int *)0x0) {
             bVar2 = (**(code **)(*piVar6 + 4))
                               (-(uint)(*(int *)((int)this + 0xd90) != 0) &
@@ -67,7 +67,7 @@ byte __thiscall FUN_1000137c(void *this,undefined4 *param_1)
       }
       if (((*puVar5 & 0x200) == 0) && (uVar3 != 0)) {
         do {
-          piVar6 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d12e0,uVar8);
+          piVar6 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100d22e0,uVar8);
           if (piVar6 != (int *)0x0) {
             bVar2 = (**(code **)(*piVar6 + 8))
                               (-(uint)(*(int *)((int)this + 0xd90) != 0) &

@@ -29,7 +29,7 @@ void FUN_10005df0(int param_1)
       uVar8 = uVar8 + 1;
     } while (uVar8 < *(uint *)(param_1 + 8));
   }
-  FUN_1007a4e0(*piVar2);
+  FUN_1007a5c0(*piVar2);
   piVar2[0] = 0;
   piVar2[1] = 0;
   *(undefined4 *)(param_1 + 0xc) = 0;

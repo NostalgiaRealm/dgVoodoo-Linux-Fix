@@ -8,7 +8,7 @@
 void DirectDrawEnumerateExA(void)
 
 {
-  func_0x1003fe20();
+  func_0x1003fef0();
   return;
 }
 

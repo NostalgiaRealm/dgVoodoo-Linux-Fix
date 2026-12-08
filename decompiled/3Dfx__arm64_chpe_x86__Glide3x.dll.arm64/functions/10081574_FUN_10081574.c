@@ -18,10 +18,10 @@ void FUN_10081574(void)
   if (-1 < in_w5) {
     (*DAT_10097020)();
   }
-  _grDrawVertexArrayContiguous_16_native(unaff_w28[1],unaff_w28[2],unaff_w28[3],unaff_w28[4]);
+  _grDrawTriangle_12_native(unaff_w28[1],unaff_w28[2],unaff_w28[3]);
                     /* WARNING: Could not recover jumptable at 0x100815a8. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(0x14);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(0x10);
   return;
 }
 

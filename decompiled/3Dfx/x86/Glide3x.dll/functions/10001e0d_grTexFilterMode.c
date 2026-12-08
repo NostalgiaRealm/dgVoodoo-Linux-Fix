@@ -12,7 +12,7 @@ void grTexFilterMode(undefined4 param_1,uint param_2,uint param_3)
 
 {
                     /* 0x1e0d  80  _grTexFilterMode@12 */
-  FUN_1002a0f3(param_1,param_2,param_3);
+  FUN_1002a27d(param_1,param_2,param_3);
   return;
 }
 

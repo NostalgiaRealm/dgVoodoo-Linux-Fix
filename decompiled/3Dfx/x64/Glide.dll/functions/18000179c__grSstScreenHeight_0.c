@@ -13,7 +13,7 @@ int _grSstScreenHeight_0(void)
   
                     /* 0x179c  80  _grSstScreenHeight@0
                        0x179c  241  grSstScreenHeight */
-  puVar2 = FUN_180015384();
+  puVar2 = FUN_1800153c4();
   if (puVar2[100] != '\0') {
     return *(int *)(*(longlong *)(puVar2 + 0x18) + 0xac);
   }

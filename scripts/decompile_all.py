@@ -54,21 +54,14 @@ def run_job(j):
     logdir=ROOT/'logs/decompile'
     project.mkdir(parents=True,exist_ok=True); output.mkdir(parents=True,exist_ok=True)
     script_names=['ExportAll.java','RecoverFunctions.java']
-    known_repairs={
-        ('MS__arm64_chpe_x86__D3D9.dll.arm64','c978f69ea9f24a2c16151f18794dbf04732d241847b415474c7b9e38665e78bf'):['10014800'],
-        ('dgVoodooCpl.exe','87fb878166dcaef3e75ff170de030527c73f5c9b164c5943da13f8a97b0b75c6'):['140002910'],
-        ('MS__arm64_chpe_x86__D3D8.dll.arm64','3e4e54e64dd1d46f19ef3060f5c3a613650099731353d353266c33e6df64953b'):['10012968'],
-        ('MS__arm64_chpe_x86__D3DImm.dll.arm64','a75bc8ed43337c6c29839b063c8adf76763c9b9cbcd7a31ea32c87ab0b67f34d'):['1007b170'],
-    }
-    repair_addresses=known_repairs.get((j['id'],j.get('input_sha256')),[])
+    # Evidence-backed repairs for this exact input, written by scripts/plan_decompiler_repairs.py after a first pass.
+    plan_path=ROOT/'inventory/decompiler_repairs.json'
+    plan=json.loads(plan_path.read_text())['repairs'].get(j['id'],[]) if plan_path.exists() else []
+    plan=[r for r in plan if r['input_sha256']==actual_input_sha256]
+    repair_addresses=[r['function'] for r in plan]
     if repair_addresses: script_names+=['RepairDecompilerFailure.java']
-    switch_repairs={
-        'MS__arm64_chpe_x86__D3D8.dll.arm64':['10012968','10012c4c','10012d08','3'],
-        'MS__arm64_chpe_x86__D3D9.dll.arm64':['10014800','10014b2c','10014bf0','3'],
-        'MS__arm64_chpe_x86__D3DImm.dll.arm64':['1007b170','1007b190','1007b1c0','4'],
-    }
-    switch_repair=switch_repairs.get(j['id']) if repair_addresses else None
-    if switch_repair: script_names+=['RepairSwitchTable.java']
+    switch_repairs=[[r['switch']['function_va'][2:],r['switch']['indirect_branch_va'][2:],r['switch']['table_va'][2:],str(len(r['switch']['entries']))] for r in plan if r['kind']=='compact_switch']
+    if switch_repairs: script_names+=['RepairSwitchTable.java']
     if j.get('language_id'): script_names+=['PrepareHybrid.java','ReconcileHybridSeeds.java','TrimHybrid.java']
     current_scripts={name:digest(ROOT/'scripts'/name) for name in script_names}
     previous_path=logdir/(key+'-job.json')
@@ -76,6 +69,9 @@ def run_job(j):
     same_input=previous.get('input_sha256')==actual_input_sha256
     auxiliary_names=['code_ranges_path','function_starts','labels_path'] if j.get('language_id') else []
     auxiliary_sha256={name:digest(j[name]) for name in auxiliary_names}
+    auxiliary_sha256['repair_plan']=hashlib.sha256(json.dumps(plan,sort_keys=True).encode()).hexdigest()
+    pointer_seeds=ROOT/'inventory/hybrid'/(j['id']+'.additional_pointer_seeds.tsv')
+    if pointer_seeds.exists(): auxiliary_sha256['additional_pointer_seeds']=digest(pointer_seeds)
     same_auxiliary=previous.get('auxiliary_sha256',{})==auxiliary_sha256
     have_project=(project/'analysis.gpr').exists()
     if (output/'summary.json').exists() and have_project and same_input and same_auxiliary and previous.get('scripts_sha256')==current_scripts and previous.get('exit_code')==0:
@@ -90,7 +86,7 @@ def run_job(j):
             cmd+=['-loader','BinaryLoader','-processor',j['language_id'],'-cspec',j.get('compiler_spec','default'),'-loader-baseAddr',j['image_base']]
             cmd+=['-preScript','PrepareHybrid.java',j['code_ranges_path'],j['function_starts'],j.get('labels_path','-')]
         cmd+=['-postScript','ReconcileHybridSeeds.java',j['function_starts'],'-postScript','TrimHybrid.java',j['code_ranges_path']]
-    if switch_repair: cmd+=['-postScript','RepairSwitchTable.java',*switch_repair]
+    for switch_repair in switch_repairs: cmd+=['-postScript','RepairSwitchTable.java',*switch_repair]
     for address in repair_addresses: cmd+=['-postScript','RepairDecompilerFailure.java',address]
     cmd+=['-postScript','RecoverFunctions.java','-postScript','ExportAll.java',str(output)]
     if j.get('language_id'): cmd+=['restricted']
@@ -116,7 +112,7 @@ def main():
     jobs=(ordinary_jobs() if a.ordinary else [])+(hybrid_jobs() if a.hybrid else [])
     if a.only: jobs=[j for j in jobs if a.only in j['id']]
     if not jobs: p.error('Select --ordinary and/or --hybrid, with optional --only substring')
-    if not 1<=a.workers<=2: p.error('--workers must be 1 or 2')
+    if not 1<=a.workers<=4: p.error('--workers must be 1 to 4')
     results=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=a.workers) as pool:
         futures=[pool.submit(run_job,j) for j in jobs]

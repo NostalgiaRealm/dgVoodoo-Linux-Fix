@@ -15,17 +15,17 @@ char * _grGetString_4_native(undefined4 param_1)
   
   switch(param_1) {
   case 0xa0:
-    uVar1 = FUN_1000ae60();
-    iVar2 = FUN_1000cd68(uVar1);
+    uVar1 = FUN_1000aef8();
+    iVar2 = FUN_1000ce00(uVar1);
     pcVar3 = (&PTR_s_GETGAMMA_100aa5b4)[iVar2 * 6];
     break;
   case 0xa1:
-    uVar1 = FUN_1000ae60();
-    iVar2 = FUN_1000cd68(uVar1);
+    uVar1 = FUN_1000aef8();
+    iVar2 = FUN_1000ce00(uVar1);
     pcVar3 = (&PTR_s_Voodoo_Graphics__tm__100aa5b0)[iVar2 * 6];
     if (*pcVar3 == '\0') {
-      iVar2 = FUN_1000ae60();
-      uVar4 = FUN_1000b5c0(iVar2);
+      iVar2 = FUN_1000aef8();
+      uVar4 = FUN_1000b658(iVar2);
       if ((uVar4 & 1) == 0) {
         iVar2 = 0;
       }

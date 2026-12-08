@@ -83,12 +83,12 @@ uint __fastcall FUN_10014076(int param_1)
   int *local_8;
   
   local_e0 = 0x1c;
-  local_a0 = &DAT_1006125c;
-  local_94 = &DAT_1006125c;
-  local_88 = &DAT_1006125c;
-  local_7c = &DAT_1006125c;
-  local_70 = &DAT_1006125c;
-  local_64 = &DAT_1006125c;
+  local_a0 = &DAT_1006225c;
+  local_94 = &DAT_1006225c;
+  local_88 = &DAT_1006225c;
+  local_7c = &DAT_1006225c;
+  local_70 = &DAT_1006225c;
+  local_64 = &DAT_1006225c;
   local_d8 = 0;
   local_f0 = 1;
   local_ec = 1;

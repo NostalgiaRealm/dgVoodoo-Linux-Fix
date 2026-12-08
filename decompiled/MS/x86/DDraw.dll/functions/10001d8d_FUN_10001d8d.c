@@ -61,16 +61,16 @@ char __thiscall FUN_10001d8d(void *this,int param_1)
   iVar8 = (**(code **)(*DAT_1006c21c + 0x24))();
   uVar7 = (&DAT_1006c2c0)[iVar4 * 0x8a];
   if (iVar8 == 2) {
-    iVar8 = FUN_10060bca(0xd094);
+    iVar8 = FUN_10060eda(0xd094);
     pvVar11 = (void *)(iVar8 + 0x13U & 0xfffffff0);
     *(int *)((int)pvVar11 + -4) = iVar8;
-    puVar9 = FUN_1000f428(pvVar11,uVar7);
+    puVar9 = FUN_1000f548(pvVar11,uVar7);
   }
   else {
-    iVar8 = FUN_10060bca(0xd224);
+    iVar8 = FUN_10060eda(0xd224);
     pvVar11 = (void *)(iVar8 + 0x13U & 0xfffffff0);
     *(int *)((int)pvVar11 + -4) = iVar8;
-    puVar9 = FUN_10006bf4(pvVar11,uVar7);
+    puVar9 = FUN_10006d14(pvVar11,uVar7);
   }
   bVar2 = false;
   *piVar14 = (int)puVar9;

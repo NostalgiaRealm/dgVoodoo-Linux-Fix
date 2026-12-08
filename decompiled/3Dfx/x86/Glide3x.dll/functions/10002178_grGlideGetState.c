@@ -14,8 +14,8 @@ void grGlideGetState(undefined4 *param_1)
   undefined *this;
   
                     /* 0x2178  44  _grGlideGetState@4 */
-  this = FUN_1000504c();
-  FUN_10005e2e(this,param_1);
+  this = FUN_1000508f();
+  FUN_10005e71(this,param_1);
   return;
 }
 

@@ -28,11 +28,11 @@ byte FUN_10001a00(int param_1,int param_2)
   uint uVar10;
   undefined1 auVar11 [16];
   
-  uVar4 = DAT_10170ad0;
+  uVar4 = DAT_10171ad0;
   pcVar3 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
   bVar9 = 1;
   (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-  uVar6 = (*extraout_w11)(uVar4,&DAT_1015e3e0);
+  uVar6 = (*extraout_w11)(uVar4,&DAT_1015f3f0);
   if (uVar6 != 0) {
     (*pcVar3)();
     uVar7 = (*extraout_w11_00)(param_2);
@@ -45,7 +45,7 @@ byte FUN_10001a00(int param_1,int param_2)
       if (((*puVar1 & 0x203) == 0) && (uVar10 = 0, uVar6 != 0)) {
         do {
           (*pcVar3)();
-          iVar8 = (*extraout_w11_01)(uVar4,&DAT_1015e3e0,uVar10);
+          iVar8 = (*extraout_w11_01)(uVar4,&DAT_1015f3f0,uVar10);
           if (iVar8 != 0) {
             iVar2 = 0;
             if (*(int *)(param_1 + 0xd90) != 0) {
@@ -67,7 +67,7 @@ byte FUN_10001a00(int param_1,int param_2)
       if (((*puVar1 & 0x203) == 0) && (uVar10 = 0, uVar6 != 0)) {
         do {
           (*pcVar3)();
-          iVar8 = (*extraout_w11_03)(uVar4,&DAT_1015e3e0,uVar10);
+          iVar8 = (*extraout_w11_03)(uVar4,&DAT_1015f3f0,uVar10);
           if (iVar8 != 0) {
             iVar2 = 0;
             if (*(int *)(param_1 + 0xd90) != 0) {
@@ -89,7 +89,7 @@ byte FUN_10001a00(int param_1,int param_2)
       if (((*puVar1 >> 9 & 1) == 0) && (uVar10 = 0, uVar6 != 0)) {
         do {
           (*pcVar3)();
-          iVar8 = (*extraout_w11_05)(uVar4,&DAT_1015e3e0,uVar10);
+          iVar8 = (*extraout_w11_05)(uVar4,&DAT_1015f3f0,uVar10);
           if (iVar8 != 0) {
             iVar2 = 0;
             if (*(int *)(param_1 + 0xd90) != 0) {

@@ -17,12 +17,12 @@ undefined4 FUN_180001fa0(longlong param_1,uint param_2)
   }
   else {
     uVar3 = 0;
-    pcVar1 = *(char **)(&DAT_18010e458 + (ulonglong)*(uint *)(param_1 + 0x10) * 0x1b0);
+    pcVar1 = *(char **)(&DAT_18010f458 + (ulonglong)*(uint *)(param_1 + 0x10) * 0x1b0);
     if (*pcVar1 != -1) {
       uVar2 = 0;
       do {
-        if ((byte)(&DAT_180100e08)[(byte)pcVar1[uVar2]] == param_2) {
-          return *(undefined4 *)(&DAT_180100e40 + (ulonglong)(byte)pcVar1[uVar2] * 4);
+        if ((byte)(&DAT_180101e08)[(byte)pcVar1[uVar2]] == param_2) {
+          return *(undefined4 *)(&DAT_180101e40 + (ulonglong)(byte)pcVar1[uVar2] * 4);
         }
         uVar2 = (ulonglong)((int)uVar2 + 1);
       } while (pcVar1[uVar2] != -1);

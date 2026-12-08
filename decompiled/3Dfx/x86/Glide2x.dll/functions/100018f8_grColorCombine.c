@@ -16,8 +16,8 @@ void grColorCombine(uint param_1,uint param_2,uint param_3,uint param_4,uint par
   
                     /* 0x18f8  20  _grColorCombine@20 */
   uVar1 = 0;
-  this = FUN_10012760();
-  FUN_10013bdd(this,param_1,param_2,param_3,param_4,param_5,uVar1);
+  this = FUN_100127a0();
+  FUN_10013c1d(this,param_1,param_2,param_3,param_4,param_5,uVar1);
   return;
 }
 

@@ -1,7 +1,7 @@
 /*
  * FUN_10006c00 at 10006c00
  * undefined FUN_10006c00(void)
- * Address ranges: 10006c00-10007153
+ * Address ranges: 10006c00-10007157
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -51,8 +51,8 @@ uint FUN_10006c00(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
          (iVar5 = (*(code *)PTR_FUN_1009d024)(iVar3 + 0x338,iVar3 + 0x33c,0,0), iVar5 != 0)) {
         *(int *)(iVar3 + 0x330) = param_4;
         *(int *)(iVar3 + 0x334) = local_900;
-        FUN_1007ac00(iVar3 + 0x54c,iVar3 + 0x764,0x20c);
-        FUN_1007ac00(iVar3 + 0x340,iVar3 + 0x764,0x20c);
+        FUN_1007ace0(iVar3 + 0x54c,iVar3 + 0x764,0x20c);
+        FUN_1007ace0(iVar3 + 0x340,iVar3 + 0x764,0x20c);
         *(undefined1 *)(iVar3 + 0x759) = 0;
       }
       uVar4 = uVar4 & 0xff ^ 1;
@@ -62,7 +62,7 @@ uint FUN_10006c00(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   case 0x402:
     if ((*(int *)(iVar3 + 0x330) == param_4) && (*(int *)(iVar3 + 0x334) == local_900)) {
       FUN_10006ab8(iVar3,param_3 == 0);
-      goto LAB_10006d30;
+      goto LAB_10006d34;
     }
     break;
   case 0x403:
@@ -94,9 +94,9 @@ uint FUN_10006c00(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
       local_8d8 = 0;
       uStack_8dc = *(undefined4 *)(iVar3 + 0x33c);
       local_8e0 = &PTR_FUN_100947bc;
-      FUN_10013540(iVar3 + 0x764,&local_8e0);
-      FUN_10008fd0(&local_8e0);
-      goto LAB_10006d30;
+      FUN_100135d0(iVar3 + 0x764,&local_8e0);
+      FUN_10009060(&local_8e0);
+      goto LAB_10006d34;
     }
     break;
   case 0x406:
@@ -105,28 +105,28 @@ uint FUN_10006c00(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
       FUN_10005bc8(auStack_460);
       local_8e8 = 0;
       local_8f0[0] = &PTR_FUN_100947bc;
-      uVar10 = FUN_10010dd8(iVar3 + 0x54c,local_8f0,0);
+      uVar10 = FUN_10010e68(iVar3 + 0x54c,local_8f0,0);
       if ((uVar10 & 1) == 0) {
-        FUN_1000a7a0(auStack_8d0);
-        uVar10 = FUN_1000a9b8(auStack_8d0,local_8f0,1);
+        FUN_1000a830(auStack_8d0);
+        uVar10 = FUN_1000aa48(auStack_8d0,local_8f0,1);
         if ((uVar10 & 1) != 0) {
-          uVar10 = FUN_10010500(auStack_460,auStack_8d0,0);
+          uVar10 = FUN_10010590(auStack_460,auStack_8d0,0);
           if ((uVar10 & 1) == 0) {
-            FUN_1007ac30(auStack_250,0,0x20c);
+            FUN_1007ad10(auStack_250,0,0x20c);
             puVar8 = (ulonglong *)FUN_10005bc8(auStack_250);
           }
           else {
-            FUN_1007ac00(&local_860,auStack_460,0x20c);
+            FUN_1007ace0(&local_860,auStack_460,0x20c);
             puVar8 = &local_860;
           }
-          FUN_1007ac00(iVar3 + 0x54c,puVar8,0x20c);
+          FUN_1007ace0(iVar3 + 0x54c,puVar8,0x20c);
         }
-        FUN_1000a920(auStack_8d0);
+        FUN_1000a9b0(auStack_8d0);
       }
-      FUN_10008fd0(local_8f0);
+      FUN_10009060(local_8f0);
       *(undefined1 *)(iVar3 + 0x759) = 1;
       (*(code *)PTR_FUN_1009d090)(iVar3 + 0x318);
-      goto LAB_10006d30;
+      goto LAB_10006d34;
     }
     break;
   case 0x407:
@@ -150,7 +150,7 @@ uint FUN_10006c00(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
       (*extraout_w11_00)(uVar9,&local_860,0x200);
     }
     (*(code *)PTR_FUN_1009d1fc)(param_1,&local_860);
-LAB_10006d30:
+LAB_10006d34:
     uVar4 = 1;
     goto LAB_1000712c;
   default:
@@ -158,8 +158,8 @@ LAB_10006d30:
     goto LAB_1000712c;
   case 0x409:
     if ((*(int *)(iVar3 + 0x330) == param_4) && (*(int *)(iVar3 + 0x334) == local_900)) {
-      FUN_1007ac00(iVar3 + 0x340,iVar3 + 0x54c,0x20c);
-      goto LAB_10006d30;
+      FUN_1007ace0(iVar3 + 0x340,iVar3 + 0x54c,0x20c);
+      goto LAB_10006d34;
     }
     break;
   case 0x40a:

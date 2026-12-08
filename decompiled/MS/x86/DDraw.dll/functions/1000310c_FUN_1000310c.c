@@ -20,7 +20,7 @@ void FUN_1000310c(int param_1,uint param_2,undefined4 param_3)
   if ((((iVar1 == 3) || (iVar1 == 8)) || (iVar1 == 4)) || ((iVar1 == 5 || (iVar1 == 7)))) {
     local_10 = param_2;
     local_c = param_3;
-    FUN_1005dc2d(&local_20,&local_10,*(uint *)(DAT_1006c210 + 0x812),*(uint *)(DAT_1006c210 + 0x816)
+    FUN_1005de29(&local_20,&local_10,*(uint *)(DAT_1006c210 + 0x812),*(uint *)(DAT_1006c210 + 0x816)
                  ,*(uint *)(DAT_1006c210 + 0x81a),*(uint *)(DAT_1006c210 + 0x81e));
     SetRect((LPRECT)(&DAT_1006c460 + param_1 * 0x228),local_20,local_1c,local_18,local_14);
   }

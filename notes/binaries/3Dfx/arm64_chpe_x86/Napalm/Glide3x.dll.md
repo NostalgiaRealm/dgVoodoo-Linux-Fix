@@ -5,9 +5,9 @@ Glide API implementation. Useful roots include initialization/shutdown, context/
 ## Identity
 
 - Machine/format: CHPE x86/ARM64 hybrid, PE32.
-- Preferred image base: `0x10000000`; entry RVA: `0x832a0`.
-- Supplied SHA-256: `c1290149d935ab9d84295ee58904d6aa5f1e187c04d102b8b73158613c506fac`.
-- Prepared SHA-256: `c1290149d935ab9d84295ee58904d6aa5f1e187c04d102b8b73158613c506fac`.
+- Preferred image base: `0x10000000`; entry RVA: `0x83380`.
+- Supplied SHA-256: `5a22dcb1a7882932f9f45173fba69dff954b44b2b91f824f804ebb4babb92927`.
+- Prepared SHA-256: `5a22dcb1a7882932f9f45173fba69dff954b44b2b91f824f804ebb4babb92927`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../../../../inventory/metadata/3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll.json).
 
@@ -17,7 +17,7 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [arm64](../../../../../decompiled/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64/full_decompilation.c) | 2,404 | 2,404 | 0 | 0 | 23,828 |
+| [arm64](../../../../../decompiled/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64/full_decompilation.c) | 2,404 | 2,404 | 0 | 0 | 23,840 |
 | [x86](../../../../../decompiled/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.x86/full_decompilation.c) | 225 | 225 | 0 | 0 | 950 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
@@ -38,11 +38,11 @@ The import table describes static imports only. Calls through `LoadLibrary*`/`Ge
 
 ## Supplied Wine-fix locations
 
-These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The historical patch manifest supplies the predicate locations, and the current verification checks the expected patched bytes.
+These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The patch manifest supplies the patched instruction locations, and the current verification checks the expected patched bytes.
 
 | Predicate RVA | Patched instruction RVA | Expected bytes | Decompiled entry |
 |---|---|---|---|
-| `0x7f1f0` | `0x7f264` | `00008052` | [arm64](../../../../../decompiled/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64/functions/1007f1f0_FUN_1007f1f0.c) |
+| `0x7f2d0` | `0x7f344` | `00008052` | [arm64](../../../../../decompiled/3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64/functions/1007f2d0_FUN_1007f2d0.c) |
 
 ## Export map
 

@@ -18,8 +18,8 @@ import zipfile
 import zlib
 
 ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE_NAME = 'dgVoodoo2_87_5_FIXED.zip'
-ARCHIVE_PREFIX = 'dgVoodoo2_87_5_FIXED/'
+ARCHIVE_NAME = 'dgVoodoo2_87_6_FIXED.zip'
+ARCHIVE_PREFIX = 'dgVoodoo2_87_6_FIXED/'
 FIXED_TIME = (1980, 1, 1, 0, 0, 0)
 
 
@@ -86,8 +86,8 @@ def main() -> None:
                         help='Optional source-tree override; otherwise use inventory source_root when it still exists.')
     args = parser.parse_args()
     records = json.loads((ROOT / 'inventory/all-files.json').read_text())
-    if len(records) != 53:
-        raise ValueError('This release requires exactly the 53 inventoried supplied files')
+    if len(records) != 44:
+        raise ValueError('This release requires exactly the 44 inventoried files of the fixed distribution')
     expected = {}
     for record in records:
         name = record['path']

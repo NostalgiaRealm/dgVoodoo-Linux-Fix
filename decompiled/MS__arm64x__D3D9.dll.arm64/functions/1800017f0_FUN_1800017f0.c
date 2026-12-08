@@ -18,12 +18,12 @@ byte FUN_1800017f0(longlong param_1)
   uint uVar8;
   longlong local_50 [2];
   
-  plVar6 = DAT_18024de60;
+  plVar6 = DAT_18024de80;
   lVar1 = 0;
   if (param_1 != 0) {
     lVar1 = param_1 + 0x6820;
   }
-  uVar3 = (**(code **)(*DAT_18024de60 + 0x50))(DAT_18024de60,&DAT_180229458);
+  uVar3 = (**(code **)(*DAT_18024de80 + 0x50))(DAT_18024de80,&DAT_180229458);
   uVar8 = 0;
   while( true ) {
     if (uVar3 <= uVar8) {
@@ -44,13 +44,13 @@ byte FUN_1800017f0(longlong param_1)
         plVar6 = *(longlong **)(*(longlong *)(param_1 + 0x6828) + (ulonglong)uVar8 * 8);
         (**(code **)(*plVar6 + 8))(plVar6,lVar1);
       }
-      thunk_FUN_180102fc0(*(undefined8 *)(param_1 + 0x6828));
+      thunk_FUN_1801033d0(*(undefined8 *)(param_1 + 0x6828));
       *(undefined8 *)(param_1 + 0x6828) = 0;
       *(undefined8 *)(param_1 + 0x6830) = 0;
       return 0;
     }
     local_50[0] = (**(code **)(*plVar6 + 0x58))(plVar6,&DAT_180229458,uVar8);
-    if ((local_50[0] == 0) || (uVar4 = FUN_180006748(param_1 + 0x6828,local_50), (uVar4 & 1) == 0))
+    if ((local_50[0] == 0) || (uVar4 = FUN_180006728(param_1 + 0x6828,local_50), (uVar4 & 1) == 0))
     break;
     uVar8 = uVar8 + 1;
   }

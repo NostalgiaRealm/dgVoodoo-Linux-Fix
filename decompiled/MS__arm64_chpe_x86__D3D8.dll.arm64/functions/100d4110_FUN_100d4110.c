@@ -1,48 +1,44 @@
 /*
  * FUN_100d4110 at 100d4110
  * undefined FUN_100d4110(void)
- * Address ranges: 100d4110-100d419b
+ * Address ranges: 100d4110-100d41eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined1  [16] FUN_100d4110(int *param_1)
+bool FUN_100d4110(int param_1,int param_2)
 
 {
-  int iVar1;
-  undefined1 auVar2 [16];
-  undefined4 uVar3;
-  undefined *puVar4;
+  undefined4 uVar1;
+  bool bVar2;
+  int iVar3;
+  undefined4 uVar4;
   undefined4 uVar5;
-  undefined4 local_4;
   
-  iVar1 = *param_1;
-  uVar3 = 5;
-  if (iVar1 != 3) {
-    uVar3 = 0;
+  iVar3 = FUN_100dae58(*(undefined4 *)(param_1 + 4),&PTR_s_DGD3D11ROOT_10135160,0);
+  *(int *)(param_1 + 0x3a8) = iVar3;
+  if (iVar3 == 0) {
+    bVar2 = false;
   }
-  switch(iVar1) {
-  case 1:
-    puVar4 = (undefined *)0x1012e318;
-    break;
-  case 2:
-  case 3:
-    puVar4 = (undefined *)0x1012e314;
-    break;
-  case 4:
-    puVar4 = &DAT_1012e31c;
-    break;
-  default:
-    puVar4 = &DAT_1012e308;
-    uVar5 = 3;
-    goto LAB_100d417c;
+  else {
+    uVar1 = *(undefined4 *)(param_2 + 0x8e);
+    if (*(char *)(param_2 + 0x22) == '\0') {
+      uVar5 = 1;
+      uVar4 = 0;
+    }
+    else {
+      uVar5 = *(undefined4 *)(param_2 + 0x96);
+      uVar4 = *(undefined4 *)(param_2 + 0x92);
+    }
+    *(undefined4 *)(iVar3 + 0x4d0) = *(undefined4 *)(param_2 + 0x8a);
+    *(undefined4 *)(iVar3 + 0x4d4) = uVar1;
+    *(undefined4 *)(iVar3 + 0x4d8) = uVar4;
+    *(undefined4 *)(iVar3 + 0x4dc) = uVar5;
+    *(undefined4 *)(param_1 + 0xc) = *(undefined4 *)(param_2 + 4);
+    iVar3 = *(int *)(param_1 + 0x3a8);
+    *(int *)(param_1 + 8) = iVar3;
+    *(undefined4 *)(iVar3 + 0x4e0) = *(undefined4 *)(param_1 + 0x3a0);
+    bVar2 = *(int *)(param_1 + 8) != 0;
   }
-  uVar5 = 1;
-LAB_100d417c:
-  local_4 = CONCAT31(local_4._1_3_,iVar1 == 0);
-  auVar2._4_4_ = uVar5;
-  auVar2._0_4_ = uVar3;
-  auVar2._8_4_ = puVar4;
-  auVar2._12_4_ = local_4;
-  return auVar2;
+  return bVar2;
 }
 

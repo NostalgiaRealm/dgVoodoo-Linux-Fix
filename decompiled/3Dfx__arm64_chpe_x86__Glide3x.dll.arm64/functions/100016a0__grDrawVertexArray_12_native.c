@@ -18,7 +18,7 @@ void _grDrawVertexArray_12_native(ulonglong param_1,undefined8 param_2,ulonglong
   undefined1 auVar7 [16];
   
   param_1 = param_1 & 0xffffffff;
-  iVar4 = FUN_100093b8();
+  iVar4 = FUN_10009450();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -31,7 +31,7 @@ void _grDrawVertexArray_12_native(ulonglong param_1,undefined8 param_2,ulonglong
     } while (cVar2 != '\0');
     DataMemoryBarrier(2,3);
     piVar5 = (int *)(iVar4 + 0xc);
-    FUN_1000c798(*piVar5);
+    FUN_1000c830(*piVar5);
     puVar6 = (undefined4 *)(*piVar5 + 0x294);
     auVar7 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
     (*extraout_w11)(auVar7._0_8_ & 0xffffffff,*puVar6,param_1 & 0xffffffff,auVar7._8_8_ & 0xffffffff

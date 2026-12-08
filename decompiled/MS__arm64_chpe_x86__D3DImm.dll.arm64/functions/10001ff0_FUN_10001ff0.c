@@ -20,9 +20,9 @@ void FUN_10001ff0(int param_1,uint param_2,int param_3,int param_4)
     piVar2 = (int *)(param_1 + iVar3 * 4 + 0x4f4);
     if (*piVar2 != param_4) {
       if ((param_3 == 3 || param_3 < 1) || 5 < param_3) {
-        FUN_10096840(auStack_40);
+        FUN_10096870(auStack_40);
         FUN_10002110(param_1,param_2,param_3,param_4);
-        FUN_10096790(auStack_40);
+        FUN_100967c0(auStack_40);
       }
       else {
         *(uint *)(param_1 + 0x934) = 1 << (ulonglong)(param_2 & 0x1f) | *(uint *)(param_1 + 0x934);

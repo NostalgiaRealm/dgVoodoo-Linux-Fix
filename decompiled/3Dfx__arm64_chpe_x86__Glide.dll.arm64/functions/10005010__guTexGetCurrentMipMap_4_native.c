@@ -15,7 +15,7 @@ undefined4 _guTexGetCurrentMipMap_4_native(void)
   undefined4 uVar5;
   int extraout_w12;
   
-  iVar4 = FUN_1001beb0();
+  iVar4 = FUN_1001bf40();
   uVar5 = 0xffffffff;
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);

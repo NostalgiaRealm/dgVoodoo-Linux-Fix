@@ -12,7 +12,7 @@ undefined4 grTexMinAddress(void)
 
 {
                     /* 0x1c5c  105  _grTexMinAddress@4 */
-  FUN_10005411();
+  FUN_10005454();
   return 0;
 }
 

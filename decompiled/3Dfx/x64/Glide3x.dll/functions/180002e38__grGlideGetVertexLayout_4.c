@@ -14,7 +14,7 @@ void _grGlideGetVertexLayout_4(undefined8 *param_1)
   
                     /* 0x2e38  45  _grGlideGetVertexLayout@4
                        0x2e38  145  grGlideGetVertexLayout */
-  FUN_1800069ac();
+  FUN_1800069e8();
   uVar1 = _DAT_18006d9f8;
   *param_1 = _DAT_18006d9f0;
   param_1[1] = uVar1;

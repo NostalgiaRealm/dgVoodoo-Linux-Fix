@@ -8,10 +8,10 @@
 undefined4 * __thiscall FUN_1001a31e(void *this,byte param_1)
 
 {
-  *(undefined ***)this = &PTR_LAB_1005eb38;
-  *(undefined ***)((int)this + 0x10) = &PTR_FUN_1005effc;
+  *(undefined ***)this = &PTR_LAB_1005fb38;
+  *(undefined ***)((int)this + 0x10) = &PTR_FUN_1005fffc;
   if ((param_1 & 1) != 0) {
-    FUN_1005c76c(this);
+    FUN_1005c92c(this);
   }
   return this;
 }

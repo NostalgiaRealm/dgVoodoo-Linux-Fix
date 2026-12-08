@@ -15,7 +15,7 @@ void _grFogTable_4_native(undefined4 param_1)
   undefined4 uVar5;
   code *extraout_w11;
   
-  iVar4 = FUN_100093b8();
+  iVar4 = FUN_10009450();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {
@@ -29,7 +29,7 @@ void _grFogTable_4_native(undefined4 param_1)
     DataMemoryBarrier(2,3);
     uVar5 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
     (*extraout_w11)(uVar5,param_1);
-    FUN_1007e4a0(*(int *)(iVar4 + 0xc) + 0x298,param_1,*(undefined4 *)(*(int *)(iVar4 + 0xc) + 0xd8)
+    FUN_1007e590(*(int *)(iVar4 + 0xc) + 0x298,param_1,*(undefined4 *)(*(int *)(iVar4 + 0xc) + 0xd8)
                 );
     do {
       cVar2 = '\x01';

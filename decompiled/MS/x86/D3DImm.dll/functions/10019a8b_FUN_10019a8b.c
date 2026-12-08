@@ -8,7 +8,7 @@
 void __fastcall FUN_10019a8b(undefined4 *param_1)
 
 {
-  *param_1 = &PTR_LAB_1005e9e0;
+  *param_1 = &PTR_LAB_1005f9e0;
   FUN_100199aa(param_1 + 4);
   return;
 }

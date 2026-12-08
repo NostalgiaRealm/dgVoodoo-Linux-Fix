@@ -3,7 +3,7 @@
  * undefined __fastcall _grTexCombineFunction@8(int param_1, int param_2)
  * Address ranges: 1800030b0-1800030b4
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Thunk: forwards to FUN_180005fb4
+ * Thunk: forwards to FUN_180005ff0
  */
 
 void _grTexCombineFunction_8(int param_1,int param_2)
@@ -18,12 +18,12 @@ void _grTexCombineFunction_8(int param_1,int param_2)
                        0x30b0  133  _guTexCombineFunction@8
                        0x30b0  251  grTexCombineFunction
                        0x30b0  294  guTexCombineFunction */
-  puVar2 = FUN_180015384();
+  puVar2 = FUN_1800153c4();
   uVar4 = 5;
   if (param_2 < 6) {
     if (param_2 == 5) {
       uVar3 = 6;
-      goto LAB_180005ff7;
+      goto LAB_180006033;
     }
     if (param_2 == 0) {
       uVar3 = 0;
@@ -38,17 +38,17 @@ void _grTexCombineFunction_8(int param_1,int param_2)
             if (param_2 == 4) {
               uVar3 = 3;
               uVar4 = 1;
-              goto LAB_180006060;
+              goto LAB_18000609c;
             }
-            goto LAB_180006030;
+            goto LAB_18000606c;
           }
           uVar3 = 4;
         }
-LAB_180005ff7:
+LAB_180006033:
         uVar4 = 8;
-        goto LAB_180006060;
+        goto LAB_18000609c;
       }
-LAB_180006030:
+LAB_18000606c:
       uVar3 = 1;
     }
     uVar4 = 0;
@@ -68,16 +68,16 @@ LAB_180006030:
         uVar3 = 0;
         uVar4 = 0;
         iVar1 = 1;
-        goto LAB_180006062;
+        goto LAB_18000609e;
       }
-      goto LAB_180006030;
+      goto LAB_18000606c;
     }
     uVar3 = 7;
   }
-LAB_180006060:
+LAB_18000609c:
   iVar1 = 0;
-LAB_180006062:
-  FUN_180017b80((longlong)puVar2,param_1,uVar3,uVar4,uVar3,uVar4,iVar1,iVar1);
+LAB_18000609e:
+  FUN_180017bb8((longlong)puVar2,param_1,uVar3,uVar4,uVar3,uVar4,iVar1,iVar1);
   return;
 }
 

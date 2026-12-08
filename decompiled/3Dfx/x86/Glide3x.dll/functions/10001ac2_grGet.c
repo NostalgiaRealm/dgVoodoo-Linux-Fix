@@ -14,8 +14,8 @@ void grGet(int param_1,uint param_2,uint *param_3)
   undefined *this;
   
                     /* 0x1ac2  40  _grGet@12 */
-  this = FUN_1000504c();
-  FUN_10004558(this,param_1,param_2,param_3);
+  this = FUN_1000508f();
+  FUN_1000459b(this,param_1,param_2,param_3);
   return;
 }
 

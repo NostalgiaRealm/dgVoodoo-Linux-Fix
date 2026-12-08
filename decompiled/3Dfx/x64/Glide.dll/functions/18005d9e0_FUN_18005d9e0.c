@@ -1,29 +1,20 @@
 /*
  * FUN_18005d9e0 at 18005d9e0
- * undefined8 __fastcall FUN_18005d9e0(longlong param_1, DWORD param_2, LPVOID param_3, DWORD * param_4)
- * Address ranges: 18005d9e0-18005da5b
+ * undefined __fastcall FUN_18005d9e0(undefined8 * param_1)
+ * Address ranges: 18005d9e0-18005da03
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_18005d9e0(longlong param_1,DWORD param_2,LPVOID param_3,DWORD *param_4)
+void FUN_18005d9e0(undefined8 *param_1)
 
 {
-  BOOL BVar1;
-  DWORD local_res8 [2];
-  
-  local_res8[0] = 0;
-  if ((longlong)*(HANDLE *)(param_1 + 8) - 1U < 0xfffffffffffffffe) {
-    BVar1 = ReadFile(*(HANDLE *)(param_1 + 8),param_3,param_2,local_res8,(LPOVERLAPPED)0x0);
-    if (BVar1 == 1) {
-      if (param_4 != (DWORD *)0x0) {
-        *param_4 = local_res8[0];
-        return 0;
-      }
-      if (local_res8[0] == param_2) {
-        return 0;
-      }
-    }
+  *param_1 = &PTR_FUN_180060440;
+  if (((HANDLE)param_1[1] != (HANDLE)0x0) && (*(char *)(param_1 + 2) != '\0')) {
+                    /* WARNING: Could not recover jumptable at 0x00018005d9fc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    CloseHandle((HANDLE)param_1[1]);
+    return;
   }
-  return 1;
+  return;
 }
 

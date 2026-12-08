@@ -42,7 +42,7 @@ void _grTexCombine_28_native
   int iStack_4c;
   
   iVar4 = (int)param_1;
-  iVar8 = FUN_1000ae60(param_1,param_5,param_7);
+  iVar8 = FUN_1000aef8(param_1,param_5,param_7);
   if (*(char *)(iVar8 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar8 + 0x38);
     do {
@@ -55,7 +55,7 @@ void _grTexCombine_28_native
     } while (cVar5 != '\0');
     DataMemoryBarrier(2,3);
     if (iVar4 < *(int *)(*(int *)(iVar8 + 0x1c) + 0x797)) {
-      FUN_100166e8(param_4 & 0xffffffff);
+      FUN_100167b0(param_4 & 0xffffffff);
       pcVar7 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
       piVar2 = (int *)(extraout_w15 + 0xc);
       uVar10 = (ulonglong)local_70;
@@ -81,7 +81,7 @@ void _grTexCombine_28_native
         *(ulonglong *)(iVar3 + 0x206) = CONCAT44(uStack_5c,local_60);
         *(ulonglong *)(iVar3 + 0x216) = CONCAT44(iStack_4c,local_50);
       }
-      FUN_100166e8(param_2,param_3,param_6);
+      FUN_100167b0(param_2,param_3,param_6);
       uVar10 = (ulonglong)local_70;
       uVar11 = (ulonglong)uStack_6c;
       uVar14 = (ulonglong)local_60;
@@ -105,7 +105,7 @@ void _grTexCombine_28_native
         *(ulonglong *)(iVar4 + 0x22e) = CONCAT44(uStack_5c,local_60);
         *(ulonglong *)(iVar4 + 0x23e) = CONCAT44(iStack_4c,local_50);
       }
-      FUN_1000cba8(iVar8);
+      FUN_1000cc40(iVar8);
       *(undefined4 *)(*piVar2 + 0x3d0) = 0;
     }
     do {

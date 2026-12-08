@@ -14,7 +14,7 @@ void guTexMemReset(void)
   undefined *puVar1;
   
                     /* 0x241b  138  _guTexMemReset@0 */
-  puVar1 = FUN_10012ab2();
+  puVar1 = FUN_10012af0();
   *(undefined4 *)(puVar1 + 0x60) = 0;
   *(undefined4 *)(puVar1 + 0x6c) = 0;
   *(undefined4 *)(puVar1 + 0x68) = 0;

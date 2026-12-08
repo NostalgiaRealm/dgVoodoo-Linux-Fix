@@ -31,8 +31,8 @@ void __fastcall FUN_100061d3(int param_1)
     local_8 = uVar1 & 0xff;
     iVar3 = local_8 * 100;
     local_c = *(int *)(param_1 + 0x4f8 + iVar3);
-    if ((((&DAT_1005d300)[local_c * 3] == '\0') || (*(int *)(param_1 + 0x4fc + iVar3) != 2)) &&
-       (((&DAT_1005d301)[local_c * 3] == '\0' || (*(int *)(param_1 + 0x500 + iVar3) != 2)))) {
+    if ((((&DAT_1005e300)[local_c * 3] == '\0') || (*(int *)(param_1 + 0x4fc + iVar3) != 2)) &&
+       (((&DAT_1005e301)[local_c * 3] == '\0' || (*(int *)(param_1 + 0x500 + iVar3) != 2)))) {
       bVar6 = false;
     }
     else {
@@ -54,8 +54,8 @@ void __fastcall FUN_100061d3(int param_1)
     }
     local_c = *(int *)(param_1 + 0x504 + iVar3);
     iVar5 = local_c * 3;
-    if ((((&DAT_1005d300)[iVar5] == '\0') || (*(int *)(param_1 + iVar3 + 0x508) != 2)) &&
-       (((&DAT_1005d301)[iVar5] == '\0' || (*(int *)(param_1 + 0x50c + iVar3) != 2)))) {
+    if ((((&DAT_1005e300)[iVar5] == '\0') || (*(int *)(param_1 + iVar3 + 0x508) != 2)) &&
+       (((&DAT_1005e301)[iVar5] == '\0' || (*(int *)(param_1 + 0x50c + iVar3) != 2)))) {
       bVar6 = false;
     }
     else {

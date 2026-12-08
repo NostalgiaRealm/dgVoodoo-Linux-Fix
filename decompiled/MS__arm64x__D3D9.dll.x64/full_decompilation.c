@@ -66,7 +66,7 @@ void thunk_FUN_1802260b0(void)
 void D3DPERF_BeginEvent(void)
 
 {
-  func_0x0001801c12b0();
+  func_0x0001801c1278();
   return;
 }
 
@@ -82,7 +82,7 @@ void D3DPERF_BeginEvent(void)
 void D3DPERF_EndEvent(void)
 
 {
-  func_0x0001801c12c8();
+  func_0x0001801c1290();
   return;
 }
 
@@ -98,7 +98,7 @@ void D3DPERF_EndEvent(void)
 void D3DPERF_GetStatus(void)
 
 {
-  func_0x00018011abd0();
+  func_0x00018011ac10();
   return;
 }
 
@@ -114,7 +114,7 @@ void D3DPERF_GetStatus(void)
 void D3DPERF_QueryRepeatFrame(void)
 
 {
-  func_0x00018011abd0();
+  func_0x00018011ac10();
   return;
 }
 
@@ -130,7 +130,7 @@ void D3DPERF_QueryRepeatFrame(void)
 void D3DPERF_SetMarker(void)
 
 {
-  func_0x0001801184f0();
+  func_0x0001801184f8();
   return;
 }
 
@@ -146,7 +146,7 @@ void D3DPERF_SetMarker(void)
 void D3DPERF_SetOptions(void)
 
 {
-  func_0x0001801184f0();
+  func_0x0001801184f8();
   return;
 }
 
@@ -162,7 +162,7 @@ void D3DPERF_SetOptions(void)
 void D3DPERF_SetRegion(void)
 
 {
-  func_0x0001801184f0();
+  func_0x0001801184f8();
   return;
 }
 
@@ -178,7 +178,7 @@ void D3DPERF_SetRegion(void)
 void DebugSetMute(void)
 
 {
-  func_0x0001801c1168();
+  func_0x0001801c1130();
   return;
 }
 
@@ -194,7 +194,7 @@ void DebugSetMute(void)
 void Direct3DCreate9(void)
 
 {
-  func_0x0001801bdc78();
+  func_0x0001801bdc40();
   return;
 }
 
@@ -210,7 +210,7 @@ void Direct3DCreate9(void)
 void Direct3DCreate9Ex(void)
 
 {
-  func_0x0001801bf6e8();
+  func_0x0001801bf6b0();
   return;
 }
 
@@ -226,7 +226,7 @@ void Direct3DCreate9Ex(void)
 void Direct3DShaderValidatorCreate9(void)
 
 {
-  func_0x0001801c11c0();
+  func_0x0001801c1188();
   return;
 }
 
@@ -242,7 +242,7 @@ void Direct3DShaderValidatorCreate9(void)
 void entry(void)
 
 {
-  func_0x000180222b90();
+  func_0x000180222e70();
   return;
 }
 

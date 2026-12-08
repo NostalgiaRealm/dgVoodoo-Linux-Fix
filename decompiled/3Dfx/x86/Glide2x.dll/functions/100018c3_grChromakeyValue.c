@@ -14,8 +14,8 @@ void grChromakeyValue(uint param_1)
   undefined *this;
   
                     /* 0x18c3  18  _grChromakeyValue@4 */
-  this = FUN_10012760();
-  FUN_10013aec(this,param_1);
+  this = FUN_100127a0();
+  FUN_10013b2c(this,param_1);
   return;
 }
 

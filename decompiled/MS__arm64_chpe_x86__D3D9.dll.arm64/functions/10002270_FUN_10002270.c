@@ -8,9 +8,9 @@
 void FUN_10002270(undefined4 *param_1)
 
 {
-  param_1[0x30] = &PTR_FUN_1015e6dc;
-  *param_1 = &PTR_D3DPERF_GetStatus_native_1015e788;
-  FUN_1001ccb0(param_1 + 2);
+  param_1[0x30] = &PTR_FUN_1015f6ec;
+  *param_1 = &PTR_D3DPERF_GetStatus_native_1015f798;
+  FUN_1001cd70(param_1 + 2);
   return;
 }
 

@@ -50,7 +50,7 @@ ulonglong FUN_180003a8c(ulonglong param_1)
   }
   if (*(short *)(param_1 + 0x6c) != 0) {
     *(undefined8 *)(param_1 + 0x120) = 0;
-    FUN_180060f94((undefined1 *)(param_1 + 0x370),0,0x480);
+    FUN_1800610d4((undefined1 *)(param_1 + 0x370),0,0x480);
     FUN_180003614(param_1);
     pHVar7 = LoadLibraryA("USER32.DLL");
     pHVar4 = (HMODULE)0x0;
@@ -76,13 +76,13 @@ ulonglong FUN_180003a8c(ulonglong param_1)
               *(LPVOID *)(param_1 + 0xa8) = pvVar6;
               pHVar4 = (HMODULE)0x0;
               if (pvVar6 != (LPVOID)0x0) {
-                uVar8 = FUN_180033f5c(param_1,uVar8,-(ulonglong)(param_1 != 0) & param_1 + 0xd0);
+                uVar8 = FUN_180033fdc(param_1,uVar8,-(ulonglong)(param_1 != 0) & param_1 + 0xd0);
                 if ((char)uVar8 != '\0') {
                   *(undefined8 *)(param_1 + 0xb0) = 0;
                   *(undefined8 *)(param_1 + 0xb8) = 0;
                   *(undefined8 *)(param_1 + 0xc0) = 0;
                   *(undefined8 *)(param_1 + 200) = 0;
-                  uVar8 = FUN_180060ac0(*(LPVOID *)(param_1 + 0x88));
+                  uVar8 = FUN_180060c00(*(LPVOID *)(param_1 + 0x88));
                   *(undefined8 *)(param_1 + 0x88) = 0;
                   *(undefined8 *)(param_1 + 0x90) = 0;
                   return CONCAT71((int7)((ulonglong)uVar8 >> 8),1);

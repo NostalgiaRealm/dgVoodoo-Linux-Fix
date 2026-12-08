@@ -1,0 +1,25 @@
+/*
+ * FUN_1000502c at 1000502c
+ * undefined4 __thiscall FUN_1000502c(void * this, uint param_1)
+ * Address ranges: 1000502c-1000505d
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+uint __thiscall FUN_1000502c(void *this,uint param_1)
+
+{
+  uint in_EAX;
+  undefined4 uVar1;
+  uint uVar2;
+  
+  if (((param_1 == 0) || (*(uint *)((int)this + 0x3b8) < param_1)) ||
+     (in_EAX = *(uint *)((int)this + 0x3b4), *(int *)((in_EAX - 4) + param_1 * 4) == 0)) {
+    uVar2 = in_EAX & 0xffffff00;
+  }
+  else {
+    uVar1 = FUN_10006a48(this,param_1 - 1);
+    uVar2 = CONCAT31((int3)((uint)uVar1 >> 8),1);
+  }
+  return uVar2;
+}
+

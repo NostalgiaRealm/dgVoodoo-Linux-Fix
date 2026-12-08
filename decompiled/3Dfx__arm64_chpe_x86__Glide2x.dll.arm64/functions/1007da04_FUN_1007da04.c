@@ -18,10 +18,10 @@ void FUN_1007da04(void)
   if (-1 < in_w5) {
     (*DAT_10093020)();
   }
-  _grSstVRetraceOn_0_native();
+  _grRenderBuffer_4_native(unaff_w28[1]);
                     /* WARNING: Could not recover jumptable at 0x1007da34. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(4);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(8);
   return;
 }
 

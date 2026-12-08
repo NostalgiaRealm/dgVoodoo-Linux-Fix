@@ -1,37 +1,40 @@
 /*
  * FUN_1800c07c4 at 1800c07c4
- * undefined8 __fastcall FUN_1800c07c4(longlong param_1, longlong * param_2, undefined8 * param_3)
- * Address ranges: 1800c07c4-1800c0826
+ * ulonglong __fastcall FUN_1800c07c4(longlong param_1, longlong * param_2, undefined8 * param_3, uint * param_4)
+ * Address ranges: 1800c07c4-1800c0874
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_1800c07c4(longlong param_1,longlong *param_2,undefined8 *param_3)
+ulonglong FUN_1800c07c4(longlong param_1,longlong *param_2,undefined8 *param_3,uint *param_4)
 
 {
-  int *piVar1;
-  int iVar2;
-  uint uVar3;
+  bool bVar1;
+  BOOL BVar2;
+  ulonglong uVar3;
+  byte *pbVar4;
   
-  uVar3 = 0;
-  while ((*param_2 != (&DAT_1800ff2f8)[(ulonglong)uVar3 * 2] ||
-         (param_2[1] != (&DAT_1800ff300)[(ulonglong)uVar3 * 2]))) {
-    uVar3 = uVar3 + 1;
-    if (1 < uVar3) {
-      return 0x80004002;
+  pbVar4 = (byte *)(*(longlong *)(param_1 + -0x38) + -0x59c0);
+  if (*(longlong *)(param_1 + -0x38) == 0) {
+    pbVar4 = &DAT_00000e78;
+  }
+  if (((*pbVar4 & 4) == 0) && (DAT_1801133a8[1].LockCount == 0)) {
+    *(undefined4 *)((longlong)&DAT_1801133a8[1].DebugInfo + 4) = 1;
+    bVar1 = false;
+  }
+  else {
+    bVar1 = true;
+    BVar2 = TryEnterCriticalSection(DAT_1801133a8);
+    if (BVar2 == 0) {
+      FUN_180004670(0);
     }
   }
-  LOCK();
-  piVar1 = (int *)(param_1 + 8);
-  iVar2 = *piVar1;
-  *piVar1 = *piVar1 + 1;
-  UNLOCK();
-  *param_3 = *(undefined8 *)(param_1 + 0x10);
-  if (iVar2 == 0) {
-    LOCK();
-    *(int *)(&DAT_00006844 + *(longlong *)(param_1 + 0x18)) =
-         *(int *)(&DAT_00006844 + *(longlong *)(param_1 + 0x18)) + 1;
-    UNLOCK();
+  uVar3 = FUN_180014138((longlong *)(param_1 + -0x48),param_2,param_3,param_4);
+  if (bVar1) {
+    LeaveCriticalSection(DAT_1801133a8);
   }
-  return 0;
+  else {
+    *(undefined4 *)((longlong)&DAT_1801133a8[1].DebugInfo + 4) = 0;
+  }
+  return uVar3 & 0xffffffff;
 }
 

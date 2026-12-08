@@ -16,7 +16,7 @@ int guTexGetMipMapInfo(uint param_1)
   int iVar3;
   
                     /* 0x239e  136  _guTexGetMipMapInfo@4 */
-  puVar2 = FUN_10012ab2();
+  puVar2 = FUN_10012af0();
   iVar3 = 0;
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);

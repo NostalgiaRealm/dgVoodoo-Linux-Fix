@@ -21,7 +21,7 @@ void _grChromaRangeExt_12_native(undefined4 param_1,undefined4 param_2)
   uint uVar11;
   code *extraout_w11;
   
-  iVar6 = FUN_1000ae60();
+  iVar6 = FUN_1000aef8();
   if (*(char *)(iVar6 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar6 + 0x38);
     do {
@@ -33,13 +33,13 @@ void _grChromaRangeExt_12_native(undefined4 param_1,undefined4 param_2)
       }
     } while (cVar4 != '\0');
     DataMemoryBarrier(2,3);
-    uVar10 = FUN_1000b5c0(iVar6);
-    if (((uVar10 & 1) != 0) && (iVar7 = FUN_1000cd68(iVar6), (&DAT_100aa5c3)[iVar7 * 0x18] != '\0'))
+    uVar10 = FUN_1000b658(iVar6);
+    if (((uVar10 & 1) != 0) && (iVar7 = FUN_1000ce00(iVar6), (&DAT_100aa5c3)[iVar7 * 0x18] != '\0'))
     {
       puVar2 = (uint *)(iVar6 + 0xc);
       uVar10 = (ulonglong)*puVar2;
-      uVar8 = FUN_10010da8(uVar10,param_1);
-      uVar9 = FUN_10010da8(uVar10 & 0xffffffff,param_2);
+      uVar8 = FUN_10010e48(uVar10,param_1);
+      uVar9 = FUN_10010e48(uVar10 & 0xffffffff,param_2);
       uVar11 = 0xff000000;
       iVar6 = 3;
       do {

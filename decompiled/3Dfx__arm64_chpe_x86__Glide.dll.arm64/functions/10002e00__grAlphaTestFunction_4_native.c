@@ -10,8 +10,8 @@ void _grAlphaTestFunction_4_native(ulonglong param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = FUN_1001beb0(param_1,param_1 & 0xffffffff);
-  FUN_1001ddb0(uVar1);
+  uVar1 = FUN_1001bf40(param_1,param_1 & 0xffffffff);
+  FUN_1001de40(uVar1);
   return;
 }
 
