@@ -1,53 +1,22 @@
 /*
  * FUN_1800204ac at 1800204ac
- * undefined __fastcall FUN_1800204ac(longlong param_1, undefined4 param_2)
- * Address ranges: 1800204ac-18002059b
+ * undefined __fastcall FUN_1800204ac(undefined8 * param_1)
+ * Address ranges: 1800204ac-1800204ee
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1800204ac(longlong param_1,undefined4 param_2)
+void FUN_1800204ac(undefined8 *param_1)
 
 {
-  int *piVar1;
-  longlong lVar2;
-  longlong *plVar3;
-  undefined8 *puVar4;
-  undefined8 *puVar5;
+  undefined1 *puVar1;
+  undefined8 uVar2;
   
-  FUN_18001932c(param_1 + 0x3668);
-  lVar2 = *(longlong *)(param_1 + 0x3340);
-  piVar1 = (int *)(lVar2 + 0x12c0);
-  FUN_18005fd20(piVar1);
-  if (*(char *)(lVar2 + 0x1500) != '\0') {
-    puVar4 = (undefined8 *)FUN_18005fd40((longlong)piVar1,0x10);
-    if (puVar4 != (undefined8 *)0x0) {
-      LOCK();
-      *(int *)(lVar2 + 0x1300) = *(int *)(lVar2 + 0x1300) + 1;
-      UNLOCK();
-      puVar4[1] = 0x10;
-      puVar4[2] = param_1;
-      puVar5 = (undefined8 *)((longlong)puVar4 + 0x23U & 0xfffffffffffffff8);
-      *(undefined4 *)(puVar4 + 3) = param_2;
-      *puVar5 = 0;
-      *puVar4 = FUN_18002059c;
-      *(undefined8 **)(lVar2 + 0x1390 + (ulonglong)*(uint *)(lVar2 + 0x14fc) * 0x28) = puVar5;
-      if (*(char *)(lVar2 + 0x1501) != '\0') {
-        FUN_18005fe70(piVar1);
-        SetEvent(*(HANDLE *)(lVar2 + 0x1380));
-        return;
-      }
-      goto LAB_18002058b;
-    }
-    FUN_18005fe70(piVar1);
-    Sleep(100);
-    FUN_18005fd20(piVar1);
-  }
-  plVar3 = *(longlong **)(lVar2 + 0x14e0);
-  *plVar3 = param_1;
-  *(undefined4 *)(plVar3 + 1) = param_2;
-  FUN_18002059c(plVar3);
-LAB_18002058b:
-  FUN_18005fe70(piVar1);
+  puVar1 = (undefined1 *)param_1[5];
+  uVar2 = FUN_18001543c((longlong *)*param_1,*(int *)(param_1 + 1),*(int *)((longlong)param_1 + 0xc)
+                        ,*(int *)(param_1 + 2),*(int *)((longlong)param_1 + 0x14),
+                        *(int *)(param_1 + 3),*(uint *)((longlong)param_1 + 0x1c),
+                        (undefined8 *)param_1[4]);
+  *puVar1 = (char)uVar2;
   return;
 }
 

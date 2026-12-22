@@ -1,38 +1,48 @@
 /*
  * FUN_18004e2c8 at 18004e2c8
- * undefined __cdecl FUN_18004e2c8(undefined8 * param_1)
- * Address ranges: 18004e2c8-18004e393
+ * undefined __cdecl FUN_18004e2c8(longlong param_1, uint param_2, longlong param_3)
+ * Address ranges: 18004e2c8-18004e3bf
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_18004e2c8(undefined8 *param_1)
+void FUN_18004e2c8(longlong param_1,uint param_2,longlong param_3)
 
 {
   uint uVar1;
-  ulonglong uVar2;
+  int *piVar2;
+  int *piVar3;
+  longlong lVar4;
+  ulonglong uVar5;
+  int iVar6;
+  undefined8 uVar7;
   
-  *param_1 = &PTR_FUN_1800695c8;
-  param_1[1] = &PTR_LAB_180069570;
-  uVar1 = *(uint *)(param_1 + 0x16a);
-  if (uVar1 != 0xffffffff) {
-    *(byte *)(param_1[0x168] + 0x18 + (longlong)((int)uVar1 >> 3)) =
-         *(byte *)(param_1[0x168] + 0x18 + (longlong)((int)uVar1 >> 3)) &
-         ((byte)(1 << (ulonglong)(uVar1 & 7)) ^ 0xff);
-  }
-  (**(code **)(*(longlong *)param_1[0xd1] + 0x10))();
-  param_1[0xd1] = 0;
-  uVar2 = 0;
-  if (*(int *)((longlong)param_1 + 0xb64) != 0) {
+  iVar6 = 0;
+  uVar5 = 0;
+  if (param_2 != 0) {
     do {
-      (**(code **)(*(longlong *)param_1[uVar2 + 0xd2] + 0x10))();
-      param_1[uVar2 + 0xd2] = 0;
-      uVar1 = (int)uVar2 + 1;
-      uVar2 = (ulonglong)uVar1;
-    } while (uVar1 < *(uint *)((longlong)param_1 + 0xb64));
+      piVar2 = (int *)(param_1 + 0x520 + uVar5 * 0x18);
+      piVar3 = (int *)(param_3 + uVar5 * 0x18);
+      if ((((*piVar2 != *piVar3) ||
+           (lVar4 = param_1 + uVar5 * 0x18, *(int *)(lVar4 + 0x524) != piVar3[1])) ||
+          (*(int *)(lVar4 + 0x528) != piVar3[2])) ||
+         (((*(int *)(lVar4 + 0x52c) != piVar3[3] || (*(int *)(lVar4 + 0x530) != piVar3[4])) ||
+          (*(int *)(lVar4 + 0x534) != piVar3[5])))) {
+        uVar7 = *(undefined8 *)piVar3;
+        iVar6 = (int)uVar5 + 1;
+        *(undefined8 *)(piVar2 + 2) = *(undefined8 *)(piVar3 + 2);
+        *(undefined8 *)piVar2 = uVar7;
+        *(undefined8 *)(piVar2 + 4) = *(undefined8 *)(piVar3 + 4);
+      }
+      uVar1 = (int)uVar5 + 1;
+      uVar5 = (ulonglong)uVar1;
+    } while (uVar1 < param_2);
+    if (iVar6 != 0) {
+      FUN_18004ca98(param_1);
+      (**(code **)(**(longlong **)(param_1 + 0x688) + 0xa8))
+                (*(longlong **)(param_1 + 0x688),iVar6,param_3);
+      *(undefined1 *)(param_1 + 0x674) = 1;
+    }
   }
-  thunk_FUN_180063830((LPVOID)param_1[0x174]);
-  thunk_FUN_180063830((LPVOID)param_1[0x166]);
-  thunk_FUN_180063830((LPVOID)param_1[0x164]);
   return;
 }
 

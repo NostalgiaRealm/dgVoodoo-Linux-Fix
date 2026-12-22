@@ -1,26 +1,44 @@
 /*
  * FUN_10021348 at 10021348
  * undefined FUN_10021348(void)
- * Address ranges: 10021348-100213df
+ * Address ranges: 10021348-100213ff
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10021348(int param_1,int param_2,undefined4 param_3,int param_4,undefined4 param_5)
+void FUN_10021348(int param_1,char param_2)
 
 {
-  undefined8 local_30;
-  undefined4 local_28;
-  undefined4 uStack_24;
+  int *piVar1;
+  char cVar2;
+  bool bVar3;
+  undefined4 uVar4;
+  code *extraout_w11;
   
-  local_30 = *(undefined8 *)(param_2 + 0x68);
-  local_28 = *(undefined4 *)(param_2 + 0x28);
-  uStack_24 = param_3;
-  FUN_10061880(*(undefined4 *)(*(int *)(param_1 + 0x3188) + 0x1344),0,1,&local_30);
-  if (param_4 != 0) {
-    local_30 = *(undefined8 *)(param_4 + 0x68);
-    local_28 = *(undefined4 *)(param_4 + 0x28);
-    uStack_24 = param_5;
-    FUN_100619d0(*(undefined4 *)(*(int *)(param_1 + 0x3188) + 0x1344),&local_30);
+  if (*(char *)(param_1 + 0x3c) != '\0') {
+    piVar1 = (int *)(param_1 + 0x38);
+    do {
+      cVar2 = '\x01';
+      bVar3 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
+      if (bVar3) {
+        *piVar1 = *piVar1 + 1;
+        cVar2 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar2 != '\0');
+    DataMemoryBarrier(2,3);
+    if (param_2 != *(char *)(*(int *)(param_1 + 0xc) + 0x12e)) {
+      uVar4 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+      (*extraout_w11)(uVar4,param_2);
+      *(char *)(*(int *)(param_1 + 0xc) + 0x12e) = param_2;
+    }
+    do {
+      cVar2 = '\x01';
+      bVar3 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
+      if (bVar3) {
+        *piVar1 = *piVar1 + -1;
+        cVar2 = ExclusiveMonitorsStatus();
+      }
+    } while (cVar2 != '\0');
+    DataMemoryBarrier(2,3);
   }
   return;
 }

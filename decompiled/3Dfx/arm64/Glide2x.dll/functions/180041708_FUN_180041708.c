@@ -1,0 +1,53 @@
+/*
+ * FUN_180041708 at 180041708
+ * bool __cdecl FUN_180041708(longlong param_1, longlong param_2, undefined8 param_3)
+ * Address ranges: 180041708-1800417ef
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+bool FUN_180041708(longlong param_1,longlong param_2,undefined8 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined *lpszClass;
+  bool bVar4;
+  BOOL BVar5;
+  HMODULE hInstance;
+  WNDPROC pWVar6;
+  undefined8 uVar7;
+  tagWNDCLASSEXA tStack_80;
+  
+  lpszClass = PTR_s_DGD3D12ROOT_18006b378;
+  uVar7 = *(undefined8 *)(param_1 + 8);
+  hInstance = GetModuleHandleW((LPCWSTR)0x0);
+  BVar5 = GetClassInfoExA(hInstance,lpszClass,&tStack_80);
+  pWVar6 = (WNDPROC)0x0;
+  if (BVar5 != 0) {
+    pWVar6 = tStack_80.lpfnWndProc;
+  }
+  if ((pWVar6 != (WNDPROC)0x0) ||
+     (pWVar6 = (WNDPROC)(*(code *)PTR_FUN_18006b380)(uVar7,param_3), pWVar6 != (WNDPROC)0x0)) {
+    FUN_180060970((uint *)(pWVar6 + 8));
+  }
+  *(WNDPROC *)(param_1 + 0x480) = pWVar6;
+  if (pWVar6 == (WNDPROC)0x0) {
+    bVar4 = false;
+  }
+  else {
+    uVar1 = *(undefined4 *)(param_2 + 0x8e);
+    uVar2 = *(undefined4 *)(param_2 + 0x92);
+    uVar3 = *(undefined4 *)(param_2 + 0x96);
+    *(undefined4 *)(pWVar6 + 0x668) = *(undefined4 *)(param_2 + 0x8a);
+    *(undefined4 *)(pWVar6 + 0x66c) = uVar1;
+    *(undefined4 *)(pWVar6 + 0x670) = uVar2;
+    *(undefined4 *)(pWVar6 + 0x674) = uVar3;
+    *(undefined4 *)(param_1 + 0x18) = *(undefined4 *)(param_2 + 4);
+    *(longlong *)(param_1 + 0x10) = *(longlong *)(param_1 + 0x480);
+    *(undefined4 *)(*(longlong *)(param_1 + 0x480) + 0x678) = *(undefined4 *)(param_1 + 0x474);
+    bVar4 = *(longlong *)(param_1 + 0x10) != 0;
+  }
+  return bVar4;
+}
+

@@ -1,30 +1,15 @@
-2026-12-08 16:15:35 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:15:37 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:15:40 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-12-08 16:15:42 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-12-08 16:15:42 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-12-08 16:15:44 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-12-08 16:15:45 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-12-08 16:15:45 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-12-08 16:15:46 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-12-08 16:15:46 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-12-08 16:15:46 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-12-08 16:15:46 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-12-08 16:15:47 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-12-08 16:15:47 INFO  ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
-2026-12-08 16:15:48 INFO  ExportAll.java> EXPORT COMPLETE: functions=1394 decompiled=1394 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS/x86/D3DImm.dll  
-2026-12-08 16:22:50 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:22:52 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:22:56 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-12-08 16:22:58 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-12-08 16:22:58 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-12-08 16:23:01 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-12-08 16:23:01 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-12-08 16:23:02 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-12-08 16:23:02 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-12-08 16:23:03 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-12-08 16:23:03 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-12-08 16:23:03 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-12-08 16:23:04 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-12-08 16:23:04 INFO  ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
-2026-12-08 16:23:04 INFO  ExportAll.java> EXPORT COMPLETE: functions=1394 decompiled=1394 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS/x86/D3DImm.dll  
+2026-12-22 16:05:02 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:05:05 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:05:09 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:05:11 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:05:12 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:05:13 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:05:14 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:05:15 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:05:15 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:05:15 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:05:15 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:05:16 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:05:17 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:05:17 INFO  ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:05:17 INFO  ExportAll.java> EXPORT COMPLETE: functions=1392 decompiled=1392 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS/x86/D3DImm.dll  

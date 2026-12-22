@@ -1,35 +1,21 @@
 /*
  * FUN_1801bac68 at 1801bac68
  * undefined FUN_1801bac68(void)
- * Address ranges: 1801bac68-1801bacef
+ * Address ranges: 1801bac68-1801bacaf
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_1801bac68(void)
+uint FUN_1801bac68(longlong param_1,uint param_2,uint param_3)
 
 {
-  int iVar1;
-  undefined8 uVar2;
-  longlong extraout_x8;
-  code *extraout_x11;
-  
-  uVar2 = (*(code *)__hybrid_os_arm64x_dispatch_icall)();
-  iVar1 = (*extraout_x11)(uVar2,*(undefined4 *)(extraout_x8 + 0x28));
-  if (iVar1 == -0x7785fffb) {
-    uVar2 = 2;
+  param_2 = param_2 >> (ulonglong)(param_3 & 0x1f);
+  if (param_2 == 0) {
+    param_2 = 1;
   }
-  else if (iVar1 == -0x7785fffa) {
-    uVar2 = 1;
+  if ((&DAT_180226b88)[*(uint *)(param_1 + 0x2c)] != '\0') {
+    param_2 = ((byte)(&DAT_180226c98)[*(uint *)(param_1 + 0x2c)] + param_2) - 1 &
+              -(uint)(byte)(&DAT_180226c98)[*(uint *)(param_1 + 0x2c)];
   }
-  else if (iVar1 == -0x7785fff9) {
-    uVar2 = 3;
-  }
-  else {
-    uVar2 = 4;
-    if (iVar1 == 0) {
-      uVar2 = 0;
-    }
-  }
-  return uVar2;
+  return param_2;
 }
 

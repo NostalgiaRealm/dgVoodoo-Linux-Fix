@@ -15,8 +15,8 @@ uint grSstWinClose(uint param_1)
   uint uVar1;
   
                     /* 0x1568  67  _grSstWinClose@4 */
-  this = FUN_1000508f();
-  uVar1 = FUN_10005bf3(this,param_1);
+  this = FUN_100050b6();
+  uVar1 = FUN_10005bde(this,param_1);
   return uVar1 & 0xff;
 }
 

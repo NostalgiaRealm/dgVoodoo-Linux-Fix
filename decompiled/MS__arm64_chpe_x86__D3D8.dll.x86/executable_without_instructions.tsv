@@ -1,6 +1,6 @@
 start	end_inclusive	length	note
-1012202b	1012236f	837	May include padding, embedded data, or undiscovered code; not automatically a function.
-1012500c	1012500f	4	May include padding, embedded data, or undiscovered code; not automatically a function.
-1012501c	1012501f	4	May include padding, embedded data, or undiscovered code; not automatically a function.
-1012502c	1012502f	4	May include padding, embedded data, or undiscovered code; not automatically a function.
-1012503c	1012503f	4	May include padding, embedded data, or undiscovered code; not automatically a function.
+1014102b	1014138f	869	May include padding, embedded data, or undiscovered code; not automatically a function.
+1014400c	1014400f	4	May include padding, embedded data, or undiscovered code; not automatically a function.
+1014401c	1014401f	4	May include padding, embedded data, or undiscovered code; not automatically a function.
+1014402c	1014402f	4	May include padding, embedded data, or undiscovered code; not automatically a function.
+1014403c	1014403f	4	May include padding, embedded data, or undiscovered code; not automatically a function.

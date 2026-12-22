@@ -1,30 +1,57 @@
 /*
  * FUN_180027670 at 180027670
- * undefined __fastcall FUN_180027670(longlong param_1, undefined8 * param_2)
- * Address ranges: 180027670-18002773d
+ * undefined __fastcall FUN_180027670(longlong param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4)
+ * Address ranges: 180027670-180027780
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180027670(longlong param_1,undefined8 *param_2)
+void FUN_180027670(longlong param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  float fVar1;
-  float fVar2;
-  longlong lVar3;
-  float fVar4;
+  int *piVar1;
+  longlong lVar2;
+  longlong *plVar3;
+  undefined8 *puVar4;
+  undefined8 *puVar5;
   
-  fVar1 = *(float *)(param_2 + 6);
-  lVar3 = *(longlong *)(*(longlong *)(param_1 + 8) + 0x140);
-  fVar2 = *(float *)((longlong)param_2 + 0x34);
-  fVar4 = (float)*(uint *)(*(longlong *)(lVar3 + 8) + 0x9e);
-  FUN_180052b3c(*(longlong *)(lVar3 + 0x31b0),(ulonglong)*(uint *)(lVar3 + 0x31b8),
-                (longlong *)*param_2,param_2[1],*(undefined4 *)(param_2 + 2),
-                fVar1 * 0.0 + *(float *)(param_2 + 7),
-                fVar2 * 0.0 + *(float *)((longlong)param_2 + 0x3c),
-                (float)*(uint *)(*(longlong *)(param_1 + 0x10) + 0x28) * fVar1 +
-                *(float *)(param_2 + 7),
-                (float)*(uint *)(*(longlong *)(param_1 + 0x10) + 0x2c) * fVar2 +
-                *(float *)((longlong)param_2 + 0x3c),fVar4 * fVar1,fVar2 * fVar4);
+  FUN_1800260fc(param_1 + 0x34e8);
+  lVar2 = *(longlong *)(param_1 + 0x31c0);
+  piVar1 = (int *)(lVar2 + 0x12c0);
+  FUN_18005d1e0(piVar1);
+  if (*(char *)(lVar2 + 0x1500) != '\0') {
+    puVar4 = (undefined8 *)FUN_18005d200((longlong)piVar1,0x18);
+    if (puVar4 != (undefined8 *)0x0) {
+      LOCK();
+      *(int *)(lVar2 + 0x1300) = *(int *)(lVar2 + 0x1300) + 1;
+      UNLOCK();
+      puVar4[1] = 0x18;
+      puVar4[2] = param_1;
+      puVar5 = (undefined8 *)((longlong)puVar4 + 0x2bU & 0xfffffffffffffff8);
+      *(undefined4 *)(puVar4 + 3) = param_2;
+      *(undefined4 *)((longlong)puVar4 + 0x1c) = param_3;
+      *(undefined4 *)(puVar4 + 4) = param_4;
+      *puVar5 = 0;
+      *puVar4 = FUN_180027784;
+      *(undefined8 **)(lVar2 + 0x1390 + (ulonglong)*(uint *)(lVar2 + 0x14fc) * 0x28) = puVar5;
+      if (*(char *)(lVar2 + 0x1501) != '\0') {
+        FUN_18005d330(piVar1);
+        SetEvent(*(HANDLE *)(lVar2 + 0x1380));
+        return;
+      }
+      goto LAB_18002776a;
+    }
+    FUN_18005d330(piVar1);
+    Sleep(100);
+    FUN_18005d1e0(piVar1);
+  }
+  plVar3 = *(longlong **)(lVar2 + 0x14e0);
+  *plVar3 = param_1;
+  *(undefined4 *)(plVar3 + 1) = param_2;
+  *(undefined4 *)((longlong)plVar3 + 0xc) = param_3;
+  *(undefined4 *)(plVar3 + 2) = param_4;
+  FUN_180027784(plVar3);
+LAB_18002776a:
+  FUN_18005d330(piVar1);
   return;
 }
 

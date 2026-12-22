@@ -1,9 +1,9 @@
 name	start	end	length	read	write	execute	initialized
 Headers	180000000	1800003ff	1024	true	false	false	true
-.text	180001000	18005f9ff	387584	true	false	true	true
-.rdata	180060000	18006a3ff	41984	true	false	false	true
-.data	18006b000	18006cabb	6844	true	true	false	true
-.pdata	18006d000	1800705ff	13824	true	false	false	true
-.rsrc	180071000	1800f1dff	527872	true	false	false	true
-.reloc	1800f2000	1800f27ff	2048	true	false	false	true
+.text	180001000	18005e3ff	381952	true	false	true	true
+.rdata	18005f000	1800693ff	41984	true	false	false	true
+.data	18006a000	18006babb	6844	true	true	false	true
+.pdata	18006c000	18006f5ff	13824	true	false	false	true
+.rsrc	180070000	1800f0dff	527872	true	false	false	true
+.reloc	1800f1000	1800f17ff	2048	true	false	false	true
 tdb	ff00000000	ff0000184f	6224	true	true	false	true

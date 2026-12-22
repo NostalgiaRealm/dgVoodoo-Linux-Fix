@@ -18,7 +18,7 @@ undefined8 FUN_14000214c(longlong param_1)
   SendMessageW(pHVar2,0x14b,0,0);
   lVar4 = 0;
   do {
-    FUN_14000e570(param_1,0x40f,(LPARAM)(&PTR_s_Message_disabled_140026810)[lVar4],
+    FUN_14000e690(param_1,0x40f,(LPARAM)(&PTR_s_Message_disabled_140026810)[lVar4],
                   (ulonglong)(uint)(&DAT_1400267f0)[lVar4]);
     lVar4 = lVar4 + 1;
   } while (lVar4 != 3);
@@ -26,7 +26,7 @@ undefined8 FUN_14000214c(longlong param_1)
   SendMessageW(pHVar2,0x14b,0,0);
   lVar4 = 0;
   do {
-    FUN_14000e570(param_1,0x410,(LPARAM)(&PTR_s_Message_disabled_140026810)[lVar4],
+    FUN_14000e690(param_1,0x410,(LPARAM)(&PTR_s_Message_disabled_140026810)[lVar4],
                   (ulonglong)(uint)(&DAT_1400267f0)[lVar4]);
     lVar4 = lVar4 + 1;
   } while (lVar4 != 3);
@@ -34,7 +34,7 @@ undefined8 FUN_14000214c(longlong param_1)
   SendMessageW(pHVar2,0x14b,0,0);
   lVar4 = 0;
   do {
-    FUN_14000e570(param_1,0x411,(LPARAM)(&PTR_s_Message_disabled_140026810)[lVar4],
+    FUN_14000e690(param_1,0x411,(LPARAM)(&PTR_s_Message_disabled_140026810)[lVar4],
                   (ulonglong)(uint)(&DAT_1400267f0)[lVar4]);
     lVar4 = lVar4 + 1;
   } while (lVar4 != 3);
@@ -43,17 +43,17 @@ undefined8 FUN_14000214c(longlong param_1)
   uVar1 = 0;
   do {
     uVar5 = uVar1;
-    FUN_14000e570(param_1,0x412,(LPARAM)(&PTR_s_Disable_140026828)[uVar5],
+    FUN_14000e690(param_1,0x412,(LPARAM)(&PTR_s_Disable_140026828)[uVar5],
                   (ulonglong)(uint)(&DAT_140026800)[uVar5]);
     uVar1 = uVar5 + 1;
   } while (uVar5 + 1 != 3);
   SendMessageW(*(HWND *)(param_1 + 0x20),0x418,0,500);
   SendMessageW(*(HWND *)(param_1 + 0x20),0x403,uVar5 & 0xffffffff,20000);
-  FUN_14000f0d0(param_1,0x40f);
-  FUN_14000f0d0(param_1,0x410);
-  FUN_14000f0d0(param_1,0x411);
-  FUN_14000f0d0(param_1,0x412);
-  uVar3 = FUN_14000f0d0(param_1,0x413);
+  FUN_14000f1e0(param_1,0x40f);
+  FUN_14000f1e0(param_1,0x410);
+  FUN_14000f1e0(param_1,0x411);
+  FUN_14000f1e0(param_1,0x412);
+  uVar3 = FUN_14000f1e0(param_1,0x413);
   return CONCAT71((int7)((ulonglong)uVar3 >> 8),1);
 }
 

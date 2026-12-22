@@ -1,91 +1,63 @@
 /*
  * FUN_10056d98 at 10056d98
  * undefined FUN_10056d98(void)
- * Address ranges: 10056d98-10056f3b
+ * Address ranges: 10056d98-10056efb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10056d98(int param_1,int param_2,char param_3)
+void FUN_10056d98(int param_1,int param_2,int param_3)
 
 {
-  uint uVar1;
-  longlong *plVar2;
-  undefined8 *puVar3;
-  uint uVar4;
-  uint uVar5;
-  int iVar6;
-  int iVar7;
-  uint uVar8;
-  uint uVar9;
-  char *pcVar10;
-  ulonglong uVar11;
-  int extraout_w13;
-  int extraout_w14;
-  int extraout_w15;
-  undefined1 auVar12 [12];
+  int iVar1;
+  uint uVar2;
+  int iVar3;
+  code *pcVar4;
+  int *piVar5;
+  code *extraout_w11;
+  code *extraout_w11_00;
+  uint uVar6;
+  int *piVar7;
   
-  iVar7 = 0xf8f4;
-  uVar1 = *(uint *)(param_1 + 0xf8f8);
-  if (uVar1 != 0) {
-    uVar9 = 0;
-    uVar8 = uVar1;
-    do {
-      uVar5 = uVar8 + uVar9 >> 1;
-      uVar11 = *(ulonglong *)(*(int *)(param_1 + 0xf8f4) + uVar5 * 0x18);
-      uVar4 = uVar5;
-      if (uVar11 <= (ulonglong)(longlong)param_2) {
-        if ((ulonglong)(longlong)param_2 <= uVar11) break;
-        uVar9 = uVar5 + 1;
-        uVar5 = uVar9;
-        uVar4 = uVar8;
-      }
-      uVar8 = uVar4;
-    } while (uVar8 != uVar9);
-    if ((uVar5 != uVar1) &&
-       (plVar2 = (longlong *)(*(int *)(param_1 + 0xf8f4) + uVar5 * 0x18), iVar6 = (int)plVar2 + 0xc,
-       *plVar2 == (longlong)param_2)) goto LAB_10056e20;
-  }
-  iVar6 = 0;
-LAB_10056e20:
-  pcVar10 = (char *)(iVar6 + 2);
-  param_3 = param_3 + '\x01';
-  if ((((*pcVar10 == param_3) || (pcVar10 = (char *)(iVar6 + 3), *pcVar10 == param_3)) ||
-      (pcVar10 = (char *)(iVar6 + 4), *pcVar10 == param_3)) ||
-     (pcVar10 = (char *)(iVar6 + 5), *pcVar10 == param_3)) {
-    *pcVar10 = '\0';
-  }
-  *(undefined1 *)(iVar6 + 7) = 1;
-  auVar12 = FUN_100546c0(iVar6);
-  iVar6 = auVar12._8_4_;
-  if (((auVar12._0_8_ & 1) != 0) && (uVar1 = *(uint *)(extraout_w15 + 0x38f8), uVar1 != 0)) {
-    uVar9 = 0;
-    uVar8 = uVar1;
-    do {
-      uVar5 = uVar8 + uVar9 >> 1;
-      uVar11 = *(ulonglong *)(*(int *)(extraout_w14 + iVar7) + uVar5 * extraout_w13);
-      uVar4 = uVar5;
-      if (uVar11 <= (ulonglong)(longlong)iVar6) {
-        if ((ulonglong)(longlong)iVar6 <= uVar11) break;
-        uVar9 = uVar5 + 1;
-        uVar5 = uVar9;
-        uVar4 = uVar8;
-      }
-      uVar8 = uVar4;
-    } while (uVar8 != uVar9);
-    if ((uVar5 != uVar1) &&
-       (*(longlong *)(*(int *)(extraout_w14 + iVar7) + uVar5 * extraout_w13) == (longlong)iVar6)) {
-      uVar5 = uVar5 + 1;
-      if (uVar5 < uVar1) {
-        do {
-          puVar3 = (undefined8 *)(*(int *)(extraout_w14 + iVar7) + uVar5 * extraout_w13);
-          uVar5 = uVar5 + 1;
-          puVar3[-2] = puVar3[1];
-          puVar3[-3] = *puVar3;
-          puVar3[-1] = puVar3[2];
-        } while (uVar5 < *(uint *)(extraout_w15 + 0x38f8));
-      }
-      *(int *)(extraout_w15 + 0x38f8) = *(int *)(extraout_w15 + 0x38f8) + -1;
+  pcVar4 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
+  uVar2 = *(uint *)(param_1 + 8);
+  if (uVar2 != 0) {
+    iVar3 = param_2 + param_3 * 0x1510;
+    uVar6 = 0;
+    param_2 = param_2 + 0x4a0;
+    if (uVar2 == 0) {
+      piVar5 = (int *)&DAT_00000008;
+      piVar7 = (int *)&DAT_0000000c;
+      goto LAB_10056e10;
     }
+    do {
+      iVar1 = *(int *)(param_1 + 4) + uVar6 * 0x18;
+      piVar5 = (int *)(iVar1 + 0x10);
+      piVar7 = (int *)(iVar1 + 0x14);
+LAB_10056e10:
+      iVar1 = *piVar5;
+      if (iVar1 != 0) {
+        (*(code *)PTR_FUN_10191078)(param_2);
+        piVar5 = (int *)(iVar3 + 0x7f0);
+        if (iVar1 == *piVar5) {
+          *piVar5 = 0;
+        }
+        (*pcVar4)();
+        (*extraout_w11)(iVar1);
+        (*(code *)PTR_FUN_101910c4)(param_2);
+      }
+      iVar1 = *piVar7;
+      if (iVar1 != 0) {
+        (*(code *)PTR_FUN_10191078)(param_2);
+        piVar5 = (int *)(iVar3 + 0x7f8);
+        if (iVar1 == *piVar5) {
+          *piVar5 = 0;
+        }
+        (*pcVar4)();
+        (*extraout_w11_00)(iVar1);
+        (*(code *)PTR_FUN_101910c4)(param_2);
+      }
+      uVar6 = uVar6 + 1;
+    } while (uVar6 < *(uint *)(param_1 + 8));
   }
   return;
 }

@@ -1,29 +1,33 @@
 /*
  * FUN_18001c0b4 at 18001c0b4
- * undefined __fastcall FUN_18001c0b4(longlong param_1, int param_2, longlong param_3, longlong param_4, longlong param_5)
- * Address ranges: 18001c0b4-18001c16e
+ * undefined __fastcall FUN_18001c0b4(longlong param_1)
+ * Address ranges: 18001c0b4-18001c187
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_18001c0b4(longlong param_1,int param_2,longlong param_3,longlong param_4,longlong param_5)
+void FUN_18001c0b4(longlong param_1)
 
 {
-  int local_res8 [8];
-  int local_18 [4];
+  longlong *plVar1;
+  undefined8 local_38;
+  undefined8 local_30;
+  undefined8 local_28;
+  undefined8 local_20;
+  undefined8 local_18;
   
-  FUN_18004d384(*(longlong *)(param_1 + 0x31b0),(ulonglong)*(uint *)(param_1 + 0x31b8),param_2,
-                param_3,param_4,param_5);
-  if (*(char *)(param_1 + 0x3b3c) == '\0') {
-    local_18[0] = 0x3c;
-    local_res8[0] = 0;
-    FUN_18004d268(*(longlong *)(*(longlong *)(param_1 + 0x3b40) + 0x31b0),
-                  (ulonglong)*(uint *)(*(longlong *)(param_1 + 0x3b40) + 0x31b8),0,param_3,
-                  (longlong *)(param_1 + 0x3b70),local_18,local_res8);
-    FUN_18004d318(*(longlong *)(*(longlong *)(param_1 + 0x3b40) + 0x31b0),
-                  (ulonglong)*(uint *)(*(longlong *)(param_1 + 0x3b40) + 0x31b8),
-                  *(longlong *)(param_1 + 0x3b78),0x2a);
-    *(undefined1 *)(param_1 + 0x3b3c) = 1;
-  }
+  local_38 = *(undefined8 *)(param_1 + 0x31c8);
+  local_30 = *(undefined8 *)(param_1 + 0x31d0);
+  plVar1 = *(longlong **)(*(longlong *)(param_1 + 0x31c0) + 8);
+  (**(code **)(*plVar1 + 0x38))(plVar1,0,2,&local_38);
+  plVar1 = *(longlong **)(*(longlong *)(param_1 + 0x31c0) + 8);
+  (**(code **)(*plVar1 + 0x80))(plVar1,0,2,&local_38);
+  local_28 = *(undefined8 *)(param_1 + 0x31f0);
+  local_20 = *(undefined8 *)(param_1 + 0x31f8);
+  local_18 = *(undefined8 *)(param_1 + 0x3200);
+  FUN_18004be28(*(longlong *)(param_1 + 0x31b0),(ulonglong)*(uint *)(param_1 + 0x31b8),8,3,
+                (longlong)&local_28);
+  FUN_18004be28(*(longlong *)(param_1 + 0x31b0),(ulonglong)*(uint *)(param_1 + 0x31b8),0xc,1,
+                param_1 + 0x3210);
   return;
 }
 

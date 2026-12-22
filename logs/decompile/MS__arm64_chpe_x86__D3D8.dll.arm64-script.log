@@ -1,94 +1,142 @@
-2026-12-08 16:18:42 INFO  PrepareHybrid.java> HYBRID SEEDED 3855 functions within 1185044 architecture code bytes  
-2026-12-08 16:19:06 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
-2026-12-08 16:19:06 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
-2026-12-08 16:19:06 INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
-2026-12-08 16:19:06 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
-2026-12-08 16:19:07 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:19:11 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:19:13 INFO  ExportAll.java> Exported 200 functions; decompiled=199, fallback=1  
-2026-12-08 16:19:15 INFO  ExportAll.java> Exported 300 functions; decompiled=299, fallback=1  
-2026-12-08 16:19:30 INFO  ExportAll.java> Exported 400 functions; decompiled=399, fallback=1  
-2026-12-08 16:19:31 INFO  ExportAll.java> Exported 500 functions; decompiled=499, fallback=1  
-2026-12-08 16:19:35 INFO  ExportAll.java> Exported 600 functions; decompiled=599, fallback=1  
-2026-12-08 16:19:37 INFO  ExportAll.java> Exported 700 functions; decompiled=699, fallback=1  
-2026-12-08 16:19:38 INFO  ExportAll.java> Exported 800 functions; decompiled=799, fallback=1  
-2026-12-08 16:19:49 INFO  ExportAll.java> Exported 900 functions; decompiled=899, fallback=1  
-2026-12-08 16:19:52 INFO  ExportAll.java> Exported 1000 functions; decompiled=999, fallback=1  
-2026-12-08 16:19:53 INFO  ExportAll.java> Exported 1100 functions; decompiled=1099, fallback=1  
-2026-12-08 16:19:53 INFO  ExportAll.java> Exported 1200 functions; decompiled=1199, fallback=1  
-2026-12-08 16:19:56 INFO  ExportAll.java> Exported 1300 functions; decompiled=1299, fallback=1  
-2026-12-08 16:19:56 INFO  ExportAll.java> Exported 1400 functions; decompiled=1399, fallback=1  
-2026-12-08 16:19:58 INFO  ExportAll.java> Exported 1500 functions; decompiled=1499, fallback=1  
-2026-12-08 16:19:59 INFO  ExportAll.java> Exported 1600 functions; decompiled=1599, fallback=1  
-2026-12-08 16:20:00 INFO  ExportAll.java> Exported 1700 functions; decompiled=1699, fallback=1  
-2026-12-08 16:20:01 INFO  ExportAll.java> Exported 1800 functions; decompiled=1799, fallback=1  
-2026-12-08 16:20:02 INFO  ExportAll.java> Exported 1900 functions; decompiled=1899, fallback=1  
-2026-12-08 16:20:02 INFO  ExportAll.java> Exported 2000 functions; decompiled=1999, fallback=1  
-2026-12-08 16:20:03 INFO  ExportAll.java> Exported 2100 functions; decompiled=2099, fallback=1  
-2026-12-08 16:20:06 INFO  ExportAll.java> Exported 2200 functions; decompiled=2199, fallback=1  
-2026-12-08 16:20:06 INFO  ExportAll.java> Exported 2300 functions; decompiled=2299, fallback=1  
-2026-12-08 16:20:07 INFO  ExportAll.java> Exported 2400 functions; decompiled=2399, fallback=1  
-2026-12-08 16:20:07 INFO  ExportAll.java> Exported 2500 functions; decompiled=2499, fallback=1  
-2026-12-08 16:20:07 INFO  ExportAll.java> Exported 2600 functions; decompiled=2599, fallback=1  
-2026-12-08 16:20:07 INFO  ExportAll.java> Exported 2700 functions; decompiled=2699, fallback=1  
-2026-12-08 16:20:07 INFO  ExportAll.java> Exported 2800 functions; decompiled=2799, fallback=1  
-2026-12-08 16:20:08 INFO  ExportAll.java> Exported 2900 functions; decompiled=2899, fallback=1  
-2026-12-08 16:20:08 INFO  ExportAll.java> Exported 3000 functions; decompiled=2999, fallback=1  
-2026-12-08 16:20:08 INFO  ExportAll.java> Exported 3100 functions; decompiled=3099, fallback=1  
-2026-12-08 16:20:08 INFO  ExportAll.java> Exported 3200 functions; decompiled=3199, fallback=1  
-2026-12-08 16:20:08 INFO  ExportAll.java> Exported 3300 functions; decompiled=3299, fallback=1  
-2026-12-08 16:20:09 INFO  ExportAll.java> Exported 3400 functions; decompiled=3399, fallback=1  
-2026-12-08 16:20:09 INFO  ExportAll.java> Exported 3500 functions; decompiled=3499, fallback=1  
-2026-12-08 16:20:09 INFO  ExportAll.java> Exported 3600 functions; decompiled=3599, fallback=1  
-2026-12-08 16:20:09 INFO  ExportAll.java> Exported 3700 functions; decompiled=3699, fallback=1  
-2026-12-08 16:20:09 INFO  ExportAll.java> Exported 3800 functions; decompiled=3799, fallback=1  
-2026-12-08 16:20:10 INFO  ExportAll.java> Exported 3900 functions; decompiled=3899, fallback=1  
-2026-12-08 16:20:10 INFO  ExportAll.java> EXPORT COMPLETE: functions=3998 decompiled=3997 fallback=1 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
-2026-12-08 16:26:31 INFO  PrepareHybrid.java> HYBRID SEEDED 3855 functions within 1185044 architecture code bytes  
-2026-12-08 16:26:56 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
-2026-12-08 16:26:56 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
-2026-12-08 16:26:57 INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
-2026-12-08 16:26:57 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
-2026-12-08 16:26:57 INFO  RepairSwitchTable.java> SWITCH REPAIR success=true   
-2026-12-08 16:26:57 INFO  RepairDecompilerFailure.java> REPAIR unnecessary: function already decompiles  
-2026-12-08 16:26:57 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:27:01 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:27:04 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-12-08 16:27:05 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-12-08 16:27:19 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-12-08 16:27:20 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-12-08 16:27:24 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-12-08 16:27:25 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-12-08 16:27:26 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-12-08 16:27:36 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-12-08 16:27:39 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-12-08 16:27:40 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-12-08 16:27:41 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-12-08 16:27:43 INFO  ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
-2026-12-08 16:27:44 INFO  ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
-2026-12-08 16:27:45 INFO  ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
-2026-12-08 16:27:46 INFO  ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
-2026-12-08 16:27:48 INFO  ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
-2026-12-08 16:27:49 INFO  ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
-2026-12-08 16:27:50 INFO  ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
-2026-12-08 16:27:50 INFO  ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
-2026-12-08 16:27:51 INFO  ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
-2026-12-08 16:27:53 INFO  ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
-2026-12-08 16:27:54 INFO  ExportAll.java> Exported 2300 functions; decompiled=2300, fallback=0  
-2026-12-08 16:27:54 INFO  ExportAll.java> Exported 2400 functions; decompiled=2400, fallback=0  
-2026-12-08 16:27:54 INFO  ExportAll.java> Exported 2500 functions; decompiled=2500, fallback=0  
-2026-12-08 16:27:54 INFO  ExportAll.java> Exported 2600 functions; decompiled=2600, fallback=0  
-2026-12-08 16:27:54 INFO  ExportAll.java> Exported 2700 functions; decompiled=2700, fallback=0  
-2026-12-08 16:27:55 INFO  ExportAll.java> Exported 2800 functions; decompiled=2800, fallback=0  
-2026-12-08 16:27:55 INFO  ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0  
-2026-12-08 16:27:55 INFO  ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0  
-2026-12-08 16:27:55 INFO  ExportAll.java> Exported 3100 functions; decompiled=3100, fallback=0  
-2026-12-08 16:27:55 INFO  ExportAll.java> Exported 3200 functions; decompiled=3200, fallback=0  
-2026-12-08 16:27:55 INFO  ExportAll.java> Exported 3300 functions; decompiled=3300, fallback=0  
-2026-12-08 16:27:56 INFO  ExportAll.java> Exported 3400 functions; decompiled=3400, fallback=0  
-2026-12-08 16:27:56 INFO  ExportAll.java> Exported 3500 functions; decompiled=3500, fallback=0  
-2026-12-08 16:27:56 INFO  ExportAll.java> Exported 3600 functions; decompiled=3600, fallback=0  
-2026-12-08 16:27:56 INFO  ExportAll.java> Exported 3700 functions; decompiled=3700, fallback=0  
-2026-12-08 16:27:56 INFO  ExportAll.java> Exported 3800 functions; decompiled=3800, fallback=0  
-2026-12-08 16:27:56 INFO  ExportAll.java> Exported 3900 functions; decompiled=3900, fallback=0  
-2026-12-08 16:27:57 INFO  ExportAll.java> EXPORT COMPLETE: functions=3998 decompiled=3998 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
+2026-12-22 16:08:14 INFO  PrepareHybrid.java> HYBRID SEEDED 3786 functions within 1314452 architecture code bytes  
+2026-12-22 16:08:37 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:08:37 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:08:37 INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 4 instruction bytes outside architecture ranges  
+2026-12-22 16:08:37 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:08:37 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:08:42 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:08:45 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:08:46 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:08:53 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:08:55 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:09:01 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:09:03 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:09:12 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:09:20 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:09:21 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:09:22 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:09:23 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:09:24 INFO  ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:09:24 INFO  ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 16:09:27 INFO  ExportAll.java> Exported 1500 functions; decompiled=1499, fallback=1  
+2026-12-22 16:09:29 INFO  ExportAll.java> Exported 1600 functions; decompiled=1599, fallback=1  
+2026-12-22 16:09:30 INFO  ExportAll.java> Exported 1700 functions; decompiled=1699, fallback=1  
+2026-12-22 16:09:31 INFO  ExportAll.java> Exported 1800 functions; decompiled=1799, fallback=1  
+2026-12-22 16:09:32 INFO  ExportAll.java> Exported 1900 functions; decompiled=1899, fallback=1  
+2026-12-22 16:09:33 INFO  ExportAll.java> Exported 2000 functions; decompiled=1999, fallback=1  
+2026-12-22 16:09:34 INFO  ExportAll.java> Exported 2100 functions; decompiled=2099, fallback=1  
+2026-12-22 16:09:35 INFO  ExportAll.java> Exported 2200 functions; decompiled=2199, fallback=1  
+2026-12-22 16:09:35 INFO  ExportAll.java> Exported 2300 functions; decompiled=2299, fallback=1  
+2026-12-22 16:09:35 INFO  ExportAll.java> Exported 2400 functions; decompiled=2399, fallback=1  
+2026-12-22 16:09:35 INFO  ExportAll.java> Exported 2500 functions; decompiled=2499, fallback=1  
+2026-12-22 16:09:36 INFO  ExportAll.java> Exported 2600 functions; decompiled=2599, fallback=1  
+2026-12-22 16:09:36 INFO  ExportAll.java> Exported 2700 functions; decompiled=2699, fallback=1  
+2026-12-22 16:09:36 INFO  ExportAll.java> Exported 2800 functions; decompiled=2799, fallback=1  
+2026-12-22 16:09:36 INFO  ExportAll.java> Exported 2900 functions; decompiled=2899, fallback=1  
+2026-12-22 16:09:36 INFO  ExportAll.java> Exported 3000 functions; decompiled=2999, fallback=1  
+2026-12-22 16:09:37 INFO  ExportAll.java> Exported 3100 functions; decompiled=3099, fallback=1  
+2026-12-22 16:09:37 INFO  ExportAll.java> Exported 3200 functions; decompiled=3199, fallback=1  
+2026-12-22 16:09:37 INFO  ExportAll.java> Exported 3300 functions; decompiled=3299, fallback=1  
+2026-12-22 16:09:37 INFO  ExportAll.java> Exported 3400 functions; decompiled=3399, fallback=1  
+2026-12-22 16:09:37 INFO  ExportAll.java> Exported 3500 functions; decompiled=3499, fallback=1  
+2026-12-22 16:09:37 INFO  ExportAll.java> Exported 3600 functions; decompiled=3599, fallback=1  
+2026-12-22 16:09:38 INFO  ExportAll.java> Exported 3700 functions; decompiled=3699, fallback=1  
+2026-12-22 16:09:38 INFO  ExportAll.java> Exported 3800 functions; decompiled=3799, fallback=1  
+2026-12-22 16:09:38 INFO  ExportAll.java> Exported 3900 functions; decompiled=3899, fallback=1  
+2026-12-22 16:09:38 INFO  ExportAll.java> EXPORT COMPLETE: functions=3911 decompiled=3910 fallback=1 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
+2026-12-22 16:13:23 INFO  PrepareHybrid.java> HYBRID SEEDED 3786 functions within 1314452 architecture code bytes  
+2026-12-22 16:13:45 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:13:45 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:13:45 INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 4 instruction bytes outside architecture ranges  
+2026-12-22 16:13:45 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:13:47 INFO  RepairSwitchTable.java> SWITCH REPAIR success=true   
+2026-12-22 16:13:47 INFO  RepairDecompilerFailure.java> REPAIR unnecessary: function already decompiles  
+2026-12-22 16:13:48 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:13:52 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:13:55 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:13:56 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:14:01 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:14:03 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:14:09 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:14:10 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:14:19 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:14:26 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:14:27 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:14:28 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:14:29 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:14:30 INFO  ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:14:30 INFO  ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 16:14:32 INFO  ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-22 16:14:34 INFO  ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
+2026-12-22 16:14:35 INFO  ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
+2026-12-22 16:14:36 INFO  ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
+2026-12-22 16:14:36 INFO  ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
+2026-12-22 16:14:37 INFO  ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
+2026-12-22 16:14:38 INFO  ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
+2026-12-22 16:14:38 INFO  ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
+2026-12-22 16:14:39 INFO  ExportAll.java> Exported 2300 functions; decompiled=2300, fallback=0  
+2026-12-22 16:14:39 INFO  ExportAll.java> Exported 2400 functions; decompiled=2400, fallback=0  
+2026-12-22 16:14:39 INFO  ExportAll.java> Exported 2500 functions; decompiled=2500, fallback=0  
+2026-12-22 16:14:39 INFO  ExportAll.java> Exported 2600 functions; decompiled=2600, fallback=0  
+2026-12-22 16:14:39 INFO  ExportAll.java> Exported 2700 functions; decompiled=2700, fallback=0  
+2026-12-22 16:14:39 INFO  ExportAll.java> Exported 2800 functions; decompiled=2800, fallback=0  
+2026-12-22 16:14:40 INFO  ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0  
+2026-12-22 16:14:40 INFO  ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0  
+2026-12-22 16:14:40 INFO  ExportAll.java> Exported 3100 functions; decompiled=3100, fallback=0  
+2026-12-22 16:14:40 INFO  ExportAll.java> Exported 3200 functions; decompiled=3200, fallback=0  
+2026-12-22 16:14:40 INFO  ExportAll.java> Exported 3300 functions; decompiled=3300, fallback=0  
+2026-12-22 16:14:40 INFO  ExportAll.java> Exported 3400 functions; decompiled=3400, fallback=0  
+2026-12-22 16:14:41 INFO  ExportAll.java> Exported 3500 functions; decompiled=3500, fallback=0  
+2026-12-22 16:14:41 INFO  ExportAll.java> Exported 3600 functions; decompiled=3600, fallback=0  
+2026-12-22 16:14:41 INFO  ExportAll.java> Exported 3700 functions; decompiled=3700, fallback=0  
+2026-12-22 16:14:41 INFO  ExportAll.java> Exported 3800 functions; decompiled=3800, fallback=0  
+2026-12-22 16:14:41 INFO  ExportAll.java> Exported 3900 functions; decompiled=3900, fallback=0  
+2026-12-22 16:14:41 INFO  ExportAll.java> EXPORT COMPLETE: functions=3911 decompiled=3911 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
+2026-12-22 16:22:08 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:22:08 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:22:08 INFO  ReconcileHybridSeeds.java> HYBRID CODE REFERENCE RECOVERY created 0 candidate functions from documented adrp+add references  
+2026-12-22 16:22:09 INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
+2026-12-22 16:22:09 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:22:10 INFO  RepairSwitchTable.java> SWITCH REPAIR success=true   
+2026-12-22 16:22:11 INFO  RepairDecompilerFailure.java> REPAIR unnecessary: function already decompiles  
+2026-12-22 16:22:11 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:22:17 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:22:20 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:22:21 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:22:28 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:22:31 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:22:37 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:22:39 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:22:47 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:22:55 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:22:56 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:22:58 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:22:59 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:23:00 INFO  ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:23:01 INFO  ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 16:23:03 INFO  ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-22 16:23:06 INFO  ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
+2026-12-22 16:23:07 INFO  ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
+2026-12-22 16:23:08 INFO  ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
+2026-12-22 16:23:09 INFO  ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
+2026-12-22 16:23:10 INFO  ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
+2026-12-22 16:23:11 INFO  ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
+2026-12-22 16:23:12 INFO  ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
+2026-12-22 16:23:12 INFO  ExportAll.java> Exported 2300 functions; decompiled=2300, fallback=0  
+2026-12-22 16:23:13 INFO  ExportAll.java> Exported 2400 functions; decompiled=2400, fallback=0  
+2026-12-22 16:23:13 INFO  ExportAll.java> Exported 2500 functions; decompiled=2500, fallback=0  
+2026-12-22 16:23:13 INFO  ExportAll.java> Exported 2600 functions; decompiled=2600, fallback=0  
+2026-12-22 16:23:13 INFO  ExportAll.java> Exported 2700 functions; decompiled=2700, fallback=0  
+2026-12-22 16:23:13 INFO  ExportAll.java> Exported 2800 functions; decompiled=2800, fallback=0  
+2026-12-22 16:23:14 INFO  ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0  
+2026-12-22 16:23:14 INFO  ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0  
+2026-12-22 16:23:14 INFO  ExportAll.java> Exported 3100 functions; decompiled=3100, fallback=0  
+2026-12-22 16:23:14 INFO  ExportAll.java> Exported 3200 functions; decompiled=3200, fallback=0  
+2026-12-22 16:23:15 INFO  ExportAll.java> Exported 3300 functions; decompiled=3300, fallback=0  
+2026-12-22 16:23:15 INFO  ExportAll.java> Exported 3400 functions; decompiled=3400, fallback=0  
+2026-12-22 16:23:15 INFO  ExportAll.java> Exported 3500 functions; decompiled=3500, fallback=0  
+2026-12-22 16:23:15 INFO  ExportAll.java> Exported 3600 functions; decompiled=3600, fallback=0  
+2026-12-22 16:23:16 INFO  ExportAll.java> Exported 3700 functions; decompiled=3700, fallback=0  
+2026-12-22 16:23:16 INFO  ExportAll.java> Exported 3800 functions; decompiled=3800, fallback=0  
+2026-12-22 16:23:16 INFO  ExportAll.java> Exported 3900 functions; decompiled=3900, fallback=0  
+2026-12-22 16:23:16 INFO  ExportAll.java> EXPORT COMPLETE: functions=3911 decompiled=3911 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  

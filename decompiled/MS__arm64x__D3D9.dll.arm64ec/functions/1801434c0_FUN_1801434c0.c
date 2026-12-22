@@ -1,0 +1,29 @@
+/*
+ * FUN_1801434c0 at 1801434c0
+ * undefined FUN_1801434c0(void)
+ * Address ranges: 1801434c0-18014353b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_1801434c0(longlong param_1)
+
+{
+  int iVar1;
+  longlong lVar2;
+  
+  lVar2 = 0;
+  do {
+    FUN_1801ff390(*(undefined8 *)(param_1 + 0x188),*(undefined8 *)(param_1 + 0x168 + lVar2 * 8));
+    *(undefined8 *)(param_1 + 0x168 + lVar2 * 8) = 0;
+    lVar2 = lVar2 + 1;
+  } while (lVar2 != 3);
+  iVar1 = *(int *)(param_1 + 0x180);
+  if (iVar1 != -1) {
+    lVar2 = *(longlong *)(*(longlong *)(param_1 + 0x198) + 0x1970);
+    thunk_FUN_18021cdd8(lVar2 + 0x28);
+    FUN_180204bd8(lVar2,iVar1,3);
+    thunk_FUN_18021cdec(lVar2 + 0x28);
+  }
+  return;
+}
+

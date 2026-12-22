@@ -16,9 +16,9 @@ void _grClipWindow_16(int param_1,int param_2,int param_3,int param_4)
   
                     /* 0x2bf0  14  _grClipWindow@16
                        0x2bf0  114  grClipWindow */
-  lVar1 = FUN_180008d90();
+  lVar1 = FUN_180008d78();
   if (*(char *)(lVar1 + 100) != '\0') {
-    FUN_180064510((uint *)(lVar1 + 0x60));
+    FUN_180063ef0((uint *)(lVar1 + 0x60));
     local_40.left = 0;
     local_40.top = 0;
     local_40.right = *(LONG *)(*(longlong *)(lVar1 + 0x18) + 0xa8);
@@ -38,7 +38,7 @@ void _grClipWindow_16(int param_1,int param_2,int param_3,int param_4)
       *(ulonglong *)(lVar3 + 0x122) = CONCAT44(local_50.bottom,local_50.right);
       *(ulonglong *)(lVar3 + 0x11a) = CONCAT44(local_50.top,local_50.left);
     }
-    FUN_180064500((uint *)(lVar1 + 0x60));
+    FUN_180063ee0((uint *)(lVar1 + 0x60));
   }
   return;
 }

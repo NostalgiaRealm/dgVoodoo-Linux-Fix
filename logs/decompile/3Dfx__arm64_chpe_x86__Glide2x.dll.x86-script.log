@@ -1,16 +1,16 @@
-2026-12-08 16:18:04 INFO  PrepareHybrid.java> HYBRID SEEDED 161 functions within 2771 architecture code bytes  
-2026-12-08 16:18:05 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin.seed-repairs.tsv  
-2026-12-08 16:18:05 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
-2026-12-08 16:18:05 INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
-2026-12-08 16:18:05 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 159 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin.boundary-overrides.tsv  
-2026-12-08 16:18:05 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:18:06 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:18:06 INFO  ExportAll.java> EXPORT COMPLETE: functions=162 decompiled=162 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/3Dfx__arm64_chpe_x86__Glide2x.dll.x86  
-2026-12-08 16:25:55 INFO  PrepareHybrid.java> HYBRID SEEDED 161 functions within 2771 architecture code bytes  
-2026-12-08 16:25:56 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin.seed-repairs.tsv  
-2026-12-08 16:25:56 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
-2026-12-08 16:25:56 INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
-2026-12-08 16:25:56 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 159 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin.boundary-overrides.tsv  
-2026-12-08 16:25:56 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:25:57 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:25:57 INFO  ExportAll.java> EXPORT COMPLETE: functions=162 decompiled=162 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/3Dfx__arm64_chpe_x86__Glide2x.dll.x86  
+2026-12-22 16:07:45 INFO  PrepareHybrid.java> HYBRID SEEDED 161 functions within 2771 architecture code bytes  
+2026-12-22 16:07:47 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:07:47 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:07:47 INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
+2026-12-22 16:07:47 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 159 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:07:47 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:07:47 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:07:47 INFO  ExportAll.java> EXPORT COMPLETE: functions=162 decompiled=162 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/3Dfx__arm64_chpe_x86__Glide2x.dll.x86  
+2026-12-22 16:21:40 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:21:40 INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:21:40 INFO  ReconcileHybridSeeds.java> HYBRID CODE REFERENCE RECOVERY created 0 candidate functions from documented adrp+add references  
+2026-12-22 16:21:40 INFO  TrimHybrid.java> HYBRID TRIM removed 122 functions and 0 instruction bytes outside architecture ranges  
+2026-12-22 16:21:40 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 159 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/3Dfx__arm64_chpe_x86__Glide2x.dll.x86.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:21:40 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:21:41 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:21:41 INFO  ExportAll.java> EXPORT COMPLETE: functions=162 decompiled=162 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/3Dfx__arm64_chpe_x86__Glide2x.dll.x86  

@@ -12,8 +12,8 @@ void _grAlphaBlendFunction_16(uint param_1,uint param_2,uint param_3,uint param_
   
                     /* 0x196c  10  _grAlphaBlendFunction@16
                        0x196c  167  grAlphaBlendFunction */
-  puVar1 = FUN_180015084();
-  FUN_1800166fc((longlong)puVar1,param_1,param_2,param_3,param_4);
+  puVar1 = FUN_180014a10();
+  FUN_180015fa0((longlong)puVar1,param_1,param_2,param_3,param_4);
   return;
 }
 

@@ -1,18 +1,24 @@
 /*
  * FUN_1800278a0 at 1800278a0
- * undefined __cdecl FUN_1800278a0(undefined8 * param_1)
- * Address ranges: 1800278a0-1800278e7
+ * undefined __cdecl FUN_1800278a0(longlong * param_1, undefined4 param_2, uint param_3, uint param_4, longlong * param_5)
+ * Address ranges: 1800278a0-18002792f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1800278a0(undefined8 *param_1)
+void FUN_1800278a0(longlong *param_1,undefined4 param_2,uint param_3,uint param_4,longlong *param_5)
 
 {
-  *param_1 = &PTR_FUN_180067848;
-  if ((longlong *)param_1[5] != (longlong *)0x0) {
-    (**(code **)(*(longlong *)param_1[5] + 0x10))();
+  byte bVar1;
+  
+  *(undefined4 *)((longlong)param_1 + 0x43bc) = param_2;
+  (**(code **)(*(longlong *)param_1[0x660] + 0x50))((longlong *)param_1[0x660],0,2);
+  bVar1 = FUN_18000bab8((longlong *)param_1[0x661],param_3,param_4,param_5,0,0);
+  if ((bVar1 & 1) != 0) {
+    if ((*(uint *)((longlong)param_1 + 0x2be4) >> 1 & 1) != 0) {
+      (**(code **)(*param_1 + 0x2e0))(param_1);
+    }
+    (**(code **)(*(longlong *)param_1[0x660] + 0x90))();
   }
-  *param_1 = &PTR_FUN_180067840;
   return;
 }
 

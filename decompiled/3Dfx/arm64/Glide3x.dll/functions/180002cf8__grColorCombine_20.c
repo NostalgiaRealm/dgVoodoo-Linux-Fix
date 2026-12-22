@@ -13,9 +13,9 @@ void _grColorCombine_20(uint param_1,uint param_2,uint param_3,uint param_4,uint
   
                     /* 0x2cf8  15  _grColorCombine@20
                        0x2cf8  115  grColorCombine */
-  lVar1 = FUN_180008d90();
+  lVar1 = FUN_180008d78();
   if (*(char *)(lVar1 + 100) != '\0') {
-    FUN_180064510((uint *)(lVar1 + 0x60));
+    FUN_180063ef0((uint *)(lVar1 + 0x60));
     plVar2 = *(longlong **)(lVar1 + 0x18);
     if ((((param_1 != *(byte *)((longlong)plVar2 + 0x156)) ||
          (param_2 != *(byte *)((longlong)plVar2 + 0x157))) || (param_3 != *(byte *)(plVar2 + 0x2b)))
@@ -29,10 +29,10 @@ void _grColorCombine_20(uint param_1,uint param_2,uint param_3,uint param_4,uint
       *(char *)(*(longlong *)(lVar1 + 0x18) + 0x159) = (char)param_4;
       *(uint *)(*(longlong *)(lVar1 + 0x18) + 0x15a) = param_5 & 0xff;
       *(undefined1 *)(*(longlong *)(lVar1 + 0x18) + 0x29e) = 0;
-      FUN_18000a778(lVar1);
+      FUN_18000a0c8(lVar1);
       *(undefined4 *)(*(longlong *)(lVar1 + 0x18) + 0x2a4) = 0;
     }
-    FUN_180064500((uint *)(lVar1 + 0x60));
+    FUN_180063ee0((uint *)(lVar1 + 0x60));
   }
   return;
 }

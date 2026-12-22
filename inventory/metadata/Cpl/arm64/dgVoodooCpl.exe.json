@@ -1,7 +1,7 @@
 {
   "path": "Cpl/arm64/dgVoodooCpl.exe",
-  "source_sha256": "caf4e77a78aa07b699d22863d590be87511adea70b20aa66bab2415e6bd6b17c",
-  "prepared_sha256": "caf4e77a78aa07b699d22863d590be87511adea70b20aa66bab2415e6bd6b17c",
+  "source_sha256": "5f834dcce40898aa02bf8848ae5db3900ccee5af3ecc1a802c82cff5033e1467",
+  "prepared_sha256": "5f834dcce40898aa02bf8848ae5db3900ccee5af3ecc1a802c82cff5033e1467",
   "format": "PE32+",
   "architecture": "ARM64",
   "machine": 43620,
@@ -9,12 +9,12 @@
   "is_dll": false,
   "managed_cli": false,
   "image_base": 5368709120,
-  "entry_point_rva": 62432,
-  "entry_point_va": 5368771552,
-  "size_of_image": 471040,
-  "pe_timestamp": 1793042588,
+  "entry_point_rva": 64016,
+  "entry_point_va": 5368773136,
+  "size_of_image": 475136,
+  "pe_timestamp": 1797613445,
   "checksum_header": 0,
-  "checksum_calculated": 448983,
+  "checksum_calculated": 480007,
   "subsystem": 2,
   "characteristics": 34,
   "dll_characteristics": 33120,
@@ -24,90 +24,90 @@
       "name_hex": "2e74657874000000",
       "rva": 4096,
       "va": 5368713216,
-      "virtual_size": 149584,
+      "virtual_size": 152488,
       "raw_offset": 1024,
-      "raw_size": 150016,
+      "raw_size": 152576,
       "characteristics": 1610612768,
       "readable": true,
       "writable": false,
       "executable": true,
-      "entropy": 6.508232,
-      "raw_sha256": "05d77d5fbc1187faaef96126f4c3f49ea62414a10dd461e05ad99b920f09933e"
+      "entropy": 6.480322,
+      "raw_sha256": "845d9f9f594798c7165b93d0ef10f17647b2e23ad18376ea081b6cb3c194092e"
     },
     {
       "name": ".rdata",
       "name_hex": "2e72646174610000",
-      "rva": 155648,
-      "va": 5368864768,
-      "virtual_size": 21342,
-      "raw_offset": 151040,
-      "raw_size": 21504,
+      "rva": 159744,
+      "va": 5368868864,
+      "virtual_size": 21510,
+      "raw_offset": 153600,
+      "raw_size": 22016,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 4.808004,
-      "raw_sha256": "01453aafb4a3c08c3368889d5a44bba3cc7c5c65a630090ea351c8826173c93c"
+      "entropy": 4.808528,
+      "raw_sha256": "4bedc558823298a89d618fe5c5e68a7365556c64dadf51055d3228fb73eb642b"
     },
     {
       "name": ".data",
       "name_hex": "2e64617461000000",
-      "rva": 180224,
-      "va": 5368889344,
+      "rva": 184320,
+      "va": 5368893440,
       "virtual_size": 12196,
-      "raw_offset": 172544,
+      "raw_offset": 175616,
       "raw_size": 1024,
       "characteristics": 3221225536,
       "readable": true,
       "writable": true,
       "executable": false,
-      "entropy": 0.885149,
-      "raw_sha256": "e96e1950dac887def4e12e67b098afc6da2bc9c71177e64e2f61a0075e345dc8"
+      "entropy": 0.889395,
+      "raw_sha256": "1ad006b5baa81ccdc4040d66a733261c35a6d8fb2ab49233443f519f2527f7d7"
     },
     {
       "name": ".pdata",
       "name_hex": "2e70646174610000",
-      "rva": 192512,
-      "va": 5368901632,
-      "virtual_size": 2272,
-      "raw_offset": 173568,
+      "rva": 196608,
+      "va": 5368905728,
+      "virtual_size": 2176,
+      "raw_offset": 176640,
       "raw_size": 2560,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 4.921259,
-      "raw_sha256": "3993de9a91ba392573cfcbde6e9701c680efd08284d09f6035b5a324912d8bfc"
+      "entropy": 4.753492,
+      "raw_sha256": "b97774f819afd16fd708a37fdf3b5e6fbae9aa28520e156750abd5f0deb18601"
     },
     {
       "name": ".rsrc",
       "name_hex": "2e72737263000000",
-      "rva": 196608,
-      "va": 5368905728,
+      "rva": 200704,
+      "va": 5368909824,
       "virtual_size": 269456,
-      "raw_offset": 176128,
+      "raw_offset": 179200,
       "raw_size": 269824,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 6.992995,
-      "raw_sha256": "33cf2ca48ba8cb164da49d7bf8393bff8ecc4522f792dd65580e520a449777a0"
+      "entropy": 6.992969,
+      "raw_sha256": "2348ed52434d6f45c385e7a00dbbcee0c0071959bf9c02a4f37633ca283b1017"
     },
     {
       "name": ".reloc",
       "name_hex": "2e72656c6f630000",
-      "rva": 466944,
-      "va": 5369176064,
+      "rva": 471040,
+      "va": 5369180160,
       "virtual_size": 1392,
-      "raw_offset": 445952,
+      "raw_offset": 449024,
       "raw_size": 1536,
       "characteristics": 1107296320,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 5.192696,
-      "raw_sha256": "9262baad282eeeea9b1764536532a9667ebc79eaa29088afa2f4d345e2fb416b"
+      "entropy": 5.192694,
+      "raw_sha256": "1a6f5915c4ea8003fd698ee756040bbf739cfb5369820fdded859a41f78a5c46"
     }
   ],
   "imports": [
@@ -117,50 +117,50 @@
         {
           "name": "GetStockObject",
           "ordinal": null,
-          "iat_va": 5368864768,
-          "hint": 726
+          "iat_va": 5368868864,
+          "hint": 727
         },
         {
           "name": "DeleteDC",
           "ordinal": null,
-          "iat_va": 5368864776,
-          "hint": 402
+          "iat_va": 5368868872,
+          "hint": 403
         },
         {
           "name": "CreateCompatibleDC",
           "ordinal": null,
-          "iat_va": 5368864784,
+          "iat_va": 5368868880,
           "hint": 49
         },
         {
           "name": "SelectObject",
           "ordinal": null,
-          "iat_va": 5368864792,
-          "hint": 892
+          "iat_va": 5368868888,
+          "hint": 893
         },
         {
           "name": "CreateFontIndirectW",
           "ordinal": null,
-          "iat_va": 5368864800,
+          "iat_va": 5368868896,
           "hint": 67
         },
         {
           "name": "DeleteObject",
           "ordinal": null,
-          "iat_va": 5368864808,
-          "hint": 405
+          "iat_va": 5368868904,
+          "hint": 406
         },
         {
           "name": "GetObjectW",
           "ordinal": null,
-          "iat_va": 5368864816,
-          "hint": 708
+          "iat_va": 5368868912,
+          "hint": 709
         },
         {
           "name": "GetDeviceCaps",
           "ordinal": null,
-          "iat_va": 5368864824,
-          "hint": 658
+          "iat_va": 5368868920,
+          "hint": 659
         }
       ]
     },
@@ -170,182 +170,182 @@
         {
           "name": "GetModuleHandleW",
           "ordinal": null,
-          "iat_va": 5368864840,
-          "hint": 677
+          "iat_va": 5368868936,
+          "hint": 682
         },
         {
           "name": "CreateDirectoryW",
           "ordinal": null,
-          "iat_va": 5368864848,
-          "hint": 212
+          "iat_va": 5368868944,
+          "hint": 217
         },
         {
           "name": "SetLastError",
           "ordinal": null,
-          "iat_va": 5368864856,
-          "hint": 1398
+          "iat_va": 5368868952,
+          "hint": 1403
         },
         {
           "name": "GetModuleFileNameW",
           "ordinal": null,
-          "iat_va": 5368864864,
-          "hint": 673
+          "iat_va": 5368868960,
+          "hint": 678
         },
         {
           "name": "GetLastError",
           "ordinal": null,
-          "iat_va": 5368864872,
-          "hint": 653
+          "iat_va": 5368868968,
+          "hint": 658
         },
         {
           "name": "GetCurrentProcessId",
           "ordinal": null,
-          "iat_va": 5368864880,
-          "hint": 578
+          "iat_va": 5368868976,
+          "hint": 583
         },
         {
           "name": "WideCharToMultiByte",
           "ordinal": null,
-          "iat_va": 5368864888,
-          "hint": 1610
+          "iat_va": 5368868984,
+          "hint": 1615
         },
         {
           "name": "FindResourceW",
           "ordinal": null,
-          "iat_va": 5368864896,
-          "hint": 446
+          "iat_va": 5368868992,
+          "hint": 451
         },
         {
           "name": "SizeofResource",
           "ordinal": null,
-          "iat_va": 5368864904,
-          "hint": 1477
+          "iat_va": 5368869000,
+          "hint": 1482
         },
         {
           "name": "LoadResource",
           "ordinal": null,
-          "iat_va": 5368864912,
-          "hint": 1018
+          "iat_va": 5368869008,
+          "hint": 1023
         },
         {
           "name": "LockResource",
           "ordinal": null,
-          "iat_va": 5368864920,
-          "hint": 1038
+          "iat_va": 5368869016,
+          "hint": 1043
         },
         {
           "name": "GetCommandLineW",
           "ordinal": null,
-          "iat_va": 5368864928,
-          "hint": 512
+          "iat_va": 5368869024,
+          "hint": 517
         },
         {
           "name": "ExitProcess",
           "ordinal": null,
-          "iat_va": 5368864936,
-          "hint": 390
+          "iat_va": 5368869032,
+          "hint": 395
         },
         {
           "name": "QueryPerformanceCounter",
           "ordinal": null,
-          "iat_va": 5368864944,
-          "hint": 1153
+          "iat_va": 5368869040,
+          "hint": 1158
         },
         {
           "name": "CreateFileW",
           "ordinal": null,
-          "iat_va": 5368864952,
-          "hint": 230
+          "iat_va": 5368869048,
+          "hint": 235
         },
         {
           "name": "CreateFileA",
           "ordinal": null,
-          "iat_va": 5368864960,
-          "hint": 222
+          "iat_va": 5368869056,
+          "hint": 227
         },
         {
           "name": "CloseHandle",
           "ordinal": null,
-          "iat_va": 5368864968,
-          "hint": 157
+          "iat_va": 5368869064,
+          "hint": 162
         },
         {
           "name": "SetFilePointer",
           "ordinal": null,
-          "iat_va": 5368864976,
-          "hint": 1382
+          "iat_va": 5368869072,
+          "hint": 1387
         },
         {
           "name": "ReadFile",
           "ordinal": null,
-          "iat_va": 5368864984,
-          "hint": 1193
+          "iat_va": 5368869080,
+          "hint": 1198
         },
         {
           "name": "WriteFile",
           "ordinal": null,
-          "iat_va": 5368864992,
-          "hint": 1630
+          "iat_va": 5368869088,
+          "hint": 1635
         },
         {
           "name": "GetFileSizeEx",
           "ordinal": null,
-          "iat_va": 5368865000,
-          "hint": 632
+          "iat_va": 5368869096,
+          "hint": 637
         },
         {
           "name": "MultiByteToWideChar",
           "ordinal": null,
-          "iat_va": 5368865008,
-          "hint": 1059
+          "iat_va": 5368869104,
+          "hint": 1064
         },
         {
           "name": "LoadLibraryW",
           "ordinal": null,
-          "iat_va": 5368865016,
-          "hint": 1015
+          "iat_va": 5368869112,
+          "hint": 1020
         },
         {
           "name": "GetProcAddress",
           "ordinal": null,
-          "iat_va": 5368865024,
-          "hint": 733
+          "iat_va": 5368869120,
+          "hint": 738
         },
         {
           "name": "FreeLibrary",
           "ordinal": null,
-          "iat_va": 5368865032,
-          "hint": 468
+          "iat_va": 5368869128,
+          "hint": 473
         },
         {
           "name": "LoadLibraryA",
           "ordinal": null,
-          "iat_va": 5368865040,
-          "hint": 1012
+          "iat_va": 5368869136,
+          "hint": 1017
         },
         {
           "name": "MulDiv",
           "ordinal": null,
-          "iat_va": 5368865048,
-          "hint": 1058
+          "iat_va": 5368869144,
+          "hint": 1063
         },
         {
           "name": "HeapAlloc",
           "ordinal": null,
-          "iat_va": 5368865056,
-          "hint": 892
+          "iat_va": 5368869152,
+          "hint": 897
         },
         {
           "name": "HeapFree",
           "ordinal": null,
-          "iat_va": 5368865064,
-          "hint": 896
+          "iat_va": 5368869160,
+          "hint": 901
         },
         {
           "name": "GetProcessHeap",
           "ordinal": null,
-          "iat_va": 5368865072,
-          "hint": 740
+          "iat_va": 5368869168,
+          "hint": 745
         }
       ]
     },
@@ -355,356 +355,356 @@
         {
           "name": "GetMonitorInfoW",
           "ordinal": null,
-          "iat_va": 5368865136,
-          "hint": 405
+          "iat_va": 5368869232,
+          "hint": 409
         },
         {
           "name": "GetDlgItem",
           "ordinal": null,
-          "iat_va": 5368865144,
-          "hint": 342
+          "iat_va": 5368869240,
+          "hint": 344
         },
         {
           "name": "GetWindowTextW",
           "ordinal": null,
-          "iat_va": 5368865152,
-          "hint": 517
+          "iat_va": 5368869248,
+          "hint": 521
         },
         {
           "name": "MessageBoxA",
           "ordinal": null,
-          "iat_va": 5368865160,
-          "hint": 658
+          "iat_va": 5368869256,
+          "hint": 663
         },
         {
           "name": "FindWindowExW",
           "ordinal": null,
-          "iat_va": 5368865168,
-          "hint": 282
+          "iat_va": 5368869264,
+          "hint": 284
         },
         {
           "name": "CharUpperW",
           "ordinal": null,
-          "iat_va": 5368865176,
+          "iat_va": 5368869272,
           "hint": 64
         },
         {
           "name": "LoadStringW",
           "ordinal": null,
-          "iat_va": 5368865184,
-          "hint": 630
+          "iat_va": 5368869280,
+          "hint": 635
         },
         {
           "name": "EnableWindow",
           "ordinal": null,
-          "iat_va": 5368865192,
-          "hint": 244
+          "iat_va": 5368869288,
+          "hint": 246
         },
         {
           "name": "DialogBoxParamW",
           "ordinal": null,
-          "iat_va": 5368865200,
-          "hint": 190
+          "iat_va": 5368869296,
+          "hint": 191
         },
         {
           "name": "GetParent",
           "ordinal": null,
-          "iat_va": 5368865208,
-          "hint": 410
+          "iat_va": 5368869304,
+          "hint": 414
         },
         {
           "name": "SendMessageW",
           "ordinal": null,
-          "iat_va": 5368865216,
-          "hint": 813
+          "iat_va": 5368869312,
+          "hint": 819
         },
         {
           "name": "CreateDialogIndirectParamW",
           "ordinal": null,
-          "iat_va": 5368865224,
+          "iat_va": 5368869320,
           "hint": 107
         },
         {
           "name": "DrawTextW",
           "ordinal": null,
-          "iat_va": 5368865232,
-          "hint": 226
+          "iat_va": 5368869328,
+          "hint": 227
         },
         {
           "name": "AppendMenuW",
           "ordinal": null,
-          "iat_va": 5368865240,
+          "iat_va": 5368869336,
           "hint": 12
         },
         {
           "name": "GetClientRect",
           "ordinal": null,
-          "iat_va": 5368865248,
-          "hint": 314
+          "iat_va": 5368869344,
+          "hint": 316
         },
         {
           "name": "TrackPopupMenuEx",
           "ordinal": null,
-          "iat_va": 5368865256,
-          "hint": 973
+          "iat_va": 5368869352,
+          "hint": 981
         },
         {
           "name": "SetRectEmpty",
           "ordinal": null,
-          "iat_va": 5368865264,
-          "hint": 885
+          "iat_va": 5368869360,
+          "hint": 893
         },
         {
           "name": "EndDeferWindowPos",
           "ordinal": null,
-          "iat_va": 5368865272,
-          "hint": 246
+          "iat_va": 5368869368,
+          "hint": 248
         },
         {
           "name": "SetParent",
           "ordinal": null,
-          "iat_va": 5368865280,
-          "hint": 871
+          "iat_va": 5368869376,
+          "hint": 879
         },
         {
           "name": "SendMessageA",
           "ordinal": null,
-          "iat_va": 5368865288,
-          "hint": 808
+          "iat_va": 5368869384,
+          "hint": 814
         },
         {
           "name": "DestroyMenu",
           "ordinal": null,
-          "iat_va": 5368865296,
-          "hint": 182
+          "iat_va": 5368869392,
+          "hint": 183
         },
         {
           "name": "DialogBoxIndirectParamW",
           "ordinal": null,
-          "iat_va": 5368865304,
-          "hint": 188
+          "iat_va": 5368869400,
+          "hint": 189
         },
         {
           "name": "SetWindowTextA",
           "ordinal": null,
-          "iat_va": 5368865312,
-          "hint": 924
+          "iat_va": 5368869408,
+          "hint": 932
         },
         {
           "name": "MapWindowPoints",
           "ordinal": null,
-          "iat_va": 5368865320,
-          "hint": 653
+          "iat_va": 5368869416,
+          "hint": 658
         },
         {
           "name": "SetMenuItemInfoW",
           "ordinal": null,
-          "iat_va": 5368865328,
-          "hint": 867
+          "iat_va": 5368869424,
+          "hint": 875
         },
         {
           "name": "GetDlgCtrlID",
           "ordinal": null,
-          "iat_va": 5368865336,
-          "hint": 341
+          "iat_va": 5368869432,
+          "hint": 343
         },
         {
           "name": "wsprintfW",
           "ordinal": null,
-          "iat_va": 5368865344,
-          "hint": 1039
+          "iat_va": 5368869440,
+          "hint": 1047
         },
         {
           "name": "BeginDeferWindowPos",
           "ordinal": null,
-          "iat_va": 5368865352,
+          "iat_va": 5368869448,
           "hint": 17
         },
         {
           "name": "ShowWindow",
           "ordinal": null,
-          "iat_va": 5368865360,
-          "hint": 945
+          "iat_va": 5368869456,
+          "hint": 953
         },
         {
           "name": "GetScrollPos",
           "ordinal": null,
-          "iat_va": 5368865368,
-          "hint": 459
+          "iat_va": 5368869464,
+          "hint": 463
         },
         {
           "name": "RegisterClassExW",
           "ordinal": null,
-          "iat_va": 5368865376,
-          "hint": 750
+          "iat_va": 5368869472,
+          "hint": 755
         },
         {
           "name": "GetWindowLongPtrW",
           "ordinal": null,
-          "iat_va": 5368865384,
-          "hint": 502
+          "iat_va": 5368869480,
+          "hint": 506
         },
         {
           "name": "GetScrollInfo",
           "ordinal": null,
-          "iat_va": 5368865392,
-          "hint": 458
+          "iat_va": 5368869488,
+          "hint": 462
         },
         {
           "name": "GetClassNameA",
           "ordinal": null,
-          "iat_va": 5368865400,
-          "hint": 311
+          "iat_va": 5368869496,
+          "hint": 313
         },
         {
           "name": "CreatePopupMenu",
           "ordinal": null,
-          "iat_va": 5368865408,
-          "hint": 117
+          "iat_va": 5368869504,
+          "hint": 118
         },
         {
           "name": "GetSystemMetrics",
           "ordinal": null,
-          "iat_va": 5368865416,
-          "hint": 469
+          "iat_va": 5368869512,
+          "hint": 473
         },
         {
           "name": "EndDialog",
           "ordinal": null,
-          "iat_va": 5368865424,
-          "hint": 248
+          "iat_va": 5368869520,
+          "hint": 250
         },
         {
           "name": "CreateWindowExW",
           "ordinal": null,
-          "iat_va": 5368865432,
-          "hint": 122
+          "iat_va": 5368869528,
+          "hint": 123
         },
         {
           "name": "SetWindowLongPtrW",
           "ordinal": null,
-          "iat_va": 5368865440,
-          "hint": 916
+          "iat_va": 5368869536,
+          "hint": 924
         },
         {
           "name": "SetWindowPos",
           "ordinal": null,
-          "iat_va": 5368865448,
-          "hint": 920
+          "iat_va": 5368869544,
+          "hint": 928
         },
         {
           "name": "DestroyWindow",
           "ordinal": null,
-          "iat_va": 5368865456,
-          "hint": 185
+          "iat_va": 5368869552,
+          "hint": 186
         },
         {
           "name": "GetWindowRect",
           "ordinal": null,
-          "iat_va": 5368865464,
-          "hint": 510
+          "iat_va": 5368869560,
+          "hint": 514
         },
         {
           "name": "CallWindowProcW",
           "ordinal": null,
-          "iat_va": 5368865472,
+          "iat_va": 5368869568,
           "hint": 34
         },
         {
           "name": "DeferWindowPos",
           "ordinal": null,
-          "iat_va": 5368865480,
-          "hint": 172
+          "iat_va": 5368869576,
+          "hint": 173
         },
         {
           "name": "CreateDialogParamW",
           "ordinal": null,
-          "iat_va": 5368865488,
+          "iat_va": 5368869584,
           "hint": 109
         },
         {
           "name": "SetScrollInfo",
           "ordinal": null,
-          "iat_va": 5368865496,
-          "hint": 886
+          "iat_va": 5368869592,
+          "hint": 894
         },
         {
           "name": "GetWindowLongW",
           "ordinal": null,
-          "iat_va": 5368865504,
-          "hint": 503
+          "iat_va": 5368869600,
+          "hint": 507
         },
         {
           "name": "ReleaseDC",
           "ordinal": null,
-          "iat_va": 5368865512,
-          "hint": 785
+          "iat_va": 5368869608,
+          "hint": 790
         },
         {
           "name": "InvalidateRect",
           "ordinal": null,
-          "iat_va": 5368865520,
-          "hint": 560
+          "iat_va": 5368869616,
+          "hint": 565
         },
         {
           "name": "MonitorFromRect",
           "ordinal": null,
-          "iat_va": 5368865528,
-          "hint": 669
+          "iat_va": 5368869624,
+          "hint": 674
         },
         {
           "name": "GetDC",
           "ordinal": null,
-          "iat_va": 5368865536,
-          "hint": 331
+          "iat_va": 5368869632,
+          "hint": 333
         },
         {
           "name": "GetWindow",
           "ordinal": null,
-          "iat_va": 5368865544,
-          "hint": 489
+          "iat_va": 5368869640,
+          "hint": 493
         },
         {
           "name": "wvsprintfA",
           "ordinal": null,
-          "iat_va": 5368865552,
-          "hint": 1040
+          "iat_va": 5368869648,
+          "hint": 1048
         },
         {
           "name": "LoadImageW",
           "ordinal": null,
-          "iat_va": 5368865560,
-          "hint": 619
+          "iat_va": 5368869656,
+          "hint": 624
         },
         {
           "name": "CharLowerA",
           "ordinal": null,
-          "iat_va": 5368865568,
+          "iat_va": 5368869664,
           "hint": 47
         },
         {
           "name": "OffsetRect",
           "ordinal": null,
-          "iat_va": 5368865576,
-          "hint": 681
+          "iat_va": 5368869672,
+          "hint": 686
         },
         {
           "name": "FillRect",
           "ordinal": null,
-          "iat_va": 5368865584,
-          "hint": 279
+          "iat_va": 5368869680,
+          "hint": 281
         },
         {
           "name": "GetSysColorBrush",
           "ordinal": null,
-          "iat_va": 5368865592,
-          "hint": 466
+          "iat_va": 5368869688,
+          "hint": 470
         },
         {
           "name": "GetClassInfoExW",
           "ordinal": null,
-          "iat_va": 5368865600,
-          "hint": 305
+          "iat_va": 5368869696,
+          "hint": 307
         }
       ]
     },
@@ -714,13 +714,13 @@
         {
           "name": "PathRemoveFileSpecW",
           "ordinal": null,
-          "iat_va": 5368865112,
+          "iat_va": 5368869208,
           "hint": 143
         },
         {
           "name": "PathAppendW",
           "ordinal": null,
-          "iat_va": 5368865120,
+          "iat_va": 5368869216,
           "hint": 55
         }
       ]
@@ -731,13 +731,13 @@
         {
           "name": "CoCreateInstance",
           "ordinal": null,
-          "iat_va": 5368865616,
+          "iat_va": 5368869712,
           "hint": 43
         },
         {
           "name": "CoTaskMemFree",
           "ordinal": null,
-          "iat_va": 5368865624,
+          "iat_va": 5368869720,
           "hint": 140
         }
       ]
@@ -748,14 +748,14 @@
         {
           "name": "ShellExecuteW",
           "ordinal": null,
-          "iat_va": 5368865088,
-          "hint": 432
+          "iat_va": 5368869184,
+          "hint": 433
         },
         {
           "name": "SHGetFolderPathW",
           "ordinal": null,
-          "iat_va": 5368865096,
-          "hint": 336
+          "iat_va": 5368869192,
+          "hint": 337
         }
       ]
     }
@@ -772,18 +772,18 @@
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_IMPORT",
-      "rva": 174184,
+      "rva": 178452,
       "size": 140
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_RESOURCE",
-      "rva": 196608,
+      "rva": 200704,
       "size": 269456
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_EXCEPTION",
-      "rva": 192512,
-      "size": 2272
+      "rva": 196608,
+      "size": 2176
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_SECURITY",
@@ -792,12 +792,12 @@
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_BASERELOC",
-      "rva": 466944,
+      "rva": 471040,
       "size": 1392
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_DEBUG",
-      "rva": 172840,
+      "rva": 176936,
       "size": 84
     },
     {
@@ -827,7 +827,7 @@
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_IAT",
-      "rva": 155648,
+      "rva": 159744,
       "size": 880
     },
     {
@@ -848,16 +848,16 @@
   ],
   "runtime_functions": [
     {
-      "table_rva": 192512,
-      "raw_hex": "8012000060a80200",
+      "table_rva": 196608,
+      "raw_hex": "801200000cb90200",
       "begin_rva": 4736,
       "begin_va": 5368713856,
-      "unwind_data": 174176,
+      "unwind_data": 178444,
       "unwind_flag": 0,
-      "unwind_info_rva": 174176
+      "unwind_info_rva": 178444
     },
     {
-      "table_rva": 192520,
+      "table_rva": 196616,
       "raw_hex": "d0120000c900e201",
       "begin_rva": 4816,
       "begin_va": 5368713936,
@@ -866,7 +866,7 @@
       "packed_function_length_bytes": 200
     },
     {
-      "table_rva": 192528,
+      "table_rva": 196624,
       "raw_hex": "a013000055006101",
       "begin_rva": 5024,
       "begin_va": 5368714144,
@@ -875,7 +875,7 @@
       "packed_function_length_bytes": 84
     },
     {
-      "table_rva": 192536,
+      "table_rva": 196632,
       "raw_hex": "f81300001d00e000",
       "begin_rva": 5112,
       "begin_va": 5368714232,
@@ -884,16 +884,16 @@
       "packed_function_length_bytes": 28
     },
     {
-      "table_rva": 192544,
-      "raw_hex": "181400003d016403",
+      "table_rva": 196640,
+      "raw_hex": "1814000041016403",
       "begin_rva": 5144,
       "begin_va": 5368714264,
-      "unwind_data": 56885565,
+      "unwind_data": 56885569,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 316
+      "packed_function_length_bytes": 320
     },
     {
-      "table_rva": 192552,
+      "table_rva": 196648,
       "raw_hex": "8015000059006101",
       "begin_rva": 5504,
       "begin_va": 5368714624,
@@ -902,7 +902,7 @@
       "packed_function_length_bytes": 88
     },
     {
-      "table_rva": 192560,
+      "table_rva": 196656,
       "raw_hex": "d815000061006201",
       "begin_rva": 5592,
       "begin_va": 5368714712,
@@ -911,2494 +911,2386 @@
       "packed_function_length_bytes": 96
     },
     {
-      "table_rva": 192568,
-      "raw_hex": "3816000019056a0f",
+      "table_rva": 196664,
+      "raw_hex": "3816000041056a0f",
       "begin_rva": 5688,
       "begin_va": 5368714808,
-      "unwind_data": 258606361,
+      "unwind_data": 258606401,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 1304
+      "packed_function_length_bytes": 1344
     },
     {
-      "table_rva": 192576,
-      "raw_hex": "301c000030a50200",
-      "begin_rva": 7216,
-      "begin_va": 5368716336,
-      "unwind_data": 173360,
+      "table_rva": 196672,
+      "raw_hex": "701c000030b50200",
+      "begin_rva": 7280,
+      "begin_va": 5368716400,
+      "unwind_data": 177456,
       "unwind_flag": 0,
-      "unwind_info_rva": 173360
+      "unwind_info_rva": 177456
     },
     {
-      "table_rva": 192584,
-      "raw_hex": "502000008502670c",
-      "begin_rva": 8272,
-      "begin_va": 5368717392,
+      "table_rva": 196680,
+      "raw_hex": "b82000008502670c",
+      "begin_rva": 8376,
+      "begin_va": 5368717496,
       "unwind_data": 208077445,
       "unwind_flag": 1,
       "packed_function_length_bytes": 644
     },
     {
-      "table_rva": 192592,
-      "raw_hex": "d82200000901e602",
-      "begin_rva": 8920,
-      "begin_va": 5368718040,
-      "unwind_data": 48627977,
+      "table_rva": 196688,
+      "raw_hex": "402300002d01e602",
+      "begin_rva": 9024,
+      "begin_va": 5368718144,
+      "unwind_data": 48628013,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 264
+      "packed_function_length_bytes": 300
     },
     {
-      "table_rva": 192600,
-      "raw_hex": "e02300007900e401",
-      "begin_rva": 9184,
-      "begin_va": 5368718304,
+      "table_rva": 196696,
+      "raw_hex": "702400007900e401",
+      "begin_rva": 9328,
+      "begin_va": 5368718448,
       "unwind_data": 31719545,
       "unwind_flag": 1,
       "packed_function_length_bytes": 120
     },
     {
-      "table_rva": 192608,
-      "raw_hex": "58240000b5006202",
-      "begin_rva": 9304,
-      "begin_va": 5368718424,
+      "table_rva": 196704,
+      "raw_hex": "e8240000b5006202",
+      "begin_rva": 9448,
+      "begin_va": 5368718568,
       "unwind_data": 39977141,
       "unwind_flag": 1,
       "packed_function_length_bytes": 180
     },
     {
-      "table_rva": 192616,
-      "raw_hex": "8825000069006202",
-      "begin_rva": 9608,
-      "begin_va": 5368718728,
+      "table_rva": 196712,
+      "raw_hex": "1826000069006202",
+      "begin_rva": 9752,
+      "begin_va": 5368718872,
       "unwind_data": 39977065,
       "unwind_flag": 1,
       "packed_function_length_bytes": 104
     },
     {
-      "table_rva": 192624,
-      "raw_hex": "f8250000d100e303",
-      "begin_rva": 9720,
-      "begin_va": 5368718840,
+      "table_rva": 196720,
+      "raw_hex": "88260000d100e303",
+      "begin_rva": 9864,
+      "begin_va": 5368718984,
       "unwind_data": 65208529,
       "unwind_flag": 1,
       "packed_function_length_bytes": 208
     },
     {
-      "table_rva": 192632,
-      "raw_hex": "d8260000d100e303",
-      "begin_rva": 9944,
-      "begin_va": 5368719064,
+      "table_rva": 196728,
+      "raw_hex": "68270000d100e303",
+      "begin_rva": 10088,
+      "begin_va": 5368719208,
       "unwind_data": 65208529,
       "unwind_flag": 1,
       "packed_function_length_bytes": 208
     },
     {
-      "table_rva": 192640,
-      "raw_hex": "e82700003100e000",
-      "begin_rva": 10216,
-      "begin_va": 5368719336,
+      "table_rva": 196736,
+      "raw_hex": "782800003100e000",
+      "begin_rva": 10360,
+      "begin_va": 5368719480,
       "unwind_data": 14680113,
       "unwind_flag": 1,
       "packed_function_length_bytes": 48
     },
     {
-      "table_rva": 192648,
-      "raw_hex": "1828000079016502",
-      "begin_rva": 10264,
-      "begin_va": 5368719384,
-      "unwind_data": 40173945,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 376
-    },
-    {
-      "table_rva": 192656,
-      "raw_hex": "98290000f1006101",
-      "begin_rva": 10648,
-      "begin_va": 5368719768,
-      "unwind_data": 23134449,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 240
-    },
-    {
-      "table_rva": 192664,
-      "raw_hex": "882a00004100e000",
-      "begin_rva": 10888,
-      "begin_va": 5368720008,
-      "unwind_data": 14680129,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 192672,
-      "raw_hex": "f82a0000f901e20c",
-      "begin_rva": 11000,
-      "begin_va": 5368720120,
-      "unwind_data": 216138233,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 504
-    },
-    {
-      "table_rva": 192680,
-      "raw_hex": "102d0000e5016507",
-      "begin_rva": 11536,
-      "begin_va": 5368720656,
-      "unwind_data": 124060133,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 484
-    },
-    {
-      "table_rva": 192688,
-      "raw_hex": "082f000029046602",
-      "begin_rva": 12040,
-      "begin_va": 5368721160,
-      "unwind_data": 40240169,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1064
-    },
-    {
-      "table_rva": 192696,
-      "raw_hex": "3833000041026101",
-      "begin_rva": 13112,
-      "begin_va": 5368722232,
-      "unwind_data": 23134785,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 576
-    },
-    {
-      "table_rva": 192704,
-      "raw_hex": "783500003100e000",
-      "begin_rva": 13688,
-      "begin_va": 5368722808,
-      "unwind_data": 14680113,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 48
-    },
-    {
-      "table_rva": 192712,
-      "raw_hex": "a83500009d02e000",
-      "begin_rva": 13736,
-      "begin_va": 5368722856,
-      "unwind_data": 14680733,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 668
-    },
-    {
-      "table_rva": 192720,
-      "raw_hex": "c83800003500e000",
-      "begin_rva": 14536,
-      "begin_va": 5368723656,
-      "unwind_data": 14680117,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 52
-    },
-    {
-      "table_rva": 192728,
-      "raw_hex": "0039000040a50200",
-      "begin_rva": 14592,
-      "begin_va": 5368723712,
-      "unwind_data": 173376,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173376
-    },
-    {
-      "table_rva": 192736,
-      "raw_hex": "5045000050a50200",
-      "begin_rva": 17744,
-      "begin_va": 5368726864,
-      "unwind_data": 173392,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173392
-    },
-    {
-      "table_rva": 192744,
-      "raw_hex": "504900002d00e000",
-      "begin_rva": 18768,
-      "begin_va": 5368727888,
-      "unwind_data": 14680109,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 44
-    },
-    {
-      "table_rva": 192752,
-      "raw_hex": "80490000e101e401",
-      "begin_rva": 18816,
-      "begin_va": 5368727936,
-      "unwind_data": 31719905,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 480
-    },
-    {
-      "table_rva": 192760,
-      "raw_hex": "604b000061016101",
-      "begin_rva": 19296,
-      "begin_va": 5368728416,
-      "unwind_data": 23134561,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 352
-    },
-    {
-      "table_rva": 192768,
-      "raw_hex": "c04c00005d026202",
-      "begin_rva": 19648,
-      "begin_va": 5368728768,
-      "unwind_data": 39977565,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 604
-    },
-    {
-      "table_rva": 192776,
-      "raw_hex": "204f00004100e000",
-      "begin_rva": 20256,
-      "begin_va": 5368729376,
-      "unwind_data": 14680129,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 192784,
-      "raw_hex": "604f0000d103e401",
-      "begin_rva": 20320,
-      "begin_va": 5368729440,
-      "unwind_data": 31720401,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 976
-    },
-    {
-      "table_rva": 192792,
-      "raw_hex": "3053000081006106",
-      "begin_rva": 21296,
-      "begin_va": 5368730416,
-      "unwind_data": 107020417,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 128
-    },
-    {
-      "table_rva": 192800,
-      "raw_hex": "b05300002d00e000",
-      "begin_rva": 21424,
-      "begin_va": 5368730544,
-      "unwind_data": 14680109,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 44
-    },
-    {
-      "table_rva": 192808,
-      "raw_hex": "e0530000bd036503",
-      "begin_rva": 21472,
-      "begin_va": 5368730592,
-      "unwind_data": 56951741,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 956
-    },
-    {
-      "table_rva": 192816,
-      "raw_hex": "a057000009036102",
-      "begin_rva": 22432,
-      "begin_va": 5368731552,
-      "unwind_data": 39912201,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 776
-    },
-    {
-      "table_rva": 192824,
-      "raw_hex": "a85a000075006101",
-      "begin_rva": 23208,
-      "begin_va": 5368732328,
-      "unwind_data": 23134325,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 116
-    },
-    {
-      "table_rva": 192832,
-      "raw_hex": "285b0000f9006101",
-      "begin_rva": 23336,
-      "begin_va": 5368732456,
-      "unwind_data": 23134457,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 248
-    },
-    {
-      "table_rva": 192840,
-      "raw_hex": "205c0000690b6509",
-      "begin_rva": 23584,
-      "begin_va": 5368732704,
-      "unwind_data": 157617001,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 2920
-    },
-    {
-      "table_rva": 192848,
-      "raw_hex": "8867000060a50200",
-      "begin_rva": 26504,
-      "begin_va": 5368735624,
-      "unwind_data": 173408,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173408
-    },
-    {
-      "table_rva": 192856,
-      "raw_hex": "386d00002d00e000",
-      "begin_rva": 27960,
-      "begin_va": 5368737080,
-      "unwind_data": 14680109,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 44
-    },
-    {
-      "table_rva": 192864,
-      "raw_hex": "686d000065006201",
-      "begin_rva": 28008,
-      "begin_va": 5368737128,
-      "unwind_data": 23199845,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 100
-    },
-    {
-      "table_rva": 192872,
-      "raw_hex": "d06d00001902e401",
-      "begin_rva": 28112,
-      "begin_va": 5368737232,
-      "unwind_data": 31719961,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 536
-    },
-    {
-      "table_rva": 192880,
-      "raw_hex": "e86f00005100e000",
-      "begin_rva": 28648,
-      "begin_va": 5368737768,
-      "unwind_data": 14680145,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 80
-    },
-    {
-      "table_rva": 192888,
-      "raw_hex": "387000003d016101",
-      "begin_rva": 28728,
-      "begin_va": 5368737848,
-      "unwind_data": 23134525,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 316
-    },
-    {
-      "table_rva": 192896,
-      "raw_hex": "7871000089016105",
-      "begin_rva": 29048,
-      "begin_va": 5368738168,
-      "unwind_data": 90243465,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 392
-    },
-    {
-      "table_rva": 192904,
-      "raw_hex": "007300000d016101",
-      "begin_rva": 29440,
-      "begin_va": 5368738560,
-      "unwind_data": 23134477,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 268
-    },
-    {
-      "table_rva": 192912,
-      "raw_hex": "1074000081006105",
-      "begin_rva": 29712,
-      "begin_va": 5368738832,
-      "unwind_data": 90243201,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 128
-    },
-    {
-      "table_rva": 192920,
-      "raw_hex": "907400006ca50200",
-      "begin_rva": 29840,
-      "begin_va": 5368738960,
-      "unwind_data": 173420,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173420
-    },
-    {
-      "table_rva": 192928,
-      "raw_hex": "787e00003100e000",
-      "begin_rva": 32376,
-      "begin_va": 5368741496,
-      "unwind_data": 14680113,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 48
-    },
-    {
-      "table_rva": 192936,
-      "raw_hex": "a87e000035016502",
-      "begin_rva": 32424,
-      "begin_va": 5368741544,
-      "unwind_data": 40173877,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 308
-    },
-    {
-      "table_rva": 192944,
-      "raw_hex": "e87f0000e5006101",
-      "begin_rva": 32744,
-      "begin_va": 5368741864,
-      "unwind_data": 23134437,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 228
-    },
-    {
-      "table_rva": 192952,
-      "raw_hex": "d08000003102e302",
-      "begin_rva": 32976,
-      "begin_va": 5368742096,
-      "unwind_data": 48431665,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 560
-    },
-    {
-      "table_rva": 192960,
-      "raw_hex": "008300008500e105",
-      "begin_rva": 33536,
-      "begin_va": 5368742656,
-      "unwind_data": 98631813,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 132
-    },
-    {
-      "table_rva": 192968,
-      "raw_hex": "888300002d00e000",
-      "begin_rva": 33672,
-      "begin_va": 5368742792,
-      "unwind_data": 14680109,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 44
-    },
-    {
-      "table_rva": 192976,
-      "raw_hex": "b8830000d5016101",
-      "begin_rva": 33720,
-      "begin_va": 5368742840,
-      "unwind_data": 23134677,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 468
-    },
-    {
-      "table_rva": 192984,
-      "raw_hex": "90850000e1016102",
-      "begin_rva": 34192,
-      "begin_va": 5368743312,
-      "unwind_data": 39911905,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 480
-    },
-    {
-      "table_rva": 192992,
-      "raw_hex": "708700004100e000",
-      "begin_rva": 34672,
-      "begin_va": 5368743792,
-      "unwind_data": 14680129,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 193000,
-      "raw_hex": "b08700002101e000",
-      "begin_rva": 34736,
-      "begin_va": 5368743856,
-      "unwind_data": 14680353,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 288
-    },
-    {
-      "table_rva": 193008,
-      "raw_hex": "d088000061076607",
-      "begin_rva": 35024,
-      "begin_va": 5368744144,
-      "unwind_data": 124127073,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1888
-    },
-    {
-      "table_rva": 193016,
-      "raw_hex": "3090000081006106",
-      "begin_rva": 36912,
-      "begin_va": 5368746032,
-      "unwind_data": 107020417,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 128
-    },
-    {
-      "table_rva": 193024,
-      "raw_hex": "109200007ca50200",
-      "begin_rva": 37392,
-      "begin_va": 5368746512,
-      "unwind_data": 173436,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173436
-    },
-    {
-      "table_rva": 193032,
-      "raw_hex": "3093000061016502",
-      "begin_rva": 37680,
-      "begin_va": 5368746800,
-      "unwind_data": 40173921,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 352
-    },
-    {
-      "table_rva": 193040,
-      "raw_hex": "9094000088a50200",
-      "begin_rva": 38032,
-      "begin_va": 5368747152,
-      "unwind_data": 173448,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173448
-    },
-    {
-      "table_rva": 193048,
-      "raw_hex": "e09b0000c90b6903",
-      "begin_rva": 39904,
-      "begin_va": 5368749024,
-      "unwind_data": 57215945,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 3016
-    },
-    {
-      "table_rva": 193056,
-      "raw_hex": "a8a70000e5006202",
-      "begin_rva": 42920,
-      "begin_va": 5368752040,
-      "unwind_data": 39977189,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 228
-    },
-    {
-      "table_rva": 193064,
-      "raw_hex": "a0a8000098a50200",
-      "begin_rva": 43168,
-      "begin_va": 5368752288,
-      "unwind_data": 173464,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173464
-    },
-    {
-      "table_rva": 193072,
-      "raw_hex": "d8ad0000b5006602",
-      "begin_rva": 44504,
-      "begin_va": 5368753624,
-      "unwind_data": 40239285,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 180
-    },
-    {
-      "table_rva": 193080,
-      "raw_hex": "90ae0000a8a50200",
-      "begin_rva": 44688,
-      "begin_va": 5368753808,
-      "unwind_data": 173480,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173480
-    },
-    {
-      "table_rva": 193088,
-      "raw_hex": "c0b00000bca50200",
-      "begin_rva": 45248,
-      "begin_va": 5368754368,
-      "unwind_data": 173500,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173500
-    },
-    {
-      "table_rva": 193096,
-      "raw_hex": "18b200005501e401",
-      "begin_rva": 45592,
-      "begin_va": 5368754712,
-      "unwind_data": 31719765,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 340
-    },
-    {
-      "table_rva": 193104,
-      "raw_hex": "70b30000d0a50200",
-      "begin_rva": 45936,
-      "begin_va": 5368755056,
-      "unwind_data": 173520,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173520
-    },
-    {
-      "table_rva": 193112,
-      "raw_hex": "00ba00002501e301",
-      "begin_rva": 47616,
-      "begin_va": 5368756736,
-      "unwind_data": 31654181,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 292
-    },
-    {
-      "table_rva": 193120,
-      "raw_hex": "28bb0000e8a50200",
-      "begin_rva": 47912,
-      "begin_va": 5368757032,
-      "unwind_data": 173544,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173544
-    },
-    {
-      "table_rva": 193128,
-      "raw_hex": "98cd0000e9006101",
-      "begin_rva": 52632,
-      "begin_va": 5368761752,
-      "unwind_data": 23134441,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 232
-    },
-    {
-      "table_rva": 193136,
-      "raw_hex": "80ce0000b102e602",
-      "begin_rva": 52864,
-      "begin_va": 5368761984,
-      "unwind_data": 48628401,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 688
-    },
-    {
-      "table_rva": 193144,
-      "raw_hex": "30d10000fca50200",
-      "begin_rva": 53552,
-      "begin_va": 5368762672,
-      "unwind_data": 173564,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173564
-    },
-    {
-      "table_rva": 193152,
-      "raw_hex": "a0d900002501e105",
-      "begin_rva": 55712,
-      "begin_va": 5368764832,
-      "unwind_data": 98631973,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 292
-    },
-    {
-      "table_rva": 193160,
-      "raw_hex": "d0da000014a60200",
-      "begin_rva": 56016,
-      "begin_va": 5368765136,
-      "unwind_data": 173588,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173588
-    },
-    {
-      "table_rva": 193168,
-      "raw_hex": "28e600002d00e000",
-      "begin_rva": 58920,
-      "begin_va": 5368768040,
-      "unwind_data": 14680109,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 44
-    },
-    {
-      "table_rva": 193176,
-      "raw_hex": "58e600002ca60200",
-      "begin_rva": 58968,
-      "begin_va": 5368768088,
-      "unwind_data": 173612,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173612
-    },
-    {
-      "table_rva": 193184,
-      "raw_hex": "50e800002900e000",
-      "begin_rva": 59472,
-      "begin_va": 5368768592,
-      "unwind_data": 14680105,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 40
-    },
-    {
-      "table_rva": 193192,
-      "raw_hex": "78e80000e1056a04",
-      "begin_rva": 59512,
-      "begin_va": 5368768632,
-      "unwind_data": 74057185,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1504
-    },
-    {
-      "table_rva": 193200,
-      "raw_hex": "60ee000091016201",
-      "begin_rva": 61024,
-      "begin_va": 5368770144,
-      "unwind_data": 23200145,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 400
-    },
-    {
-      "table_rva": 193208,
-      "raw_hex": "f0ef00003ca60200",
-      "begin_rva": 61424,
-      "begin_va": 5368770544,
-      "unwind_data": 173628,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173628
-    },
-    {
-      "table_rva": 193216,
-      "raw_hex": "c0f1000048a60200",
-      "begin_rva": 61888,
-      "begin_va": 5368771008,
-      "unwind_data": 173640,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173640
-    },
-    {
-      "table_rva": 193224,
-      "raw_hex": "68f2000054a60200",
-      "begin_rva": 62056,
-      "begin_va": 5368771176,
-      "unwind_data": 173652,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173652
-    },
-    {
-      "table_rva": 193232,
-      "raw_hex": "e0f3000060a60200",
-      "begin_rva": 62432,
-      "begin_va": 5368771552,
-      "unwind_data": 173664,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173664
-    },
-    {
-      "table_rva": 193240,
-      "raw_hex": "b0f4000071006101",
-      "begin_rva": 62640,
-      "begin_va": 5368771760,
-      "unwind_data": 23134321,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 112
-    },
-    {
-      "table_rva": 193248,
-      "raw_hex": "20f500005d006201",
-      "begin_rva": 62752,
-      "begin_va": 5368771872,
-      "unwind_data": 23199837,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 92
-    },
-    {
-      "table_rva": 193256,
-      "raw_hex": "d0f500006ca60200",
-      "begin_rva": 62928,
-      "begin_va": 5368772048,
-      "unwind_data": 173676,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173676
-    },
-    {
-      "table_rva": 193264,
-      "raw_hex": "40f600007ca60200",
-      "begin_rva": 63040,
-      "begin_va": 5368772160,
-      "unwind_data": 173692,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173692
-    },
-    {
-      "table_rva": 193272,
-      "raw_hex": "60f6000084a60200",
-      "begin_rva": 63072,
-      "begin_va": 5368772192,
-      "unwind_data": 173700,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173700
-    },
-    {
-      "table_rva": 193280,
-      "raw_hex": "a4f6000094a60200",
-      "begin_rva": 63140,
-      "begin_va": 5368772260,
-      "unwind_data": 173716,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173716
-    },
-    {
-      "table_rva": 193288,
-      "raw_hex": "b0f60000a0a60200",
-      "begin_rva": 63152,
-      "begin_va": 5368772272,
-      "unwind_data": 173728,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173728
-    },
-    {
-      "table_rva": 193296,
-      "raw_hex": "c0f6000094a60200",
-      "begin_rva": 63168,
-      "begin_va": 5368772288,
-      "unwind_data": 173716,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173716
-    },
-    {
-      "table_rva": 193304,
-      "raw_hex": "ccf60000b8a60200",
-      "begin_rva": 63180,
-      "begin_va": 5368772300,
-      "unwind_data": 173752,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173752
-    },
-    {
-      "table_rva": 193312,
-      "raw_hex": "d0f60000d0a60200",
-      "begin_rva": 63184,
-      "begin_va": 5368772304,
-      "unwind_data": 173776,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173776
-    },
-    {
-      "table_rva": 193320,
-      "raw_hex": "e0f600007ca60200",
-      "begin_rva": 63200,
-      "begin_va": 5368772320,
-      "unwind_data": 173692,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173692
-    },
-    {
-      "table_rva": 193328,
-      "raw_hex": "00f7000084a60200",
-      "begin_rva": 63232,
-      "begin_va": 5368772352,
-      "unwind_data": 173700,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173700
-    },
-    {
-      "table_rva": 193336,
-      "raw_hex": "44f7000094a60200",
-      "begin_rva": 63300,
-      "begin_va": 5368772420,
-      "unwind_data": 173716,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173716
-    },
-    {
-      "table_rva": 193344,
-      "raw_hex": "50f70000a0a60200",
-      "begin_rva": 63312,
-      "begin_va": 5368772432,
-      "unwind_data": 173728,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173728
-    },
-    {
-      "table_rva": 193352,
-      "raw_hex": "60f7000094a60200",
-      "begin_rva": 63328,
-      "begin_va": 5368772448,
-      "unwind_data": 173716,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173716
-    },
-    {
-      "table_rva": 193360,
-      "raw_hex": "6cf70000b8a60200",
-      "begin_rva": 63340,
-      "begin_va": 5368772460,
-      "unwind_data": 173752,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173752
-    },
-    {
-      "table_rva": 193368,
-      "raw_hex": "70f70000d0a60200",
-      "begin_rva": 63344,
-      "begin_va": 5368772464,
-      "unwind_data": 173776,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173776
-    },
-    {
-      "table_rva": 193376,
-      "raw_hex": "80f70000dca60200",
-      "begin_rva": 63360,
-      "begin_va": 5368772480,
-      "unwind_data": 173788,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173788
-    },
-    {
-      "table_rva": 193384,
-      "raw_hex": "c0f7000031016104",
-      "begin_rva": 63424,
-      "begin_va": 5368772544,
-      "unwind_data": 73466161,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 304
-    },
-    {
-      "table_rva": 193392,
-      "raw_hex": "f8f800008900e401",
-      "begin_rva": 63736,
-      "begin_va": 5368772856,
-      "unwind_data": 31719561,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 136
-    },
-    {
-      "table_rva": 193400,
-      "raw_hex": "80f90000eca60200",
-      "begin_rva": 63872,
-      "begin_va": 5368772992,
-      "unwind_data": 173804,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173804
-    },
-    {
-      "table_rva": 193408,
-      "raw_hex": "f0f900004905e503",
-      "begin_rva": 63984,
-      "begin_va": 5368773104,
-      "unwind_data": 65340745,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1352
-    },
-    {
-      "table_rva": 193416,
-      "raw_hex": "40ff0000a9006201",
-      "begin_rva": 65344,
-      "begin_va": 5368774464,
-      "unwind_data": 23199913,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 168
-    },
-    {
-      "table_rva": 193424,
-      "raw_hex": "500001004d006201",
-      "begin_rva": 65616,
-      "begin_va": 5368774736,
-      "unwind_data": 23199821,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 76
-    },
-    {
-      "table_rva": 193432,
-      "raw_hex": "a000010049006201",
-      "begin_rva": 65696,
-      "begin_va": 5368774816,
-      "unwind_data": 23199817,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 72
-    },
-    {
-      "table_rva": 193440,
-      "raw_hex": "e800010045006101",
-      "begin_rva": 65768,
-      "begin_va": 5368774888,
-      "unwind_data": 23134277,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 68
-    },
-    {
-      "table_rva": 193448,
-      "raw_hex": "300101004100e000",
-      "begin_rva": 65840,
-      "begin_va": 5368774960,
-      "unwind_data": 14680129,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 193456,
-      "raw_hex": "7001010045006101",
-      "begin_rva": 65904,
-      "begin_va": 5368775024,
-      "unwind_data": 23134277,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 68
-    },
-    {
-      "table_rva": 193464,
-      "raw_hex": "b8010100a500e301",
-      "begin_rva": 65976,
-      "begin_va": 5368775096,
-      "unwind_data": 31654053,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 164
-    },
-    {
-      "table_rva": 193472,
-      "raw_hex": "60020100a500e401",
-      "begin_rva": 66144,
-      "begin_va": 5368775264,
-      "unwind_data": 31719589,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 164
-    },
-    {
-      "table_rva": 193480,
-      "raw_hex": "08030100a500e401",
-      "begin_rva": 66312,
-      "begin_va": 5368775432,
-      "unwind_data": 31719589,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 164
-    },
-    {
-      "table_rva": 193488,
-      "raw_hex": "b00301003900e000",
-      "begin_rva": 66480,
-      "begin_va": 5368775600,
-      "unwind_data": 14680121,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 56
-    },
-    {
-      "table_rva": 193496,
-      "raw_hex": "e803010045006101",
-      "begin_rva": 66536,
-      "begin_va": 5368775656,
-      "unwind_data": 23134277,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 68
-    },
-    {
-      "table_rva": 193504,
-      "raw_hex": "300401003900e000",
-      "begin_rva": 66608,
-      "begin_va": 5368775728,
-      "unwind_data": 14680121,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 56
-    },
-    {
-      "table_rva": 193512,
-      "raw_hex": "68040100f8a60200",
-      "begin_rva": 66664,
-      "begin_va": 5368775784,
-      "unwind_data": 173816,
-      "unwind_flag": 0,
-      "unwind_info_rva": 173816
-    },
-    {
-      "table_rva": 193520,
-      "raw_hex": "18060100b904ea06",
-      "begin_rva": 67096,
-      "begin_va": 5368776216,
-      "unwind_data": 115999929,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1208
-    },
-    {
-      "table_rva": 193528,
-      "raw_hex": "d00a010051006101",
-      "begin_rva": 68304,
-      "begin_va": 5368777424,
-      "unwind_data": 23134289,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 80
-    },
-    {
-      "table_rva": 193536,
-      "raw_hex": "200b0100c100e502",
-      "begin_rva": 68384,
-      "begin_va": 5368777504,
-      "unwind_data": 48562369,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 192
-    },
-    {
-      "table_rva": 193544,
-      "raw_hex": "e00b01007d00e203",
-      "begin_rva": 68576,
-      "begin_va": 5368777696,
-      "unwind_data": 65142909,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 124
-    },
-    {
-      "table_rva": 193552,
-      "raw_hex": "680c01005900e401",
-      "begin_rva": 68712,
-      "begin_va": 5368777832,
-      "unwind_data": 31719513,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 88
-    },
-    {
-      "table_rva": 193560,
-      "raw_hex": "c00c010079006101",
-      "begin_rva": 68800,
-      "begin_va": 5368777920,
-      "unwind_data": 23134329,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 120
-    },
-    {
-      "table_rva": 193568,
-      "raw_hex": "380d010015016203",
-      "begin_rva": 68920,
-      "begin_va": 5368778040,
-      "unwind_data": 56754453,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 276
-    },
-    {
-      "table_rva": 193576,
-      "raw_hex": "580e0100c9006302",
-      "begin_rva": 69208,
-      "begin_va": 5368778328,
-      "unwind_data": 40042697,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 200
-    },
-    {
-      "table_rva": 193584,
-      "raw_hex": "200f010065006201",
-      "begin_rva": 69408,
-      "begin_va": 5368778528,
-      "unwind_data": 23199845,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 100
-    },
-    {
-      "table_rva": 193592,
-      "raw_hex": "e00f01008900e401",
-      "begin_rva": 69600,
-      "begin_va": 5368778720,
-      "unwind_data": 31719561,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 136
-    },
-    {
-      "table_rva": 193600,
-      "raw_hex": "68100100bd00e301",
-      "begin_rva": 69736,
-      "begin_va": 5368778856,
-      "unwind_data": 31654077,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 188
-    },
-    {
-      "table_rva": 193608,
-      "raw_hex": "28110100ed00e301",
-      "begin_rva": 69928,
-      "begin_va": 5368779048,
-      "unwind_data": 31654125,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 236
-    },
-    {
-      "table_rva": 193616,
-      "raw_hex": "18120100f902e507",
-      "begin_rva": 70168,
-      "begin_va": 5368779288,
-      "unwind_data": 132449017,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 760
-    },
-    {
-      "table_rva": 193624,
-      "raw_hex": "10150100bd086a07",
-      "begin_rva": 70928,
-      "begin_va": 5368780048,
-      "unwind_data": 124389565,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 2236
-    },
-    {
-      "table_rva": 193632,
-      "raw_hex": "d01d010079016402",
-      "begin_rva": 73168,
-      "begin_va": 5368782288,
-      "unwind_data": 40108409,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 376
-    },
-    {
-      "table_rva": 193640,
-      "raw_hex": "481f010011016503",
-      "begin_rva": 73544,
-      "begin_va": 5368782664,
-      "unwind_data": 56951057,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 272
-    },
-    {
-      "table_rva": 193648,
-      "raw_hex": "5820010051036a03",
-      "begin_rva": 73816,
-      "begin_va": 5368782936,
-      "unwind_data": 57279313,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 848
-    },
-    {
-      "table_rva": 193656,
-      "raw_hex": "b023010041006101",
-      "begin_rva": 74672,
-      "begin_va": 5368783792,
-      "unwind_data": 23134273,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 193664,
-      "raw_hex": "f023010065006101",
-      "begin_rva": 74736,
-      "begin_va": 5368783856,
-      "unwind_data": 23134309,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 100
-    },
-    {
-      "table_rva": 193672,
-      "raw_hex": "5824010045006101",
-      "begin_rva": 74840,
-      "begin_va": 5368783960,
-      "unwind_data": 23134277,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 68
-    },
-    {
-      "table_rva": 193680,
-      "raw_hex": "a024010041006101",
-      "begin_rva": 74912,
-      "begin_va": 5368784032,
-      "unwind_data": 23134273,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 193688,
-      "raw_hex": "e024010041006101",
-      "begin_rva": 74976,
-      "begin_va": 5368784096,
-      "unwind_data": 23134273,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 193696,
-      "raw_hex": "2025010079006201",
-      "begin_rva": 75040,
-      "begin_va": 5368784160,
-      "unwind_data": 23199865,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 120
-    },
-    {
-      "table_rva": 193704,
-      "raw_hex": "9825010041006101",
-      "begin_rva": 75160,
-      "begin_va": 5368784280,
-      "unwind_data": 23134273,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 193712,
-      "raw_hex": "d825010041006101",
-      "begin_rva": 75224,
-      "begin_va": 5368784344,
-      "unwind_data": 23134273,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 64
-    },
-    {
-      "table_rva": 193720,
-      "raw_hex": "182601009d00e301",
-      "begin_rva": 75288,
-      "begin_va": 5368784408,
-      "unwind_data": 31654045,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 156
-    },
-    {
-      "table_rva": 193728,
-      "raw_hex": "b826010049006201",
-      "begin_rva": 75448,
-      "begin_va": 5368784568,
-      "unwind_data": 23199817,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 72
-    },
-    {
-      "table_rva": 193736,
-      "raw_hex": "00270100d100e301",
-      "begin_rva": 75520,
-      "begin_va": 5368784640,
-      "unwind_data": 31654097,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 208
-    },
-    {
-      "table_rva": 193744,
-      "raw_hex": "d027010049006201",
-      "begin_rva": 75728,
-      "begin_va": 5368784848,
-      "unwind_data": 23199817,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 72
-    },
-    {
-      "table_rva": 193752,
-      "raw_hex": "18280100e500640c",
-      "begin_rva": 75800,
-      "begin_va": 5368784920,
-      "unwind_data": 207880421,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 228
-    },
-    {
-      "table_rva": 193760,
-      "raw_hex": "002901005d006201",
-      "begin_rva": 76032,
-      "begin_va": 5368785152,
-      "unwind_data": 23199837,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 92
-    },
-    {
-      "table_rva": 193768,
-      "raw_hex": "602901006d00e301",
-      "begin_rva": 76128,
-      "begin_va": 5368785248,
-      "unwind_data": 31653997,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 108
-    },
-    {
-      "table_rva": 193776,
-      "raw_hex": "d02901007500e401",
-      "begin_rva": 76240,
-      "begin_va": 5368785360,
-      "unwind_data": 31719541,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 116
-    },
-    {
-      "table_rva": 193784,
-      "raw_hex": "482a010001016603",
-      "begin_rva": 76360,
-      "begin_va": 5368785480,
-      "unwind_data": 57016577,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 256
-    },
-    {
-      "table_rva": 193792,
-      "raw_hex": "602b0100f501e401",
-      "begin_rva": 76640,
-      "begin_va": 5368785760,
+      "table_rva": 196744,
+      "raw_hex": "a8280000f501e401",
+      "begin_rva": 10408,
+      "begin_va": 5368719528,
       "unwind_data": 31719925,
       "unwind_flag": 1,
       "packed_function_length_bytes": 500
     },
     {
-      "table_rva": 193800,
-      "raw_hex": "582d010041006101",
-      "begin_rva": 77144,
-      "begin_va": 5368786264,
+      "table_rva": 196752,
+      "raw_hex": "a82a000071016101",
+      "begin_rva": 10920,
+      "begin_va": 5368720040,
+      "unwind_data": 23134577,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 368
+    },
+    {
+      "table_rva": 196760,
+      "raw_hex": "182c00004100e000",
+      "begin_rva": 11288,
+      "begin_va": 5368720408,
+      "unwind_data": 14680129,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 196768,
+      "raw_hex": "882c0000fd01e20c",
+      "begin_rva": 11400,
+      "begin_va": 5368720520,
+      "unwind_data": 216138237,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 508
+    },
+    {
+      "table_rva": 196776,
+      "raw_hex": "a82e0000e5016507",
+      "begin_rva": 11944,
+      "begin_va": 5368721064,
+      "unwind_data": 124060133,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 484
+    },
+    {
+      "table_rva": 196784,
+      "raw_hex": "a03000006d056602",
+      "begin_rva": 12448,
+      "begin_va": 5368721568,
+      "unwind_data": 40240493,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1388
+    },
+    {
+      "table_rva": 196792,
+      "raw_hex": "1836000081036101",
+      "begin_rva": 13848,
+      "begin_va": 5368722968,
+      "unwind_data": 23135105,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 896
+    },
+    {
+      "table_rva": 196800,
+      "raw_hex": "983900003100e000",
+      "begin_rva": 14744,
+      "begin_va": 5368723864,
+      "unwind_data": 14680113,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 48
+    },
+    {
+      "table_rva": 196808,
+      "raw_hex": "c83900009d02e000",
+      "begin_rva": 14792,
+      "begin_va": 5368723912,
+      "unwind_data": 14680733,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 668
+    },
+    {
+      "table_rva": 196816,
+      "raw_hex": "e83c00003500e000",
+      "begin_rva": 15592,
+      "begin_va": 5368724712,
+      "unwind_data": 14680117,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 52
+    },
+    {
+      "table_rva": 196824,
+      "raw_hex": "203d000040b50200",
+      "begin_rva": 15648,
+      "begin_va": 5368724768,
+      "unwind_data": 177472,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177472
+    },
+    {
+      "table_rva": 196832,
+      "raw_hex": "68490000ed056903",
+      "begin_rva": 18792,
+      "begin_va": 5368727912,
+      "unwind_data": 57214445,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1516
+    },
+    {
+      "table_rva": 196840,
+      "raw_hex": "584f000050b50200",
+      "begin_rva": 20312,
+      "begin_va": 5368729432,
+      "unwind_data": 177488,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177488
+    },
+    {
+      "table_rva": 196848,
+      "raw_hex": "a05300002d00e000",
+      "begin_rva": 21408,
+      "begin_va": 5368730528,
+      "unwind_data": 14680109,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 44
+    },
+    {
+      "table_rva": 196856,
+      "raw_hex": "d0530000e101e401",
+      "begin_rva": 21456,
+      "begin_va": 5368730576,
+      "unwind_data": 31719905,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 480
+    },
+    {
+      "table_rva": 196864,
+      "raw_hex": "b05500001d05e406",
+      "begin_rva": 21936,
+      "begin_va": 5368731056,
+      "unwind_data": 115606813,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1308
+    },
+    {
+      "table_rva": 196872,
+      "raw_hex": "d05a000061016101",
+      "begin_rva": 23248,
+      "begin_va": 5368732368,
+      "unwind_data": 23134561,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 352
+    },
+    {
+      "table_rva": 196880,
+      "raw_hex": "305c00003103e302",
+      "begin_rva": 23600,
+      "begin_va": 5368732720,
+      "unwind_data": 48431921,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 816
+    },
+    {
+      "table_rva": 196888,
+      "raw_hex": "605f00004100e000",
+      "begin_rva": 24416,
+      "begin_va": 5368733536,
+      "unwind_data": 14680129,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 196896,
+      "raw_hex": "a05f0000d103e401",
+      "begin_rva": 24480,
+      "begin_va": 5368733600,
+      "unwind_data": 31720401,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 976
+    },
+    {
+      "table_rva": 196904,
+      "raw_hex": "7063000081006106",
+      "begin_rva": 25456,
+      "begin_va": 5368734576,
+      "unwind_data": 107020417,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 128
+    },
+    {
+      "table_rva": 196912,
+      "raw_hex": "f06300002d00e000",
+      "begin_rva": 25584,
+      "begin_va": 5368734704,
+      "unwind_data": 14680109,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 44
+    },
+    {
+      "table_rva": 196920,
+      "raw_hex": "2064000001056503",
+      "begin_rva": 25632,
+      "begin_va": 5368734752,
+      "unwind_data": 56952065,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1280
+    },
+    {
+      "table_rva": 196928,
+      "raw_hex": "2069000089046102",
+      "begin_rva": 26912,
+      "begin_va": 5368736032,
+      "unwind_data": 39912585,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1160
+    },
+    {
+      "table_rva": 196936,
+      "raw_hex": "a86d000075006101",
+      "begin_rva": 28072,
+      "begin_va": 5368737192,
+      "unwind_data": 23134325,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 116
+    },
+    {
+      "table_rva": 196944,
+      "raw_hex": "286e0000f9006101",
+      "begin_rva": 28200,
+      "begin_va": 5368737320,
+      "unwind_data": 23134457,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 248
+    },
+    {
+      "table_rva": 196952,
+      "raw_hex": "206f000060b50200",
+      "begin_rva": 28448,
+      "begin_va": 5368737568,
+      "unwind_data": 177504,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177504
+    },
+    {
+      "table_rva": 196960,
+      "raw_hex": "a87a000070b50200",
+      "begin_rva": 31400,
+      "begin_va": 5368740520,
+      "unwind_data": 177520,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177520
+    },
+    {
+      "table_rva": 196968,
+      "raw_hex": "108100002d00e000",
+      "begin_rva": 33040,
+      "begin_va": 5368742160,
+      "unwind_data": 14680109,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 44
+    },
+    {
+      "table_rva": 196976,
+      "raw_hex": "4081000065006201",
+      "begin_rva": 33088,
+      "begin_va": 5368742208,
+      "unwind_data": 23199845,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 100
+    },
+    {
+      "table_rva": 196984,
+      "raw_hex": "a88100001502e301",
+      "begin_rva": 33192,
+      "begin_va": 5368742312,
+      "unwind_data": 31654421,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 532
+    },
+    {
+      "table_rva": 196992,
+      "raw_hex": "c08300005100e000",
+      "begin_rva": 33728,
+      "begin_va": 5368742848,
+      "unwind_data": 14680145,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 80
+    },
+    {
+      "table_rva": 197000,
+      "raw_hex": "10840000bd016101",
+      "begin_rva": 33808,
+      "begin_va": 5368742928,
+      "unwind_data": 23134653,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 444
+    },
+    {
+      "table_rva": 197008,
+      "raw_hex": "d085000089016105",
+      "begin_rva": 34256,
+      "begin_va": 5368743376,
+      "unwind_data": 90243465,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 392
+    },
+    {
+      "table_rva": 197016,
+      "raw_hex": "588700000d016101",
+      "begin_rva": 34648,
+      "begin_va": 5368743768,
+      "unwind_data": 23134477,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 268
+    },
+    {
+      "table_rva": 197024,
+      "raw_hex": "6888000081006105",
+      "begin_rva": 34920,
+      "begin_va": 5368744040,
+      "unwind_data": 90243201,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 128
+    },
+    {
+      "table_rva": 197032,
+      "raw_hex": "e88800007cb50200",
+      "begin_rva": 35048,
+      "begin_va": 5368744168,
+      "unwind_data": 177532,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177532
+    },
+    {
+      "table_rva": 197040,
+      "raw_hex": "789300003100e000",
+      "begin_rva": 37752,
+      "begin_va": 5368746872,
+      "unwind_data": 14680113,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 48
+    },
+    {
+      "table_rva": 197048,
+      "raw_hex": "a893000099016502",
+      "begin_rva": 37800,
+      "begin_va": 5368746920,
+      "unwind_data": 40173977,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 408
+    },
+    {
+      "table_rva": 197056,
+      "raw_hex": "4895000045016101",
+      "begin_rva": 38216,
+      "begin_va": 5368747336,
+      "unwind_data": 23134533,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 324
+    },
+    {
+      "table_rva": 197064,
+      "raw_hex": "909600003102e302",
+      "begin_rva": 38544,
+      "begin_va": 5368747664,
+      "unwind_data": 48431665,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 560
+    },
+    {
+      "table_rva": 197072,
+      "raw_hex": "c0980000a900e105",
+      "begin_rva": 39104,
+      "begin_va": 5368748224,
+      "unwind_data": 98631849,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 168
+    },
+    {
+      "table_rva": 197080,
+      "raw_hex": "689900002d00e000",
+      "begin_rva": 39272,
+      "begin_va": 5368748392,
+      "unwind_data": 14680109,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 44
+    },
+    {
+      "table_rva": 197088,
+      "raw_hex": "98990000d5016101",
+      "begin_rva": 39320,
+      "begin_va": 5368748440,
+      "unwind_data": 23134677,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 468
+    },
+    {
+      "table_rva": 197096,
+      "raw_hex": "709b0000c5026102",
+      "begin_rva": 39792,
+      "begin_va": 5368748912,
+      "unwind_data": 39912133,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 708
+    },
+    {
+      "table_rva": 197104,
+      "raw_hex": "389e00004100e000",
+      "begin_rva": 40504,
+      "begin_va": 5368749624,
+      "unwind_data": 14680129,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 197112,
+      "raw_hex": "789e00002101e000",
+      "begin_rva": 40568,
+      "begin_va": 5368749688,
+      "unwind_data": 14680353,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 288
+    },
+    {
+      "table_rva": 197120,
+      "raw_hex": "989f0000c5076507",
+      "begin_rva": 40856,
+      "begin_va": 5368749976,
+      "unwind_data": 124061637,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1988
+    },
+    {
+      "table_rva": 197128,
+      "raw_hex": "60a7000081006106",
+      "begin_rva": 42848,
+      "begin_va": 5368751968,
+      "unwind_data": 107020417,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 128
+    },
+    {
+      "table_rva": 197136,
+      "raw_hex": "48a900008cb50200",
+      "begin_rva": 43336,
+      "begin_va": 5368752456,
+      "unwind_data": 177548,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177548
+    },
+    {
+      "table_rva": 197144,
+      "raw_hex": "68aa000061016502",
+      "begin_rva": 43624,
+      "begin_va": 5368752744,
+      "unwind_data": 40173921,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 352
+    },
+    {
+      "table_rva": 197152,
+      "raw_hex": "c8ab000098b50200",
+      "begin_rva": 43976,
+      "begin_va": 5368753096,
+      "unwind_data": 177560,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177560
+    },
+    {
+      "table_rva": 197160,
+      "raw_hex": "48ae00000906e401",
+      "begin_rva": 44616,
+      "begin_va": 5368753736,
+      "unwind_data": 31720969,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1544
+    },
+    {
+      "table_rva": 197168,
+      "raw_hex": "50b40000e5006202",
+      "begin_rva": 46160,
+      "begin_va": 5368755280,
+      "unwind_data": 39977189,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 228
+    },
+    {
+      "table_rva": 197176,
+      "raw_hex": "48b5000095006201",
+      "begin_rva": 46408,
+      "begin_va": 5368755528,
+      "unwind_data": 23199893,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 148
+    },
+    {
+      "table_rva": 197184,
+      "raw_hex": "e0b50000a8b50200",
+      "begin_rva": 46560,
+      "begin_va": 5368755680,
+      "unwind_data": 177576,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177576
+    },
+    {
+      "table_rva": 197192,
+      "raw_hex": "50bb0000b5006602",
+      "begin_rva": 47952,
+      "begin_va": 5368757072,
+      "unwind_data": 40239285,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 180
+    },
+    {
+      "table_rva": 197200,
+      "raw_hex": "08bc0000b8b50200",
+      "begin_rva": 48136,
+      "begin_va": 5368757256,
+      "unwind_data": 177592,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177592
+    },
+    {
+      "table_rva": 197208,
+      "raw_hex": "38be0000ccb50200",
+      "begin_rva": 48696,
+      "begin_va": 5368757816,
+      "unwind_data": 177612,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177612
+    },
+    {
+      "table_rva": 197216,
+      "raw_hex": "98bf00004d01e401",
+      "begin_rva": 49048,
+      "begin_va": 5368758168,
+      "unwind_data": 31719757,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 332
+    },
+    {
+      "table_rva": 197224,
+      "raw_hex": "e8c00000e0b50200",
+      "begin_rva": 49384,
+      "begin_va": 5368758504,
+      "unwind_data": 177632,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177632
+    },
+    {
+      "table_rva": 197232,
+      "raw_hex": "e0c700002501e301",
+      "begin_rva": 51168,
+      "begin_va": 5368760288,
+      "unwind_data": 31654181,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 292
+    },
+    {
+      "table_rva": 197240,
+      "raw_hex": "08c90000f8b50200",
+      "begin_rva": 51464,
+      "begin_va": 5368760584,
+      "unwind_data": 177656,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177656
+    },
+    {
+      "table_rva": 197248,
+      "raw_hex": "e0d60000e9006101",
+      "begin_rva": 55008,
+      "begin_va": 5368764128,
+      "unwind_data": 23134441,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 232
+    },
+    {
+      "table_rva": 197256,
+      "raw_hex": "c8d70000d9036604",
+      "begin_rva": 55240,
+      "begin_va": 5368764360,
+      "unwind_data": 73794521,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 984
+    },
+    {
+      "table_rva": 197264,
+      "raw_hex": "a8db00000cb60200",
+      "begin_rva": 56232,
+      "begin_va": 5368765352,
+      "unwind_data": 177676,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177676
+    },
+    {
+      "table_rva": 197272,
+      "raw_hex": "a0df00002501e105",
+      "begin_rva": 57248,
+      "begin_va": 5368766368,
+      "unwind_data": 98631973,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 292
+    },
+    {
+      "table_rva": 197280,
+      "raw_hex": "d0e000001cb60200",
+      "begin_rva": 57552,
+      "begin_va": 5368766672,
+      "unwind_data": 177692,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177692
+    },
+    {
+      "table_rva": 197288,
+      "raw_hex": "48ec00002d00e000",
+      "begin_rva": 60488,
+      "begin_va": 5368769608,
+      "unwind_data": 14680109,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 44
+    },
+    {
+      "table_rva": 197296,
+      "raw_hex": "78ec000034b60200",
+      "begin_rva": 60536,
+      "begin_va": 5368769656,
+      "unwind_data": 177716,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177716
+    },
+    {
+      "table_rva": 197304,
+      "raw_hex": "68ee00002900e000",
+      "begin_rva": 61032,
+      "begin_va": 5368770152,
+      "unwind_data": 14680105,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 40
+    },
+    {
+      "table_rva": 197312,
+      "raw_hex": "90ee0000e1056a04",
+      "begin_rva": 61072,
+      "begin_va": 5368770192,
+      "unwind_data": 74057185,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1504
+    },
+    {
+      "table_rva": 197320,
+      "raw_hex": "78f4000091016201",
+      "begin_rva": 62584,
+      "begin_va": 5368771704,
+      "unwind_data": 23200145,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 400
+    },
+    {
+      "table_rva": 197328,
+      "raw_hex": "08f6000044b60200",
+      "begin_rva": 62984,
+      "begin_va": 5368772104,
+      "unwind_data": 177732,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177732
+    },
+    {
+      "table_rva": 197336,
+      "raw_hex": "f0f700005cb60200",
+      "begin_rva": 63472,
+      "begin_va": 5368772592,
+      "unwind_data": 177756,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177756
+    },
+    {
+      "table_rva": 197344,
+      "raw_hex": "98f8000068b60200",
+      "begin_rva": 63640,
+      "begin_va": 5368772760,
+      "unwind_data": 177768,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177768
+    },
+    {
+      "table_rva": 197352,
+      "raw_hex": "10fa000074b60200",
+      "begin_rva": 64016,
+      "begin_va": 5368773136,
+      "unwind_data": 177780,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177780
+    },
+    {
+      "table_rva": 197360,
+      "raw_hex": "e0fa000071006101",
+      "begin_rva": 64224,
+      "begin_va": 5368773344,
+      "unwind_data": 23134321,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 112
+    },
+    {
+      "table_rva": 197368,
+      "raw_hex": "50fb00005d006201",
+      "begin_rva": 64336,
+      "begin_va": 5368773456,
+      "unwind_data": 23199837,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 92
+    },
+    {
+      "table_rva": 197376,
+      "raw_hex": "00fc000080b60200",
+      "begin_rva": 64512,
+      "begin_va": 5368773632,
+      "unwind_data": 177792,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177792
+    },
+    {
+      "table_rva": 197384,
+      "raw_hex": "70fc000090b60200",
+      "begin_rva": 64624,
+      "begin_va": 5368773744,
+      "unwind_data": 177808,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177808
+    },
+    {
+      "table_rva": 197392,
+      "raw_hex": "90fc000098b60200",
+      "begin_rva": 64656,
+      "begin_va": 5368773776,
+      "unwind_data": 177816,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177816
+    },
+    {
+      "table_rva": 197400,
+      "raw_hex": "d4fc0000a8b60200",
+      "begin_rva": 64724,
+      "begin_va": 5368773844,
+      "unwind_data": 177832,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177832
+    },
+    {
+      "table_rva": 197408,
+      "raw_hex": "e0fc0000b4b60200",
+      "begin_rva": 64736,
+      "begin_va": 5368773856,
+      "unwind_data": 177844,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177844
+    },
+    {
+      "table_rva": 197416,
+      "raw_hex": "ecfc0000a8b60200",
+      "begin_rva": 64748,
+      "begin_va": 5368773868,
+      "unwind_data": 177832,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177832
+    },
+    {
+      "table_rva": 197424,
+      "raw_hex": "f8fc0000ccb60200",
+      "begin_rva": 64760,
+      "begin_va": 5368773880,
+      "unwind_data": 177868,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177868
+    },
+    {
+      "table_rva": 197432,
+      "raw_hex": "fcfc0000e4b60200",
+      "begin_rva": 64764,
+      "begin_va": 5368773884,
+      "unwind_data": 177892,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177892
+    },
+    {
+      "table_rva": 197440,
+      "raw_hex": "10fd000090b60200",
+      "begin_rva": 64784,
+      "begin_va": 5368773904,
+      "unwind_data": 177808,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177808
+    },
+    {
+      "table_rva": 197448,
+      "raw_hex": "30fd000098b60200",
+      "begin_rva": 64816,
+      "begin_va": 5368773936,
+      "unwind_data": 177816,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177816
+    },
+    {
+      "table_rva": 197456,
+      "raw_hex": "74fd0000a8b60200",
+      "begin_rva": 64884,
+      "begin_va": 5368774004,
+      "unwind_data": 177832,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177832
+    },
+    {
+      "table_rva": 197464,
+      "raw_hex": "80fd0000b4b60200",
+      "begin_rva": 64896,
+      "begin_va": 5368774016,
+      "unwind_data": 177844,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177844
+    },
+    {
+      "table_rva": 197472,
+      "raw_hex": "8cfd0000a8b60200",
+      "begin_rva": 64908,
+      "begin_va": 5368774028,
+      "unwind_data": 177832,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177832
+    },
+    {
+      "table_rva": 197480,
+      "raw_hex": "98fd0000ccb60200",
+      "begin_rva": 64920,
+      "begin_va": 5368774040,
+      "unwind_data": 177868,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177868
+    },
+    {
+      "table_rva": 197488,
+      "raw_hex": "9cfd0000e4b60200",
+      "begin_rva": 64924,
+      "begin_va": 5368774044,
+      "unwind_data": 177892,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177892
+    },
+    {
+      "table_rva": 197496,
+      "raw_hex": "b0fd0000f0b60200",
+      "begin_rva": 64944,
+      "begin_va": 5368774064,
+      "unwind_data": 177904,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177904
+    },
+    {
+      "table_rva": 197504,
+      "raw_hex": "f0fd000031016104",
+      "begin_rva": 65008,
+      "begin_va": 5368774128,
+      "unwind_data": 73466161,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 304
+    },
+    {
+      "table_rva": 197512,
+      "raw_hex": "28ff00008900e401",
+      "begin_rva": 65320,
+      "begin_va": 5368774440,
+      "unwind_data": 31719561,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 136
+    },
+    {
+      "table_rva": 197520,
+      "raw_hex": "b0ff000000b70200",
+      "begin_rva": 65456,
+      "begin_va": 5368774576,
+      "unwind_data": 177920,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177920
+    },
+    {
+      "table_rva": 197528,
+      "raw_hex": "180001004905e603",
+      "begin_rva": 65560,
+      "begin_va": 5368774680,
+      "unwind_data": 65406281,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1352
+    },
+    {
+      "table_rva": 197536,
+      "raw_hex": "68050100a9006201",
+      "begin_rva": 66920,
+      "begin_va": 5368776040,
+      "unwind_data": 23199913,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 168
+    },
+    {
+      "table_rva": 197544,
+      "raw_hex": "780601004d006201",
+      "begin_rva": 67192,
+      "begin_va": 5368776312,
+      "unwind_data": 23199821,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 76
+    },
+    {
+      "table_rva": 197552,
+      "raw_hex": "c806010049006201",
+      "begin_rva": 67272,
+      "begin_va": 5368776392,
+      "unwind_data": 23199817,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 72
+    },
+    {
+      "table_rva": 197560,
+      "raw_hex": "1007010045006101",
+      "begin_rva": 67344,
+      "begin_va": 5368776464,
+      "unwind_data": 23134277,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 68
+    },
+    {
+      "table_rva": 197568,
+      "raw_hex": "580701004100e000",
+      "begin_rva": 67416,
+      "begin_va": 5368776536,
+      "unwind_data": 14680129,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 197576,
+      "raw_hex": "9807010045006101",
+      "begin_rva": 67480,
+      "begin_va": 5368776600,
+      "unwind_data": 23134277,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 68
+    },
+    {
+      "table_rva": 197584,
+      "raw_hex": "e0070100a500e301",
+      "begin_rva": 67552,
+      "begin_va": 5368776672,
+      "unwind_data": 31654053,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 164
+    },
+    {
+      "table_rva": 197592,
+      "raw_hex": "88080100a500e401",
+      "begin_rva": 67720,
+      "begin_va": 5368776840,
+      "unwind_data": 31719589,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 164
+    },
+    {
+      "table_rva": 197600,
+      "raw_hex": "30090100a500e401",
+      "begin_rva": 67888,
+      "begin_va": 5368777008,
+      "unwind_data": 31719589,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 164
+    },
+    {
+      "table_rva": 197608,
+      "raw_hex": "d809010045006101",
+      "begin_rva": 68056,
+      "begin_va": 5368777176,
+      "unwind_data": 23134277,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 68
+    },
+    {
+      "table_rva": 197616,
+      "raw_hex": "200a01000cb70200",
+      "begin_rva": 68128,
+      "begin_va": 5368777248,
+      "unwind_data": 177932,
+      "unwind_flag": 0,
+      "unwind_info_rva": 177932
+    },
+    {
+      "table_rva": 197624,
+      "raw_hex": "d00b0100b904ea06",
+      "begin_rva": 68560,
+      "begin_va": 5368777680,
+      "unwind_data": 115999929,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1208
+    },
+    {
+      "table_rva": 197632,
+      "raw_hex": "8810010051006101",
+      "begin_rva": 69768,
+      "begin_va": 5368778888,
+      "unwind_data": 23134289,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 80
+    },
+    {
+      "table_rva": 197640,
+      "raw_hex": "d8100100c100e502",
+      "begin_rva": 69848,
+      "begin_va": 5368778968,
+      "unwind_data": 48562369,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 192
+    },
+    {
+      "table_rva": 197648,
+      "raw_hex": "981101007d00e203",
+      "begin_rva": 70040,
+      "begin_va": 5368779160,
+      "unwind_data": 65142909,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 124
+    },
+    {
+      "table_rva": 197656,
+      "raw_hex": "201201005900e401",
+      "begin_rva": 70176,
+      "begin_va": 5368779296,
+      "unwind_data": 31719513,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 88
+    },
+    {
+      "table_rva": 197664,
+      "raw_hex": "7812010079006101",
+      "begin_rva": 70264,
+      "begin_va": 5368779384,
+      "unwind_data": 23134329,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 120
+    },
+    {
+      "table_rva": 197672,
+      "raw_hex": "f012010015016203",
+      "begin_rva": 70384,
+      "begin_va": 5368779504,
+      "unwind_data": 56754453,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 276
+    },
+    {
+      "table_rva": 197680,
+      "raw_hex": "10140100c9006302",
+      "begin_rva": 70672,
+      "begin_va": 5368779792,
+      "unwind_data": 40042697,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 200
+    },
+    {
+      "table_rva": 197688,
+      "raw_hex": "d814010065006201",
+      "begin_rva": 70872,
+      "begin_va": 5368779992,
+      "unwind_data": 23199845,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 100
+    },
+    {
+      "table_rva": 197696,
+      "raw_hex": "981501008900e401",
+      "begin_rva": 71064,
+      "begin_va": 5368780184,
+      "unwind_data": 31719561,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 136
+    },
+    {
+      "table_rva": 197704,
+      "raw_hex": "20160100c100e301",
+      "begin_rva": 71200,
+      "begin_va": 5368780320,
+      "unwind_data": 31654081,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 192
+    },
+    {
+      "table_rva": 197712,
+      "raw_hex": "e0160100ed00e301",
+      "begin_rva": 71392,
+      "begin_va": 5368780512,
+      "unwind_data": 31654125,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 236
+    },
+    {
+      "table_rva": 197720,
+      "raw_hex": "d0170100f902e507",
+      "begin_rva": 71632,
+      "begin_va": 5368780752,
+      "unwind_data": 132449017,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 760
+    },
+    {
+      "table_rva": 197728,
+      "raw_hex": "c81a01006d036803",
+      "begin_rva": 72392,
+      "begin_va": 5368781512,
+      "unwind_data": 57148269,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 876
+    },
+    {
+      "table_rva": 197736,
+      "raw_hex": "381e010079016402",
+      "begin_rva": 73272,
+      "begin_va": 5368782392,
+      "unwind_data": 40108409,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 376
+    },
+    {
+      "table_rva": 197744,
+      "raw_hex": "b01f0100d5016502",
+      "begin_rva": 73648,
+      "begin_va": 5368782768,
+      "unwind_data": 40174037,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 468
+    },
+    {
+      "table_rva": 197752,
+      "raw_hex": "8821010019016603",
+      "begin_rva": 74120,
+      "begin_va": 5368783240,
+      "unwind_data": 57016601,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 280
+    },
+    {
+      "table_rva": 197760,
+      "raw_hex": "a0220100b900e404",
+      "begin_rva": 74400,
+      "begin_va": 5368783520,
+      "unwind_data": 82051257,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 184
+    },
+    {
+      "table_rva": 197768,
+      "raw_hex": "5823010051036a03",
+      "begin_rva": 74584,
+      "begin_va": 5368783704,
+      "unwind_data": 57279313,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 848
+    },
+    {
+      "table_rva": 197776,
+      "raw_hex": "b026010041006101",
+      "begin_rva": 75440,
+      "begin_va": 5368784560,
       "unwind_data": 23134273,
       "unwind_flag": 1,
       "packed_function_length_bytes": 64
     },
     {
-      "table_rva": 193808,
-      "raw_hex": "982d01001902ea0d",
-      "begin_rva": 77208,
-      "begin_va": 5368786328,
+      "table_rva": 197784,
+      "raw_hex": "f026010065006101",
+      "begin_rva": 75504,
+      "begin_va": 5368784624,
+      "unwind_data": 23134309,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 100
+    },
+    {
+      "table_rva": 197792,
+      "raw_hex": "5827010045006101",
+      "begin_rva": 75608,
+      "begin_va": 5368784728,
+      "unwind_data": 23134277,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 68
+    },
+    {
+      "table_rva": 197800,
+      "raw_hex": "a027010041006101",
+      "begin_rva": 75680,
+      "begin_va": 5368784800,
+      "unwind_data": 23134273,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 197808,
+      "raw_hex": "e027010041006101",
+      "begin_rva": 75744,
+      "begin_va": 5368784864,
+      "unwind_data": 23134273,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 197816,
+      "raw_hex": "2028010075006201",
+      "begin_rva": 75808,
+      "begin_va": 5368784928,
+      "unwind_data": 23199861,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 116
+    },
+    {
+      "table_rva": 197824,
+      "raw_hex": "9828010041006101",
+      "begin_rva": 75928,
+      "begin_va": 5368785048,
+      "unwind_data": 23134273,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 197832,
+      "raw_hex": "d828010041006101",
+      "begin_rva": 75992,
+      "begin_va": 5368785112,
+      "unwind_data": 23134273,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 197840,
+      "raw_hex": "182901009d00e301",
+      "begin_rva": 76056,
+      "begin_va": 5368785176,
+      "unwind_data": 31654045,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 156
+    },
+    {
+      "table_rva": 197848,
+      "raw_hex": "b829010049006201",
+      "begin_rva": 76216,
+      "begin_va": 5368785336,
+      "unwind_data": 23199817,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 72
+    },
+    {
+      "table_rva": 197856,
+      "raw_hex": "002a0100d100e301",
+      "begin_rva": 76288,
+      "begin_va": 5368785408,
+      "unwind_data": 31654097,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 208
+    },
+    {
+      "table_rva": 197864,
+      "raw_hex": "d02a010049006201",
+      "begin_rva": 76496,
+      "begin_va": 5368785616,
+      "unwind_data": 23199817,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 72
+    },
+    {
+      "table_rva": 197872,
+      "raw_hex": "182b01001501640c",
+      "begin_rva": 76568,
+      "begin_va": 5368785688,
+      "unwind_data": 207880469,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 276
+    },
+    {
+      "table_rva": 197880,
+      "raw_hex": "302c01005d006201",
+      "begin_rva": 76848,
+      "begin_va": 5368785968,
+      "unwind_data": 23199837,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 92
+    },
+    {
+      "table_rva": 197888,
+      "raw_hex": "902c01006d00e301",
+      "begin_rva": 76944,
+      "begin_va": 5368786064,
+      "unwind_data": 31653997,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 108
+    },
+    {
+      "table_rva": 197896,
+      "raw_hex": "002d01007500e401",
+      "begin_rva": 77056,
+      "begin_va": 5368786176,
+      "unwind_data": 31719541,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 116
+    },
+    {
+      "table_rva": 197904,
+      "raw_hex": "782d010001016603",
+      "begin_rva": 77176,
+      "begin_va": 5368786296,
+      "unwind_data": 57016577,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 256
+    },
+    {
+      "table_rva": 197912,
+      "raw_hex": "902e0100f501e401",
+      "begin_rva": 77456,
+      "begin_va": 5368786576,
+      "unwind_data": 31719925,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 500
+    },
+    {
+      "table_rva": 197920,
+      "raw_hex": "8830010041006101",
+      "begin_rva": 77960,
+      "begin_va": 5368787080,
+      "unwind_data": 23134273,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 64
+    },
+    {
+      "table_rva": 197928,
+      "raw_hex": "c83001001902ea0d",
+      "begin_rva": 78024,
+      "begin_va": 5368787144,
       "unwind_data": 233439769,
       "unwind_flag": 1,
       "packed_function_length_bytes": 536
     },
     {
-      "table_rva": 193816,
-      "raw_hex": "b02f01001901e401",
-      "begin_rva": 77744,
-      "begin_va": 5368786864,
+      "table_rva": 197936,
+      "raw_hex": "e03201001901e401",
+      "begin_rva": 78560,
+      "begin_va": 5368787680,
       "unwind_data": 31719705,
       "unwind_flag": 1,
       "packed_function_length_bytes": 280
     },
     {
-      "table_rva": 193824,
-      "raw_hex": "30310100f100e301",
-      "begin_rva": 78128,
-      "begin_va": 5368787248,
-      "unwind_data": 31654129,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 240
-    },
-    {
-      "table_rva": 193832,
-      "raw_hex": "203201004d006201",
-      "begin_rva": 78368,
-      "begin_va": 5368787488,
+      "table_rva": 197944,
+      "raw_hex": "283501004d006201",
+      "begin_rva": 79144,
+      "begin_va": 5368788264,
       "unwind_data": 23199821,
       "unwind_flag": 1,
       "packed_function_length_bytes": 76
     },
     {
-      "table_rva": 193840,
-      "raw_hex": "38330100a902ea0d",
-      "begin_rva": 78648,
-      "begin_va": 5368787768,
-      "unwind_data": 233439913,
+      "table_rva": 197952,
+      "raw_hex": "40360100b502ea0d",
+      "begin_rva": 79424,
+      "begin_va": 5368788544,
+      "unwind_data": 233439925,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 680
+      "packed_function_length_bytes": 692
     },
     {
-      "table_rva": 193848,
-      "raw_hex": "e03501006101e705",
-      "begin_rva": 79328,
-      "begin_va": 5368788448,
+      "table_rva": 197960,
+      "raw_hex": "f83801006101e705",
+      "begin_rva": 80120,
+      "begin_va": 5368789240,
       "unwind_data": 99025249,
       "unwind_flag": 1,
       "packed_function_length_bytes": 352
     },
     {
-      "table_rva": 193856,
-      "raw_hex": "4837010039006101",
-      "begin_rva": 79688,
-      "begin_va": 5368788808,
+      "table_rva": 197968,
+      "raw_hex": "603a010039006101",
+      "begin_rva": 80480,
+      "begin_va": 5368789600,
       "unwind_data": 23134265,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 193864,
-      "raw_hex": "b8370100b500e702",
-      "begin_rva": 79800,
-      "begin_va": 5368788920,
-      "unwind_data": 48693429,
+      "table_rva": 197976,
+      "raw_hex": "d03a0100ad006602",
+      "begin_rva": 80592,
+      "begin_va": 5368789712,
+      "unwind_data": 40239277,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 180
+      "packed_function_length_bytes": 172
     },
     {
-      "table_rva": 193872,
-      "raw_hex": "703801000ca70200",
-      "begin_rva": 79984,
-      "begin_va": 5368789104,
-      "unwind_data": 173836,
+      "table_rva": 197984,
+      "raw_hex": "803b010020b70200",
+      "begin_rva": 80768,
+      "begin_va": 5368789888,
+      "unwind_data": 177952,
       "unwind_flag": 0,
-      "unwind_info_rva": 173836
+      "unwind_info_rva": 177952
     },
     {
-      "table_rva": 193880,
-      "raw_hex": "b83b010085026703",
-      "begin_rva": 80824,
-      "begin_va": 5368789944,
-      "unwind_data": 57082501,
+      "table_rva": 197992,
+      "raw_hex": "d03e01007d026703",
+      "begin_rva": 81616,
+      "begin_va": 5368790736,
+      "unwind_data": 57082493,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 644
+      "packed_function_length_bytes": 636
     },
     {
-      "table_rva": 193888,
-      "raw_hex": "403e01006100610b",
-      "begin_rva": 81472,
-      "begin_va": 5368790592,
-      "unwind_data": 190906465,
+      "table_rva": 198000,
+      "raw_hex": "504101008100610b",
+      "begin_rva": 82256,
+      "begin_va": 5368791376,
+      "unwind_data": 190906497,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 96
+      "packed_function_length_bytes": 128
     },
     {
-      "table_rva": 193896,
-      "raw_hex": "a03e0100a5006101",
-      "begin_rva": 81568,
-      "begin_va": 5368790688,
-      "unwind_data": 23134373,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 164
-    },
-    {
-      "table_rva": 193904,
-      "raw_hex": "483f010039006201",
-      "begin_rva": 81736,
-      "begin_va": 5368790856,
+      "table_rva": 198008,
+      "raw_hex": "7042010039006201",
+      "begin_rva": 82544,
+      "begin_va": 5368791664,
       "unwind_data": 23199801,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 193912,
-      "raw_hex": "803f01004900e401",
-      "begin_rva": 81792,
-      "begin_va": 5368790912,
+      "table_rva": 198016,
+      "raw_hex": "a84201004900e401",
+      "begin_rva": 82600,
+      "begin_va": 5368791720,
       "unwind_data": 31719497,
       "unwind_flag": 1,
       "packed_function_length_bytes": 72
     },
     {
-      "table_rva": 193920,
-      "raw_hex": "c83f01008d00e301",
-      "begin_rva": 81864,
-      "begin_va": 5368790984,
+      "table_rva": 198024,
+      "raw_hex": "f04201008d00e301",
+      "begin_rva": 82672,
+      "begin_va": 5368791792,
       "unwind_data": 31654029,
       "unwind_flag": 1,
       "packed_function_length_bytes": 140
     },
     {
-      "table_rva": 193928,
-      "raw_hex": "a840010045006101",
-      "begin_rva": 82088,
-      "begin_va": 5368791208,
+      "table_rva": 198032,
+      "raw_hex": "d043010045006101",
+      "begin_rva": 82896,
+      "begin_va": 5368792016,
       "unwind_data": 23134277,
       "unwind_flag": 1,
       "packed_function_length_bytes": 68
     },
     {
-      "table_rva": 193936,
-      "raw_hex": "f040010024a70200",
-      "begin_rva": 82160,
-      "begin_va": 5368791280,
-      "unwind_data": 173860,
+      "table_rva": 198040,
+      "raw_hex": "1844010038b70200",
+      "begin_rva": 82968,
+      "begin_va": 5368792088,
+      "unwind_data": 177976,
       "unwind_flag": 0,
-      "unwind_info_rva": 173860
+      "unwind_info_rva": 177976
     },
     {
-      "table_rva": 193944,
-      "raw_hex": "484101009100e301",
-      "begin_rva": 82248,
-      "begin_va": 5368791368,
+      "table_rva": 198048,
+      "raw_hex": "684401009100e301",
+      "begin_rva": 83048,
+      "begin_va": 5368792168,
       "unwind_data": 31654033,
       "unwind_flag": 1,
       "packed_function_length_bytes": 144
     },
     {
-      "table_rva": 193952,
-      "raw_hex": "d8410100ed006602",
-      "begin_rva": 82392,
-      "begin_va": 5368791512,
-      "unwind_data": 40239341,
+      "table_rva": 198056,
+      "raw_hex": "f8440100fd006602",
+      "begin_rva": 83192,
+      "begin_va": 5368792312,
+      "unwind_data": 40239357,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 236
+      "packed_function_length_bytes": 252
     },
     {
-      "table_rva": 193960,
-      "raw_hex": "c842010030a70200",
-      "begin_rva": 82632,
-      "begin_va": 5368791752,
-      "unwind_data": 173872,
+      "table_rva": 198064,
+      "raw_hex": "f845010044b70200",
+      "begin_rva": 83448,
+      "begin_va": 5368792568,
+      "unwind_data": 177988,
       "unwind_flag": 0,
-      "unwind_info_rva": 173872
+      "unwind_info_rva": 177988
     },
     {
-      "table_rva": 193968,
-      "raw_hex": "784301003502e401",
-      "begin_rva": 82808,
-      "begin_va": 5368791928,
+      "table_rva": 198072,
+      "raw_hex": "a84601003502e401",
+      "begin_rva": 83624,
+      "begin_va": 5368792744,
       "unwind_data": 31719989,
       "unwind_flag": 1,
       "packed_function_length_bytes": 564
     },
     {
-      "table_rva": 193976,
-      "raw_hex": "b045010045006101",
-      "begin_rva": 83376,
-      "begin_va": 5368792496,
+      "table_rva": 198080,
+      "raw_hex": "e048010045006101",
+      "begin_rva": 84192,
+      "begin_va": 5368793312,
       "unwind_data": 23134277,
       "unwind_flag": 1,
       "packed_function_length_bytes": 68
     },
     {
-      "table_rva": 193984,
-      "raw_hex": "f8450100d900e301",
-      "begin_rva": 83448,
-      "begin_va": 5368792568,
+      "table_rva": 198088,
+      "raw_hex": "28490100d900e301",
+      "begin_rva": 84264,
+      "begin_va": 5368793384,
       "unwind_data": 31654105,
       "unwind_flag": 1,
       "packed_function_length_bytes": 216
     },
     {
-      "table_rva": 193992,
-      "raw_hex": "d04601000501e401",
-      "begin_rva": 83664,
-      "begin_va": 5368792784,
+      "table_rva": 198096,
+      "raw_hex": "004a01000501e401",
+      "begin_rva": 84480,
+      "begin_va": 5368793600,
       "unwind_data": 31719685,
       "unwind_flag": 1,
       "packed_function_length_bytes": 260
     },
     {
-      "table_rva": 194000,
-      "raw_hex": "f84701004d006201",
-      "begin_rva": 83960,
-      "begin_va": 5368793080,
+      "table_rva": 198104,
+      "raw_hex": "284b01004d006201",
+      "begin_rva": 84776,
+      "begin_va": 5368793896,
       "unwind_data": 23199821,
       "unwind_flag": 1,
       "packed_function_length_bytes": 76
     },
     {
-      "table_rva": 194008,
-      "raw_hex": "e848010069016803",
-      "begin_rva": 84200,
-      "begin_va": 5368793320,
-      "unwind_data": 57147753,
+      "table_rva": 198112,
+      "raw_hex": "184c01007501e903",
+      "begin_rva": 85016,
+      "begin_va": 5368794136,
+      "unwind_data": 65601909,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 360
+      "packed_function_length_bytes": 372
     },
     {
-      "table_rva": 194016,
-      "raw_hex": "504a0100d901e301",
-      "begin_rva": 84560,
-      "begin_va": 5368793680,
+      "table_rva": 198120,
+      "raw_hex": "904d0100d901e301",
+      "begin_rva": 85392,
+      "begin_va": 5368794512,
       "unwind_data": 31654361,
       "unwind_flag": 1,
       "packed_function_length_bytes": 472
     },
     {
-      "table_rva": 194024,
-      "raw_hex": "284c010039006201",
-      "begin_rva": 85032,
-      "begin_va": 5368794152,
+      "table_rva": 198128,
+      "raw_hex": "684f010039006201",
+      "begin_rva": 85864,
+      "begin_va": 5368794984,
       "unwind_data": 23199801,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194032,
-      "raw_hex": "604c010049006101",
-      "begin_rva": 85088,
-      "begin_va": 5368794208,
+      "table_rva": 198136,
+      "raw_hex": "a04f010049006101",
+      "begin_rva": 85920,
+      "begin_va": 5368795040,
       "unwind_data": 23134281,
       "unwind_flag": 1,
       "packed_function_length_bytes": 72
     },
     {
-      "table_rva": 194040,
-      "raw_hex": "a84c010035006101",
-      "begin_rva": 85160,
-      "begin_va": 5368794280,
+      "table_rva": 198144,
+      "raw_hex": "e84f010035006101",
+      "begin_rva": 85992,
+      "begin_va": 5368795112,
       "unwind_data": 23134261,
       "unwind_flag": 1,
       "packed_function_length_bytes": 52
     },
     {
-      "table_rva": 194048,
-      "raw_hex": "e04c010049006101",
-      "begin_rva": 85216,
-      "begin_va": 5368794336,
+      "table_rva": 198152,
+      "raw_hex": "2050010049006101",
+      "begin_rva": 86048,
+      "begin_va": 5368795168,
       "unwind_data": 23134281,
       "unwind_flag": 1,
       "packed_function_length_bytes": 72
     },
     {
-      "table_rva": 194056,
-      "raw_hex": "284d01004d006201",
-      "begin_rva": 85288,
-      "begin_va": 5368794408,
+      "table_rva": 198160,
+      "raw_hex": "685001004d006201",
+      "begin_rva": 86120,
+      "begin_va": 5368795240,
       "unwind_data": 23199821,
       "unwind_flag": 1,
       "packed_function_length_bytes": 76
     },
     {
-      "table_rva": 194064,
-      "raw_hex": "784d01006d006101",
-      "begin_rva": 85368,
-      "begin_va": 5368794488,
+      "table_rva": 198168,
+      "raw_hex": "b85001006d006101",
+      "begin_rva": 86200,
+      "begin_va": 5368795320,
       "unwind_data": 23134317,
       "unwind_flag": 1,
       "packed_function_length_bytes": 108
     },
     {
-      "table_rva": 194072,
-      "raw_hex": "e84d01004502e50c",
-      "begin_rva": 85480,
-      "begin_va": 5368794600,
-      "unwind_data": 216334917,
+      "table_rva": 198176,
+      "raw_hex": "285101003102630c",
+      "begin_rva": 86312,
+      "begin_va": 5368795432,
+      "unwind_data": 207815217,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 580
+      "packed_function_length_bytes": 560
     },
     {
-      "table_rva": 194080,
-      "raw_hex": "3050010040a70200",
-      "begin_rva": 86064,
-      "begin_va": 5368795184,
-      "unwind_data": 173888,
+      "table_rva": 198184,
+      "raw_hex": "5853010054b70200",
+      "begin_rva": 86872,
+      "begin_va": 5368795992,
+      "unwind_data": 178004,
       "unwind_flag": 0,
-      "unwind_info_rva": 173888
+      "unwind_info_rva": 178004
     },
     {
-      "table_rva": 194088,
-      "raw_hex": "1853010039006201",
-      "begin_rva": 86808,
-      "begin_va": 5368795928,
+      "table_rva": 198192,
+      "raw_hex": "4056010039006201",
+      "begin_rva": 87616,
+      "begin_va": 5368796736,
       "unwind_data": 23199801,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194096,
-      "raw_hex": "505301004d006101",
-      "begin_rva": 86864,
-      "begin_va": 5368795984,
+      "table_rva": 198200,
+      "raw_hex": "785601004d006101",
+      "begin_rva": 87672,
+      "begin_va": 5368796792,
       "unwind_data": 23134285,
       "unwind_flag": 1,
       "packed_function_length_bytes": 76
     },
     {
-      "table_rva": 194104,
-      "raw_hex": "a05301001902e301",
-      "begin_rva": 86944,
-      "begin_va": 5368796064,
+      "table_rva": 198208,
+      "raw_hex": "c85601001902e301",
+      "begin_rva": 87752,
+      "begin_va": 5368796872,
       "unwind_data": 31654425,
       "unwind_flag": 1,
       "packed_function_length_bytes": 536
     },
     {
-      "table_rva": 194112,
-      "raw_hex": "b85501007d006406",
-      "begin_rva": 87480,
-      "begin_va": 5368796600,
+      "table_rva": 198216,
+      "raw_hex": "e05801007d006406",
+      "begin_rva": 88288,
+      "begin_va": 5368797408,
       "unwind_data": 107217021,
       "unwind_flag": 1,
       "packed_function_length_bytes": 124
     },
     {
-      "table_rva": 194120,
-      "raw_hex": "3856010050a70200",
-      "begin_rva": 87608,
-      "begin_va": 5368796728,
-      "unwind_data": 173904,
+      "table_rva": 198224,
+      "raw_hex": "6059010068b70200",
+      "begin_rva": 88416,
+      "begin_va": 5368797536,
+      "unwind_data": 178024,
       "unwind_flag": 0,
-      "unwind_info_rva": 173904
+      "unwind_info_rva": 178024
     },
     {
-      "table_rva": 194128,
-      "raw_hex": "38570100ed016406",
-      "begin_rva": 87864,
-      "begin_va": 5368796984,
-      "unwind_data": 107217389,
+      "table_rva": 198232,
+      "raw_hex": "605a0100e9016406",
+      "begin_rva": 88672,
+      "begin_va": 5368797792,
+      "unwind_data": 107217385,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 492
+      "packed_function_length_bytes": 488
     },
     {
-      "table_rva": 194136,
-      "raw_hex": "2859010055026406",
-      "begin_rva": 88360,
-      "begin_va": 5368797480,
-      "unwind_data": 107217493,
+      "table_rva": 198240,
+      "raw_hex": "485c010051026406",
+      "begin_rva": 89160,
+      "begin_va": 5368798280,
+      "unwind_data": 107217489,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 596
+      "packed_function_length_bytes": 592
     },
     {
-      "table_rva": 194144,
-      "raw_hex": "885b01009d006001",
-      "begin_rva": 88968,
-      "begin_va": 5368798088,
+      "table_rva": 198248,
+      "raw_hex": "a05e01009d006001",
+      "begin_rva": 89760,
+      "begin_va": 5368798880,
       "unwind_data": 23068829,
       "unwind_flag": 1,
       "packed_function_length_bytes": 156
     },
     {
-      "table_rva": 194152,
-      "raw_hex": "685c010060a70200",
-      "begin_rva": 89192,
-      "begin_va": 5368798312,
-      "unwind_data": 173920,
+      "table_rva": 198256,
+      "raw_hex": "805f010078b70200",
+      "begin_rva": 89984,
+      "begin_va": 5368799104,
+      "unwind_data": 178040,
       "unwind_flag": 0,
-      "unwind_info_rva": 173920
+      "unwind_info_rva": 178040
     },
     {
-      "table_rva": 194160,
-      "raw_hex": "305e01006ca70200",
-      "begin_rva": 89648,
-      "begin_va": 5368798768,
-      "unwind_data": 173932,
+      "table_rva": 198264,
+      "raw_hex": "4861010084b70200",
+      "begin_rva": 90440,
+      "begin_va": 5368799560,
+      "unwind_data": 178052,
       "unwind_flag": 0,
-      "unwind_info_rva": 173932
+      "unwind_info_rva": 178052
     },
     {
-      "table_rva": 194168,
-      "raw_hex": "e85e010039006101",
-      "begin_rva": 89832,
-      "begin_va": 5368798952,
+      "table_rva": 198272,
+      "raw_hex": "0062010039006101",
+      "begin_rva": 90624,
+      "begin_va": 5368799744,
       "unwind_data": 23134265,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194176,
-      "raw_hex": "205f010039006201",
-      "begin_rva": 89888,
-      "begin_va": 5368799008,
+      "table_rva": 198280,
+      "raw_hex": "3862010039006201",
+      "begin_rva": 90680,
+      "begin_va": 5368799800,
       "unwind_data": 23199801,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194184,
-      "raw_hex": "585f010049006101",
-      "begin_rva": 89944,
-      "begin_va": 5368799064,
+      "table_rva": 198288,
+      "raw_hex": "7062010049006101",
+      "begin_rva": 90736,
+      "begin_va": 5368799856,
       "unwind_data": 23134281,
       "unwind_flag": 1,
       "packed_function_length_bytes": 72
     },
     {
-      "table_rva": 194192,
-      "raw_hex": "a05f01008500e101",
-      "begin_rva": 90016,
-      "begin_va": 5368799136,
+      "table_rva": 198296,
+      "raw_hex": "b86201008500e101",
+      "begin_rva": 90808,
+      "begin_va": 5368799928,
       "unwind_data": 31522949,
       "unwind_flag": 1,
       "packed_function_length_bytes": 132
     },
     {
-      "table_rva": 194200,
-      "raw_hex": "2860010095056a05",
-      "begin_rva": 90152,
-      "begin_va": 5368799272,
-      "unwind_data": 90834325,
+      "table_rva": 198304,
+      "raw_hex": "4063010085056a05",
+      "begin_rva": 90944,
+      "begin_va": 5368800064,
+      "unwind_data": 90834309,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 1428
+      "packed_function_length_bytes": 1412
     },
     {
-      "table_rva": 194208,
-      "raw_hex": "c065010078a70200",
-      "begin_rva": 91584,
-      "begin_va": 5368800704,
-      "unwind_data": 173944,
+      "table_rva": 198312,
+      "raw_hex": "c868010090b70200",
+      "begin_rva": 92360,
+      "begin_va": 5368801480,
+      "unwind_data": 178064,
       "unwind_flag": 0,
-      "unwind_info_rva": 173944
+      "unwind_info_rva": 178064
     },
     {
-      "table_rva": 194216,
-      "raw_hex": "10660100e1006602",
-      "begin_rva": 91664,
-      "begin_va": 5368800784,
-      "unwind_data": 40239329,
+      "table_rva": 198320,
+      "raw_hex": "18690100dd006602",
+      "begin_rva": 92440,
+      "begin_va": 5368801560,
+      "unwind_data": 40239325,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 224
+      "packed_function_length_bytes": 220
     },
     {
-      "table_rva": 194224,
-      "raw_hex": "006701007103e401",
-      "begin_rva": 91904,
-      "begin_va": 5368801024,
-      "unwind_data": 31720305,
+      "table_rva": 198328,
+      "raw_hex": "086a01006d03e401",
+      "begin_rva": 92680,
+      "begin_va": 5368801800,
+      "unwind_data": 31720301,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 880
+      "packed_function_length_bytes": 876
     },
     {
-      "table_rva": 194232,
-      "raw_hex": "886a010088a70200",
-      "begin_rva": 92808,
-      "begin_va": 5368801928,
-      "unwind_data": 173960,
+      "table_rva": 198336,
+      "raw_hex": "906d0100a0b70200",
+      "begin_rva": 93584,
+      "begin_va": 5368802704,
+      "unwind_data": 178080,
       "unwind_flag": 0,
-      "unwind_info_rva": 173960
+      "unwind_info_rva": 178080
     },
     {
-      "table_rva": 194240,
-      "raw_hex": "086d01003d01e703",
-      "begin_rva": 93448,
-      "begin_va": 5368802568,
-      "unwind_data": 65470781,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 316
-    },
-    {
-      "table_rva": 194248,
-      "raw_hex": "486e010098a70200",
-      "begin_rva": 93768,
-      "begin_va": 5368802888,
-      "unwind_data": 173976,
+      "table_rva": 198344,
+      "raw_hex": "18700100b0b70200",
+      "begin_rva": 94232,
+      "begin_va": 5368803352,
+      "unwind_data": 178096,
       "unwind_flag": 0,
-      "unwind_info_rva": 173976
+      "unwind_info_rva": 178096
     },
     {
-      "table_rva": 194256,
-      "raw_hex": "a07001002d006101",
-      "begin_rva": 94368,
-      "begin_va": 5368803488,
+      "table_rva": 198352,
+      "raw_hex": "50710100c4b70200",
+      "begin_rva": 94544,
+      "begin_va": 5368803664,
+      "unwind_data": 178116,
+      "unwind_flag": 0,
+      "unwind_info_rva": 178116
+    },
+    {
+      "table_rva": 198360,
+      "raw_hex": "787301002d006101",
+      "begin_rva": 95096,
+      "begin_va": 5368804216,
       "unwind_data": 23134253,
       "unwind_flag": 1,
       "packed_function_length_bytes": 44
     },
     {
-      "table_rva": 194264,
-      "raw_hex": "d0700100aca70200",
-      "begin_rva": 94416,
-      "begin_va": 5368803536,
-      "unwind_data": 173996,
+      "table_rva": 198368,
+      "raw_hex": "a8730100d8b70200",
+      "begin_rva": 95144,
+      "begin_va": 5368804264,
+      "unwind_data": 178136,
       "unwind_flag": 0,
-      "unwind_info_rva": 173996
+      "unwind_info_rva": 178136
     },
     {
-      "table_rva": 194272,
-      "raw_hex": "18720100bca70200",
-      "begin_rva": 94744,
-      "begin_va": 5368803864,
-      "unwind_data": 174012,
+      "table_rva": 198376,
+      "raw_hex": "00750100ecb70200",
+      "begin_rva": 95488,
+      "begin_va": 5368804608,
+      "unwind_data": 178156,
       "unwind_flag": 0,
-      "unwind_info_rva": 174012
+      "unwind_info_rva": 178156
     },
     {
-      "table_rva": 194280,
-      "raw_hex": "78730100c1006602",
-      "begin_rva": 95096,
-      "begin_va": 5368804216,
+      "table_rva": 198384,
+      "raw_hex": "68760100c1006602",
+      "begin_rva": 95848,
+      "begin_va": 5368804968,
       "unwind_data": 40239297,
       "unwind_flag": 1,
       "packed_function_length_bytes": 192
     },
     {
-      "table_rva": 194288,
-      "raw_hex": "3874010081006202",
-      "begin_rva": 95288,
-      "begin_va": 5368804408,
+      "table_rva": 198392,
+      "raw_hex": "2877010081006202",
+      "begin_rva": 96040,
+      "begin_va": 5368805160,
       "unwind_data": 39977089,
       "unwind_flag": 1,
       "packed_function_length_bytes": 128
     },
     {
-      "table_rva": 194296,
-      "raw_hex": "b874010081006202",
-      "begin_rva": 95416,
-      "begin_va": 5368804536,
+      "table_rva": 198400,
+      "raw_hex": "a877010081006202",
+      "begin_rva": 96168,
+      "begin_va": 5368805288,
       "unwind_data": 39977089,
       "unwind_flag": 1,
       "packed_function_length_bytes": 128
     },
     {
-      "table_rva": 194304,
-      "raw_hex": "3875010025006001",
-      "begin_rva": 95544,
-      "begin_va": 5368804664,
+      "table_rva": 198408,
+      "raw_hex": "2878010025006001",
+      "begin_rva": 96296,
+      "begin_va": 5368805416,
       "unwind_data": 23068709,
       "unwind_flag": 1,
       "packed_function_length_bytes": 36
     },
     {
-      "table_rva": 194312,
-      "raw_hex": "487601008900e101",
-      "begin_rva": 95816,
-      "begin_va": 5368804936,
+      "table_rva": 198416,
+      "raw_hex": "387901008900e101",
+      "begin_rva": 96568,
+      "begin_va": 5368805688,
       "unwind_data": 31522953,
       "unwind_flag": 1,
       "packed_function_length_bytes": 136
     },
     {
-      "table_rva": 194320,
-      "raw_hex": "687701008d00e101",
-      "begin_rva": 96104,
-      "begin_va": 5368805224,
+      "table_rva": 198424,
+      "raw_hex": "587a01008d00e101",
+      "begin_rva": 96856,
+      "begin_va": 5368805976,
       "unwind_data": 31522957,
       "unwind_flag": 1,
       "packed_function_length_bytes": 140
     },
     {
-      "table_rva": 194328,
-      "raw_hex": "f8770100cca70200",
-      "begin_rva": 96248,
-      "begin_va": 5368805368,
-      "unwind_data": 174028,
+      "table_rva": 198432,
+      "raw_hex": "e87a010000b80200",
+      "begin_rva": 97000,
+      "begin_va": 5368806120,
+      "unwind_data": 178176,
       "unwind_flag": 0,
-      "unwind_info_rva": 174028
+      "unwind_info_rva": 178176
     },
     {
-      "table_rva": 194336,
-      "raw_hex": "08790100a1006502",
-      "begin_rva": 96520,
-      "begin_va": 5368805640,
+      "table_rva": 198440,
+      "raw_hex": "f87b0100a1006502",
+      "begin_rva": 97272,
+      "begin_va": 5368806392,
       "unwind_data": 40173729,
       "unwind_flag": 1,
       "packed_function_length_bytes": 160
     },
     {
-      "table_rva": 194344,
-      "raw_hex": "a879010035016602",
-      "begin_rva": 96680,
-      "begin_va": 5368805800,
+      "table_rva": 198448,
+      "raw_hex": "987c010035016602",
+      "begin_rva": 97432,
+      "begin_va": 5368806552,
       "unwind_data": 40239413,
       "unwind_flag": 1,
       "packed_function_length_bytes": 308
     },
     {
-      "table_rva": 194352,
-      "raw_hex": "e07a0100a1006502",
-      "begin_rva": 96992,
-      "begin_va": 5368806112,
+      "table_rva": 198456,
+      "raw_hex": "d07d0100a1006502",
+      "begin_rva": 97744,
+      "begin_va": 5368806864,
       "unwind_data": 40173729,
       "unwind_flag": 1,
       "packed_function_length_bytes": 160
     },
     {
-      "table_rva": 194360,
-      "raw_hex": "807b0100dd006201",
-      "begin_rva": 97152,
-      "begin_va": 5368806272,
+      "table_rva": 198464,
+      "raw_hex": "707e0100dd006201",
+      "begin_rva": 97904,
+      "begin_va": 5368807024,
       "unwind_data": 23199965,
       "unwind_flag": 1,
       "packed_function_length_bytes": 220
     },
     {
-      "table_rva": 194368,
-      "raw_hex": "607c0100e500e502",
-      "begin_rva": 97376,
-      "begin_va": 5368806496,
+      "table_rva": 198472,
+      "raw_hex": "507f0100e500e502",
+      "begin_rva": 98128,
+      "begin_va": 5368807248,
       "unwind_data": 48562405,
       "unwind_flag": 1,
       "packed_function_length_bytes": 228
     },
     {
-      "table_rva": 194376,
-      "raw_hex": "487d01009900e502",
-      "begin_rva": 97608,
-      "begin_va": 5368806728,
+      "table_rva": 198480,
+      "raw_hex": "388001009900e502",
+      "begin_rva": 98360,
+      "begin_va": 5368807480,
       "unwind_data": 48562329,
       "unwind_flag": 1,
       "packed_function_length_bytes": 152
     },
     {
-      "table_rva": 194384,
-      "raw_hex": "e07d01000d02ea03",
-      "begin_rva": 97760,
-      "begin_va": 5368806880,
-      "unwind_data": 65667597,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 524
+      "table_rva": 198488,
+      "raw_hex": "d080010014b80200",
+      "begin_rva": 98512,
+      "begin_va": 5368807632,
+      "unwind_data": 178196,
+      "unwind_flag": 0,
+      "unwind_info_rva": 178196
     },
     {
-      "table_rva": 194392,
-      "raw_hex": "f07f01000901e301",
-      "begin_rva": 98288,
-      "begin_va": 5368807408,
+      "table_rva": 198496,
+      "raw_hex": "d88201000901e301",
+      "begin_rva": 99032,
+      "begin_va": 5368808152,
       "unwind_data": 31654153,
       "unwind_flag": 1,
       "packed_function_length_bytes": 264
     },
     {
-      "table_rva": 194400,
-      "raw_hex": "f88001006906ea03",
-      "begin_rva": 98552,
-      "begin_va": 5368807672,
-      "unwind_data": 65668713,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1640
-    },
-    {
-      "table_rva": 194408,
-      "raw_hex": "60870100c105ea03",
-      "begin_rva": 100192,
-      "begin_va": 5368809312,
-      "unwind_data": 65668545,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1472
-    },
-    {
-      "table_rva": 194416,
-      "raw_hex": "208d0100e0a70200",
-      "begin_rva": 101664,
-      "begin_va": 5368810784,
-      "unwind_data": 174048,
+      "table_rva": 198504,
+      "raw_hex": "e083010028b80200",
+      "begin_rva": 99296,
+      "begin_va": 5368808416,
+      "unwind_data": 178216,
       "unwind_flag": 0,
-      "unwind_info_rva": 174048
+      "unwind_info_rva": 178216
     },
     {
-      "table_rva": 194424,
-      "raw_hex": "d8940100250dea09",
-      "begin_rva": 103640,
-      "begin_va": 5368812760,
-      "unwind_data": 166333733,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 3364
+      "table_rva": 198512,
+      "raw_hex": "508a01003cb80200",
+      "begin_rva": 100944,
+      "begin_va": 5368810064,
+      "unwind_data": 178236,
+      "unwind_flag": 0,
+      "unwind_info_rva": 178236
     },
     {
-      "table_rva": 194432,
-      "raw_hex": "00a20100f10a6a0c",
-      "begin_rva": 107008,
-      "begin_va": 5368816128,
-      "unwind_data": 208276209,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 2800
+      "table_rva": 198520,
+      "raw_hex": "2890010050b80200",
+      "begin_rva": 102440,
+      "begin_va": 5368811560,
+      "unwind_data": 178256,
+      "unwind_flag": 0,
+      "unwind_info_rva": 178256
     },
     {
-      "table_rva": 194440,
-      "raw_hex": "f0ac0100a1006201",
-      "begin_rva": 109808,
-      "begin_va": 5368818928,
+      "table_rva": 198528,
+      "raw_hex": "d897010068b80200",
+      "begin_rva": 104408,
+      "begin_va": 5368813528,
+      "unwind_data": 178280,
+      "unwind_flag": 0,
+      "unwind_info_rva": 178280
+    },
+    {
+      "table_rva": 198536,
+      "raw_hex": "f0a401007cb80200",
+      "begin_rva": 107760,
+      "begin_va": 5368816880,
+      "unwind_data": 178300,
+      "unwind_flag": 0,
+      "unwind_info_rva": 178300
+    },
+    {
+      "table_rva": 198544,
+      "raw_hex": "f8af0100a1006201",
+      "begin_rva": 110584,
+      "begin_va": 5368819704,
       "unwind_data": 23199905,
       "unwind_flag": 1,
       "packed_function_length_bytes": 160
     },
     {
-      "table_rva": 194448,
-      "raw_hex": "90ad0100f906ea03",
-      "begin_rva": 109968,
-      "begin_va": 5368819088,
-      "unwind_data": 65668857,
+      "table_rva": 198552,
+      "raw_hex": "98b00100ed06ea03",
+      "begin_rva": 110744,
+      "begin_va": 5368819864,
+      "unwind_data": 65668845,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 1784
+      "packed_function_length_bytes": 1772
     },
     {
-      "table_rva": 194456,
-      "raw_hex": "88b401005100e301",
-      "begin_rva": 111752,
-      "begin_va": 5368820872,
-      "unwind_data": 31653969,
+      "table_rva": 198560,
+      "raw_hex": "88b701005900e201",
+      "begin_rva": 112520,
+      "begin_va": 5368821640,
+      "unwind_data": 31588441,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 80
+      "packed_function_length_bytes": 88
     },
     {
-      "table_rva": 194464,
-      "raw_hex": "d8b40100cd016507",
-      "begin_rva": 111832,
-      "begin_va": 5368820952,
-      "unwind_data": 124060109,
+      "table_rva": 198568,
+      "raw_hex": "e0b70100e9016507",
+      "begin_rva": 112608,
+      "begin_va": 5368821728,
+      "unwind_data": 124060137,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 460
+      "packed_function_length_bytes": 488
     },
     {
-      "table_rva": 194472,
-      "raw_hex": "70b70100d900e60a",
-      "begin_rva": 112496,
-      "begin_va": 5368821616,
-      "unwind_data": 182845657,
+      "table_rva": 198576,
+      "raw_hex": "c8b90100c900e301",
+      "begin_rva": 113096,
+      "begin_va": 5368822216,
+      "unwind_data": 31654089,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 216
+      "packed_function_length_bytes": 200
     },
     {
-      "table_rva": 194480,
-      "raw_hex": "48b80100f4a70200",
-      "begin_rva": 112712,
-      "begin_va": 5368821832,
-      "unwind_data": 174068,
+      "table_rva": 198584,
+      "raw_hex": "90ba01008d00e301",
+      "begin_rva": 113296,
+      "begin_va": 5368822416,
+      "unwind_data": 31654029,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 140
+    },
+    {
+      "table_rva": 198592,
+      "raw_hex": "20bb01002d01e209",
+      "begin_rva": 113440,
+      "begin_va": 5368822560,
+      "unwind_data": 165806381,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 300
+    },
+    {
+      "table_rva": 198600,
+      "raw_hex": "50bc01006d046904",
+      "begin_rva": 113744,
+      "begin_va": 5368822864,
+      "unwind_data": 73991277,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1132
+    },
+    {
+      "table_rva": 198608,
+      "raw_hex": "c8c00100a505e607",
+      "begin_rva": 114888,
+      "begin_va": 5368824008,
+      "unwind_data": 132515237,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1444
+    },
+    {
+      "table_rva": 198616,
+      "raw_hex": "70c6010031046803",
+      "begin_rva": 116336,
+      "begin_va": 5368825456,
+      "unwind_data": 57148465,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1072
+    },
+    {
+      "table_rva": 198624,
+      "raw_hex": "a0ca01001105e803",
+      "begin_rva": 117408,
+      "begin_va": 5368826528,
+      "unwind_data": 65537297,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 1296
+    },
+    {
+      "table_rva": 198632,
+      "raw_hex": "b0cf0100d909ea0e",
+      "begin_rva": 118704,
+      "begin_va": 5368827824,
+      "unwind_data": 250218969,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 2520
+    },
+    {
+      "table_rva": 198640,
+      "raw_hex": "88d9010091036a04",
+      "begin_rva": 121224,
+      "begin_va": 5368830344,
+      "unwind_data": 74056593,
+      "unwind_flag": 1,
+      "packed_function_length_bytes": 912
+    },
+    {
+      "table_rva": 198648,
+      "raw_hex": "18dd010044b70200",
+      "begin_rva": 122136,
+      "begin_va": 5368831256,
+      "unwind_data": 177988,
       "unwind_flag": 0,
-      "unwind_info_rva": 174068
+      "unwind_info_rva": 177988
     },
     {
-      "table_rva": 194488,
-      "raw_hex": "e0cf010030a70200",
-      "begin_rva": 118752,
-      "begin_va": 5368827872,
-      "unwind_data": 173872,
+      "table_rva": 198656,
+      "raw_hex": "c8dd010090b80200",
+      "begin_rva": 122312,
+      "begin_va": 5368831432,
+      "unwind_data": 178320,
       "unwind_flag": 0,
-      "unwind_info_rva": 173872
+      "unwind_info_rva": 178320
     },
     {
-      "table_rva": 194496,
-      "raw_hex": "90d0010008a80200",
-      "begin_rva": 118928,
-      "begin_va": 5368828048,
-      "unwind_data": 174088,
+      "table_rva": 198664,
+      "raw_hex": "a0000200a0b80200",
+      "begin_rva": 131232,
+      "begin_va": 5368840352,
+      "unwind_data": 178336,
       "unwind_flag": 0,
-      "unwind_info_rva": 174088
+      "unwind_info_rva": 178336
     },
     {
-      "table_rva": 194504,
-      "raw_hex": "c0f201001ca80200",
-      "begin_rva": 127680,
-      "begin_va": 5368836800,
-      "unwind_data": 174108,
-      "unwind_flag": 0,
-      "unwind_info_rva": 174108
-    },
-    {
-      "table_rva": 194512,
-      "raw_hex": "98f30100cd066105",
-      "begin_rva": 127896,
-      "begin_va": 5368837016,
-      "unwind_data": 90244813,
+      "table_rva": 198672,
+      "raw_hex": "78010200d5066105",
+      "begin_rva": 131448,
+      "begin_va": 5368840568,
+      "unwind_data": 90244821,
       "unwind_flag": 1,
-      "packed_function_length_bytes": 1740
+      "packed_function_length_bytes": 1748
     },
     {
-      "table_rva": 194520,
-      "raw_hex": "88fa01005104e301",
-      "begin_rva": 129672,
-      "begin_va": 5368838792,
-      "unwind_data": 31654993,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1104
-    },
-    {
-      "table_rva": 194528,
-      "raw_hex": "d8fe01004904e301",
-      "begin_rva": 130776,
-      "begin_va": 5368839896,
-      "unwind_data": 31654985,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1096
-    },
-    {
-      "table_rva": 194536,
-      "raw_hex": "200302003904e301",
-      "begin_rva": 131872,
-      "begin_va": 5368840992,
-      "unwind_data": 31654969,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1080
-    },
-    {
-      "table_rva": 194544,
-      "raw_hex": "580702004504e301",
-      "begin_rva": 132952,
-      "begin_va": 5368842072,
-      "unwind_data": 31654981,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1092
-    },
-    {
-      "table_rva": 194552,
-      "raw_hex": "a00b02003904e301",
-      "begin_rva": 134048,
-      "begin_va": 5368843168,
-      "unwind_data": 31654969,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1080
-    },
-    {
-      "table_rva": 194560,
-      "raw_hex": "d80f02004104e301",
-      "begin_rva": 135128,
-      "begin_va": 5368844248,
-      "unwind_data": 31654977,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1088
-    },
-    {
-      "table_rva": 194568,
-      "raw_hex": "181402003504e301",
-      "begin_rva": 136216,
-      "begin_va": 5368845336,
-      "unwind_data": 31654965,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1076
-    },
-    {
-      "table_rva": 194576,
-      "raw_hex": "501802003d04e301",
-      "begin_rva": 137296,
-      "begin_va": 5368846416,
-      "unwind_data": 31654973,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1084
-    },
-    {
-      "table_rva": 194584,
-      "raw_hex": "901c02001d04e301",
-      "begin_rva": 138384,
-      "begin_va": 5368847504,
-      "unwind_data": 31654941,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1052
-    },
-    {
-      "table_rva": 194592,
-      "raw_hex": "b02002001d04e301",
-      "begin_rva": 139440,
-      "begin_va": 5368848560,
-      "unwind_data": 31654941,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1052
-    },
-    {
-      "table_rva": 194600,
-      "raw_hex": "d02402000d04e301",
-      "begin_rva": 140496,
-      "begin_va": 5368849616,
-      "unwind_data": 31654925,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1036
-    },
-    {
-      "table_rva": 194608,
-      "raw_hex": "e02802000504e301",
-      "begin_rva": 141536,
-      "begin_va": 5368850656,
-      "unwind_data": 31654917,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1028
-    },
-    {
-      "table_rva": 194616,
-      "raw_hex": "e82c02001104e301",
-      "begin_rva": 142568,
-      "begin_va": 5368851688,
-      "unwind_data": 31654929,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1040
-    },
-    {
-      "table_rva": 194624,
-      "raw_hex": "f8300200fd03e301",
-      "begin_rva": 143608,
-      "begin_va": 5368852728,
-      "unwind_data": 31654909,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 1020
-    },
-    {
-      "table_rva": 194632,
-      "raw_hex": "f8340200e503e301",
-      "begin_rva": 144632,
-      "begin_va": 5368853752,
-      "unwind_data": 31654885,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 996
-    },
-    {
-      "table_rva": 194640,
-      "raw_hex": "e0380200d503e301",
-      "begin_rva": 145632,
-      "begin_va": 5368854752,
-      "unwind_data": 31654869,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 980
-    },
-    {
-      "table_rva": 194648,
-      "raw_hex": "b83c0200d903e301",
-      "begin_rva": 146616,
-      "begin_va": 5368855736,
-      "unwind_data": 31654873,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 984
-    },
-    {
-      "table_rva": 194656,
-      "raw_hex": "90400200d903e301",
-      "begin_rva": 147600,
-      "begin_va": 5368856720,
-      "unwind_data": 31654873,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 984
-    },
-    {
-      "table_rva": 194664,
-      "raw_hex": "68440200c903e301",
-      "begin_rva": 148584,
-      "begin_va": 5368857704,
-      "unwind_data": 31654857,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 968
-    },
-    {
-      "table_rva": 194672,
-      "raw_hex": "30480200b903e301",
-      "begin_rva": 149552,
-      "begin_va": 5368858672,
-      "unwind_data": 31654841,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 952
-    },
-    {
-      "table_rva": 194680,
-      "raw_hex": "e84b02003d006101",
-      "begin_rva": 150504,
-      "begin_va": 5368859624,
+      "table_rva": 198680,
+      "raw_hex": "805702003d006101",
+      "begin_rva": 153472,
+      "begin_va": 5368862592,
       "unwind_data": 23134269,
       "unwind_flag": 1,
       "packed_function_length_bytes": 60
     },
     {
-      "table_rva": 194688,
-      "raw_hex": "284c020041006101",
-      "begin_rva": 150568,
-      "begin_va": 5368859688,
+      "table_rva": 198688,
+      "raw_hex": "c057020041006101",
+      "begin_rva": 153536,
+      "begin_va": 5368862656,
       "unwind_data": 23134273,
       "unwind_flag": 1,
       "packed_function_length_bytes": 64
     },
     {
-      "table_rva": 194696,
-      "raw_hex": "784c02002ca80200",
-      "begin_rva": 150648,
-      "begin_va": 5368859768,
-      "unwind_data": 174124,
+      "table_rva": 198696,
+      "raw_hex": "10580200b0b80200",
+      "begin_rva": 153616,
+      "begin_va": 5368862736,
+      "unwind_data": 178352,
       "unwind_flag": 0,
-      "unwind_info_rva": 174124
+      "unwind_info_rva": 178352
     },
     {
-      "table_rva": 194704,
-      "raw_hex": "a84c02003ca80200",
-      "begin_rva": 150696,
-      "begin_va": 5368859816,
-      "unwind_data": 174140,
+      "table_rva": 198704,
+      "raw_hex": "40580200c0b80200",
+      "begin_rva": 153664,
+      "begin_va": 5368862784,
+      "unwind_data": 178368,
       "unwind_flag": 0,
-      "unwind_info_rva": 174140
+      "unwind_info_rva": 178368
     },
     {
-      "table_rva": 194712,
-      "raw_hex": "485102001d026903",
-      "begin_rva": 151880,
-      "begin_va": 5368861000,
-      "unwind_data": 57213469,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 540
+      "table_rva": 198712,
+      "raw_hex": "b05c0200e4b80200",
+      "begin_rva": 154800,
+      "begin_va": 5368863920,
+      "unwind_data": 178404,
+      "unwind_flag": 0,
+      "unwind_info_rva": 178404
     },
     {
-      "table_rva": 194720,
-      "raw_hex": "6853020035026a03",
-      "begin_rva": 152424,
-      "begin_va": 5368861544,
-      "unwind_data": 57279029,
-      "unwind_flag": 1,
-      "packed_function_length_bytes": 564
+      "table_rva": 198720,
+      "raw_hex": "c85e0200f8b80200",
+      "begin_rva": 155336,
+      "begin_va": 5368864456,
+      "unwind_data": 178424,
+      "unwind_flag": 0,
+      "unwind_info_rva": 178424
     },
     {
-      "table_rva": 194728,
-      "raw_hex": "a85602003d006101",
-      "begin_rva": 153256,
-      "begin_va": 5368862376,
+      "table_rva": 198728,
+      "raw_hex": "006202003d006101",
+      "begin_rva": 156160,
+      "begin_va": 5368865280,
       "unwind_data": 23134269,
       "unwind_flag": 1,
       "packed_function_length_bytes": 60
     },
     {
-      "table_rva": 194736,
-      "raw_hex": "0057020039006101",
-      "begin_rva": 153344,
-      "begin_va": 5368862464,
+      "table_rva": 198736,
+      "raw_hex": "5862020039006101",
+      "begin_rva": 156248,
+      "begin_va": 5368865368,
       "unwind_data": 23134265,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194744,
-      "raw_hex": "3857020039006101",
-      "begin_rva": 153400,
-      "begin_va": 5368862520,
+      "table_rva": 198744,
+      "raw_hex": "9062020039006101",
+      "begin_rva": 156304,
+      "begin_va": 5368865424,
       "unwind_data": 23134265,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194752,
-      "raw_hex": "7057020039006101",
-      "begin_rva": 153456,
-      "begin_va": 5368862576,
+      "table_rva": 198752,
+      "raw_hex": "c862020039006101",
+      "begin_rva": 156360,
+      "begin_va": 5368865480,
       "unwind_data": 23134265,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194760,
-      "raw_hex": "a857020039006101",
-      "begin_rva": 153512,
-      "begin_va": 5368862632,
+      "table_rva": 198760,
+      "raw_hex": "0063020039006101",
+      "begin_rva": 156416,
+      "begin_va": 5368865536,
       "unwind_data": 23134265,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194768,
-      "raw_hex": "e057020039006101",
-      "begin_rva": 153568,
-      "begin_va": 5368862688,
+      "table_rva": 198768,
+      "raw_hex": "3863020039006101",
+      "begin_rva": 156472,
+      "begin_va": 5368865592,
       "unwind_data": 23134265,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
     },
     {
-      "table_rva": 194776,
-      "raw_hex": "1858020039006101",
-      "begin_rva": 153624,
-      "begin_va": 5368862744,
+      "table_rva": 198776,
+      "raw_hex": "7063020039006101",
+      "begin_rva": 156528,
+      "begin_va": 5368865648,
       "unwind_data": 23134265,
       "unwind_flag": 1,
       "packed_function_length_bytes": 56
@@ -3408,28 +3300,28 @@
   "debug": [
     {
       "type": 2,
-      "rva": 172924,
-      "file_offset": 168316,
+      "rva": 177020,
+      "file_offset": 170876,
       "size": 72,
-      "raw_hex": "52534453ee999a54efef2147a5691c6d855c466f01000000643a5c4465765c5374756666735c42696e5c41524d36345c52656c656173655c6467566f6f646f6f43706c2e70646200",
+      "raw_hex": "52534453b05cc933a7ef504497e05b683b5a090501000000643a5c4465765c5374756666735c42696e5c41524d36345c52656c656173655c6467566f6f646f6f43706c2e70646200",
       "codeview_kind": "RSDS",
       "pdb_path": "d:\\Dev\\Stuffs\\Bin\\ARM64\\Release\\dgVoodooCpl.pdb",
-      "guid_raw_hex": "ee999a54efef2147a5691c6d855c466f",
+      "guid_raw_hex": "b05cc933a7ef504497e05b683b5a0905",
       "age": 1
     },
     {
       "type": 12,
-      "rva": 172996,
-      "file_offset": 168388,
+      "rva": 177092,
+      "file_offset": 170948,
       "size": 20,
       "raw_hex": "00000000310000000c0000000000000002000000"
     },
     {
       "type": 13,
-      "rva": 173016,
-      "file_offset": 168408,
+      "rva": 177112,
+      "file_offset": 170968,
       "size": 344,
-      "raw_hex": "4743544c00100000b00200002e74657874000000b0120000504402002e74657874246d6e0000000000570200500100002e746578742479640000000000600200700300002e6964617461243500000000706302000c4000002e726461746100007ca30200b40100002e7264617461247a7a7a64626700000030a50200380300002e7864617461000068a80200780000002e6964617461243200000000e0a80200180000002e6964617461243300000000f8a80200680300002e696461746124340000000060ac0200fe0600002e696461746124360000000000c00200080000002e435254245843410000000008c00200080000002e4352542458435a0000000010c00200a00200002e64617461000000b0c20200f42c00002e6273730000000000f00200e00800002e7064617461000000000300500a00002e7273726324303100000000500a0300401204002e7273726324303200000000"
+      "raw_hex": "4743544c00100000b00200002e74657874000000b0120000a84f02002e74657874246d6e0000000058620200500100002e746578742479640000000000700200700300002e6964617461243500000000707302000c4000002e726461746100007cb30200b40100002e7264617461247a7a7a64626700000030b50200e40300002e7864617461000014b90200780000002e69646174612432000000008cb90200140000002e6964617461243300000000a0b90200680300002e696461746124340000000008bd0200fe0600002e696461746124360000000000d00200080000002e435254245843410000000008d00200080000002e4352542458435a0000000010d00200a00200002e64617461000000b0d20200f42c00002e6273730000000000000300800800002e7064617461000000100300500a00002e7273726324303100000000501a0300401204002e7273726324303200000000"
     }
   ],
   "parser_warnings": []

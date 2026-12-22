@@ -1,33 +1,36 @@
 /*
  * FUN_180065bec at 180065bec
- * undefined8 * __fastcall FUN_180065bec(undefined8 param_1, undefined8 * param_2, longlong param_3, undefined4 param_4, char param_5)
- * Address ranges: 180065bec-180065c47
+ * undefined __fastcall FUN_180065bec(undefined8 param_1, longlong param_2, ushort * param_3, uint * param_4, uint * param_5)
+ * Address ranges: 180065bec-180065c4c
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 *
-FUN_180065bec(undefined8 param_1,undefined8 *param_2,longlong param_3,undefined4 param_4,
-             char param_5)
+void FUN_180065bec(undefined8 param_1,longlong param_2,ushort *param_3,uint *param_4,uint *param_5)
 
 {
-  undefined4 local_28;
-  undefined4 uStack_24;
-  undefined8 uStack_20;
-  undefined4 uStack_c;
+  ushort uVar1;
+  byte bVar2;
+  ulonglong uVar3;
+  uint uVar4;
   
-  uStack_24 = CONCAT31(uStack_24._1_3_,0xe4);
-  if (param_5 == '\0') {
-    local_28 = *(undefined4 *)(param_3 + 0xac);
-    uStack_c = param_4;
+  if ((*param_3 & 0xf0) == 0xa0) {
+    bVar2 = (byte)*param_3 & 7;
+    uVar4 = 1 << bVar2;
+    uVar3 = 0x100;
+    if ((*param_3 & 0x100) == 0) {
+      *param_4 = *param_4 | uVar4;
+    }
+    else {
+      uVar3 = 0x180;
+      *param_5 = *param_5 | uVar4;
+    }
+    uVar3 = uVar3 | (ulonglong)bVar2 << 4;
+    uVar1 = *(ushort *)(uVar3 + param_2) | 0x200;
+    if ((*param_3 & 0x200) == 0) {
+      uVar1 = *(ushort *)(uVar3 + param_2);
+    }
+    *param_3 = uVar1;
   }
-  else {
-    local_28 = *(undefined4 *)(param_3 + 0xa8);
-    uStack_c = 0xffffffff;
-  }
-  *param_2 = CONCAT44(uStack_24,local_28);
-  param_2[1] = uStack_20;
-  param_2[2] = CONCAT44(uStack_c,param_4);
-  param_2[3] = CONCAT44(uStack_c,uStack_c);
-  return param_2;
+  return;
 }
 

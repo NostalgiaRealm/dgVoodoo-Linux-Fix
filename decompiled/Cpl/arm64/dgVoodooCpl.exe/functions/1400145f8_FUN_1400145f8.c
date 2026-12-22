@@ -1,54 +1,43 @@
 /*
  * FUN_1400145f8 at 1400145f8
- * int __cdecl FUN_1400145f8(longlong * param_1)
- * Address ranges: 1400145f8-1400145ff
+ * undefined8 __cdecl FUN_1400145f8(longlong * param_1, undefined4 * param_2)
+ * Address ranges: 1400145f8-1400146a3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_1400145f8(longlong *param_1)
+undefined8 FUN_1400145f8(longlong *param_1,undefined4 *param_2)
 
 {
-  uint uVar1;
-  ulonglong uVar2;
-  uint uVar3;
-  uint uVar4;
-  uint uVar5;
-  ulonglong uVar6;
-  int iVar7;
+  int iVar1;
+  uint uVar2;
+  undefined1 auVar3 [16];
+  undefined8 *puVar4;
+  SIZE_T SVar5;
   
-  FUN_140013870((longlong)param_1);
-  iVar7 = 0;
-  uVar6 = 0;
-  if ((int)param_1[0x65] != 0) {
-    do {
-      uVar5 = (uint)uVar6;
-      uVar2 = FUN_140015030(param_1[0x90],(ulonglong)*(uint *)(param_1[100] + uVar6 * 4),
-                            (int)param_1[0x91]);
-      if ((uVar2 & 1) == 0) {
-        uVar4 = *(uint *)(param_1 + 0x65);
-        uVar1 = uVar5;
-        if (uVar5 < uVar4) {
-          while (uVar3 = uVar1 + 1, uVar3 < uVar4) {
-            *(undefined4 *)(param_1[100] + (ulonglong)uVar1 * 4) =
-                 *(undefined4 *)(param_1[100] + (ulonglong)uVar3 * 4);
-            uVar1 = uVar3;
-            uVar4 = *(uint *)(param_1 + 0x65);
-          }
-          *(uint *)(param_1 + 0x65) = uVar4 - 1;
-        }
-        uVar5 = uVar5 - 1;
-      }
-      else if (*(char *)(param_1[0x90] + (ulonglong)*(uint *)(param_1[100] + uVar6 * 4) * 0x20 +
-                        0x34d) == '\0') {
-        iVar7 = 1;
-      }
-      uVar6 = (ulonglong)(uVar5 + 1);
-    } while (uVar5 + 1 < *(uint *)(param_1 + 0x65));
-    if (iVar7 != 0) {
-      return iVar7;
+  iVar1 = *(int *)((longlong)param_1 + 0xc);
+  if ((int)param_1[1] == iVar1) {
+    uVar2 = iVar1 << 1;
+    if (iVar1 == 0) {
+      uVar2 = 0x10;
     }
+    SVar5 = CONCAT44(0,uVar2) << 2;
+    auVar3._8_8_ = 0;
+    auVar3._0_8_ = CONCAT44(0,uVar2);
+    if (SUB168(auVar3 * ZEXT816(4),8) != 0) {
+      SVar5 = 0xffffffffffffffff;
+    }
+    puVar4 = (undefined8 *)thunk_FUN_140025780(SVar5);
+    if (puVar4 == (undefined8 *)0x0) {
+      return 0;
+    }
+    thunk_FUN_140001000(puVar4,(undefined8 *)*param_1,
+                        (ulonglong)*(uint *)((longlong)param_1 + 0xc) << 2);
+    thunk_FUN_1400257c0((LPVOID)*param_1);
+    *param_1 = (longlong)puVar4;
+    *(uint *)((longlong)param_1 + 0xc) = uVar2;
   }
-  (**(code **)(*param_1 + 0x18))(param_1);
-  return 0;
+  *(undefined4 *)(*param_1 + (ulonglong)*(uint *)(param_1 + 1) * 4) = *param_2;
+  *(int *)(param_1 + 1) = (int)param_1[1] + 1;
+  return 1;
 }
 

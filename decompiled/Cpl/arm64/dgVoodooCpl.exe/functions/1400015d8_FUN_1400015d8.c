@@ -15,15 +15,15 @@ FUN_1400015d8(undefined8 *param_1,undefined8 param_2,undefined4 param_3,undefine
   
   *param_1 = param_4;
   param_1[1] = param_2;
+  *(undefined4 *)(param_1 + 2) = param_3;
   param_1[3] = 0;
   param_1[4] = 0;
-  *(undefined4 *)(param_1 + 2) = param_3;
   uVar2 = *param_5;
   param_1[6] = param_5[1];
   param_1[5] = uVar2;
   puVar1 = param_5;
-  FUN_140024c78((LPSTR)(param_1 + 7),"%s",*param_5,param_4,param_5,param_6,param_7,param_8);
-  FUN_140024c78((LPSTR)(param_1 + 0x17),"%s, %%uHz",*param_5,param_4,puVar1,param_6,param_7,param_8)
+  FUN_140025810((LPSTR)(param_1 + 7),"%s",*param_5,param_4,param_5,param_6,param_7,param_8);
+  FUN_140025810((LPSTR)(param_1 + 0x17),"%s, %%uHz",*param_5,param_4,puVar1,param_6,param_7,param_8)
   ;
   return param_1;
 }

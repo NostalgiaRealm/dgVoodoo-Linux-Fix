@@ -14,7 +14,7 @@ void _grDrawPlanarPolygonVertexList_8(int param_1)
                        0x1160  38  _grDrawPolygonVertexList@8
                        0x1160  192  grDrawPlanarPolygonVertexList
                        0x1160  195  grDrawPolygonVertexList */
-  puVar1 = FUN_180015084();
+  puVar1 = FUN_180014a10();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

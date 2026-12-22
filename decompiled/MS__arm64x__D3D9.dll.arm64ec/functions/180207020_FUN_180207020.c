@@ -1,26 +1,35 @@
 /*
  * FUN_180207020 at 180207020
  * undefined FUN_180207020(void)
- * Address ranges: 180207020-180207083
+ * Address ranges: 180207020-18020709b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180207020(longlong param_1)
+undefined4 FUN_180207020(longlong param_1,undefined8 param_2)
 
 {
-  int iVar1;
-  undefined8 uVar2;
-  code *extraout_x11;
-  undefined8 uVar3;
+  longlong lVar1;
+  longlong lVar2;
+  undefined4 uVar3;
+  undefined4 local_20 [2];
+  undefined8 local_18;
   
-  iVar1 = *(int *)(param_1 + 0xb28);
-  if (iVar1 != 0) {
-    uVar3 = *(undefined8 *)(param_1 + 0xb20);
-    FUN_1802070d8();
-    uVar2 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
-    (*extraout_x11)(uVar2,iVar1,uVar3);
-    *(undefined4 *)(param_1 + 0xb28) = 0;
+  local_20[0] = 0;
+  local_18 = param_2;
+  thunk_FUN_18021cdd8(param_1 + 0x28);
+  uVar3 = 0;
+  lVar1 = FUN_180207560(param_1,&local_18);
+  if (lVar1 != 0) {
+    lVar2 = FUN_180207738(lVar1 + 8,local_20);
+    if (lVar2 == 0) {
+      local_20[0] = 0xffffffff;
+      lVar2 = FUN_180207738(lVar1 + 8,local_20);
+      if (lVar2 == 0) goto LAB_180207084;
+    }
+    uVar3 = *(undefined4 *)(lVar2 + 0x14);
   }
-  return;
+LAB_180207084:
+  thunk_FUN_18021cdec(param_1 + 0x28);
+  return uVar3;
 }
 

@@ -1,20 +1,20 @@
 [
   {
-    "va": "0x10122000",
-    "name": "range_start_10122000",
+    "va": "0x10141000",
+    "name": "range_start_10141000",
     "sources": [
       "code_map_range_start"
     ]
   },
   {
-    "va": "0x10122370",
-    "name": "FUN_10122370",
+    "va": "0x10141390",
+    "name": "FUN_10141390",
     "sources": [
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x10125000",
+    "va": "0x10144000",
     "name": "DebugSetMute",
     "sources": [
       "export_ordinal_1",
@@ -23,7 +23,7 @@
     ]
   },
   {
-    "va": "0x10125010",
+    "va": "0x10144010",
     "name": "Direct3DCreate8",
     "sources": [
       "export_ordinal_2",
@@ -31,7 +31,7 @@
     ]
   },
   {
-    "va": "0x10125020",
+    "va": "0x10144020",
     "name": "ValidatePixelShader",
     "sources": [
       "export_ordinal_3",
@@ -39,7 +39,7 @@
     ]
   },
   {
-    "va": "0x10125030",
+    "va": "0x10144030",
     "name": "ValidateVertexShader",
     "sources": [
       "export_ordinal_4",

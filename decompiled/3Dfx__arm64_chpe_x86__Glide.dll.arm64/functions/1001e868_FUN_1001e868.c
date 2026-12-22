@@ -1,95 +1,132 @@
 /*
  * FUN_1001e868 at 1001e868
  * undefined FUN_1001e868(void)
- * Address ranges: 1001e868-1001eab7
+ * Address ranges: 1001e868-1001eea3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1001e868(int param_1,int param_2,uint param_3,int param_4,undefined4 param_5,uint param_6,
-                 ulonglong param_7,int param_8,undefined4 param_9,undefined4 param_10,uint param_11,
-                 undefined4 param_12,int param_13)
+void FUN_1001e868(undefined4 *param_1,undefined4 *param_2)
 
 {
-  int *piVar1;
-  uint uVar2;
+  uint uVar1;
+  undefined4 uVar2;
   uint uVar3;
-  int iVar4;
-  int iVar5;
-  char cVar6;
-  bool bVar7;
-  uint uVar8;
-  uint uVar9;
-  int iVar10;
-  undefined4 uVar11;
-  uint uVar12;
-  int iVar13;
-  ulonglong uVar14;
-  code *extraout_w11;
   
-  param_7 = param_7 & 0xffffffff;
-  if (*(char *)(param_1 + 0x3c) != '\0') {
-    piVar1 = (int *)(param_1 + 0x38);
-    do {
-      cVar6 = '\x01';
-      bVar7 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
-      if (bVar7) {
-        *piVar1 = *piVar1 + 1;
-        cVar6 = ExclusiveMonitorsStatus();
-      }
-    } while (cVar6 != '\0');
-    DataMemoryBarrier(2,3);
-    uVar14 = (ulonglong)param_11;
-    if (((param_2 < *(int *)(*(int *)(param_1 + 0x1c) + 0x797) && (int)param_11 <= param_13) &&
-         -1 < (int)param_11) && (uVar8 = FUN_1001f3f0(param_5), uVar8 < 9)) {
-      uVar9 = FUN_1001f3f0(param_4);
-      iVar13 = (int)uVar14;
-      uVar12 = (uint)param_7;
-      if (((uVar9 < 9 && uVar12 < 0x10) && param_6 < 7) &&
-         ((param_8 == 3 || ((uVar9 & 1) == (uint)(param_8 != 1))))) {
-        param_3 = param_3 & 0xfffffff8;
-        for (; (int)uVar9 < (int)uVar8; uVar8 = uVar8 - 1) {
-          param_7 = param_7 & 0xffffffff;
-          iVar10 = FUN_1001f418(param_8,(&DAT_100957a8)[uVar8],(&DAT_100957a8)[uVar8],param_6);
-          iVar13 = (int)uVar14;
-          uVar12 = (uint)param_7;
-          param_3 = iVar10 + param_3;
-        }
-        iVar10 = *(int *)(param_1 + 0xc) + param_2 * 0x4e8;
-        uVar8 = *(uint *)(iVar10 + 0x2a4);
-        if (param_3 < uVar8) {
-          uVar3 = *(uint *)(&DAT_10096998 + param_4 * 4);
-          uVar9 = uVar3 >> (ulonglong)(*(byte *)(param_6 + 0x1009698c) & 0x1f);
-          if (uVar9 == 0) {
-            uVar9 = 1;
-          }
-          uVar2 = uVar3;
-          if (param_6 - 4 < 3) {
-            uVar2 = uVar9;
-            uVar9 = uVar3;
-          }
-          iVar5 = (uint)*(byte *)(uVar12 + 0x10096940) * ((uVar9 | uVar2 << 0x10) >> 0x10);
-          iVar4 = iVar5 + (param_13 - iVar13) * iVar5;
-          if (uVar8 < iVar4 + param_3) {
-            iVar4 = uVar8 - param_3;
-          }
-          iVar13 = *(int *)(iVar10 + 0x2a0) + iVar5 * iVar13 + param_3;
-          iVar10 = *(int *)(*(int *)(param_1 + 0xc) + 0x29c) + iVar13;
-          FUN_1007ace0(iVar10,param_9,iVar4);
-          uVar11 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-          (*extraout_w11)(uVar11,iVar10,iVar13,iVar4);
-        }
-      }
-    }
-    do {
-      cVar6 = '\x01';
-      bVar7 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
-      if (bVar7) {
-        *piVar1 = *piVar1 + -1;
-        cVar6 = ExclusiveMonitorsStatus();
-      }
-    } while (cVar6 != '\0');
-    DataMemoryBarrier(2,3);
+  *param_1 = *param_2;
+  param_1[1] = param_2[1];
+  param_1[2] = param_2[2];
+  param_1[3] = param_2[3];
+  param_1[4] = param_2[4];
+  *(undefined1 *)(param_1 + 8) = *(undefined1 *)(param_2 + 8);
+  *(undefined1 *)((int)param_1 + 0x21) = *(undefined1 *)((int)param_2 + 0x21);
+  param_1[6] = param_2[6];
+  *(undefined1 *)((int)param_1 + 0x22) = *(undefined1 *)((int)param_2 + 0x22);
+  param_1[7] = param_2[7];
+  *(undefined1 *)((int)param_1 + 0x23) = *(undefined1 *)((int)param_2 + 0x23);
+  param_1[5] = param_2[5];
+  *(undefined1 *)(param_1 + 9) = *(undefined1 *)(param_2 + 9);
+  *(undefined1 *)((int)param_1 + 0x25) = 0;
+  *(undefined1 *)((int)param_1 + 0x26) = *(undefined1 *)((int)param_2 + 0x25);
+  *(undefined4 *)((int)param_1 + 0x27) = *(undefined4 *)((int)param_2 + 0x26);
+  *(undefined4 *)((int)param_1 + 0x2b) = *(undefined4 *)((int)param_2 + 0x2a);
+  *(undefined4 *)((int)param_1 + 0x37) = *(undefined4 *)((int)param_2 + 0x36);
+  *(undefined4 *)((int)param_1 + 0x3b) = *(undefined4 *)((int)param_2 + 0x3a);
+  *(undefined4 *)((int)param_1 + 0x3f) = *(undefined4 *)((int)param_2 + 0x3e);
+  *(undefined4 *)((int)param_1 + 0x2f) = *(undefined4 *)((int)param_2 + 0x2e);
+  *(undefined4 *)((int)param_1 + 0x33) = *(undefined4 *)((int)param_2 + 0x32);
+  uVar2 = 0x200;
+  if (*(char *)((int)param_2 + 0x4a) == '\0') {
+    uVar2 = 0;
   }
+  *(undefined4 *)((int)param_1 + 0x4b) = uVar2;
+  *(undefined1 *)((int)param_1 + 0x4f) = *(undefined1 *)((int)param_2 + 0x4b);
+  *(undefined1 *)(param_1 + 0x14) = *(undefined1 *)(param_2 + 0x13);
+  *(undefined1 *)((int)param_1 + 0x51) = *(undefined1 *)((int)param_2 + 0x4d);
+  *(undefined1 *)((int)param_1 + 0x52) = *(undefined1 *)((int)param_2 + 0x4e);
+  *(undefined1 *)((int)param_1 + 0x53) = *(undefined1 *)((int)param_2 + 0x4f);
+  *(undefined1 *)(param_1 + 0x15) = *(undefined1 *)(param_2 + 0x14);
+  *(undefined1 *)((int)param_1 + 0x55) = *(undefined1 *)((int)param_2 + 0x51);
+  *(undefined1 *)((int)param_1 + 0x56) = *(undefined1 *)((int)param_2 + 0x52);
+  *(undefined4 *)((int)param_1 + 0x43) = *(undefined4 *)((int)param_2 + 0x42);
+  *(undefined4 *)((int)param_1 + 0x47) = *(undefined4 *)((int)param_2 + 0x46);
+  *(undefined1 *)((int)param_1 + 0x57) = *(undefined1 *)((int)param_2 + 0x53);
+  *(undefined1 *)(param_1 + 0x20) = *(undefined1 *)(param_2 + 0x1d);
+  *(undefined1 *)((int)param_1 + 0x81) = *(undefined1 *)((int)param_2 + 0x75);
+  *(undefined1 *)((int)param_1 + 0x82) = *(undefined1 *)((int)param_2 + 0x76);
+  *(undefined1 *)((int)param_1 + 0x83) = *(undefined1 *)((int)param_2 + 0x77);
+  param_1[0x19] = param_2[0x17];
+  param_1[0x1a] = param_2[0x18];
+  param_1[0x1b] = param_2[0x19];
+  param_1[0x1c] = param_2[0x1a];
+  param_1[0x1d] = param_2[0x1b];
+  param_1[0x1e] = param_2[0x1c];
+  param_1[0x1f] = (uint)(*(char *)((int)param_2 + 0x7b) != '\0');
+  *(ulonglong *)(param_1 + 0x17) = (ulonglong)(uint)param_2[0x16];
+  param_1[0x16] = param_2[0x15];
+  *(undefined1 *)(param_1 + 0x21) = *(undefined1 *)(param_2 + 0x1e);
+  *(undefined1 *)((int)param_1 + 0x85) = *(undefined1 *)((int)param_2 + 0x79);
+  *(undefined1 *)((int)param_1 + 0x86) = *(undefined1 *)((int)param_2 + 0x7a);
+  *(undefined1 *)((int)param_1 + 0x87) = 0;
+  *(undefined1 *)(param_1 + 0x22) = *(undefined1 *)(param_2 + 0x1f);
+  *(undefined1 *)((int)param_1 + 0x89) = 0;
+  *(undefined4 *)((int)param_1 + 0x8a) = *(undefined4 *)((int)param_2 + 0x7d);
+  *(undefined4 *)((int)param_1 + 0x8e) = *(undefined4 *)((int)param_2 + 0x81);
+  *(undefined4 *)((int)param_1 + 0x92) = *(undefined4 *)((int)param_2 + 0x85);
+  *(undefined4 *)((int)param_1 + 0x96) = *(undefined4 *)((int)param_2 + 0x89);
+  *(undefined4 *)((int)param_1 + 0x9e) = *(undefined4 *)((int)param_2 + 0x8d);
+  *(undefined4 *)((int)param_1 + 0xa2) = *(undefined4 *)((int)param_2 + 0x91);
+  *(undefined4 *)((int)param_1 + 0xa6) = *(undefined4 *)((int)param_2 + 0x95);
+  *(undefined8 *)((int)param_1 + 0xaa) = 0;
+  *(undefined8 *)((int)param_1 + 0xb2) = 0;
+  *(undefined4 *)((int)param_1 + 0xba) = 0;
+  *(uint *)((int)param_1 + 0xca) = (uint)(*(char *)((int)param_2 + 0x9d) == '\0');
+  *(undefined8 *)((int)param_1 + 0xce) = 0x100000000;
+  *(undefined8 *)((int)param_1 + 0xda) = 0;
+  *(undefined1 *)((int)param_1 + 0xe6) = *(undefined1 *)((int)param_2 + 0x9e);
+  *(undefined4 *)((int)param_1 + 0xbe) = *(undefined4 *)((int)param_2 + 0x99);
+  *(undefined8 *)((int)param_1 + 0xc2) = 0;
+  *(undefined4 *)((int)param_1 + 0x9a) = 0;
+  *(undefined4 *)((int)param_1 + 0xe2) = 0;
+  *(undefined4 *)((int)param_1 + 0xe7) = *(undefined4 *)((int)param_2 + 0x9f);
+  *(undefined4 *)((int)param_1 + 0xeb) = *(undefined4 *)((int)param_2 + 0xa3);
+  *(undefined4 *)((int)param_1 + 0xef) = *(undefined4 *)((int)param_2 + 0xa7);
+  *(undefined4 *)((int)param_1 + 0xf7) = 0;
+  *(undefined4 *)((int)param_1 + 0xfb) = *(undefined4 *)((int)param_2 + 0xab);
+  *(undefined4 *)((int)param_1 + 0xff) = *(undefined4 *)((int)param_2 + 0xaf);
+  *(undefined4 *)((int)param_1 + 0x103) = *(undefined4 *)((int)param_2 + 0xb3);
+  *(undefined4 *)((int)param_1 + 0x107) = *(undefined4 *)((int)param_2 + 0xb7);
+  *(undefined4 *)((int)param_1 + 0x1cb) = *(undefined4 *)((int)param_2 + 0x17b);
+  *(undefined4 *)((int)param_1 + 0x1cf) = *(undefined4 *)((int)param_2 + 0x17f);
+  *(undefined4 *)((int)param_1 + 0x1d3) = *(undefined4 *)((int)param_2 + 0x183);
+  *(undefined4 *)((int)param_1 + 0x1d7) = *(undefined4 *)((int)param_2 + 0x187);
+  *(undefined4 *)((int)param_1 + 0x1db) = 0;
+  *(undefined8 *)((int)param_1 + 0x1e7) = 0x100;
+  *(undefined4 *)((int)param_1 + 0x1ef) = 0xffffffff;
+  *(undefined1 *)((int)param_1 + 499) = *(undefined1 *)((int)param_2 + 0x193);
+  *(undefined1 *)(param_1 + 0x7d) = *(undefined1 *)(param_2 + 0x65);
+  *(undefined1 *)((int)param_1 + 0x1f5) = *(undefined1 *)((int)param_2 + 0x195);
+  *(undefined4 *)((int)param_1 + 0x1df) = *(undefined4 *)((int)param_2 + 0x18b);
+  *(undefined2 *)((int)param_1 + 0x1f6) = 0x100;
+  *(undefined4 *)((int)param_1 + 0x1e3) = *(undefined4 *)((int)param_2 + 399);
+  *(undefined2 *)(param_1 + 0x7e) = 0;
+  *(undefined1 *)((int)param_1 + 0x1fa) = 0;
+  FUN_100846f0((int)param_1 + 0x10b,0,0xc0);
+  uVar3 = 0;
+  do {
+    uVar1 = uVar3 + 1;
+    *(undefined4 *)((int)param_1 + uVar3 * 0xc + 0x10b) =
+         *(undefined4 *)((int)param_2 + uVar3 * 0xc + 0xbb);
+    *(undefined4 *)((int)param_1 + uVar3 * 0xc + 0x10f) =
+         *(undefined4 *)((int)param_2 + uVar3 * 0xc + 0xbf);
+    *(undefined4 *)((int)param_1 + uVar3 * 0xc + 0x113) =
+         *(undefined4 *)((int)param_2 + uVar3 * 0xc + 0xc3);
+    uVar3 = uVar1;
+  } while (uVar1 < 0x10);
+  *(undefined4 *)((int)param_1 + 0x1fb) = *(undefined4 *)((int)param_2 + 0x196);
+  *(undefined4 *)((int)param_1 + 0x1ff) = *(undefined4 *)((int)param_2 + 0x19a);
+  *(undefined4 *)((int)param_1 + 0x203) = *(undefined4 *)((int)param_2 + 0x19e);
+  *(undefined4 *)((int)param_1 + 0x207) = *(undefined4 *)((int)param_2 + 0x1a2);
+  *(undefined1 *)((int)param_1 + 0x20b) = *(undefined1 *)((int)param_2 + 0x1a6);
   return;
 }
 

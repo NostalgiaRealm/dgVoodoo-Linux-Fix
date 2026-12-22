@@ -1,21 +1,22 @@
 /*
  * FUN_1002b9c0 at 1002b9c0
- * int __fastcall FUN_1002b9c0(int param_1)
- * Address ranges: 1002b9c0-1002b9d1
+ * undefined __fastcall FUN_1002b9c0(int param_1)
+ * Address ranges: 1002b9c0-1002ba12
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int __fastcall FUN_1002b9c0(int param_1)
+void __fastcall FUN_1002b9c0(int param_1)
 
 {
-  int iVar1;
-  uint3 uVar2;
+  tagMSG local_24;
+  int local_8;
   
-  iVar1 = *(int *)(param_1 + 4);
-  uVar2 = (uint3)((uint)iVar1 >> 8);
-  if ((iVar1 != 0) && (iVar1 != -1)) {
-    return CONCAT31(uVar2,1);
+  local_8 = *(int *)(param_1 + 0x40);
+  while (0 < local_8) {
+    PeekMessageA(&local_24,(HWND)0x0,0,0,0x400000);
+    (**(code **)(param_1 + 0x8c))(param_1 + 0x40,&local_8,4,5);
+    local_8 = *(int *)(param_1 + 0x40);
   }
-  return (uint)uVar2 << 8;
+  return;
 }
 

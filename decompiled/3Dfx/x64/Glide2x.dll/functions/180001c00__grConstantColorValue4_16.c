@@ -1,7 +1,7 @@
 /*
  * _grConstantColorValue4@16 at 180001c00
  * undefined __fastcall _grConstantColorValue4@16(int param_1, int param_2, int param_3, int param_4)
- * Address ranges: 180001c00-180001cdb
+ * Address ranges: 180001c00-180001cdc
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -13,7 +13,7 @@ void _grConstantColorValue4_16(int param_1,int param_2,int param_3,int param_4)
   
                     /* 0x1c00  24  _grConstantColorValue4@16
                        0x1c00  182  grConstantColorValue4 */
-  puVar2 = FUN_180015084();
+  puVar2 = FUN_180014a10();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

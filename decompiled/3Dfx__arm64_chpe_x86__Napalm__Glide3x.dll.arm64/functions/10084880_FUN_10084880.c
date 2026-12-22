@@ -1,19 +1,13 @@
 /*
  * FUN_10084880 at 10084880
  * undefined FUN_10084880(void)
- * Address ranges: 10084880-100848a7
+ * Address ranges: 10084880-10084887
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10084880(void)
+undefined8 FUN_10084880(void)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
-  
-  (*__hybrid_WowA64DispatchIndirectCallFunctionPointer)();
-                    /* WARNING: Could not recover jumptable at 0x100848a4. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  return 2;
 }
 

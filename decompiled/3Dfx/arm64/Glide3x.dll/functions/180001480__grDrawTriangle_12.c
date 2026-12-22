@@ -13,14 +13,14 @@ void _grDrawTriangle_12(undefined8 param_1,undefined8 param_2,undefined8 param_3
   
                     /* 0x1480  30  _grDrawTriangle@12
                        0x1480  130  grDrawTriangle */
-  lVar1 = FUN_180008d90();
+  lVar1 = FUN_180008d78();
   if (*(char *)(lVar1 + 100) != '\0') {
-    FUN_180064510((uint *)(lVar1 + 0x60));
-    FUN_18000b818(*(longlong *)(lVar1 + 0x18));
+    FUN_180063ef0((uint *)(lVar1 + 0x60));
+    FUN_18000b170(*(longlong *)(lVar1 + 0x18));
     plVar2 = *(longlong **)(lVar1 + 0x18);
     (**(code **)(*plVar2 + 0x220))
               (plVar2,*(undefined4 *)((longlong)plVar2 + 0x2a4),param_1,param_2,param_3);
-    FUN_180064500((uint *)(lVar1 + 0x60));
+    FUN_180063ee0((uint *)(lVar1 + 0x60));
   }
   return;
 }

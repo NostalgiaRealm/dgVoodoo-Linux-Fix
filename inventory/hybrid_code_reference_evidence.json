@@ -1,0 +1,141 @@
+[
+  {
+    "job": "3Dfx__arm64_chpe_x86__Glide.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "3Dfx__arm64_chpe_x86__Glide2x.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "3Dfx__arm64_chpe_x86__Glide3x.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "3Dfx__arm64_chpe_x86__Napalm__Glide3x.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "MS__arm64_chpe_x86__D3D8.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "MS__arm64_chpe_x86__D3D9.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "MS__arm64_chpe_x86__D3DImm.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "MS__arm64_chpe_x86__DDraw.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "MS__arm64x__D3D9.dll.arm64",
+    "targets": []
+  },
+  {
+    "job": "MS__arm64x__D3D9.dll.arm64ec",
+    "targets": [
+      {
+        "address": "0x180157c40",
+        "references": [
+          {
+            "adrp": "0x180157b20",
+            "add": "0x180157b24",
+            "in_function": "0x180157b08",
+            "undecoded_range": [
+              "0x180157c3c",
+              "0x180157c57"
+            ]
+          }
+        ]
+      },
+      {
+        "address": "0x180159518",
+        "references": [
+          {
+            "adrp": "0x1801593c8",
+            "add": "0x1801593cc",
+            "in_function": "0x1801593b0",
+            "undecoded_range": [
+              "0x180159510",
+              "0x180159527"
+            ]
+          }
+        ]
+      },
+      {
+        "address": "0x18015d740",
+        "references": [
+          {
+            "adrp": "0x18015d5f0",
+            "add": "0x18015d5f4",
+            "in_function": "0x18015d5d8",
+            "undecoded_range": [
+              "0x18015d738",
+              "0x18015d74f"
+            ]
+          }
+        ]
+      },
+      {
+        "address": "0x18015d8c8",
+        "references": [
+          {
+            "adrp": "0x18015d768",
+            "add": "0x18015d76c",
+            "in_function": "0x18015d750",
+            "undecoded_range": [
+              "0x18015d8c0",
+              "0x18015d8d7"
+            ]
+          }
+        ]
+      },
+      {
+        "address": "0x18015da40",
+        "references": [
+          {
+            "adrp": "0x18015d8f0",
+            "add": "0x18015d8f4",
+            "in_function": "0x18015d8d8",
+            "undecoded_range": [
+              "0x18015da38",
+              "0x18015da4f"
+            ]
+          }
+        ]
+      },
+      {
+        "address": "0x18015dbc8",
+        "references": [
+          {
+            "adrp": "0x18015da68",
+            "add": "0x18015da6c",
+            "in_function": "0x18015da50",
+            "undecoded_range": [
+              "0x18015dbc0",
+              "0x18015dbd7"
+            ]
+          }
+        ]
+      },
+      {
+        "address": "0x18020d928",
+        "references": [
+          {
+            "adrp": "0x18020dad0",
+            "add": "0x18020dadc",
+            "in_function": "0x18020d9b0",
+            "undecoded_range": [
+              "0x18020d920",
+              "0x18020d9af"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

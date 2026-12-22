@@ -14,8 +14,8 @@ void grVertexLayout(uint param_1,undefined4 param_2,undefined4 param_3)
   undefined *this;
   
                     /* 0x1320  92  _grVertexLayout@12 */
-  this = FUN_1000508f();
-  FUN_1000426d(this,param_1,param_2,param_3);
+  this = FUN_100050b6();
+  FUN_1000429f(this,param_1,param_2,param_3);
   return;
 }
 

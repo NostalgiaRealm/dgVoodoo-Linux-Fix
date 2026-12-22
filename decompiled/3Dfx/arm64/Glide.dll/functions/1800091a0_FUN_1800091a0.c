@@ -1,35 +1,31 @@
 /*
  * FUN_1800091a0 at 1800091a0
- * int __cdecl FUN_1800091a0(byte * param_1, int * param_2)
- * Address ranges: 1800091a0-1800091eb
+ * undefined8 __cdecl FUN_1800091a0(longlong param_1, LONG param_2, int param_3, DWORD * param_4)
+ * Address ranges: 1800091a0-180009213
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_1800091a0(byte *param_1,int *param_2)
+undefined8 FUN_1800091a0(longlong param_1,LONG param_2,int param_3,DWORD *param_4)
 
 {
-  byte bVar1;
-  byte bVar2;
-  int iVar3;
-  int iVar4;
+  DWORD DVar1;
   
-  bVar2 = *param_1;
-  iVar4 = 0;
-  *param_2 = 0;
-  if (0x2f < bVar2) {
-    iVar3 = 0;
-    do {
-      bVar2 = *param_1;
-      if (0x39 < bVar2) {
-        return iVar4;
-      }
-      iVar4 = iVar4 + 1;
-      param_1 = param_1 + 1;
-      bVar1 = *param_1;
-      iVar3 = (uint)bVar2 + iVar3 * 10 + -0x30;
-      *param_2 = iVar3;
-    } while (0x2f < bVar1);
+  if ((longlong)*(HANDLE *)(param_1 + 8) - 1U < 0xfffffffffffffffe) {
+    if (param_3 == 1) {
+      DVar1 = 1;
+    }
+    else if (param_3 == 2) {
+      DVar1 = 2;
+    }
+    else {
+      DVar1 = 0;
+    }
+    DVar1 = SetFilePointer(*(HANDLE *)(param_1 + 8),param_2,(PLONG)0x0,DVar1);
+    if (param_4 != (DWORD *)0x0) {
+      *param_4 = DVar1;
+    }
+    return 0;
   }
-  return iVar4;
+  return 1;
 }
 

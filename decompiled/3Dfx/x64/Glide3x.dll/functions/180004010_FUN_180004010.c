@@ -1,29 +1,32 @@
 /*
  * FUN_180004010 at 180004010
- * undefined __fastcall FUN_180004010(undefined8 * param_1)
- * Address ranges: 180004010-180004053
+ * undefined8 __fastcall FUN_180004010(longlong param_1, char param_2)
+ * Address ranges: 180004010-1800040a4
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180004010(undefined8 *param_1)
+ulonglong FUN_180004010(longlong param_1,char param_2)
 
 {
-  int *piVar1;
-  int iVar2;
+  BOOL BVar1;
+  ulonglong in_RAX;
+  undefined4 extraout_var;
+  undefined8 *puVar2;
   
-  if (param_1 != (undefined8 *)0x0) {
-    LOCK();
-    piVar1 = (int *)(param_1 + 0xd);
-    iVar2 = *piVar1;
-    *piVar1 = *piVar1 + -1;
-    UNLOCK();
-    if (iVar2 == 1) {
-      FUN_180004084((longlong)param_1,'\0');
-      FUN_180003cd4((longlong)param_1);
-      FUN_180003f0c(param_1);
-      FUN_180060c00(param_1);
+  if (*(longlong *)(param_1 + 0x3b0) != 0) {
+    *(undefined8 *)(param_1 + 0x3b0) = 0;
+    *(undefined4 *)(param_1 + 0x3b8) = 0;
+    CloseHandle(*(HANDLE *)(param_1 + 0x3c0));
+    BVar1 = CloseHandle(*(HANDLE *)(param_1 + 0x3c8));
+    in_RAX = CONCAT44(extraout_var,BVar1);
+    *(undefined8 *)(param_1 + 0x3c0) = 0;
+    *(undefined8 *)(param_1 + 0x3c8) = 0;
+    if (param_2 != '\0') {
+      puVar2 = FUN_180060130((undefined8 *)(param_1 + 0x5dc),(undefined8 *)(param_1 + 0x3d0),0x20c);
+      *(undefined1 *)(param_1 + 0x7e9) = 1;
+      return CONCAT71((int7)((ulonglong)puVar2 >> 8),1);
     }
   }
-  return;
+  return in_RAX & 0xffffffffffffff00;
 }
 

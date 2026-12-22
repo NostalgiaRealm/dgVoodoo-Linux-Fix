@@ -1,0 +1,18 @@
+/*
+ * FUN_10039337 at 10039337
+ * undefined __fastcall FUN_10039337(undefined4 * param_1)
+ * Address ranges: 10039337-10039350
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __fastcall FUN_10039337(undefined4 *param_1)
+
+{
+  thunk_FUN_100503f6((LPVOID)*param_1);
+  *param_1 = 0;
+  param_1[1] = 0;
+  param_1[3] = 0;
+  param_1[2] = 0;
+  return;
+}
+

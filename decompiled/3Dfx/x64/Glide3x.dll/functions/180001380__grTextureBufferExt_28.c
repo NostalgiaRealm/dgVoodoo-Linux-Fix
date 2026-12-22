@@ -10,12 +10,12 @@ void _grTextureBufferExt_28
                uint param_7)
 
 {
-  WNDPROC pWVar1;
+  undefined8 *puVar1;
   
                     /* 0x1380  91  _grTextureBufferExt@28
                        0x1380  191  grTextureBufferExt */
-  pWVar1 = (WNDPROC)FUN_1800069e8();
-  FUN_180005c8c(pWVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
+  puVar1 = (undefined8 *)FUN_1800067fc();
+  FUN_180005a7c(puVar1,param_1,param_2,param_3,param_4,param_5,param_6,param_7);
   return;
 }
 

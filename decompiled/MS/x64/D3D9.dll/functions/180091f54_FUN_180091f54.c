@@ -1,63 +1,112 @@
 /*
  * FUN_180091f54 at 180091f54
- * undefined __fastcall FUN_180091f54(longlong param_1, uint param_2, int param_3, int param_4)
- * Address ranges: 180091f54-18009220a
+ * undefined __fastcall FUN_180091f54(longlong * param_1, ulonglong param_2, int param_3)
+ * Address ranges: 180091f54-180092255
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180091f54(longlong param_1,uint param_2,int param_3,int param_4)
+void FUN_180091f54(longlong *param_1,ulonglong param_2,int param_3)
 
 {
-  int iVar1;
+  LPRECT lprcDst;
+  byte bVar1;
   byte *pbVar2;
-  ulonglong uVar3;
-  longlong lVar4;
+  uint xRight;
+  BOOL BVar3;
+  uint yBottom;
+  byte bVar4;
   uint uVar5;
+  longlong lVar6;
+  ulonglong uVar7;
+  uint uVar8;
+  ulonglong uVar10;
+  tagRECT local_48;
+  ulonglong uVar9;
   
-  uVar5 = 0xffffffff;
-  iVar1 = *(int *)(param_1 + 0x178);
-  uVar3 = (ulonglong)(param_3 * *(int *)(param_1 + 0x3c) + param_2);
-  if (iVar1 == 1) {
-    uVar5 = 0xf;
+  uVar5 = (uint)param_2;
+  uVar7 = param_2 & 0xffffffff;
+  if ((*(char *)((longlong)param_1 + 0x249) == '\0') ||
+     (*(char *)((longlong)param_1 + 0x24a) == '\0')) {
+    FUN_18008e16c((longlong)param_1,uVar5,param_3);
   }
-  else if (iVar1 == 2) {
-    uVar5 = 0x10;
-  }
-  else if (iVar1 == 4) {
-    uVar5 = 0x11;
-  }
-  else if (iVar1 == 8) {
-    uVar5 = 0x12;
-  }
-  else if (iVar1 == 0x10) {
-    uVar5 = 0x13;
-  }
-  if (param_4 == 2) {
-    lVar4 = *(longlong *)(param_1 + 0x80);
-    if (lVar4 == 0) {
-      lVar4 = *(longlong *)(param_1 + 0x78);
+  else {
+    uVar8 = param_3 * *(int *)((longlong)param_1 + 0x3c) + uVar5;
+    uVar9 = (ulonglong)uVar8;
+    if (param_1[0x35] != 0) {
+      BVar3 = IsRectEmpty((RECT *)(param_1[0x36] + 0x18 + uVar9 * 0x28));
+      if (BVar3 == 0) {
+        lVar6 = param_1[0x36];
+        param_2 = uVar7;
+        FUN_180091124((longlong)param_1,uVar5,param_3,(float)*(int *)(lVar6 + 0x18 + uVar9 * 0x28),
+                      (float)*(int *)(lVar6 + 0x1c + uVar9 * 0x28),
+                      (float)*(int *)(lVar6 + 0x20 + uVar9 * 0x28),
+                      (float)*(int *)(lVar6 + 0x24 + uVar9 * 0x28),1);
+      }
     }
-    FUN_18008db40(*(longlong *)(param_1 + 0x110),(ulonglong)*(uint *)(param_1 + 0x2c),
-                  *(uint *)(param_1 + 0x2c),param_2,param_3,param_2,param_3,0.0,0,
-                  (float)*(uint *)(param_1 + 0x24),(float)*(uint *)(param_1 + 0x28),0,0,
-                  (float)*(uint *)(param_1 + 0x170),(float)*(uint *)(param_1 + 0x174),0,0,0,lVar4,
-                  *(undefined8 *)(param_1 + 0x88),0,*(undefined8 *)(param_1 + 0x1d8),
-                  *(undefined8 *)(*(longlong *)(param_1 + 0x1f0) + 8 + uVar3 * 0x28),'\0',uVar5,1);
-  }
-  else if (param_4 == 1) {
-    lVar4 = *(longlong *)(param_1 + 0x80);
-    if (lVar4 == 0) {
-      lVar4 = *(longlong *)(param_1 + 0x78);
+    BVar3 = IsRectEmpty((RECT *)(param_1[0x12] + 0x18 + uVar9 * 0x28));
+    if (BVar3 == 0) {
+      if ((param_1[0x35] != 0) && (param_1[0x17] != 0)) {
+        FUN_1800de1fc(param_1[10],param_2,(longlong)param_1);
+        lprcDst = (LPRECT)(param_1[0x3e] + 0x18 + uVar9 * 0x28);
+        UnionRect(lprcDst,lprcDst,(RECT *)(param_1[0x12] + 0x18 + uVar9 * 0x28));
+        if (*(int *)((longlong)param_1 + 0x44) - 3U < 3) {
+          FUN_180090e78((longlong)param_1,uVar5,param_3,2);
+          (**(code **)(**(longlong **)(param_1[0xb] + 8) + 0x178))
+                    (*(longlong **)(param_1[0xb] + 8),param_1[0x33],param_1[0x3b]);
+        }
+        else {
+          if (param_1[0x10] != 0) {
+            lVar6 = 0x94;
+            if (*(int *)((longlong)param_1 + 0x2c) != 0x15) {
+              lVar6 = 0x84;
+            }
+            (**(code **)(**(longlong **)(param_1[0xb] + 8) + 0x1c8))
+                      (*(longlong **)(param_1[0xb] + 8),param_1[0xf],uVar8,param_1[0x10],uVar8,
+                       *(undefined4 *)(lVar6 + param_1[1]));
+          }
+          pbVar2 = (byte *)((longlong)param_1 +
+                           ((longlong)(ulonglong)(uVar8 & 0x3f) >> 3) +
+                           (ulonglong)(uVar8 >> 6) * 8 + 0x250);
+          *pbVar2 = *pbVar2 | '\x01' << ((ulonglong)(uVar8 & 0x3f) & 7);
+          FUN_1800913a8(param_1,uVar5,param_3);
+        }
+        FUN_18008df3c((longlong)param_1,(longlong *)param_1[0x17],(longlong *)param_1[0x33],uVar5,
+                      param_3,(RECT *)(param_1[0x3e] + 0x18 + uVar9 * 0x28));
+        LeaveCriticalSection((LPCRITICAL_SECTION)(param_1[10] + 0x620));
+      }
+      SetRectEmpty((LPRECT)(param_1[0x12] + 0x18 + uVar9 * 0x28));
+      uVar10 = (ulonglong)(uVar8 >> 6);
     }
-    FUN_18008db40(*(longlong *)(param_1 + 0x110),(ulonglong)*(uint *)(param_1 + 0x2c),
-                  *(uint *)(param_1 + 0x2c),param_2,param_3,param_2,param_3,0.0,0,
-                  (float)*(uint *)(param_1 + 0x170),(float)*(uint *)(param_1 + 0x174),0,0,
-                  (float)*(uint *)(param_1 + 0x170),(float)*(uint *)(param_1 + 0x174),0,0,0,lVar4,
-                  *(undefined8 *)(param_1 + 0x88),0,*(undefined8 *)(param_1 + 0x130),
-                  *(undefined8 *)(*(longlong *)(param_1 + 0x148) + 8 + uVar3 * 0x28),'\0',uVar5,1);
-    pbVar2 = (byte *)(param_1 + 0x250 + (ulonglong)(param_2 >> 6) * 8 +
-                     ((longlong)(ulonglong)(param_2 & 0x3f) >> 3));
-    *pbVar2 = *pbVar2 | '\x01' << ((ulonglong)(param_2 & 0x3f) & 7);
+    else {
+      uVar10 = (ulonglong)(uVar8 >> 6);
+      if ((*(byte *)((longlong)param_1 +
+                    ((longlong)(ulonglong)(uVar8 & 0x3f) >> 3) + uVar10 * 8 + 0x260) >>
+           ((ulonglong)(uVar8 & 0x3f) & 7) & 1) == 0) {
+        bVar4 = (byte)uVar7;
+        bVar1 = bVar4 & 0x1f;
+        yBottom = *(uint *)(param_1 + 5) >> bVar1;
+        bVar4 = bVar4 & 0x1f;
+        if (*(uint *)(param_1 + 5) >> bVar1 == 0) {
+          yBottom = 1;
+        }
+        xRight = *(uint *)((longlong)param_1 + 0x24) >> bVar4;
+        if (*(uint *)((longlong)param_1 + 0x24) >> bVar4 == 0) {
+          xRight = 1;
+        }
+        SetRect(&local_48,0,0,xRight,yBottom);
+        if ((longlong *)param_1[0x33] != (longlong *)0x0) {
+          FUN_18008df3c((longlong)param_1,(longlong *)param_1[0x3b],(longlong *)param_1[0x33],uVar5,
+                        param_3,&local_48);
+        }
+        if ((longlong *)param_1[0x17] != (longlong *)0x0) {
+          FUN_18008df3c((longlong)param_1,(longlong *)param_1[0x17],(longlong *)param_1[0x33],uVar5,
+                        param_3,(RECT *)(param_1[0x3e] + 0x18 + uVar9 * 0x28));
+        }
+      }
+    }
+    pbVar2 = (byte *)((longlong)param_1 +
+                     ((longlong)(ulonglong)(uVar8 & 0x3f) >> 3) + uVar10 * 8 + 0x260);
+    *pbVar2 = *pbVar2 | '\x01' << ((ulonglong)(uVar8 & 0x3f) & 7);
   }
   return;
 }

@@ -12,7 +12,7 @@ void grLfbGetWritePtr(int param_1)
 
 {
                     /* 0x1f67  56  _grLfbGetWritePtr@4 */
-  FUN_100045bf(param_1);
+  FUN_100045e5(param_1);
   return;
 }
 

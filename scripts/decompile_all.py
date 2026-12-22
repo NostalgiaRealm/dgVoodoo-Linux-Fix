@@ -52,7 +52,7 @@ def run_job(j):
     output=ROOT/'decompiled'/j['id']
     project=ROOT/'analysis-projects'/key
     logdir=ROOT/'logs/decompile'
-    project.mkdir(parents=True,exist_ok=True); output.mkdir(parents=True,exist_ok=True)
+    project.mkdir(parents=True,exist_ok=True); output.mkdir(parents=True,exist_ok=True); logdir.mkdir(parents=True,exist_ok=True)
     script_names=['ExportAll.java','RecoverFunctions.java']
     # Evidence-backed repairs for this exact input, written by scripts/plan_decompiler_repairs.py after a first pass.
     plan_path=ROOT/'inventory/decompiler_repairs.json'
@@ -60,7 +60,7 @@ def run_job(j):
     plan=[r for r in plan if r['input_sha256']==actual_input_sha256]
     repair_addresses=[r['function'] for r in plan]
     if repair_addresses: script_names+=['RepairDecompilerFailure.java']
-    switch_repairs=[[r['switch']['function_va'][2:],r['switch']['indirect_branch_va'][2:],r['switch']['table_va'][2:],str(len(r['switch']['entries']))] for r in plan if r['kind']=='compact_switch']
+    switch_repairs=[[r['switch']['function_va'][2:],r['switch']['indirect_branch_va'][2:],r['switch']['table_va'][2:],str(len(r['switch']['entries'])),str(r['switch'].get('entry_bytes',1)),r['switch'].get('base_va',r['switch']['table_va'])[2:]] for r in plan if r['kind'] in ('compact_switch','word_switch')]
     if switch_repairs: script_names+=['RepairSwitchTable.java']
     if j.get('language_id'): script_names+=['PrepareHybrid.java','ReconcileHybridSeeds.java','TrimHybrid.java']
     current_scripts={name:digest(ROOT/'scripts'/name) for name in script_names}
@@ -72,6 +72,8 @@ def run_job(j):
     auxiliary_sha256['repair_plan']=hashlib.sha256(json.dumps(plan,sort_keys=True).encode()).hexdigest()
     pointer_seeds=ROOT/'inventory/hybrid'/(j['id']+'.additional_pointer_seeds.tsv')
     if pointer_seeds.exists(): auxiliary_sha256['additional_pointer_seeds']=digest(pointer_seeds)
+    code_seeds=ROOT/'inventory/hybrid'/(j['id']+'.code_reference_seeds.tsv')
+    if code_seeds.exists(): auxiliary_sha256['code_reference_seeds']=digest(code_seeds)
     same_auxiliary=previous.get('auxiliary_sha256',{})==auxiliary_sha256
     have_project=(project/'analysis.gpr').exists()
     if (output/'summary.json').exists() and have_project and same_input and same_auxiliary and previous.get('scripts_sha256')==current_scripts and previous.get('exit_code')==0:

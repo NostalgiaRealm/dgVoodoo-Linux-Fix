@@ -18,7 +18,7 @@ void _grDrawPlanarPolygon_12_native(undefined8 param_1,ulonglong param_2,ulonglo
   undefined1 auVar6 [16];
   
   param_2 = param_2 & 0xffffffff;
-  iVar4 = FUN_1001baf0();
+  iVar4 = FUN_1001e900();
   if (*(char *)(iVar4 + 0x3c) != '\0') {
     piVar1 = (int *)(iVar4 + 0x38);
     do {

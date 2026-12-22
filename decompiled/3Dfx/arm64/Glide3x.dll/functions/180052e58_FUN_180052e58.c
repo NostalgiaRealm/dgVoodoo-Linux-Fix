@@ -1,53 +1,27 @@
 /*
  * FUN_180052e58 at 180052e58
- * undefined __cdecl FUN_180052e58(longlong param_1, longlong param_2)
- * Address ranges: 180052e58-180052e67
+ * undefined __cdecl FUN_180052e58(longlong param_1, ulonglong param_2, float * param_3)
+ * Address ranges: 180052e58-180052f03
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180052e58(longlong param_1,longlong param_2)
+void FUN_180052e58(longlong param_1,ulonglong param_2,float *param_3)
 
 {
   longlong lVar1;
-  uint uVar2;
-  longlong lVar3;
-  ulonglong uVar4;
-  longlong *plVar5;
+  undefined8 uVar2;
   
-  if (*(int *)(param_2 + 0x28) != 0) {
-    uVar4 = 0;
-    do {
-      plVar5 = *(longlong **)(param_2 + 0xd98 + uVar4 * 8);
-      if (plVar5 != (longlong *)0x0) {
-        uVar2 = *(uint *)(param_2 + 0x10);
-        EnterCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x620));
-        lVar1 = param_1 + (ulonglong)uVar2 * 0x18c0 + 0xbc0;
-        lVar3 = 0;
-        do {
-          if (plVar5 == *(longlong **)(lVar1 + lVar3 * 8)) {
-            *(undefined8 *)(lVar1 + lVar3 * 8) = 0;
-          }
-          lVar3 = lVar3 + 1;
-        } while (lVar3 != 4);
-        (**(code **)(*plVar5 + 0x10))(plVar5);
-        LeaveCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x620));
-        *(undefined8 *)(param_2 + 0xd98 + uVar4 * 8) = 0;
-      }
-      plVar5 = *(longlong **)(param_2 + 0xda8 + uVar4 * 8);
-      if (plVar5 != (longlong *)0x0) {
-        (**(code **)(*plVar5 + 0x10))();
-        *(undefined8 *)(param_2 + 0xda8 + uVar4 * 8) = 0;
-      }
-      plVar5 = *(longlong **)(param_2 + 0xd88 + uVar4 * 8);
-      if (plVar5 != (longlong *)0x0) {
-        (**(code **)(*plVar5 + 0x10))();
-        *(undefined8 *)(param_2 + 0xd88 + uVar4 * 8) = 0;
-      }
-      uVar2 = (int)uVar4 + 1;
-      uVar4 = (ulonglong)uVar2;
-    } while (uVar2 < *(uint *)(param_2 + 0x28));
+  lVar1 = param_1 + (param_2 & 0xffffffff) * 0x18c0;
+  if ((((*param_3 != *(float *)(lVar1 + 0xb80)) || (param_3[1] != *(float *)(lVar1 + 0xb84))) ||
+      (param_3[2] != *(float *)(lVar1 + 0xb88))) ||
+     (((param_3[3] != *(float *)(lVar1 + 0xb8c) || (param_3[4] != *(float *)(lVar1 + 0xb90))) ||
+      (param_3[5] != *(float *)(lVar1 + 0xb94))))) {
+    (**(code **)(**(longlong **)(lVar1 + 0x6b8) + 0x160))(*(longlong **)(lVar1 + 0x6b8),1,param_3);
+    uVar2 = *(undefined8 *)param_3;
+    *(undefined8 *)(lVar1 + 0xb88) = *(undefined8 *)(param_3 + 2);
+    *(undefined8 *)(lVar1 + 0xb80) = uVar2;
+    *(undefined8 *)(lVar1 + 0xb90) = *(undefined8 *)(param_3 + 4);
   }
-  *(undefined4 *)(param_2 + 0x28) = 0;
   return;
 }
 

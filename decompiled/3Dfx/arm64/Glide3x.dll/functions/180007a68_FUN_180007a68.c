@@ -16,7 +16,7 @@ longlong FUN_180007a68(undefined8 *param_1,HWND param_2,uint param_3,WPARAM para
   char local_50 [16];
   
   *param_1 = 0;
-  pWVar2 = FUN_180006150();
+  pWVar2 = FUN_180006530();
   lVar3 = FUN_180007a28((longlong)pWVar2,(longlong)param_2);
   if (lVar3 == 0) {
     lVar4 = DefWindowProcW(param_2,param_3,param_4,param_5);
@@ -47,7 +47,7 @@ longlong FUN_180007a68(undefined8 *param_1,HWND param_2,uint param_3,WPARAM para
 LAB_180007b60:
   *(int *)(lVar3 + 0x3c) = *(int *)(lVar3 + 0x3c) + -1;
 LAB_180007b90:
-  FUN_180006940((undefined8 *)pWVar2);
+  FUN_1800069a8((undefined8 *)pWVar2);
   return lVar4;
 }
 

@@ -1,18 +1,16 @@
 /*
  * FUN_18013fa68 at 18013fa68
  * undefined FUN_18013fa68(void)
- * Address ranges: 18013fa68-18013faaf
+ * Address ranges: 18013fa68-18013fa9f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 * FUN_18013fa68(undefined8 *param_1,ulonglong param_2)
+void FUN_18013fa68(undefined8 *param_1)
 
 {
-  *param_1 = &PTR_D3DPERF_GetStatus_native_18022af30;
-  FUN_18013f9b8(param_1 + 2);
-  if ((param_2 & 1) != 0) {
-    FUN_180222cb8(param_1,0x48);
-  }
-  return param_1;
+  *param_1 = &PTR_FUN_180223e30;
+  FUN_18013fb38();
+  *param_1 = &PTR_FUN_180223e60;
+  return;
 }
 

@@ -1,0 +1,35 @@
+/*
+ * FUN_1003ca23 at 1003ca23
+ * undefined __fastcall FUN_1003ca23(undefined4 * param_1)
+ * Address ranges: 1003ca23-1003ca91
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __fastcall FUN_1003ca23(undefined4 *param_1)
+
+{
+  int *piVar1;
+  int *piVar2;
+  uint uVar3;
+  
+  *param_1 = &PTR_FUN_100553c0;
+  FUN_1003cd64(param_1);
+  piVar1 = param_1 + 0xd;
+  for (uVar3 = 0; uVar3 < (uint)param_1[0xe]; uVar3 = uVar3 + 1) {
+    piVar2 = *(int **)(*piVar1 + uVar3 * 8);
+    if (piVar2 != (int *)0x0) {
+      (**(code **)(*piVar2 + 8))(piVar2);
+    }
+    FUN_100503f6(*(LPVOID *)(*piVar1 + 4 + uVar3 * 8));
+  }
+  thunk_FUN_100503f6((LPVOID)*piVar1);
+  *piVar1 = 0;
+  param_1[0xe] = 0;
+  param_1[0xf] = 0;
+  param_1[6] = 0;
+  DeleteCriticalSection((LPCRITICAL_SECTION)(param_1 + 7));
+  FUN_10039337(param_1 + 0x10);
+  thunk_FUN_100503f6((LPVOID)*piVar1);
+  return;
+}
+

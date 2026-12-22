@@ -1,16 +1,16 @@
-2026-12-08 16:18:48 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-08 16:18:48 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3DImm.dll.arm64-ghidra.log  
-2026-12-08 16:18:48 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
-2026-12-08 16:18:48 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
-2026-12-08 16:18:48 INFO  (ClassSearcher) Searching for classes...  
-2026-12-08 16:18:49 INFO  (ClassSearcher) Class search complete (929 ms)  
-2026-12-08 16:18:49 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
-2026-12-08 16:18:49 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
-2026-12-08 16:18:49 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
-2026-12-08 16:18:49 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
-2026-12-08 16:18:51 INFO  (AnalyzeHeadless) Headless startup complete (3033 ms)  
-2026-12-08 16:18:51 INFO  (ClassSearcher) Class searcher loaded 211 extension points (114 false positives)  
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+2026-12-22 16:08:34 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-22 16:08:34 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3DImm.dll.arm64-ghidra.log  
+2026-12-22 16:08:34 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-22 16:08:34 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-12-22 16:08:34 INFO  (ClassSearcher) Searching for classes...  
+2026-12-22 16:08:34 INFO  (ClassSearcher) Class search complete (772 ms)  
+2026-12-22 16:08:34 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-22 16:08:35 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-22 16:08:35 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-22 16:08:35 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-22 16:08:36 INFO  (AnalyzeHeadless) Headless startup complete (2803 ms)  
+2026-12-22 16:08:36 INFO  (ClassSearcher) Class searcher loaded 211 extension points (114 false positives)  
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
@@ -18,6 +18,7 @@
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
@@ -31,151 +32,110 @@
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
-2026-12-08 16:18:51 INFO  (DefaultProject) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:18:51 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10000000")  
-2026-12-08 16:18:51 INFO  (ProgramLoader) Using Loader: Raw Binary  
-2026-12-08 16:18:51 INFO  (ProgramLoader) Using Language/Compiler: AARCH64:LE:32:ilp32:default  
-2026-12-08 16:18:51 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.labels.tsv'   
-2026-12-08 16:18:51 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/PrepareHybrid.java  
-2026-12-08 16:18:55 INFO  (GhidraScript) PrepareHybrid.java> HYBRID SEEDED 2235 functions within 614180 architecture code bytes  
-2026-12-08 16:18:55 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:18:56 WARN  (DecompileCallback) Decompiling 1005f490: Unable to read bytes at ram:0b99da00  
-2026-12-08 16:18:56 WARN  (DecompileCallback) Decompiling 1005f490, pcode error at 6982062c: Could not follow disassembly flow into non-existing memory at 6982062c  
-2026-12-08 16:18:57 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b240: Unable to resolve constructor at 1007b240  
-2026-12-08 16:18:57 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b1ec: Unable to resolve constructor at 1007b1ec  
-2026-12-08 16:18:57 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b178: Unable to resolve constructor at 1007b178  
-2026-12-08 16:18:58 WARN  (DecompileCallback) Decompiling 1005e900: Unable to read bytes at ram:1021f324  
-2026-12-08 16:18:58 WARN  (DecompileCallback) Decompiling 1005e900, pcode error at 698200c8: Could not follow disassembly flow into non-existing memory at 698200c8  
-2026-12-08 16:18:58 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:18:58 WARN  (DecompileCallback) Decompiling 1005f7d0, pcode error at b50f8a14: Could not follow disassembly flow into non-existing memory at b50f8a14  
-2026-12-08 16:18:58 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:18:58 WARN  (DecompileCallback) Decompiling 1005f7d0, pcode error at b50f8a14: Could not follow disassembly flow into non-existing memory at b50f8a14  
-2026-12-08 16:18:58 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:19:00 WARN  (DecompileCallback) Decompiling 1000a5e0, pcode error at 1000a80c: Unable to resolve constructor at 1000a80c  
-2026-12-08 16:19:00 WARN  (DecompileCallback) Decompiling 1000a5e0: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:19:00 WARN  (DecompileCallback) Decompiling 1000a5e0, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:19:01 WARN  (DecompileCallback) Decompiling 1000a960: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:19:01 WARN  (DecompileCallback) Decompiling 1000a960, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:19:06 WARN  (DecompileCallback) Decompiling 1000a960: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:19:06 WARN  (DecompileCallback) Decompiling 1000a960, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:19:13 DEBUG (FidAnalyzer) No FID Libraries apply for language AARCH64:LE:32:ilp32  
-2026-12-08 16:19:13 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
-2026-12-08 16:19:13 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
-2026-12-08 16:19:13 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
-2026-12-08 16:19:17 INFO  (AutoAnalysisManager) -----------------------------------------------------
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
+2026-12-22 16:08:36 INFO  (DefaultProject) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
+2026-12-22 16:08:36 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10000000")  
+2026-12-22 16:08:36 INFO  (ProgramLoader) Using Loader: Raw Binary  
+2026-12-22 16:08:36 INFO  (ProgramLoader) Using Language/Compiler: AARCH64:LE:32:ilp32:default  
+2026-12-22 16:08:36 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.labels.tsv'   
+2026-12-22 16:08:36 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/PrepareHybrid.java  
+2026-12-22 16:08:40 INFO  (GhidraScript) PrepareHybrid.java> HYBRID SEEDED 2209 functions within 645420 architecture code bytes  
+2026-12-22 16:08:40 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
+2026-12-22 16:08:49 DEBUG (FidAnalyzer) No FID Libraries apply for language AARCH64:LE:32:ilp32  
+2026-12-22 16:08:49 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
+2026-12-22 16:08:49 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-12-22 16:08:49 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-12-22 16:08:54 INFO  (AutoAnalysisManager) -----------------------------------------------------
     AARCH64 ELF PLT Thunks                     0.000 secs
-    ASCII Strings                              0.303 secs
-    Apply Data Archives                        0.367 secs
-    Basic Constant Reference Analyzer          2.584 secs
-    Call Convention ID                         0.011 secs
+    ASCII Strings                              0.288 secs
+    Apply Data Archives                        0.434 secs
+    Basic Constant Reference Analyzer          2.883 secs
+    Call Convention ID                         0.010 secs
     Call-Fixup Installer                       0.009 secs
-    Create Address Tables                      0.091 secs
-    Create Address Tables - One Time           0.073 secs
+    Create Address Tables                      0.096 secs
+    Create Address Tables - One Time           0.085 secs
     Create Function                            0.013 secs
-    Data Reference                             0.005 secs
-    Decompiler Switch Analysis                15.269 secs
-    Demangler GNU                              0.013 secs
-    Disassemble Entry Points                   0.026 secs
-    Embedded Media                             0.027 secs
+    Data Reference                             0.008 secs
+    Decompiler Switch Analysis                 5.572 secs
+    Demangler GNU                              0.012 secs
+    Disassemble Entry Points                   0.017 secs
+    Embedded Media                             0.028 secs
     External Entry References                  0.000 secs
-    Function ID                                0.013 secs
-    Non-Returning Functions - Discovered       0.078 secs
-    Reference                                  0.107 secs
-    Shared Return Calls                        0.108 secs
-    Stack                                      3.068 secs
-    Subroutine References                      0.053 secs
+    Function ID                                0.012 secs
+    Non-Returning Functions - Discovered       0.123 secs
+    Reference                                  0.116 secs
+    Shared Return Calls                        0.125 secs
+    Stack                                      3.786 secs
+    Subroutine References                      0.059 secs
 -----------------------------------------------------
-     Total Time   22 secs
+     Total Time   13 secs
 -----------------------------------------------------
   
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv'   
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ReconcileHybridSeeds.java  
-2026-12-08 16:19:17 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin.seed-repairs.tsv  
-2026-12-08 16:19:17 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv'   
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/TrimHybrid.java  
-2026-12-08 16:19:17 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
-2026-12-08 16:19:17 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
-2026-12-08 16:19:17 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin.boundary-overrides.tsv  
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RecoverFunctions.java  
-2026-12-08 16:19:17 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64' 'restricted'   
-2026-12-08 16:19:17 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ExportAll.java  
-2026-12-08 16:19:19 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
-2026-12-08 16:19:20 WARN  (DecompileCallback) Decompiling 1000a5e0, pcode error at 1000a80c: Unable to resolve constructor at 1000a80c  
-2026-12-08 16:19:20 WARN  (DecompileCallback) Decompiling 1000a5e0: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:19:20 WARN  (DecompileCallback) Decompiling 1000a5e0, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:19:27 WARN  (DecompileCallback) Decompiling 1000a960: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:19:27 WARN  (DecompileCallback) Decompiling 1000a960, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:19:31 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:19:33 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-12-08 16:19:38 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-12-08 16:19:47 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-12-08 16:19:53 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-12-08 16:19:53 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005e900: Unable to read bytes at ram:1021f324  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005e900, pcode error at 698200c8: Could not follow disassembly flow into non-existing memory at 698200c8  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005f490: Unable to read bytes at ram:0b99da00  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005f490, pcode error at 6982062c: Could not follow disassembly flow into non-existing memory at 6982062c  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005f7d0, pcode error at b50f8a14: Could not follow disassembly flow into non-existing memory at b50f8a14  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005f7d0, pcode error at b50f8a14: Could not follow disassembly flow into non-existing memory at b50f8a14  
-2026-12-08 16:19:53 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:19:54 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-12-08 16:19:54 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-12-08 16:19:54 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-12-08 16:19:55 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-12-08 16:19:55 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-12-08 16:19:56 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b240: Unable to resolve constructor at 1007b240  
-2026-12-08 16:19:56 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b1ec: Unable to resolve constructor at 1007b1ec  
-2026-12-08 16:19:56 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b178: Unable to resolve constructor at 1007b178  
-2026-12-08 16:19:56 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b240: Unable to resolve constructor at 1007b240  
-2026-12-08 16:19:56 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b1ec: Unable to resolve constructor at 1007b1ec  
-2026-12-08 16:19:56 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b178: Unable to resolve constructor at 1007b178  
-2026-12-08 16:19:56 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1199, fallback=1  
-2026-12-08 16:19:56 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1299, fallback=1  
-2026-12-08 16:19:56 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1399, fallback=1  
-2026-12-08 16:19:57 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1499, fallback=1  
-2026-12-08 16:19:57 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1599, fallback=1  
-2026-12-08 16:19:57 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1699, fallback=1  
-2026-12-08 16:19:57 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1799, fallback=1  
-2026-12-08 16:19:57 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1899, fallback=1  
-2026-12-08 16:19:58 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=1999, fallback=1  
-2026-12-08 16:19:58 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2099, fallback=1  
-2026-12-08 16:19:58 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2199, fallback=1  
-2026-12-08 16:19:58 INFO  (GhidraScript) ExportAll.java> Exported 2300 functions; decompiled=2299, fallback=1  
-2026-12-08 16:19:58 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=2303 decompiled=2302 fallback=1 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64  
-2026-12-08 16:19:58 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:19:58 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:19:58 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin: file created (rick)  
-2026-12-08 16:19:58 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin (analysis:/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin)  
-2026-12-08 16:19:58 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
-2026-12-08 16:26:39 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-08 16:26:39 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3DImm.dll.arm64-ghidra.log  
-2026-12-08 16:26:39 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
-2026-12-08 16:26:39 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
-2026-12-08 16:26:39 INFO  (ClassSearcher) Searching for classes...  
-2026-12-08 16:26:40 INFO  (ClassSearcher) Class search complete (777 ms)  
-2026-12-08 16:26:40 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
-2026-12-08 16:26:40 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
-2026-12-08 16:26:40 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
-2026-12-08 16:26:40 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
-2026-12-08 16:26:41 INFO  (AnalyzeHeadless) Headless startup complete (2525 ms)  
-2026-12-08 16:26:41 INFO  (ClassSearcher) Class searcher loaded 211 extension points (114 false positives)  
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv'   
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ReconcileHybridSeeds.java  
+2026-12-22 16:08:54 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:08:54 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv'   
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/TrimHybrid.java  
+2026-12-22 16:08:54 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
+2026-12-22 16:08:54 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
+2026-12-22 16:08:54 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RecoverFunctions.java  
+2026-12-22 16:08:54 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64' 'restricted'   
+2026-12-22 16:08:54 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ExportAll.java  
+2026-12-22 16:08:56 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
+2026-12-22 16:08:57 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:09:05 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:09:09 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:09:17 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:09:22 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:09:23 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:09:24 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:09:24 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:09:24 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:09:24 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:09:25 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:09:26 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:09:26 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:09:26 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 16:09:26 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-22 16:09:27 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
+2026-12-22 16:09:27 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
+2026-12-22 16:09:27 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
+2026-12-22 16:09:27 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
+2026-12-22 16:09:27 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
+2026-12-22 16:09:28 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
+2026-12-22 16:09:28 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
+2026-12-22 16:09:28 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=2276 decompiled=2276 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64  
+2026-12-22 16:09:28 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
+2026-12-22 16:09:28 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
+2026-12-22 16:09:28 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin: file created (rick)  
+2026-12-22 16:09:28 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin (analysis:/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin)  
+2026-12-22 16:09:28 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-12-22 16:22:14 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-22 16:22:14 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3DImm.dll.arm64-ghidra.log  
+2026-12-22 16:22:14 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-22 16:22:14 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-12-22 16:22:14 INFO  (ClassSearcher) Searching for classes...  
+2026-12-22 16:22:15 INFO  (ClassSearcher) Class search complete (838 ms)  
+2026-12-22 16:22:15 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-22 16:22:15 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-22 16:22:15 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-22 16:22:15 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-22 16:22:15 INFO  (AnalyzeHeadless) Headless startup complete (1755 ms)  
+2026-12-22 16:22:15 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-12-22 16:22:15 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
@@ -183,6 +143,7 @@
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
@@ -196,165 +157,49 @@
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
-2026-12-08 16:26:42 INFO  (HeadlessProject) Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:26:42 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10000000")  
-2026-12-08 16:26:42 INFO  (ProgramLoader) Using Loader: Raw Binary  
-2026-12-08 16:26:42 INFO  (ProgramLoader) Using Language/Compiler: AARCH64:LE:32:ilp32:default  
-2026-12-08 16:26:42 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
-2026-12-08 16:26:42 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin: file deleted (rick)  
-2026-12-08 16:26:42 INFO  (GhidraFileData) Deleted local file MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:26:42 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.labels.tsv'   
-2026-12-08 16:26:42 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/PrepareHybrid.java  
-2026-12-08 16:26:45 INFO  (GhidraScript) PrepareHybrid.java> HYBRID SEEDED 2235 functions within 614180 architecture code bytes  
-2026-12-08 16:26:45 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:26:47 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:26:47 WARN  (DecompileCallback) Decompiling 1005f7d0, pcode error at b50f8a14: Could not follow disassembly flow into non-existing memory at b50f8a14  
-2026-12-08 16:26:47 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:26:47 WARN  (DecompileCallback) Decompiling 1005f7d0, pcode error at b50f8a14: Could not follow disassembly flow into non-existing memory at b50f8a14  
-2026-12-08 16:26:47 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:26:48 WARN  (DecompileCallback) Decompiling 1005e900: Unable to read bytes at ram:1021f324  
-2026-12-08 16:26:48 WARN  (DecompileCallback) Decompiling 1005e900, pcode error at 698200c8: Could not follow disassembly flow into non-existing memory at 698200c8  
-2026-12-08 16:26:48 WARN  (DecompileCallback) Decompiling 1000a5e0, pcode error at 1000a80c: Unable to resolve constructor at 1000a80c  
-2026-12-08 16:26:48 WARN  (DecompileCallback) Decompiling 1000a960: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:26:49 WARN  (DecompileCallback) Decompiling 1000a960, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:26:49 WARN  (DecompileCallback) Decompiling 1000a5e0: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:26:49 WARN  (DecompileCallback) Decompiling 1000a5e0, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:26:51 WARN  (DecompileCallback) Decompiling 1005f490: Unable to read bytes at ram:0b99da00  
-2026-12-08 16:26:51 WARN  (DecompileCallback) Decompiling 1005f490, pcode error at 6982062c: Could not follow disassembly flow into non-existing memory at 6982062c  
-2026-12-08 16:26:51 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b240: Unable to resolve constructor at 1007b240  
-2026-12-08 16:26:51 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b1ec: Unable to resolve constructor at 1007b1ec  
-2026-12-08 16:26:51 WARN  (DecompileCallback) Decompiling 1007b1f0, pcode error at 1007b178: Unable to resolve constructor at 1007b178  
-2026-12-08 16:26:55 WARN  (DecompileCallback) Decompiling 1000a960: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:26:55 WARN  (DecompileCallback) Decompiling 1000a960, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:27:02 DEBUG (FidAnalyzer) No FID Libraries apply for language AARCH64:LE:32:ilp32  
-2026-12-08 16:27:02 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
-2026-12-08 16:27:02 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
-2026-12-08 16:27:02 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
-2026-12-08 16:27:06 INFO  (AutoAnalysisManager) -----------------------------------------------------
-    AARCH64 ELF PLT Thunks                     0.000 secs
-    ASCII Strings                              0.366 secs
-    Apply Data Archives                        0.349 secs
-    Basic Constant Reference Analyzer          2.617 secs
-    Call Convention ID                         0.012 secs
-    Call-Fixup Installer                       0.007 secs
-    Create Address Tables                      0.143 secs
-    Create Address Tables - One Time           0.100 secs
-    Create Function                            0.013 secs
-    Data Reference                             0.009 secs
-    Decompiler Switch Analysis                13.373 secs
-    Demangler GNU                              0.012 secs
-    Disassemble Entry Points                   0.018 secs
-    Embedded Media                             0.032 secs
-    External Entry References                  0.000 secs
-    Function ID                                0.015 secs
-    Non-Returning Functions - Discovered       0.092 secs
-    Reference                                  0.131 secs
-    Shared Return Calls                        0.087 secs
-    Stack                                      3.005 secs
-    Subroutine References                      0.064 secs
------------------------------------------------------
-     Total Time   20 secs
------------------------------------------------------
-  
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv'   
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ReconcileHybridSeeds.java  
-2026-12-08 16:27:06 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin.seed-repairs.tsv  
-2026-12-08 16:27:06 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv'   
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/TrimHybrid.java  
-2026-12-08 16:27:06 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
-2026-12-08 16:27:06 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
-2026-12-08 16:27:06 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin.boundary-overrides.tsv  
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: RepairSwitchTable.java '1007b1f0' '1007b210' '1007b240' '4'   
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RepairSwitchTable.java  
-2026-12-08 16:27:06 INFO  (GhidraScript) RepairSwitchTable.java> SWITCH REPAIR success=true   
-2026-12-08 16:27:06 INFO  (GhidraScript) RepairSwitchTable.java> 
-void FUN_1007b1f0(int param_1,uint param_2,byte param_3)
-
-{
-  uint *puVar1;
-  
-  if (param_3 != 0 && param_3 < 4 || param_3 == 4) {
-                    /* WARNING: Switch is manually overridden */
-    switch(param_3) {
-    case 1:
-      puVar1 = (uint *)(param_1 + 0x14);
-      break;
-    case 2:
-      puVar1 = (uint *)(param_1 + 0x18);
-      break;
-    case 3:
-      goto switchD_1007b210_caseD_1007b23c;
-    case 4:
-      puVar1 = (uint *)(param_1 + 0x1c);
-    }
-    *puVar1 = 1 << (ulonglong)(param_2 & 0x1f) | *puVar1;
-  }
-switchD_1007b210_caseD_1007b23c:
-  return;
-}
-
-  
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: RepairDecompilerFailure.java '1007b1f0'   
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RepairDecompilerFailure.java  
-2026-12-08 16:27:06 INFO  (GhidraScript) RepairDecompilerFailure.java> REPAIR unnecessary: function already decompiles  
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RecoverFunctions.java  
-2026-12-08 16:27:06 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64' 'restricted'   
-2026-12-08 16:27:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ExportAll.java  
-2026-12-08 16:27:08 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
-2026-12-08 16:27:09 WARN  (DecompileCallback) Decompiling 1000a5e0, pcode error at 1000a80c: Unable to resolve constructor at 1000a80c  
-2026-12-08 16:27:10 WARN  (DecompileCallback) Decompiling 1000a5e0: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:27:10 WARN  (DecompileCallback) Decompiling 1000a5e0, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:27:16 WARN  (DecompileCallback) Decompiling 1000a960: Unable to read bytes at ram:101dfd04  
-2026-12-08 16:27:16 WARN  (DecompileCallback) Decompiling 1000a960, pcode error at 697cc430: Could not follow disassembly flow into non-existing memory at 697cc430  
-2026-12-08 16:27:20 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:27:21 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-12-08 16:27:26 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-12-08 16:27:34 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-12-08 16:27:39 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-12-08 16:27:40 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005e900: Unable to read bytes at ram:1021f324  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005e900, pcode error at 698200c8: Could not follow disassembly flow into non-existing memory at 698200c8  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005f490: Unable to read bytes at ram:0b99da00  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005f490, pcode error at 6982062c: Could not follow disassembly flow into non-existing memory at 6982062c  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005f7d0, pcode error at b50f8a14: Could not follow disassembly flow into non-existing memory at b50f8a14  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005f7d0, pcode error at b50f8a14: Could not follow disassembly flow into non-existing memory at b50f8a14  
-2026-12-08 16:27:40 WARN  (DecompileCallback) Decompiling 1005f7d0: Unable to read bytes at ram:b50b6a0c  
-2026-12-08 16:27:41 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-12-08 16:27:41 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-12-08 16:27:41 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-12-08 16:27:41 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-12-08 16:27:42 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-12-08 16:27:42 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-12-08 16:27:43 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
-2026-12-08 16:27:43 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
-2026-12-08 16:27:43 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
-2026-12-08 16:27:43 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
-2026-12-08 16:27:43 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
-2026-12-08 16:27:44 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
-2026-12-08 16:27:44 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
-2026-12-08 16:27:44 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
-2026-12-08 16:27:44 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
-2026-12-08 16:27:44 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
-2026-12-08 16:27:45 INFO  (GhidraScript) ExportAll.java> Exported 2300 functions; decompiled=2300, fallback=0  
-2026-12-08 16:27:45 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=2303 decompiled=2303 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64  
-2026-12-08 16:27:45 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:27:45 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
-2026-12-08 16:27:45 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin: file created (rick)  
-2026-12-08 16:27:45 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin (analysis:/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin)  
-2026-12-08 16:27:45 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-12-22 16:22:15 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-22 16:22:15 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
+2026-12-22 16:22:16 INFO  (HeadlessProject) Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3DImm.dll.arm64/analysis  
+2026-12-22 16:22:17 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  
+2026-12-22 16:22:17 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.functions.tsv'   
+2026-12-22 16:22:17 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ReconcileHybridSeeds.java  
+2026-12-22 16:22:17 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:22:17 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:22:17 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID CODE REFERENCE RECOVERY created 0 candidate functions from documented adrp+add references  
+2026-12-22 16:22:17 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.ranges.tsv'   
+2026-12-22 16:22:17 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/TrimHybrid.java  
+2026-12-22 16:22:17 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
+2026-12-22 16:22:17 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
+2026-12-22 16:22:17 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:22:17 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
+2026-12-22 16:22:17 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RecoverFunctions.java  
+2026-12-22 16:22:18 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:22:18 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64' 'restricted'   
+2026-12-22 16:22:18 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ExportAll.java  
+2026-12-22 16:22:20 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
+2026-12-22 16:22:21 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:22:30 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:22:36 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:22:44 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:22:49 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:22:50 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:22:50 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:22:51 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:22:51 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:22:51 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:22:52 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:22:53 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:22:53 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:22:53 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 16:22:53 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-22 16:22:54 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
+2026-12-22 16:22:54 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
+2026-12-22 16:22:54 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
+2026-12-22 16:22:54 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
+2026-12-22 16:22:54 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
+2026-12-22 16:22:55 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
+2026-12-22 16:22:55 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
+2026-12-22 16:22:55 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=2276 decompiled=2276 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64  
+2026-12-22 16:22:55 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /MS__arm64_chpe_x86__D3DImm.dll.arm64.mapped.bin  

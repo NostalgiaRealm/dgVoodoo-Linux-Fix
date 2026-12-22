@@ -12,7 +12,7 @@ void _grSstResetPerfStats_0(void)
   
                     /* 0x18ac  79  _grSstResetPerfStats@0
                        0x18ac  240  grSstResetPerfStats */
-  puVar1 = FUN_1800153c4();
+  puVar1 = FUN_180014d60();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

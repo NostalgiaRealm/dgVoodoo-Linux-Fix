@@ -1,0 +1,818 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "path": "3Dfx/x64/Glide.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 130,
+        "LoadLibraryA": 5,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x5c764",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 383101,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x5f000",
+          "compared_bytes": 41840,
+          "executable": false,
+          "differing_bytes": 10206,
+          "differing_outside_import_slots": 9686,
+          "first_difference_outside_import_slots": "0x660f4"
+        },
+        {
+          "name": ".data",
+          "rva": "0x6a000",
+          "compared_bytes": 6656,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".pdata",
+          "rva": "0x6c000",
+          "compared_bytes": 13596,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x70000",
+          "compared_bytes": 527520,
+          "executable": false,
+          "differing_bytes": 4947,
+          "differing_outside_import_slots": 4947,
+          "first_difference_outside_import_slots": "0x7000c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xf1000",
+          "compared_bytes": 2032,
+          "executable": false,
+          "differing_bytes": 1952,
+          "differing_outside_import_slots": 1952,
+          "first_difference_outside_import_slots": "0xf1001"
+        }
+      ],
+      "import_slots": 130,
+      "import_slots_filled_by_stub_with_same_function": 130,
+      "functions_resolved_by_stub": 130,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x64/Glide2x.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 130,
+        "LoadLibraryA": 5,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x5c2b4",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 381901,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x5f000",
+          "compared_bytes": 41584,
+          "executable": false,
+          "differing_bytes": 10023,
+          "differing_outside_import_slots": 9503,
+          "first_difference_outside_import_slots": "0x660c4"
+        },
+        {
+          "name": ".data",
+          "rva": "0x6a000",
+          "compared_bytes": 6656,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".pdata",
+          "rva": "0x6c000",
+          "compared_bytes": 13476,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x70000",
+          "compared_bytes": 527600,
+          "executable": false,
+          "differing_bytes": 4983,
+          "differing_outside_import_slots": 4983,
+          "first_difference_outside_import_slots": "0x7000c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xf1000",
+          "compared_bytes": 2044,
+          "executable": false,
+          "differing_bytes": 1955,
+          "differing_outside_import_slots": 1955,
+          "first_difference_outside_import_slots": "0xf1001"
+        }
+      ],
+      "import_slots": 130,
+      "import_slots_filled_by_stub_with_same_function": 130,
+      "functions_resolved_by_stub": 130,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x64/Glide3x.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 131,
+        "LoadLibraryA": 5,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x5f484",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 391021,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x61000",
+          "compared_bytes": 39102,
+          "executable": false,
+          "differing_bytes": 7168,
+          "differing_outside_import_slots": 6645,
+          "first_difference_outside_import_slots": "0x68444"
+        },
+        {
+          "name": ".data",
+          "rva": "0x6b000",
+          "compared_bytes": 6656,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".pdata",
+          "rva": "0x6d000",
+          "compared_bytes": 13836,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x71000",
+          "compared_bytes": 537816,
+          "executable": false,
+          "differing_bytes": 5076,
+          "differing_outside_import_slots": 5076,
+          "first_difference_outside_import_slots": "0x7100c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xf5000",
+          "compared_bytes": 2064,
+          "executable": false,
+          "differing_bytes": 1988,
+          "differing_outside_import_slots": 1988,
+          "first_difference_outside_import_slots": "0xf5002"
+        }
+      ],
+      "import_slots": 131,
+      "import_slots_filled_by_stub_with_same_function": 131,
+      "functions_resolved_by_stub": 131,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Glide.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 129,
+        "LoadLibraryA": 5,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x5039d",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 328450,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x52000",
+          "compared_bytes": 25382,
+          "executable": false,
+          "differing_bytes": 6560,
+          "differing_outside_import_slots": 6046,
+          "first_difference_outside_import_slots": "0x56234"
+        },
+        {
+          "name": ".data",
+          "rva": "0x59000",
+          "compared_bytes": 6144,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x5b000",
+          "compared_bytes": 527520,
+          "executable": false,
+          "differing_bytes": 4945,
+          "differing_outside_import_slots": 4945,
+          "first_difference_outside_import_slots": "0x5b00c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xdc000",
+          "compared_bytes": 6932,
+          "executable": false,
+          "differing_bytes": 6409,
+          "differing_outside_import_slots": 6409,
+          "first_difference_outside_import_slots": "0xdc001"
+        }
+      ],
+      "import_slots": 129,
+      "import_slots_filled_by_stub_with_same_function": 129,
+      "functions_resolved_by_stub": 129,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Glide2x.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 129,
+        "LoadLibraryA": 5,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x5001d",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 327554,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x51000",
+          "compared_bytes": 25270,
+          "executable": false,
+          "differing_bytes": 6466,
+          "differing_outside_import_slots": 5952,
+          "first_difference_outside_import_slots": "0x55234"
+        },
+        {
+          "name": ".data",
+          "rva": "0x58000",
+          "compared_bytes": 6144,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x5a000",
+          "compared_bytes": 527600,
+          "executable": false,
+          "differing_bytes": 4982,
+          "differing_outside_import_slots": 4982,
+          "first_difference_outside_import_slots": "0x5a00c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xdb000",
+          "compared_bytes": 6780,
+          "executable": false,
+          "differing_bytes": 6287,
+          "differing_outside_import_slots": 6287,
+          "first_difference_outside_import_slots": "0xdb001"
+        }
+      ],
+      "import_slots": 129,
+      "import_slots_filled_by_stub_with_same_function": 129,
+      "functions_resolved_by_stub": 129,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Glide3x.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 130,
+        "LoadLibraryA": 5,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x52d3d",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 339042,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x54000",
+          "compared_bytes": 24008,
+          "executable": false,
+          "differing_bytes": 4982,
+          "differing_outside_import_slots": 4463,
+          "first_difference_outside_import_slots": "0x58434"
+        },
+        {
+          "name": ".data",
+          "rva": "0x5a000",
+          "compared_bytes": 6652,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x5c000",
+          "compared_bytes": 537816,
+          "executable": false,
+          "differing_bytes": 5078,
+          "differing_outside_import_slots": 5078,
+          "first_difference_outside_import_slots": "0x5c00c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xe0000",
+          "compared_bytes": 7120,
+          "executable": false,
+          "differing_bytes": 6580,
+          "differing_outside_import_slots": 6580,
+          "first_difference_outside_import_slots": "0xe0001"
+        }
+      ],
+      "import_slots": 130,
+      "import_slots_filled_by_stub_with_same_function": 130,
+      "functions_resolved_by_stub": 130,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Napalm/Glide3x.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 130,
+        "LoadLibraryA": 5,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x5608d",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 352178,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x57000",
+          "compared_bytes": 26024,
+          "executable": false,
+          "differing_bytes": 5666,
+          "differing_outside_import_slots": 5148,
+          "first_difference_outside_import_slots": "0x5b8f4"
+        },
+        {
+          "name": ".data",
+          "rva": "0x5e000",
+          "compared_bytes": 6656,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x60000",
+          "compared_bytes": 587728,
+          "executable": false,
+          "differing_bytes": 5176,
+          "differing_outside_import_slots": 5176,
+          "first_difference_outside_import_slots": "0x6000c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xf0000",
+          "compared_bytes": 7396,
+          "executable": false,
+          "differing_bytes": 6854,
+          "differing_outside_import_slots": 6854,
+          "first_difference_outside_import_slots": "0xf0001"
+        }
+      ],
+      "import_slots": 130,
+      "import_slots_filled_by_stub_with_same_function": 130,
+      "functions_resolved_by_stub": 130,
+      "passed": true
+    },
+    {
+      "path": "MS/x64/D3D9.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 169,
+        "LoadLibraryA": 6,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0xf9e1c",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 1023452,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0xfb000",
+          "compared_bytes": 68206,
+          "executable": false,
+          "differing_bytes": 3426,
+          "differing_outside_import_slots": 2751,
+          "first_difference_outside_import_slots": "0x10a724"
+        },
+        {
+          "name": ".data",
+          "rva": "0x10c000",
+          "compared_bytes": 15872,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".pdata",
+          "rva": "0x116000",
+          "compared_bytes": 27456,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".CRT",
+          "rva": "0x11d000",
+          "compared_bytes": 24,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x11e000",
+          "compared_bytes": 721512,
+          "executable": false,
+          "differing_bytes": 3268,
+          "differing_outside_import_slots": 3268,
+          "first_difference_outside_import_slots": "0x11e00c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0x1cf000",
+          "compared_bytes": 4208,
+          "executable": false,
+          "differing_bytes": 4059,
+          "differing_outside_import_slots": 4059,
+          "first_difference_outside_import_slots": "0x1cf001"
+        }
+      ],
+      "import_slots": 169,
+      "import_slots_filled_by_stub_with_same_function": 169,
+      "functions_resolved_by_stub": 169,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/D3D8.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 169,
+        "LoadLibraryA": 6,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0xae8be",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 713406,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0xb0000",
+          "compared_bytes": 33942,
+          "executable": false,
+          "differing_bytes": 3219,
+          "differing_outside_import_slots": 2546,
+          "first_difference_outside_import_slots": "0xb72f4"
+        },
+        {
+          "name": ".data",
+          "rva": "0xb9000",
+          "compared_bytes": 12800,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0xc2000",
+          "compared_bytes": 721512,
+          "executable": false,
+          "differing_bytes": 3269,
+          "differing_outside_import_slots": 3269,
+          "first_difference_outside_import_slots": "0xc200c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0x173000",
+          "compared_bytes": 14580,
+          "executable": false,
+          "differing_bytes": 13468,
+          "differing_outside_import_slots": 13468,
+          "first_difference_outside_import_slots": "0x173001"
+        }
+      ],
+      "import_slots": 169,
+      "import_slots_filled_by_stub_with_same_function": 169,
+      "functions_resolved_by_stub": 169,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/D3D9.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 169,
+        "LoadLibraryA": 6,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0xd0b9f",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 854538,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0xd2000",
+          "compared_bytes": 41072,
+          "executable": false,
+          "differing_bytes": 3410,
+          "differing_outside_import_slots": 2738,
+          "first_difference_outside_import_slots": "0xdadf4"
+        },
+        {
+          "name": ".data",
+          "rva": "0xdd000",
+          "compared_bytes": 15360,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0xe6000",
+          "compared_bytes": 721512,
+          "executable": false,
+          "differing_bytes": 3267,
+          "differing_outside_import_slots": 3267,
+          "first_difference_outside_import_slots": "0xe600c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0x197000",
+          "compared_bytes": 17212,
+          "executable": false,
+          "differing_bytes": 15929,
+          "differing_outside_import_slots": 15929,
+          "first_difference_outside_import_slots": "0x197001"
+        }
+      ],
+      "import_slots": 169,
+      "import_slots_filled_by_stub_with_same_function": 169,
+      "functions_resolved_by_stub": 169,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/D3DImm.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 40,
+        "LoadLibraryA": 2,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x5cbde",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 377522,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x5e000",
+          "compared_bytes": 14664,
+          "executable": false,
+          "differing_bytes": 848,
+          "differing_outside_import_slots": 688,
+          "first_difference_outside_import_slots": "0x61324"
+        },
+        {
+          "name": ".data",
+          "rva": "0x62000",
+          "compared_bytes": 43008,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x6d000",
+          "compared_bytes": 348352,
+          "executable": false,
+          "differing_bytes": 1261,
+          "differing_outside_import_slots": 1261,
+          "first_difference_outside_import_slots": "0x6d00c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xc3000",
+          "compared_bytes": 11652,
+          "executable": false,
+          "differing_bytes": 10990,
+          "differing_outside_import_slots": 10990,
+          "first_difference_outside_import_slots": "0xc3001"
+        }
+      ],
+      "import_slots": 40,
+      "import_slots_filled_by_stub_with_same_function": 40,
+      "functions_resolved_by_stub": 40,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/DDraw.dll",
+      "header": "rebuilt",
+      "stub_error": null,
+      "stub_calls": {
+        "GetProcAddress": 192,
+        "LoadLibraryA": 6,
+        "VirtualProtect": 2
+      },
+      "reached_original_entry": true,
+      "original_entry_rva": "0x61154",
+      "image_base_equal": true,
+      "sections": [
+        {
+          "name": ".text",
+          "rva": "0x1000",
+          "compared_bytes": 397224,
+          "executable": true,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rdata",
+          "rva": "0x62000",
+          "compared_bytes": 27554,
+          "executable": false,
+          "differing_bytes": 4119,
+          "differing_outside_import_slots": 3354,
+          "first_difference_outside_import_slots": "0x675e4"
+        },
+        {
+          "name": ".data",
+          "rva": "0x69000",
+          "compared_bytes": 12800,
+          "executable": false,
+          "differing_bytes": 0,
+          "differing_outside_import_slots": 0,
+          "first_difference_outside_import_slots": null
+        },
+        {
+          "name": ".rsrc",
+          "rva": "0x71000",
+          "compared_bytes": 457720,
+          "executable": false,
+          "differing_bytes": 4787,
+          "differing_outside_import_slots": 4787,
+          "first_difference_outside_import_slots": "0x7100c"
+        },
+        {
+          "name": ".reloc",
+          "rva": "0xe1000",
+          "compared_bytes": 11384,
+          "executable": false,
+          "differing_bytes": 10745,
+          "differing_outside_import_slots": 10745,
+          "first_difference_outside_import_slots": "0xe1001"
+        }
+      ],
+      "import_slots": 192,
+      "import_slots_filled_by_stub_with_same_function": 192,
+      "functions_resolved_by_stub": 192,
+      "passed": true
+    }
+  ]
+}

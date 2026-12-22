@@ -1,23 +1,29 @@
 /*
  * FUN_14000e690 at 14000e690
- * int __fastcall FUN_14000e690(longlong param_1, int param_2)
- * Address ranges: 14000e690-14000e6c0
+ * ulonglong __fastcall FUN_14000e690(longlong param_1, int param_2, LPARAM param_3, LPARAM param_4)
+ * Address ranges: 14000e690-14000e71c
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_14000e690(longlong param_1,int param_2)
+ulonglong FUN_14000e690(longlong param_1,int param_2,LPARAM param_3,LPARAM param_4)
 
 {
-  int iVar1;
-  HWND hWnd;
-  LRESULT LVar2;
+  HWND pHVar1;
+  ulonglong uVar2;
+  LRESULT LVar3;
+  ulonglong uVar4;
   
-  hWnd = GetDlgItem(*(HWND *)(param_1 + 0x18),param_2);
-  LVar2 = SendMessageA(hWnd,0x147,0,0);
-  iVar1 = (int)LVar2;
-  if ((int)LVar2 == -1) {
-    iVar1 = -1;
+  pHVar1 = GetDlgItem(*(HWND *)(param_1 + 0x18),param_2);
+  uVar2 = SendMessageA(pHVar1,0x143,0,param_3);
+  if (1 < (int)uVar2 + 2U) {
+    pHVar1 = GetDlgItem(*(HWND *)(param_1 + 0x18),param_2);
+    LVar3 = SendMessageW(pHVar1,0x151,(longlong)(int)uVar2,param_4);
+    uVar4 = 0xffffffff;
+    if (LVar3 != -1) {
+      uVar4 = uVar2 & 0xffffffff;
+    }
+    return uVar4;
   }
-  return iVar1;
+  return 0xffffffff;
 }
 

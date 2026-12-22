@@ -1,0 +1,16 @@
+/*
+ * FUN_10050485 at 10050485
+ * ulonglong __cdecl FUN_10050485(byte * param_1, undefined4 * param_2, uint param_3)
+ * Address ranges: 10050485-1005049c
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+ulonglong __cdecl FUN_10050485(byte *param_1,undefined4 *param_2,uint param_3)
+
+{
+  ulonglong uVar1;
+  
+  uVar1 = FUN_100506b4(param_1,param_2,param_3,0);
+  return uVar1;
+}
+

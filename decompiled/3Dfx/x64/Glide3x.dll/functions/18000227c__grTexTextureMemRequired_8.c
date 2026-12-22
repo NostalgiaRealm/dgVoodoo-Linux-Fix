@@ -1,0 +1,19 @@
+/*
+ * _grTexTextureMemRequired@8 at 18000227c
+ * uint __fastcall _grTexTextureMemRequired@8(uint param_1, int * param_2)
+ * Address ranges: 18000227c-1800022a7
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+uint _grTexTextureMemRequired_8(uint param_1,int *param_2)
+
+{
+  int iVar1;
+  
+                    /* 0x227c  89  _grTexTextureMemRequired@8
+                       0x227c  189  grTexTextureMemRequired */
+  FUN_1800067fc();
+  iVar1 = FUN_18000576c(param_1,*param_2,param_2[1],param_2[2],param_2[3]);
+  return iVar1 + 7U & 0xfffffff8;
+}
+

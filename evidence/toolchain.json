@@ -1,11 +1,11 @@
 {
   "python_analysis_scripts": "3.12.13",
-  "python_ghidra_driver": "3.15.2",
+  "python_ghidra_driver": "3.15.3",
   "pefile": "2024.8.26",
   "capstone": "5.0.7",
   "unicorn": "2.1.4",
   "java": "openjdk version \"25.0.5.1\" 2026-11-17\nOpenJDK Runtime Environment (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2)\nOpenJDK 64-Bit Server VM (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2, mixed mode, sharing)\n",
-  "upx": "upx 5.3.0",
+  "upx": "upx 5.3.1",
   "ghidra": "Ghidra 12.1.4",
   "ghidra_release_url": "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.1.4_build",
   "ghidra_assets": [
@@ -16,7 +16,7 @@
     }
   ],
   "wine_fix_validation": {
-    "wine": "wine-11.22 (Staging)",
-    "probe_compiler": "zig cc 0.17.1 (targets x86-windows-gnu and x86_64-windows-gnu)"
+    "wine": "wine-11.23 (Staging)",
+    "probe_compiler": "zig cc 0.17.1 (targets x86-windows-gnu and x86_64-windows-gnu); the probe executables built for the 2.87.6 validation were reused unchanged"
   }
 }

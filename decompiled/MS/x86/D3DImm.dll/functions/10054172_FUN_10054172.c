@@ -1,0 +1,26 @@
+/*
+ * FUN_10054172 at 10054172
+ * undefined __thiscall FUN_10054172(void * this, int param_1)
+ * Address ranges: 10054172-100541a6
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __thiscall FUN_10054172(void *this,int param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  
+  uVar2 = *(uint *)((int)this + 8);
+  while (uVar2 != 0) {
+    uVar1 = uVar2 - 1;
+    iVar3 = uVar2 * 0x20;
+    uVar2 = uVar1;
+    if (*(int *)(*(int *)this + -0x18 + iVar3) == param_1) {
+      FUN_100545c7(this,uVar1);
+    }
+  }
+  return;
+}
+

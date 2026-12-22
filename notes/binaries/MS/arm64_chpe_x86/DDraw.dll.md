@@ -5,9 +5,9 @@ DirectDraw API front door. Useful roots are `DirectDrawCreate`, `DirectDrawCreat
 ## Identity
 
 - Machine/format: CHPE x86/ARM64 hybrid, PE32.
-- Preferred image base: `0x10000000`; entry RVA: `0x91830`.
-- Supplied SHA-256: `a6ff78de7ae83d94a5ce27eed4e911560ec764a3032fd4e98cab7641fc1ab571`.
-- Prepared SHA-256: `a6ff78de7ae83d94a5ce27eed4e911560ec764a3032fd4e98cab7641fc1ab571`.
+- Preferred image base: `0x10000000`; entry RVA: `0x9ef40`.
+- Supplied SHA-256: `eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04`.
+- Prepared SHA-256: `eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../../../inventory/metadata/MS/arm64_chpe_x86/DDraw.dll.json).
 
@@ -17,8 +17,8 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [arm64](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/full_decompilation.c) | 2,861 | 2,861 | 0 | 28 | 33,684 |
-| [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/full_decompilation.c) | 17 | 17 | 0 | 0 | 837 |
+| [arm64](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/full_decompilation.c) | 2,824 | 2,824 | 0 | 0 | 36,992 |
+| [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/full_decompilation.c) | 24 | 24 | 0 | 0 | 897 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
 
@@ -42,7 +42,7 @@ These changes were already present in the input. This run decompiles that fixed 
 
 | Predicate RVA | Patched instruction RVA | Expected bytes | Decompiled entry |
 |---|---|---|---|
-| `0x71970` | `0x719e4` | `00008052` | [arm64](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10071970_FUN_10071970.c) |
+| `0x7beb0` | `0x7bf24` | `00008052` | [arm64](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/1007beb0_FUN_1007beb0.c) |
 
 ## Export map
 
@@ -50,18 +50,25 @@ This table preserves the original PE export names and aliases. Links use the fun
 
 | Ordinal | Export | RVA | Function/view |
 |---:|---|---|---|
-| 1 | `AcquireDDThreadLock` | `0xae000` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae000_AcquireDDThreadLock.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10040270_AcquireDDThreadLock_native.c) |
-| 2 | `CompleteCreateSysmemSurface` | `0xae010` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae010_CompleteCreateSysmemSurface.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10040460_CompleteCreateSysmemSurface_native.c) |
-| 3 | `D3DParseUnknownCommand` | `0xae020` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae020_D3DParseUnknownCommand.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/100404e0_D3DParseUnknownCommand_native.c) |
-| 4 | `DDInternalLock` | `0xae030` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae030_DDInternalLock.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10040350_DDInternalLock_native.c) |
-| 5 | `DDInternalUnlock` | `0xae040` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae040_DDInternalUnlock.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/100403e0_DDInternalUnlock_native.c) |
-| 6 | `DirectDrawCreate` | `0xae050` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae050_DirectDrawCreate.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/1003fa80_DirectDrawCreate_native.c) |
-| 7 | `DirectDrawCreateClipper` | `0xae060` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae060_DirectDrawCreateClipper.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/1003fbd0_DirectDrawCreateClipper_native.c) |
-| 8 | `DirectDrawCreateEx` | `0xae070` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae070_DirectDrawCreateEx.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/1003fb10_DirectDrawCreateEx_native.c) |
-| 9 | `DirectDrawEnumerateA` | `0xae080` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae080_DirectDrawEnumerateA.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/1003fd70_DirectDrawEnumerateA_native.c) |
-| 10 | `DirectDrawEnumerateExA` | `0xae090` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae090_DirectDrawEnumerateExA.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/1003fef0_DirectDrawEnumerateExA_native.c) |
-| 11 | `DirectDrawEnumerateExW` | `0xae0a0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae0a0_DirectDrawEnumerateExW.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/100401d0_DirectDrawEnumerateExW_native.c) |
-| 12 | `DirectDrawEnumerateW` | `0xae0b0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae0b0_DirectDrawEnumerateW.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10040150_DirectDrawEnumerateW_native.c) |
-| 13 | `DllCanUnloadNow` | `0xae0c0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae0c0_DllCanUnloadNow.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/100407e0_DllCanUnloadNow_native.c) |
-| 14 | `DllGetClassObject` | `0xae0d0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae0d0_DllGetClassObject.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10040570_DllGetClassObject_native.c) |
-| 15 | `ReleaseDDThreadLock` | `0xae0e0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100ae0e0_ReleaseDDThreadLock.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/100402e0_ReleaseDDThreadLock_native.c) |
+| 1 | `AcquireDDThreadLock` | `0xbc000` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc000_AcquireDDThreadLock.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046c60_AcquireDDThreadLock_native.c) |
+| 2 | `CompleteCreateSysmemSurface` | `0xbc010` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc010_CompleteCreateSysmemSurface.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046e50_CompleteCreateSysmemSurface_native.c) |
+| 3 | `D3DParseUnknownCommand` | `0xbc020` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc020_D3DParseUnknownCommand.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046ed0_D3DParseUnknownCommand_native.c) |
+| 4 | `DDGetAttachedSurfaceLcl` | `0xbc030` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc030_DDGetAttachedSurfaceLcl.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046fe0_DDGetAttachedSurfaceLcl_native.c) |
+| 5 | `DDInternalLock` | `0xbc040` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc040_DDInternalLock.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046d40_DDInternalLock_native.c) |
+| 6 | `DDInternalUnlock` | `0xbc050` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc050_DDInternalUnlock.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046dd0_DDInternalUnlock_native.c) |
+| 7 | `DSoundHelp` | `0xbc060` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc060_DSoundHelp.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10047070_DSoundHelp_native.c) |
+| 8 | `DirectDrawCreate` | `0xbc070` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc070_DirectDrawCreate.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10045c40_DirectDrawCreate_native.c) |
+| 9 | `DirectDrawCreateClipper` | `0xbc080` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc080_DirectDrawCreateClipper.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10045fc0_DirectDrawCreateClipper_native.c) |
+| 10 | `DirectDrawCreateEx` | `0xbc090` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc090_DirectDrawCreateEx.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10045df0_DirectDrawCreateEx_native.c) |
+| 11 | `DirectDrawEnumerateA` | `0xbc0a0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc0a0_DirectDrawEnumerateA.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046350_DirectDrawEnumerateA_native.c) |
+| 12 | `DirectDrawEnumerateExA` | `0xbc0b0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc0b0_DirectDrawEnumerateExA.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/100466e0_DirectDrawEnumerateExA_native.c) |
+| 13 | `DirectDrawEnumerateExW` | `0xbc0c0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc0c0_DirectDrawEnumerateExW.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046bc0_DirectDrawEnumerateExW_native.c) |
+| 14 | `DirectDrawEnumerateW` | `0xbc0d0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc0d0_DirectDrawEnumerateW.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046b40_DirectDrawEnumerateW_native.c) |
+| 15 | `DllCanUnloadNow` | `0xbc0e0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc0e0_DllCanUnloadNow.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/100476d0_DllCanUnloadNow_native.c) |
+| 16 | `DllGetClassObject` | `0xbc0f0` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc0f0_DllGetClassObject.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10047340_DllGetClassObject_native.c) |
+| 17 | `GetDDSurfaceLocal` | `0xbc100` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc100_GetDDSurfaceLocal.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10047100_GetDDSurfaceLocal_native.c) |
+| 18 | `GetOLEThunkData` | `0xbc110` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc110_GetOLEThunkData.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10047190_GetOLEThunkData_native.c) |
+| 19 | `GetSurfaceFromDC` | `0xbc120` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc120_GetSurfaceFromDC.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10047210_GetSurfaceFromDC_native.c) |
+| 20 | `RegisterSpecialCase` | `0xbc130` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc130_RegisterSpecialCase.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/100472a0_RegisterSpecialCase_native.c) |
+| 21 | `ReleaseDDThreadLock` | `0xbc140` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc140_ReleaseDDThreadLock.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046cd0_ReleaseDDThreadLock_native.c) |
+| 22 | `SetAppCompatData` | `0xbc150` | [x86](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.x86/functions/100bc150_SetAppCompatData.c), [arm64 bridge target](../../../../decompiled/MS__arm64_chpe_x86__DDraw.dll.arm64/functions/10046f60_SetAppCompatData_native.c) |

@@ -1,17 +1,15 @@
 /*
  * FUN_1004005c at 1004005c
- * undefined4 * __thiscall FUN_1004005c(void * this, byte param_1)
- * Address ranges: 1004005c-1004007d
+ * undefined __cdecl FUN_1004005c(int * param_1)
+ * Address ranges: 1004005c-100400b8
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 * __thiscall FUN_1004005c(void *this,byte param_1)
+void __cdecl FUN_1004005c(int *param_1)
 
 {
-  FUN_1004007e(this);
-  if ((param_1 & 1) != 0) {
-    FUN_100ad7ec(this);
-  }
-  return this;
+  FUN_1003ab96((void *)param_1[1],param_1[2],(undefined4 *)param_1[3],param_1[4],*param_1,param_1[5]
+               ,0,param_1[6],(char)param_1[7],*(byte *)(param_1 + 8),(char)param_1[9]);
+  return;
 }
 

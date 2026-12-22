@@ -1,0 +1,24 @@
+/*
+ * FUN_1007e9f0 at 1007e9f0
+ * undefined FUN_1007e9f0(void)
+ * Address ranges: 1007e9f0-1007ea4b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_1007e9f0(int param_1,uint param_2,uint param_3)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  
+  if (param_2 != 0) {
+    uVar2 = param_2 >> 0x12 & 3;
+    pbVar1 = (byte *)(*(int *)(param_1 + 0x30) + (param_2 & 0xff));
+    *pbVar1 = *pbVar1 & ((byte)((1 << (ulonglong)(param_2 >> 0x14 & 7)) + 0xff << (ulonglong)uVar2)
+                        ^ 0xff);
+    pbVar1 = (byte *)(*(int *)(param_1 + 0x30) + (param_2 & 0xff));
+    *pbVar1 = (byte)((1 << (ulonglong)(param_3 & 0x1f)) + 0xff << (ulonglong)uVar2) | *pbVar1;
+  }
+  return;
+}
+

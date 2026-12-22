@@ -1,27 +1,27 @@
 [
   {
-    "va": "0x180226000",
-    "name": "range_start_180226000",
+    "va": "0x18021f000",
+    "name": "range_start_18021f000",
     "sources": [
       "code_map_range_start"
     ]
   },
   {
-    "va": "0x1802260b0",
-    "name": "FUN_1802260b0",
+    "va": "0x18021f0b0",
+    "name": "FUN_18021f0b0",
     "sources": [
       "extra_x64_pdata"
     ]
   },
   {
-    "va": "0x1802260d0",
-    "name": "FUN_1802260d0",
+    "va": "0x18021f0d0",
+    "name": "FUN_18021f0d0",
     "sources": [
       "extra_x64_pdata"
     ]
   },
   {
-    "va": "0x180227000",
+    "va": "0x180220000",
     "name": "D3DPERF_BeginEvent",
     "sources": [
       "export_ordinal_1",
@@ -30,7 +30,7 @@
     ]
   },
   {
-    "va": "0x180227010",
+    "va": "0x180220010",
     "name": "D3DPERF_EndEvent",
     "sources": [
       "export_ordinal_2",
@@ -39,7 +39,7 @@
     ]
   },
   {
-    "va": "0x180227020",
+    "va": "0x180220020",
     "name": "D3DPERF_GetStatus",
     "sources": [
       "export_ordinal_3",
@@ -48,7 +48,7 @@
     ]
   },
   {
-    "va": "0x180227030",
+    "va": "0x180220030",
     "name": "D3DPERF_QueryRepeatFrame",
     "sources": [
       "export_ordinal_4",
@@ -57,7 +57,7 @@
     ]
   },
   {
-    "va": "0x180227040",
+    "va": "0x180220040",
     "name": "D3DPERF_SetMarker",
     "sources": [
       "export_ordinal_5",
@@ -66,7 +66,7 @@
     ]
   },
   {
-    "va": "0x180227050",
+    "va": "0x180220050",
     "name": "D3DPERF_SetOptions",
     "sources": [
       "export_ordinal_6",
@@ -75,7 +75,7 @@
     ]
   },
   {
-    "va": "0x180227060",
+    "va": "0x180220060",
     "name": "D3DPERF_SetRegion",
     "sources": [
       "export_ordinal_7",
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "va": "0x180227070",
+    "va": "0x180220070",
     "name": "DebugSetMute",
     "sources": [
       "export_ordinal_8",
@@ -93,7 +93,7 @@
     ]
   },
   {
-    "va": "0x180227080",
+    "va": "0x180220080",
     "name": "Direct3DCreate9",
     "sources": [
       "export_ordinal_9",
@@ -102,7 +102,7 @@
     ]
   },
   {
-    "va": "0x180227090",
+    "va": "0x180220090",
     "name": "Direct3DCreate9Ex",
     "sources": [
       "export_ordinal_10",
@@ -111,7 +111,7 @@
     ]
   },
   {
-    "va": "0x1802270a0",
+    "va": "0x1802200a0",
     "name": "Direct3DShaderValidatorCreate9",
     "sources": [
       "export_ordinal_11",
@@ -120,7 +120,7 @@
     ]
   },
   {
-    "va": "0x1802270b0",
+    "va": "0x1802200b0",
     "name": "entry",
     "sources": [
       "pe_entrypoint",

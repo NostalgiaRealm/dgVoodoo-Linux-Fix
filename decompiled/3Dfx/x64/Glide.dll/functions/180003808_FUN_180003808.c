@@ -9,11 +9,11 @@ undefined8 FUN_180003808(undefined8 param_1,ulonglong param_2,undefined8 param_3
 
 {
   if ((int)param_2 == 0) {
-    FUN_180005bc4(param_1,param_2,param_3,param_4);
+    FUN_1800059c8(param_1,param_2,param_3,param_4);
   }
   else if ((int)param_2 == 1) {
-    DAT_18006c870 = param_1;
-    DAT_18006c878 = param_1;
+    DAT_18006b870 = param_1;
+    DAT_18006b878 = param_1;
   }
   return 1;
 }

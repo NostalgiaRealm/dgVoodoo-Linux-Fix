@@ -5,9 +5,9 @@ Small public interface: `GetD3DInterface` and `GetD3DVersion`. Follow these two 
 ## Identity
 
 - Machine/format: x86, PE32.
-- Preferred image base: `0x10000000`; entry RVA: `0x5c96e`.
-- Supplied SHA-256: `85aa1d15d6880dbe927458f6a045a631264ba128528010b7296ec5c3a640e0ac`.
-- Prepared SHA-256: `08747c477392965a38a96e0a16bdd86b081b505278307c9f1da673a103fd72d3`.
+- Preferred image base: `0x10000000`; entry RVA: `0x5cbde`.
+- Supplied SHA-256: `930e9061f3a476b9a7b33ed80df44ae8a9a9a712d05a3e3e2f07a4b22e9c8b74`.
+- Prepared SHA-256: `707b9d9f57ab0afaad5166fcdaf78449e2e6981f628fd8659400602a4a942c44`.
 - Packing result: unpacked (erased header restored).
 - [Full PE metadata](../../../../inventory/metadata/MS/x86/D3DImm.dll.json).
 
@@ -17,7 +17,7 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [x86](../../../../decompiled/MS/x86/D3DImm.dll/full_decompilation.c) | 1,394 | 1,394 | 0 | 493 | 3,489 |
+| [x86](../../../../decompiled/MS/x86/D3DImm.dll/full_decompilation.c) | 1,392 | 1,392 | 0 | 491 | 3,412 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
 
@@ -37,5 +37,5 @@ This table preserves the original PE export names and aliases. Links use the fun
 
 | Ordinal | Export | RVA | Function/view |
 |---:|---|---|---|
-| 1 | `GetD3DInterface` | `0x3c74a` | [x86](../../../../decompiled/MS/x86/D3DImm.dll/functions/1003c74a_GetD3DInterface.c) |
-| 2 | `GetD3DVersion` | `0x3c744` | [x86](../../../../decompiled/MS/x86/D3DImm.dll/functions/1003c744_GetD3DVersion.c) |
+| 1 | `GetD3DInterface` | `0x3c86a` | [x86](../../../../decompiled/MS/x86/D3DImm.dll/functions/1003c86a_GetD3DInterface.c) |
+| 2 | `GetD3DVersion` | `0x3c864` | [x86](../../../../decompiled/MS/x86/D3DImm.dll/functions/1003c864_GetD3DVersion.c) |

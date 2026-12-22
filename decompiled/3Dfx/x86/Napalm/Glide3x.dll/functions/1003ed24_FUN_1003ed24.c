@@ -1,40 +1,45 @@
 /*
  * FUN_1003ed24 at 1003ed24
- * undefined4 * __fastcall FUN_1003ed24(undefined4 param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4, undefined4 param_5)
- * Address ranges: 1003ed24-1003ed88
+ * undefined4 __thiscall FUN_1003ed24(void * this, undefined4 * param_1)
+ * Address ranges: 1003ed24-1003ed92
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 * __fastcall
-FUN_1003ed24(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
-            undefined4 param_5)
+undefined4 __thiscall FUN_1003ed24(void *this,undefined4 *param_1)
 
 {
-  undefined4 *this;
-  int iVar1;
+  undefined4 in_EAX;
+  SIZE_T SVar1;
   undefined4 *puVar2;
+  int iVar3;
+  uint uVar4;
   
-  this = (undefined4 *)FUN_1005594f(0x78);
-  if (this == (undefined4 *)0x0) {
-    this = (undefined4 *)0x0;
-  }
-  else {
-    FUN_100401ca(this,param_1,param_2,param_4);
-    this[0x10] = param_3;
-    this[0x11] = param_5;
-    this[0x12] = 0;
-    this[0x13] = 0;
-    this[0x14] = 0;
-    this[0x15] = 0;
-    this[0x16] = 0xffffffff;
-    puVar2 = this + 0x18;
-    for (iVar1 = 6; iVar1 != 0; iVar1 = iVar1 + -1) {
-      *puVar2 = 0;
-      puVar2 = puVar2 + 1;
+  iVar3 = *(int *)((int)this + 8);
+  if (*(int *)((int)this + 4) == iVar3) {
+    uVar4 = 0x10;
+    if (iVar3 != 0) {
+      uVar4 = iVar3 * 2;
     }
-    *this = &PTR__scalar_deleting_destructor__1005a77c;
-    this[0xe] = &PTR_LAB_1005a7b8;
+    SVar1 = (SIZE_T)((ulonglong)uVar4 * 0x74);
+    if ((int)((ulonglong)uVar4 * 0x74 >> 0x20) != 0) {
+      SVar1 = 0xffffffff;
+    }
+    puVar2 = (undefined4 *)FUN_10056103(SVar1);
+    if (puVar2 == (undefined4 *)0x0) {
+      return 0;
+    }
+    FUN_10056b30(puVar2,*(undefined4 **)this,*(int *)((int)this + 8) * 0x74);
+    in_EAX = thunk_FUN_100560e6(*(LPVOID *)this);
+    *(undefined4 **)this = puVar2;
+    *(uint *)((int)this + 8) = uVar4;
   }
-  return this;
+  puVar2 = (undefined4 *)(*(int *)((int)this + 4) * 0x74 + *(int *)this);
+  for (iVar3 = 0x1d; iVar3 != 0; iVar3 = iVar3 + -1) {
+    *puVar2 = *param_1;
+    param_1 = param_1 + 1;
+    puVar2 = puVar2 + 1;
+  }
+  *(int *)((int)this + 4) = *(int *)((int)this + 4) + 1;
+  return CONCAT31((int3)((uint)in_EAX >> 8),1);
 }
 

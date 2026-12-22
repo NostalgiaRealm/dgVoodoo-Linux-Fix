@@ -1,6 +1,6 @@
 address	name
-1007a815	DebugSetMute
-1007a806	Direct3DCreate8
-1007a834	ValidatePixelShader
-1007a84e	ValidateVertexShader
-100add7d	entry
+1007ac9e	DebugSetMute
+1007ac8f	Direct3DCreate8
+1007acbd	ValidatePixelShader
+1007acd7	ValidateVertexShader
+100ae8be	entry

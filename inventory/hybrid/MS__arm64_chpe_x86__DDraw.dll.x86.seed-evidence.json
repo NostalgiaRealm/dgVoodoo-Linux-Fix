@@ -1,20 +1,20 @@
 [
   {
-    "va": "0x100ab000",
-    "name": "range_start_100ab000",
+    "va": "0x100b8000",
+    "name": "range_start_100b8000",
     "sources": [
       "code_map_range_start"
     ]
   },
   {
-    "va": "0x100ab320",
-    "name": "FUN_100ab320",
+    "va": "0x100b8340",
+    "name": "FUN_100b8340",
     "sources": [
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae000",
+    "va": "0x100bc000",
     "name": "AcquireDDThreadLock",
     "sources": [
       "export_ordinal_1",
@@ -23,7 +23,7 @@
     ]
   },
   {
-    "va": "0x100ae010",
+    "va": "0x100bc010",
     "name": "CompleteCreateSysmemSurface",
     "sources": [
       "export_ordinal_2",
@@ -31,7 +31,7 @@
     ]
   },
   {
-    "va": "0x100ae020",
+    "va": "0x100bc020",
     "name": "D3DParseUnknownCommand",
     "sources": [
       "export_ordinal_3",
@@ -39,98 +39,154 @@
     ]
   },
   {
-    "va": "0x100ae030",
-    "name": "DDInternalLock",
+    "va": "0x100bc030",
+    "name": "DDGetAttachedSurfaceLcl",
     "sources": [
       "export_ordinal_4",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae040",
-    "name": "DDInternalUnlock",
+    "va": "0x100bc040",
+    "name": "DDInternalLock",
     "sources": [
       "export_ordinal_5",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae050",
-    "name": "DirectDrawCreate",
+    "va": "0x100bc050",
+    "name": "DDInternalUnlock",
     "sources": [
       "export_ordinal_6",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae060",
-    "name": "DirectDrawCreateClipper",
+    "va": "0x100bc060",
+    "name": "DSoundHelp",
     "sources": [
       "export_ordinal_7",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae070",
-    "name": "DirectDrawCreateEx",
+    "va": "0x100bc070",
+    "name": "DirectDrawCreate",
     "sources": [
       "export_ordinal_8",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae080",
-    "name": "DirectDrawEnumerateA",
+    "va": "0x100bc080",
+    "name": "DirectDrawCreateClipper",
     "sources": [
       "export_ordinal_9",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae090",
-    "name": "DirectDrawEnumerateExA",
+    "va": "0x100bc090",
+    "name": "DirectDrawCreateEx",
     "sources": [
       "export_ordinal_10",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae0a0",
-    "name": "DirectDrawEnumerateExW",
+    "va": "0x100bc0a0",
+    "name": "DirectDrawEnumerateA",
     "sources": [
       "export_ordinal_11",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae0b0",
-    "name": "DirectDrawEnumerateW",
+    "va": "0x100bc0b0",
+    "name": "DirectDrawEnumerateExA",
     "sources": [
       "export_ordinal_12",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae0c0",
-    "name": "DllCanUnloadNow",
+    "va": "0x100bc0c0",
+    "name": "DirectDrawEnumerateExW",
     "sources": [
       "export_ordinal_13",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae0d0",
-    "name": "DllGetClassObject",
+    "va": "0x100bc0d0",
+    "name": "DirectDrawEnumerateW",
     "sources": [
       "export_ordinal_14",
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x100ae0e0",
-    "name": "ReleaseDDThreadLock",
+    "va": "0x100bc0e0",
+    "name": "DllCanUnloadNow",
     "sources": [
       "export_ordinal_15",
+      "guard_cf_function_table"
+    ]
+  },
+  {
+    "va": "0x100bc0f0",
+    "name": "DllGetClassObject",
+    "sources": [
+      "export_ordinal_16",
+      "guard_cf_function_table"
+    ]
+  },
+  {
+    "va": "0x100bc100",
+    "name": "GetDDSurfaceLocal",
+    "sources": [
+      "export_ordinal_17",
+      "guard_cf_function_table"
+    ]
+  },
+  {
+    "va": "0x100bc110",
+    "name": "GetOLEThunkData",
+    "sources": [
+      "export_ordinal_18",
+      "guard_cf_function_table"
+    ]
+  },
+  {
+    "va": "0x100bc120",
+    "name": "GetSurfaceFromDC",
+    "sources": [
+      "export_ordinal_19",
+      "guard_cf_function_table"
+    ]
+  },
+  {
+    "va": "0x100bc130",
+    "name": "RegisterSpecialCase",
+    "sources": [
+      "export_ordinal_20",
+      "guard_cf_function_table"
+    ]
+  },
+  {
+    "va": "0x100bc140",
+    "name": "ReleaseDDThreadLock",
+    "sources": [
+      "export_ordinal_21",
+      "guard_cf_function_table"
+    ]
+  },
+  {
+    "va": "0x100bc150",
+    "name": "SetAppCompatData",
+    "sources": [
+      "export_ordinal_22",
       "guard_cf_function_table"
     ]
   }

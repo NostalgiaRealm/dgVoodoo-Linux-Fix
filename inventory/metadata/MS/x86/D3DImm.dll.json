@@ -1,7 +1,7 @@
 {
   "path": "MS/x86/D3DImm.dll",
-  "source_sha256": "85aa1d15d6880dbe927458f6a045a631264ba128528010b7296ec5c3a640e0ac",
-  "prepared_sha256": "08747c477392965a38a96e0a16bdd86b081b505278307c9f1da673a103fd72d3",
+  "source_sha256": "930e9061f3a476b9a7b33ed80df44ae8a9a9a712d05a3e3e2f07a4b22e9c8b74",
+  "prepared_sha256": "707b9d9f57ab0afaad5166fcdaf78449e2e6981f628fd8659400602a4a942c44",
   "format": "PE32",
   "architecture": "x86",
   "machine": 332,
@@ -9,12 +9,12 @@
   "is_dll": true,
   "managed_cli": false,
   "image_base": 268435456,
-  "entry_point_rva": 379246,
-  "entry_point_va": 268814702,
+  "entry_point_rva": 379870,
+  "entry_point_va": 268815326,
   "size_of_image": 811008,
-  "pe_timestamp": 1793042389,
+  "pe_timestamp": 1797613360,
   "checksum_header": 0,
-  "checksum_calculated": 806774,
+  "checksum_calculated": 824260,
   "subsystem": 2,
   "characteristics": 8450,
   "dll_characteristics": 320,
@@ -24,30 +24,30 @@
       "name_hex": "2e74657874000000",
       "rva": 4096,
       "va": 268439552,
-      "virtual_size": 376898,
+      "virtual_size": 377522,
       "raw_offset": 1024,
-      "raw_size": 377344,
+      "raw_size": 377856,
       "characteristics": 1610612768,
       "readable": true,
       "writable": false,
       "executable": true,
-      "entropy": 6.607846,
-      "raw_sha256": "69dd294370508a19e17786b248949e06c0f787b4ff41f546901d107e430079a4"
+      "entropy": 6.613995,
+      "raw_sha256": "b943f39462417b763979ed4838d436e44463ea6056092b237f2722b94f8e4a22"
     },
     {
       "name": ".rdata",
       "name_hex": "2e72646174610000",
       "rva": 385024,
       "va": 268820480,
-      "virtual_size": 14680,
-      "raw_offset": 378368,
+      "virtual_size": 14664,
+      "raw_offset": 378880,
       "raw_size": 14848,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 4.375419,
-      "raw_sha256": "e202443299e1ec3b78e20ecdea960d9614219cdba50f3746b601094f2aa0d4bf"
+      "entropy": 4.402661,
+      "raw_sha256": "e0d060903ce1cf4c47c34afc0d6b79d24655233792ec8040d15ec35f7a14b003"
     },
     {
       "name": ".data",
@@ -55,14 +55,14 @@
       "rva": 401408,
       "va": 268836864,
       "virtual_size": 44048,
-      "raw_offset": 393216,
+      "raw_offset": 393728,
       "raw_size": 43008,
       "characteristics": 3221225536,
       "readable": true,
       "writable": true,
       "executable": false,
-      "entropy": 0.542753,
-      "raw_sha256": "f00d9afc2011c396114eb9b236a82ad977a6df47908f7a427a6d911664449328"
+      "entropy": 0.542823,
+      "raw_sha256": "dedab8d9e4c7bc05e9a772b197c15deae75fc60ebd215c9a1cc796658d8325d6"
     },
     {
       "name": ".rsrc",
@@ -70,29 +70,29 @@
       "rva": 446464,
       "va": 268881920,
       "virtual_size": 348352,
-      "raw_offset": 436224,
+      "raw_offset": 436736,
       "raw_size": 348672,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 3.092234,
-      "raw_sha256": "a76bc71bcd173aed17b4c146c7c62e50ccde31a8c1313911eddfd6cbc060c9f0"
+      "entropy": 3.091599,
+      "raw_sha256": "af3d2380c55a02ffd2647cbb4e1aefabb9e1cb0bb8018da4ee8d27ba7db66b94"
     },
     {
       "name": ".reloc",
       "name_hex": "2e72656c6f630000",
       "rva": 798720,
       "va": 269234176,
-      "virtual_size": 11596,
-      "raw_offset": 784896,
+      "virtual_size": 11652,
+      "raw_offset": 785408,
       "raw_size": 11776,
       "characteristics": 1107296320,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 6.688429,
-      "raw_sha256": "540d7d4838dbc5ce874e037297ff1680c0775d312bbca63d4fa242b2f93f2ea4"
+      "entropy": 6.710137,
+      "raw_sha256": "7367997709e24e589af35cd3775e8bc7f9095a343692cd042772a42e952b003f"
     }
   ],
   "imports": [
@@ -352,15 +352,15 @@
     {
       "name": "GetD3DInterface",
       "ordinal": 1,
-      "rva": 247626,
-      "va": 268683082,
+      "rva": 247914,
+      "va": 268683370,
       "forwarder": null
     },
     {
       "name": "GetD3DVersion",
       "ordinal": 2,
-      "rva": 247620,
-      "va": 268683076,
+      "rva": 247908,
+      "va": 268683364,
       "forwarder": null
     }
   ],
@@ -369,12 +369,12 @@
   "data_directories": [
     {
       "name": "IMAGE_DIRECTORY_ENTRY_EXPORT",
-      "rva": 398128,
+      "rva": 398112,
       "size": 104
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_IMPORT",
-      "rva": 398716,
+      "rva": 398700,
       "size": 60
     },
     {
@@ -395,11 +395,11 @@
     {
       "name": "IMAGE_DIRECTORY_ENTRY_BASERELOC",
       "rva": 798720,
-      "size": 11596
+      "size": 11652
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_DEBUG",
-      "rva": 398016,
+      "rva": 398000,
       "size": 112
     },
     {
@@ -489,12 +489,12 @@
     "is_dll": true,
     "managed_cli": false,
     "image_base": 268435456,
-    "entry_point_rva": 821536,
-    "entry_point_va": 269256992,
+    "entry_point_rva": 822384,
+    "entry_point_va": 269257840,
     "size_of_image": 827392,
-    "pe_timestamp": 1793042389,
+    "pe_timestamp": 1797613360,
     "checksum_header": 0,
-    "checksum_calculated": 244433,
+    "checksum_calculated": 243228,
     "subsystem": 2,
     "characteristics": 8450,
     "dll_characteristics": 320,
@@ -521,13 +521,13 @@
         "va": 269053952,
         "virtual_size": 204800,
         "raw_offset": 1024,
-        "raw_size": 203776,
+        "raw_size": 204800,
         "characteristics": 3758096448,
         "readable": true,
         "writable": true,
         "executable": true,
-        "entropy": 7.90354,
-        "raw_sha256": "69627613025208fe5a291e4b4d93b97ec7278bcf24e9e47af636b43dcbad216f"
+        "entropy": 7.901949,
+        "raw_sha256": "dd12edca8edcedae22bfcd3dc5feb40e0b13ce07931769bfaa50e502dcbb3ad8"
       },
       {
         "name": ".rsrc",
@@ -535,14 +535,14 @@
         "rva": 823296,
         "va": 269258752,
         "virtual_size": 4096,
-        "raw_offset": 204800,
+        "raw_offset": 205824,
         "raw_size": 3584,
         "characteristics": 3221225536,
         "readable": true,
         "writable": true,
         "executable": false,
-        "entropy": 3.544925,
-        "raw_sha256": "7195e45a87ec147218f7851406ddc0d3c1f9a1fbe57efa34d771f06e98ff27f8"
+        "entropy": 3.542235,
+        "raw_sha256": "5417b4ac7e7e85cf98469f4d1f90071d6b882b9bc3d48eeaabf530f437ebe137"
       }
     ],
     "imports": [
@@ -586,15 +586,15 @@
       {
         "name": "GetD3DInterface",
         "ordinal": 1,
-        "rva": 247626,
-        "va": 268683082,
+        "rva": 247914,
+        "va": 268683370,
         "forwarder": null
       },
       {
         "name": "GetD3DVersion",
         "ordinal": 2,
-        "rva": 247620,
-        "va": 268683076,
+        "rva": 247908,
+        "va": 268683364,
         "forwarder": null
       }
     ],
@@ -689,7 +689,7 @@
       "Suspicious flags set for section 0. Both IMAGE_SCN_MEM_WRITE and IMAGE_SCN_MEM_EXECUTE are set. This might indicate a packed executable.",
       "Suspicious flags set for section 1. Both IMAGE_SCN_MEM_WRITE and IMAGE_SCN_MEM_EXECUTE are set. This might indicate a packed executable.",
       "Imported symbols contain entries typical of packed executables.",
-      "Resource size 0x3468d exceeds file size 0x32e00, overlapping resources found."
+      "Resource size 0x3468d exceeds file size 0x33200, overlapping resources found."
     ]
   }
 }

@@ -1,0 +1,26 @@
+/*
+ * FUN_180027d3c at 180027d3c
+ * undefined __cdecl FUN_180027d3c(longlong param_1, ulonglong param_2, uint param_3, uint param_4, uint param_5, uint param_6, uint param_7, uint param_8)
+ * Address ranges: 180027d3c-180027db7
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_180027d3c(longlong param_1,ulonglong param_2,uint param_3,uint param_4,uint param_5,
+                  uint param_6,uint param_7,uint param_8)
+
+{
+  longlong lVar1;
+  longlong in_stack_00000030;
+  int in_stack_00000038;
+  byte in_stack_00000040;
+  
+  lVar1 = param_1 + (param_2 & 0xffffffff) * 0x170;
+  FUN_1800258d0(param_1,lVar1 + 0x148,param_3,param_4,param_5,param_6,
+                *(char *)(*(longlong *)(*(longlong *)(param_1 + 0x140) + 0x31b0) +
+                          (ulonglong)*(uint *)(*(longlong *)(param_1 + 0x140) + 0x31b8) * 0x20 +
+                         0x6e8) != '\0' && in_stack_00000030 != 0);
+  FUN_180026130(param_1,lVar1 + 0x148,param_7,param_8,in_stack_00000030,in_stack_00000038,
+                in_stack_00000040);
+  return;
+}
+

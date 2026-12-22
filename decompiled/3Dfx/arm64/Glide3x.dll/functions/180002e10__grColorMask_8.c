@@ -13,9 +13,9 @@ void _grColorMask_8(int param_1,int param_2)
   
                     /* 0x2e10  16  _grColorMask@8
                        0x2e10  116  grColorMask */
-  lVar1 = FUN_180008d90();
+  lVar1 = FUN_180008d78();
   if (*(char *)(lVar1 + 100) != '\0') {
-    FUN_180064510((uint *)(lVar1 + 0x60));
+    FUN_180063ef0((uint *)(lVar1 + 0x60));
     plVar2 = *(longlong **)(lVar1 + 0x18);
     if ((param_1 != *(int *)((longlong)plVar2 + 299)) ||
        (param_2 != *(int *)((longlong)plVar2 + 0x12f))) {
@@ -23,7 +23,7 @@ void _grColorMask_8(int param_1,int param_2)
       *(int *)(*(longlong *)(lVar1 + 0x18) + 299) = param_1;
       *(int *)(*(longlong *)(lVar1 + 0x18) + 0x12f) = param_2;
     }
-    FUN_180064500((uint *)(lVar1 + 0x60));
+    FUN_180063ee0((uint *)(lVar1 + 0x60));
   }
   return;
 }

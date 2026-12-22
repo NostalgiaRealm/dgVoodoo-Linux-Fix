@@ -1,28 +1,14 @@
-2026-12-08 16:16:28 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:16:30 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:16:31 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-12-08 16:16:33 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-12-08 16:16:34 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-12-08 16:16:36 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-12-08 16:16:36 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-12-08 16:16:38 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-12-08 16:16:39 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-12-08 16:16:40 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-12-08 16:16:40 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-12-08 16:16:41 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-12-08 16:16:42 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-12-08 16:16:42 INFO  ExportAll.java> EXPORT COMPLETE: functions=1237 decompiled=1237 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/3Dfx/arm64/Glide.dll  
-2026-12-08 16:23:44 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:23:46 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:23:47 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-12-08 16:23:49 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-12-08 16:23:50 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-12-08 16:23:51 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-12-08 16:23:52 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-12-08 16:23:54 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-12-08 16:23:55 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-12-08 16:23:56 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-12-08 16:23:56 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-12-08 16:23:57 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-12-08 16:23:58 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-12-08 16:23:58 INFO  ExportAll.java> EXPORT COMPLETE: functions=1237 decompiled=1237 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/3Dfx/arm64/Glide.dll  
+2026-12-22 16:06:12 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:06:14 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:06:15 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:06:20 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:06:21 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:06:22 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:06:22 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:06:23 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:06:25 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:06:25 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:06:26 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:06:27 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:06:27 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:06:28 INFO  ExportAll.java> EXPORT COMPLETE: functions=1261 decompiled=1261 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/3Dfx/arm64/Glide.dll  

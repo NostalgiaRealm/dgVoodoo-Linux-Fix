@@ -1,27 +1,37 @@
 /*
  * FUN_14000f1e0 at 14000f1e0
- * undefined8 __fastcall FUN_14000f1e0(longlong param_1)
- * Address ranges: 14000f1e0-14000f25a
+ * undefined __fastcall FUN_14000f1e0(longlong param_1, int param_2)
+ * Address ranges: 14000f1e0-14000f276
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_14000f1e0(longlong param_1)
+void FUN_14000f1e0(longlong param_1,int param_2)
 
 {
-  if (*(longlong *)(param_1 + 0x18) == 0) {
-    if (*(LPCDLGTEMPLATEW *)(param_1 + 0x40) != (LPCDLGTEMPLATEW)0x0) {
-      CreateDialogIndirectParamW
-                ((HINSTANCE)0x0,*(LPCDLGTEMPLATEW *)(param_1 + 0x40),
-                 *(HWND *)(*(longlong *)(param_1 + 0x60) + 0x18),FUN_14000dc10,param_1);
-      return *(undefined8 *)(param_1 + 0x18);
-    }
-    if (*(uint *)(param_1 + 0x48) != 0) {
-      CreateDialogParamW(*(HINSTANCE *)(param_1 + 0x50),
-                         (LPCWSTR)(ulonglong)(*(uint *)(param_1 + 0x48) & 0xffff),
-                         *(HWND *)(*(longlong *)(param_1 + 0x60) + 0x18),FUN_14000dc10,param_1);
-      return *(undefined8 *)(param_1 + 0x18);
-    }
-  }
-  return *(undefined8 *)(param_1 + 0x18);
+  undefined4 local_58;
+  undefined4 local_54;
+  HWND local_50;
+  HWND local_48;
+  undefined8 local_40;
+  undefined8 local_38;
+  undefined8 local_30;
+  undefined8 local_28;
+  longlong local_20;
+  undefined8 local_18;
+  
+  local_50 = *(HWND *)(param_1 + 0x18);
+  local_48 = (HWND)0x0;
+  local_40 = 0;
+  local_38 = 0;
+  local_30 = 0;
+  local_20 = 0;
+  local_18 = 0;
+  local_58 = 0x48;
+  local_54 = 0x111;
+  local_28 = 0xffffffffffffffff;
+  local_48 = GetDlgItem(local_50,param_2);
+  local_20 = (longlong)param_2;
+  SendMessageW(*(HWND *)(param_1 + 0x20),0x432,0,(LPARAM)&local_58);
+  return;
 }
 

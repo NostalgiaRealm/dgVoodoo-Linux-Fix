@@ -1,0 +1,28 @@
+/*
+ * _guDrawTriangleWithClip@12 at 180003608
+ * undefined __fastcall _guDrawTriangleWithClip@12(undefined8 param_1, undefined8 param_2, undefined8 param_3)
+ * Address ranges: 180003608-180003648
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void _guDrawTriangleWithClip_12(undefined8 param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  undefined *puVar1;
+  
+                    /* 0x3608  114  _guDrawTriangleWithClip@12
+                       0x3608  275  guDrawTriangleWithClip */
+  puVar1 = FUN_180014d60();
+  if (puVar1[100] != '\0') {
+    LOCK();
+    *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;
+    UNLOCK();
+    (**(code **)(**(longlong **)(puVar1 + 0x18) + 0x208))
+              (*(longlong **)(puVar1 + 0x18),param_1,param_2,param_3,1);
+    LOCK();
+    *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + -1;
+    UNLOCK();
+  }
+  return;
+}
+

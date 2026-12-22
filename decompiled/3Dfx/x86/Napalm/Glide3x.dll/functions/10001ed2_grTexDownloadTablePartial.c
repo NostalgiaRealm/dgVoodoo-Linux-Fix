@@ -14,8 +14,8 @@ void grTexDownloadTablePartial(int param_1,undefined4 *param_2,int param_3,int p
   undefined *this;
   
                     /* 0x1ed2  101  _grTexDownloadTablePartial@16 */
-  this = FUN_10005454();
-  FUN_1000757c(this,param_1,param_2,param_3,param_4);
+  this = FUN_10005471();
+  FUN_1000756e(this,param_1,param_2,param_3,param_4);
   return;
 }
 

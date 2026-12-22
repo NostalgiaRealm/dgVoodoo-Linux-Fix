@@ -14,7 +14,7 @@ void FUN_1000271b(void)
   DAT_1006533c = 0x11cf259f;
   DAT_10065340 = 0xaa001aa3;
   DAT_10065344 = 0x5633b900;
-  FUN_1005cb8c((int *)&DAT_1006546e,0,0x162);
+  FUN_1005cdfc((int *)&DAT_1006546e,0,0x162);
   DAT_100655d0 = 0xa4665c60;
   DAT_100655d4 = 0x11cf2673;
   DAT_100655d8 = 0xaa001aa3;
@@ -96,7 +96,7 @@ void FUN_1000271b(void)
   _DAT_10065700 = 0x3f;
   _DAT_10065704 = 0;
   _DAT_100656f2 = _DAT_100656f0;
-  FUN_1005cb8c((int *)&DAT_10065706,0,0x162);
+  FUN_1005cdfc((int *)&DAT_10065706,0,0x162);
   DAT_10065868 = 0x84e63de0;
   DAT_1006586c = 0x11cf46aa;
   DAT_10065870 = 0x6f81;
@@ -178,7 +178,7 @@ void FUN_1000271b(void)
   DAT_1006599c = 1;
   DAT_1006599d = 1;
   _DAT_1006598a = _DAT_10065988;
-  FUN_1005cb8c((int *)&DAT_1006599e,0,0x162);
+  FUN_1005cdfc((int *)&DAT_1006599e,0,0x162);
   DAT_10065b00 = 0x881949a1;
   DAT_10065b04 = 0x11d0d6f3;
   DAT_10065b08 = 0xa000ab89;
@@ -260,7 +260,7 @@ void FUN_1000271b(void)
   _DAT_10065c30 = 0x3f;
   _DAT_10065c34 = 0;
   _DAT_10065c22 = _DAT_10065c20;
-  FUN_1005cb8c((int *)&DAT_10065c36,0,0x162);
+  FUN_1005cdfc((int *)&DAT_10065c36,0,0x162);
   _DAT_10065db8 = 1;
   _DAT_10065d98 = 0;
   _DAT_10065da0 = 0;
@@ -270,7 +270,7 @@ void FUN_1000271b(void)
   _DAT_10065dac = 0;
   _DAT_10065db0 = 0;
   _DAT_10065db4 = 0;
-  FUN_1005cb8c((int *)&DAT_10065dbc,0,0x274);
+  FUN_1005cdfc((int *)&DAT_10065dbc,0,0x274);
   _DAT_10066050 = 1;
   _DAT_10066030 = 0;
   _DAT_10066034 = 0;
@@ -280,7 +280,7 @@ void FUN_1000271b(void)
   _DAT_10066044 = 0;
   _DAT_10066048 = 0;
   _DAT_1006604c = 0;
-  FUN_1005cb8c((int *)&DAT_10066054,0,0x274);
+  FUN_1005cdfc((int *)&DAT_10066054,0,0x274);
   _DAT_100662c8 = 0;
   _DAT_100662cc = 0;
   _DAT_100662d0 = 0;
@@ -363,7 +363,7 @@ void FUN_1000271b(void)
   DAT_100663fc = 1;
   DAT_100663fd = 1;
   _DAT_100663ea = _DAT_100663e8;
-  FUN_1005cb8c((int *)&DAT_100663fe,0,0x162);
+  FUN_1005cdfc((int *)&DAT_100663fe,0,0x162);
   return;
 }
 

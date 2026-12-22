@@ -1,95 +1,190 @@
 /*
  * FUN_180058da8 at 180058da8
- * undefined __cdecl FUN_180058da8(longlong param_1)
- * Address ranges: 180058da8-180058f93
+ * undefined __cdecl FUN_180058da8(longlong param_1, int param_2, int param_3, ulonglong param_4)
+ * Address ranges: 180058da8-1800590b7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180058da8(longlong param_1)
+void FUN_180058da8(longlong param_1,int param_2,int param_3,ulonglong param_4)
 
 {
   longlong lVar1;
-  uint uVar2;
-  uint uVar3;
-  uint uVar4;
+  ulonglong *puVar2;
+  longlong lVar3;
+  undefined8 *puVar4;
   undefined8 *puVar5;
-  ulonglong uVar6;
-  ulonglong *puVar7;
-  longlong *plVar8;
-  undefined8 *puVar9;
-  undefined8 *puVar10;
-  undefined8 uVar11;
+  longlong lVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  code *pcVar10;
+  ulonglong uVar11;
+  uint uVar12;
+  uint uVar13;
+  longlong lVar14;
+  ulonglong uVar15;
+  ulonglong uVar16;
+  longlong lVar17;
+  undefined8 uVar18;
+  undefined8 uVar19;
+  undefined8 uVar20;
   
-  FUN_180059318(param_1,-1,0,(longlong *)0x0);
-  EnterCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x10));
-  uVar2 = *(uint *)(param_1 + 0x80);
-  uVar4 = uVar2;
-  do {
-    if (uVar4 == 0) {
-      if (*(int *)(param_1 + 0x68) != 0) {
-        uVar6 = 0;
-        if (*(int *)(param_1 + 0x68) == 0) {
-          puVar5 = (undefined8 *)&DAT_00000018;
-          puVar7 = (ulonglong *)&DAT_00000008;
-          puVar10 = (undefined8 *)&DAT_00000020;
-          puVar9 = (undefined8 *)&DAT_00000028;
-          goto LAB_180058f00;
-        }
-        do {
-          lVar1 = *(longlong *)(param_1 + 0x60) + uVar6 * 0x48;
-          puVar5 = (undefined8 *)(lVar1 + 0x20);
-          puVar7 = (ulonglong *)(lVar1 + 0x10);
-          puVar10 = (undefined8 *)(lVar1 + 0x28);
-          puVar9 = (undefined8 *)(lVar1 + 0x30);
-LAB_180058f00:
-          *(int *)(param_1 + 0x4c) = *(int *)(param_1 + 0x4c) - (int)*puVar5;
-          FUN_180046d98(*(longlong **)(param_1 + 0x38),*puVar7,1);
-          (**(code **)(*(longlong *)*puVar7 + 0x10))();
-          thunk_FUN_180060b48((LPVOID)*puVar10);
-          thunk_FUN_180060b48((LPVOID)*puVar9);
-          uVar2 = (int)uVar6 + 1;
-          uVar6 = (ulonglong)uVar2;
-        } while (uVar2 < *(uint *)(param_1 + 0x68));
+  uVar7 = *(uint *)(param_1 + 0x68);
+  uVar12 = 0;
+  if (uVar7 != 0) {
+    lVar14 = *(longlong *)(param_1 + 0x60);
+    lVar1 = lVar14 + 0x40;
+    uVar13 = uVar7;
+    do {
+      uVar8 = uVar13 + uVar12 >> 1;
+      uVar11 = (ulonglong)uVar8;
+      uVar16 = *(ulonglong *)(lVar14 + uVar11 * 0x48);
+      if (uVar16 <= param_4) {
+        if (param_4 <= uVar16) break;
+        uVar12 = uVar8 + 1;
+        uVar11 = (ulonglong)uVar12;
+        uVar8 = uVar13;
       }
-      thunk_FUN_180060b48(*(LPVOID *)(param_1 + 0x58));
-      *(undefined8 *)(param_1 + 0x58) = 0;
-      *(undefined8 *)(param_1 + 0x60) = 0;
-      *(undefined4 *)(param_1 + 0x68) = 0;
-      *(undefined4 *)(param_1 + 0x6c) = 0;
-      LeaveCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x10));
-      DeleteCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x10));
-      return;
+      uVar13 = uVar8;
+    } while (uVar13 != uVar12);
+    if ((uint)uVar11 != uVar7) {
+      lVar17 = uVar11 * 0x48;
+      lVar3 = lVar14 + lVar17;
+      if ((*(ulonglong *)(lVar14 + lVar17) == param_4) &&
+         (puVar2 = (ulonglong *)(lVar3 + 0x10), puVar2 != (ulonglong *)0x0)) {
+        uVar7 = *(uint *)(param_1 + 0x40);
+        uVar12 = (uVar7 + param_2) - 1 & -uVar7;
+        uVar13 = param_3 - (int)param_4;
+        if (uVar7 == 0) {
+                    /* WARNING: Does not return */
+          pcVar10 = (code *)SoftwareBreakpoint(0xf004,0x180058e58);
+          (*pcVar10)();
+        }
+        uVar8 = 0;
+        if (uVar7 != 0) {
+          uVar8 = (uVar13 + uVar12) / uVar7;
+        }
+        uVar9 = 0;
+        if (uVar7 != 0) {
+          uVar9 = uVar13 / uVar7;
+        }
+        lVar14 = *(longlong *)(lVar3 + 0x28);
+        lVar6 = *(longlong *)(lVar3 + 0x30);
+        if (uVar9 < uVar8) {
+          uVar11 = (ulonglong)uVar9;
+          do {
+            uVar16 = -1L << (uVar11 & 0x3f);
+            uVar7 = ((uint)uVar11 & 0xffffffc0) + 0x40;
+            if (uVar8 < uVar7) {
+              uVar16 = 0xffffffffffffffffU >> (0x40 - (ulonglong)uVar8 & 0x3f) & uVar16;
+            }
+            *(ulonglong *)(lVar14 + (uVar11 >> 6) * 8) =
+                 *(ulonglong *)(lVar14 + (uVar11 >> 6) * 8) & (uVar16 ^ 0xffffffffffffffff);
+            uVar11 = (ulonglong)uVar7;
+          } while (uVar7 < uVar8);
+        }
+        uVar11 = (ulonglong)uVar9 + 0x3f >> 6;
+        uVar7 = uVar8 >> 6;
+        if ((uint)uVar11 < uVar7) {
+          do {
+            uVar16 = -1L << (uVar11 & 0x3f);
+            uVar13 = ((uint)uVar11 & 0xffffffc0) + 0x40;
+            if (uVar7 < uVar13) {
+              uVar16 = 0xffffffffffffffffU >> (0x40 - (ulonglong)uVar7 & 0x3f) & uVar16;
+            }
+            *(ulonglong *)(lVar6 + (uVar11 >> 6) * 8) =
+                 *(ulonglong *)(lVar6 + (uVar11 >> 6) * 8) & (uVar16 ^ 0xffffffffffffffff);
+            uVar11 = (ulonglong)uVar13;
+          } while (uVar13 < uVar7);
+        }
+        uVar15 = *(ulonglong *)(lVar6 + (ulonglong)(uVar9 >> 0xc) * 8);
+        uVar16 = 1L << ((ulonglong)(uVar9 >> 6) & 0x3f);
+        uVar11 = uVar15 & (uVar16 ^ 0xffffffffffffffff);
+        if (*(longlong *)(lVar14 + (ulonglong)(uVar9 >> 6) * 8) == -1) {
+          uVar11 = uVar16 | uVar15;
+        }
+        *(ulonglong *)(lVar6 + (ulonglong)(uVar9 >> 0xc) * 8) = uVar11;
+        uVar13 = uVar7 - 1;
+        if ((uVar8 & 0x3f) != 0) {
+          uVar13 = uVar7;
+        }
+        uVar16 = *(ulonglong *)(lVar6 + (ulonglong)(uVar13 >> 6) * 8);
+        uVar15 = 1L << ((ulonglong)uVar13 & 0x3f);
+        uVar11 = uVar16 & (uVar15 ^ 0xffffffffffffffff);
+        if (*(longlong *)(lVar14 + (ulonglong)uVar13 * 8) == -1) {
+          uVar11 = uVar16 | uVar15;
+        }
+        *(ulonglong *)(lVar6 + (ulonglong)(uVar13 >> 6) * 8) = uVar11;
+        uVar7 = *(uint *)(param_1 + 0x40);
+        if (uVar7 == 0) {
+                    /* WARNING: Does not return */
+          pcVar10 = (code *)SoftwareBreakpoint(0xf004,0x180058f74);
+          (*pcVar10)();
+        }
+        uVar13 = 0;
+        if (uVar7 != 0) {
+          uVar13 = uVar12 / uVar7;
+        }
+        *(uint *)(lVar1 + lVar17) = *(int *)(lVar1 + lVar17) - uVar13;
+        *(uint *)(param_1 + 0x50) = *(int *)(param_1 + 0x50) - uVar12;
+        if (((*(int *)(lVar1 + lVar17) == 0) &&
+            ((ulonglong)*(uint *)(param_1 + 0x44) < *(ulonglong *)(lVar3 + 0x20))) &&
+           (*(int *)(param_1 + 0x48) == 0)) {
+          *(int *)(param_1 + 0x4c) = *(int *)(param_1 + 0x4c) - (int)*(ulonglong *)(lVar3 + 0x20);
+          FUN_180045128(*(longlong **)(param_1 + 0x38),*puVar2,1);
+          (**(code **)(*(longlong *)*puVar2 + 0x10))();
+          thunk_FUN_180060520(*(LPVOID *)(lVar3 + 0x28));
+          thunk_FUN_180060520(*(LPVOID *)(lVar3 + 0x30));
+          uVar7 = *(uint *)(param_1 + 0x68);
+          uVar12 = 0;
+          if (uVar7 != 0) {
+            uVar13 = uVar7;
+            do {
+              uVar8 = uVar13 + uVar12 >> 1;
+              uVar11 = (ulonglong)uVar8;
+              uVar16 = *(ulonglong *)(*(longlong *)(param_1 + 0x60) + uVar11 * 0x48);
+              if (uVar16 <= param_4) {
+                if (param_4 <= uVar16) break;
+                uVar12 = uVar8 + 1;
+                uVar11 = (ulonglong)uVar12;
+                uVar8 = uVar13;
+              }
+              uVar13 = uVar8;
+            } while (uVar13 != uVar12);
+            if (((uint)uVar11 != uVar7) &&
+               (*(ulonglong *)(*(longlong *)(param_1 + 0x60) + uVar11 * 0x48) == param_4)) {
+              uVar12 = (uint)uVar11 + 1;
+              if (uVar12 < uVar7) {
+                do {
+                  uVar11 = (ulonglong)uVar12;
+                  puVar4 = (undefined8 *)
+                           (*(longlong *)(param_1 + 0x60) + (ulonglong)(uVar12 - 1) * 0x48);
+                  uVar12 = uVar12 + 1;
+                  puVar5 = (undefined8 *)(*(longlong *)(param_1 + 0x60) + uVar11 * 0x48);
+                  uVar20 = *puVar5;
+                  uVar19 = puVar5[3];
+                  uVar18 = puVar5[2];
+                  puVar4[1] = puVar5[1];
+                  *puVar4 = uVar20;
+                  puVar4[3] = uVar19;
+                  puVar4[2] = uVar18;
+                  uVar20 = puVar5[4];
+                  uVar19 = puVar5[7];
+                  uVar18 = puVar5[6];
+                  puVar4[5] = puVar5[5];
+                  puVar4[4] = uVar20;
+                  puVar4[7] = uVar19;
+                  puVar4[6] = uVar18;
+                  puVar4[8] = puVar5[8];
+                } while (uVar12 < *(uint *)(param_1 + 0x68));
+              }
+              *(int *)(param_1 + 0x68) = *(int *)(param_1 + 0x68) + -1;
+            }
+          }
+        }
+      }
     }
-    uVar3 = uVar4 - 1;
-    if (uVar3 < uVar2) {
-      puVar5 = (undefined8 *)(*(longlong *)(param_1 + 0x78) + (ulonglong)uVar3 * 0x18 + 0x10);
-    }
-    else {
-      puVar5 = (undefined8 *)&DAT_00000008;
-    }
-    plVar8 = (longlong *)*puVar5;
-    for (uVar2 = *(uint *)(plVar8 + 2); uVar2 != 0xffffffff;
-        uVar2 = *(uint *)(*plVar8 + (ulonglong)uVar2 * 0x20 + 0x1c)) {
-      puVar5 = (undefined8 *)(*plVar8 + (ulonglong)uVar2 * 0x20);
-      if (*(int *)(puVar5 + 3) == 0) break;
-      FUN_180059008(param_1,*(int *)(puVar5 + 3),(int)*puVar5,puVar5[1]);
-    }
-    thunk_FUN_180060b48((LPVOID)*plVar8);
-    FUN_180060b48(plVar8);
-    while( true ) {
-      uVar2 = uVar4 + 1;
-      if (*(uint *)(param_1 + 0x80) <= uVar2) break;
-      puVar5 = (undefined8 *)(*(longlong *)(param_1 + 0x78) + (ulonglong)uVar4 * 0x18);
-      puVar10 = (undefined8 *)(*(longlong *)(param_1 + 0x78) + (ulonglong)uVar2 * 0x18);
-      uVar11 = *puVar10;
-      puVar5[1] = puVar10[1];
-      *puVar5 = uVar11;
-      puVar5[2] = puVar10[2];
-      uVar4 = uVar2;
-    }
-    uVar2 = *(uint *)(param_1 + 0x80) - 1;
-    *(uint *)(param_1 + 0x80) = uVar2;
-    uVar4 = uVar3;
-  } while( true );
+  }
+  return;
 }
 

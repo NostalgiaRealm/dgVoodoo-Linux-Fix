@@ -1,24 +1,29 @@
 /*
  * FUN_100972ef at 100972ef
- * undefined4 __stdcall FUN_100972ef(int param_1)
- * Address ranges: 100972ef-1009731c
+ * undefined4 __thiscall FUN_100972ef(void * this, int param_1, uint param_2)
+ * Address ranges: 100972ef-10097331
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_100972ef(int param_1)
+uint __thiscall FUN_100972ef(void *this,int param_1,uint param_2)
 
 {
-  uint3 uVar2;
-  int iVar1;
+  uint in_EAX;
+  uint extraout_EAX;
+  uint uVar1;
   
-  uVar2 = (uint3)((uint)param_1 >> 8);
-  if ((((param_1 == 0x1b) || (param_1 == 0x1c)) || (param_1 == 0x17)) ||
-     (((param_1 == 0x18 || (param_1 == 9)) || (param_1 == 0xb)))) {
-    iVar1 = CONCAT31(uVar2,1);
+  if (param_1 == 0) {
+    uVar1 = in_EAX & 0xffffff00;
   }
   else {
-    iVar1 = (uint)uVar2 << 8;
+    if (*(uint *)(param_1 + 0x20) < param_2) {
+      EnterCriticalSection((LPCRITICAL_SECTION)((int)this + 0x4a0));
+      (**(code **)(*(int *)this + 0x14))(param_1,param_2);
+      LeaveCriticalSection((LPCRITICAL_SECTION)((int)this + 0x4a0));
+      param_2 = extraout_EAX;
+    }
+    uVar1 = CONCAT31((int3)(param_2 >> 8),1);
   }
-  return iVar1;
+  return uVar1;
 }
 

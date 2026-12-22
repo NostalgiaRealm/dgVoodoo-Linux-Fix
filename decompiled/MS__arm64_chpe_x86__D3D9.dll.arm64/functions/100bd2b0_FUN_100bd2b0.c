@@ -5,10 +5,15 @@
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_100bd2b0(int param_1,int param_2,int param_3)
+undefined4 FUN_100bd2b0(int param_1)
 
 {
-  return *(undefined4 *)
-          (*(int *)(param_1 + -0x28) + (param_2 + *(int *)(param_1 + -0x94) * param_3) * 0x20 + 8);
+  int iVar1;
+  
+  iVar1 = 0x14;
+  if (*(char *)(param_1 + 0x151) != '\0') {
+    iVar1 = 0xdc;
+  }
+  return *(undefined4 *)(iVar1 + param_1);
 }
 

@@ -1,15 +1,20 @@
 /*
  * FUN_140016000 at 140016000
- * undefined4 __fastcall FUN_140016000(longlong param_1, ulonglong param_2, uint param_3)
- * Address ranges: 140016000-14001601d
+ * char __fastcall FUN_140016000(longlong param_1, LPCSTR param_2, undefined4 param_3)
+ * Address ranges: 140016000-14001604f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_140016000(longlong param_1,ulonglong param_2,uint param_3)
+char FUN_140016000(longlong param_1,LPCSTR param_2,undefined4 param_3)
 
 {
-  return *(undefined4 *)
-          (*(longlong *)(*(longlong *)(param_1 + 0x90) + 8 + (param_2 & 0xffffffff) * 0x18) + 0x10 +
-          (ulonglong)param_3 * 0x28);
+  char cVar1;
+  undefined8 local_28 [4];
+  
+  FUN_1400248c0(local_28,param_2,'\0');
+  FUN_140024a70((longlong)local_28);
+  cVar1 = FUN_140014d74(param_1,local_28,param_3);
+  FUN_1400249c0(local_28);
+  return cVar1;
 }
 

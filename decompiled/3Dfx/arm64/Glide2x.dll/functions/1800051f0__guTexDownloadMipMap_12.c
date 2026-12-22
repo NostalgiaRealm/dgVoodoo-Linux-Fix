@@ -24,7 +24,6 @@ void _guTexDownloadMipMap_12(uint param_1,undefined8 *param_2,undefined8 *param_
   uint uVar13;
   uint uVar14;
   longlong lVar15;
-  int extraout_w15;
   longlong lVar16;
   uint uVar17;
   longlong lVar18;
@@ -33,9 +32,9 @@ void _guTexDownloadMipMap_12(uint param_1,undefined8 *param_2,undefined8 *param_
   
                     /* 0x51f0  131  _guTexDownloadMipMap@12
                        0x51f0  288  guTexDownloadMipMap */
-  lVar7 = FUN_180016928();
+  lVar7 = FUN_180016848();
   if (*(char *)(lVar7 + 100) != '\0') {
-    FUN_1800609c0((uint *)(lVar7 + 0x60));
+    FUN_180060970((uint *)(lVar7 + 0x60));
     if ((*(longlong *)(lVar7 + 0xa0) != 0 && param_1 != 0xffffffff) &&
        (param_1 < *(uint *)(lVar7 + 0xa8))) {
       lVar16 = *(longlong *)(lVar7 + 0xa0) + (ulonglong)param_1 * 0xd0;
@@ -43,31 +42,31 @@ void _guTexDownloadMipMap_12(uint param_1,undefined8 *param_2,undefined8 *param_
       if (iVar3 < *(int *)(*(longlong *)(lVar7 + 0x30) + 0x833)) {
         if ((((param_1 == *(uint *)(lVar7 + 0xb8)) || (param_1 == *(uint *)(lVar7 + 0xbc))) ||
             (param_1 == *(uint *)(lVar7 + 0xc0))) && (*(char *)(lVar7 + 100) != '\0')) {
-          FUN_1800609c0((uint *)(lVar7 + 0x60));
+          FUN_180060970((uint *)(lVar7 + 0x60));
           (**(code **)(**(longlong **)(lVar7 + 0x18) + 0x30))();
-          FUN_1800609b0((uint *)(lVar7 + 0x60));
+          FUN_180060960((uint *)(lVar7 + 0x60));
         }
         *(undefined8 **)(lVar16 + 0x18) = param_2;
         if (*(char *)(lVar7 + 100) != '\0') {
-          uVar1 = *(uint *)(lVar16 + 0x50);
-          uVar17 = *(uint *)(lVar16 + 0x54);
           uVar4 = *(uint *)(lVar16 + 0x20);
           uVar5 = *(uint *)(lVar16 + 0x10);
-          uVar2 = *(uint *)(lVar16 + 0x44);
+          uVar1 = *(uint *)(lVar16 + 0x44);
           uVar14 = *(uint *)(lVar16 + 0x48);
-          uVar8 = FUN_1800609c0((uint *)(lVar7 + 0x60));
+          uVar2 = *(uint *)(lVar16 + 0x50);
+          uVar17 = *(uint *)(lVar16 + 0x54);
+          uVar8 = FUN_180060970((uint *)(lVar7 + 0x60));
           if ((iVar3 < *(int *)(*(longlong *)(lVar7 + 0x30) + 0x833)) &&
              (uVar17 = uVar17 & 0xfffffff8, uVar17 < *(uint *)(*(longlong *)(lVar7 + 0x30) + 0x82f))
              ) {
             uVar12 = (ulonglong)uVar4;
             uVar13 = uVar14;
             uVar11 = uVar5;
-            uVar9 = FUN_180018ae0(uVar8,uVar2,uVar14,uVar5,uVar4);
+            uVar9 = FUN_180018a48(uVar8,uVar1,uVar14,uVar5,uVar4);
             if ((uVar9 & 1) != 0) {
-              uVar9 = FUN_180018b20(uVar1,extraout_x1,uVar13,uVar11,uVar12);
+              uVar9 = FUN_180018a90(uVar2,extraout_x1,uVar13,uVar11,uVar12);
               uVar13 = (uint)uVar9;
               if (uVar13 != 0) {
-                if (extraout_w15 == 3) {
+                if (uVar2 == 3) {
                   lVar15 = *(longlong *)(lVar7 + 0x18) + (longlong)iVar3 * 0x4e8;
                   lVar18 = *(longlong *)(*(longlong *)(lVar7 + 0x18) + 0x2b0);
                   uVar1 = *(uint *)(lVar15 + 700);
@@ -75,7 +74,7 @@ void _guTexDownloadMipMap_12(uint param_1,undefined8 *param_2,undefined8 *param_
                     uVar13 = uVar1 - uVar17;
                   }
                   uVar1 = *(int *)(lVar15 + 0x2b8) + uVar17;
-                  thunk_FUN_180001218((undefined8 *)(lVar18 + (ulonglong)uVar1),param_2,
+                  thunk_FUN_180001270((undefined8 *)(lVar18 + (ulonglong)uVar1),param_2,
                                       (ulonglong)uVar13);
                   plVar10 = *(longlong **)(lVar7 + 0x18);
                   (**(code **)(*plVar10 + 0x250))
@@ -86,18 +85,18 @@ void _guTexDownloadMipMap_12(uint param_1,undefined8 *param_2,undefined8 *param_
                 else {
                   uVar13 = 0xffffffff;
                   if (uVar14 < 9) {
-                    uVar13 = (uint)(byte)(&DAT_180063bb8)[(int)uVar14];
+                    uVar13 = (uint)(byte)(&DAT_180063b10)[(int)uVar14];
                   }
                   while( true ) {
                     uVar14 = 0xffffffff;
-                    if (uVar2 < 9) {
-                      uVar14 = (uint)(byte)(&DAT_180063bb8)[(int)uVar2];
+                    if (uVar1 < 9) {
+                      uVar14 = (uint)(byte)(&DAT_180063b10)[(int)uVar1];
                     }
                     if ((int)uVar13 < (int)uVar14) break;
-                    uVar9 = FUN_180018b20(3,(ulonglong)(uint)(&DAT_1800617e8)[(int)uVar13],
+                    uVar9 = FUN_180018a90(3,(ulonglong)(uint)(&DAT_1800617e8)[(int)uVar13],
                                           (&DAT_1800617e8)[(int)uVar13],uVar5,(ulonglong)uVar4);
                     uVar12 = uVar9 & 0xffffffff;
-                    bVar6 = FUN_180018aa0(uVar13,uVar1);
+                    bVar6 = FUN_180018a08(uVar13,uVar2);
                     if (bVar6) {
                       lVar15 = *(longlong *)(lVar7 + 0x18);
                       lVar18 = *(longlong *)(lVar15 + 0x2b0);
@@ -108,7 +107,7 @@ void _guTexDownloadMipMap_12(uint param_1,undefined8 *param_2,undefined8 *param_
                       }
                       uVar12 = (ulonglong)uVar14;
                       uVar11 = *(int *)(lVar15 + (longlong)iVar3 * 0x4e8 + 0x2b8) + uVar17;
-                      thunk_FUN_180001218((undefined8 *)(lVar18 + (ulonglong)uVar11),param_2,uVar12)
+                      thunk_FUN_180001270((undefined8 *)(lVar18 + (ulonglong)uVar11),param_2,uVar12)
                       ;
                       plVar10 = *(longlong **)(lVar7 + 0x18);
                       (**(code **)(*plVar10 + 0x250))
@@ -123,7 +122,7 @@ void _guTexDownloadMipMap_12(uint param_1,undefined8 *param_2,undefined8 *param_
               }
             }
           }
-          FUN_1800609b0((uint *)(lVar7 + 0x60));
+          FUN_180060960((uint *)(lVar7 + 0x60));
         }
         if (((*(int *)(lVar16 + 0x20) - 1U & 0xfffffff7) == 0) && (param_3 != (undefined8 *)0x0)) {
           uVar20 = *param_3;
@@ -153,7 +152,7 @@ void _guTexDownloadMipMap_12(uint param_1,undefined8 *param_2,undefined8 *param_
         }
       }
     }
-    FUN_1800609b0((uint *)(lVar7 + 0x60));
+    FUN_180060960((uint *)(lVar7 + 0x60));
   }
   return;
 }

@@ -8,10 +8,10 @@
 void FUN_140001580(undefined8 *param_1)
 
 {
-  *param_1 = &PTR_FUN_1400263b8;
-  param_1[0xd] = &PTR_FUN_1400263a0;
-  FUN_140011128(param_1 + 0xe);
-  *param_1 = &PTR_FUN_140028980;
+  *param_1 = &PTR_FUN_1400273b8;
+  param_1[0xd] = &PTR_FUN_1400273a0;
+  FUN_1400116e0(param_1 + 0xe);
+  *param_1 = &PTR_FUN_140029980;
   DestroyWindow((HWND)param_1[3]);
   return;
 }

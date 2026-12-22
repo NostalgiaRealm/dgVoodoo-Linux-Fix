@@ -1,19 +1,13 @@
 /*
  * FUN_1007afe0 at 1007afe0
  * undefined FUN_1007afe0(void)
- * Address ranges: 1007afe0-1007b007
+ * Address ranges: 1007afe0-1007affb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1007afe0(void)
+undefined4 FUN_1007afe0(int param_1,int param_2)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
-  
-  (*__hybrid_WowA64DispatchIndirectCallFunctionPointer)();
-                    /* WARNING: Could not recover jumptable at 0x1007b004. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
-  return;
+  return *(undefined4 *)(*(int *)(param_1 + 4) + param_2 * 0x18 + 0x520);
 }
 

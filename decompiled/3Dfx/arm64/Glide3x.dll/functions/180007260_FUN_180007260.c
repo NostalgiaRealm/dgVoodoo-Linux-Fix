@@ -12,13 +12,13 @@ void FUN_180007260(longlong param_1)
   
   iVar1 = *(int *)(param_1 + 0x370) + -1;
   *(int *)(param_1 + 0x370) = iVar1;
-  if ((iVar1 == 0) && (DAT_18006fa60 != (HANDLE)0x0)) {
+  if ((iVar1 == 0) && (DAT_18006ea60 != (HANDLE)0x0)) {
     if (*(char *)(param_1 + 0x7e8) != '\0') {
       PostThreadMessageW(*(DWORD *)(param_1 + 0x374),0x12,0,0);
-      WaitForSingleObject(DAT_18006fa60,0xffffffff);
+      WaitForSingleObject(DAT_18006ea60,0xffffffff);
     }
-    CloseHandle(DAT_18006fa60);
-    DAT_18006fa60 = (HANDLE)0x0;
+    CloseHandle(DAT_18006ea60);
+    DAT_18006ea60 = (HANDLE)0x0;
     *(undefined8 *)(param_1 + 0x378) = 0;
     DeleteCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x388));
   }

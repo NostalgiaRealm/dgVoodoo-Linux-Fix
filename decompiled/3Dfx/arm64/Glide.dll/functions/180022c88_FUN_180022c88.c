@@ -1,27 +1,25 @@
 /*
  * FUN_180022c88 at 180022c88
- * int __cdecl FUN_180022c88(uint param_1, byte param_2)
- * Address ranges: 180022c88-180022cd3
+ * undefined __cdecl FUN_180022c88(longlong * param_1, longlong param_2, char param_3)
+ * Address ranges: 180022c88-180022d03
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_180022c88(uint param_1,byte param_2)
+void FUN_180022c88(longlong *param_1,longlong param_2,char param_3)
 
 {
-  int iVar1;
+  bool bVar1;
+  longlong lVar2;
   
-  if (param_1 < 3) {
-    iVar1 = (param_2 ^ 1) << 4;
+  lVar2 = param_1[1];
+  if (*(char *)(*(longlong *)(lVar2 + 8) + 0x50) == '\0') {
+    param_2 = lVar2 + 0x1d70;
   }
-  else if (param_1 - 4 < 2) {
-    iVar1 = (param_2 ^ 1) << 5;
+  FUN_180053600(*(undefined8 *)(lVar2 + 0x2978),param_1[2],param_2,(undefined8 *)(lVar2 + 0x2970));
+  bVar1 = FUN_180052fb0(*(longlong *)(param_1[1] + 0x2978),param_1[2]);
+  if (!bVar1 && param_3 == '\0') {
+    (**(code **)(*param_1 + 0x98))(param_1,0);
   }
-  else {
-    iVar1 = 0;
-    if ((param_1 == 0xf) && (iVar1 = 0x10, param_2 == 0)) {
-      iVar1 = 0;
-    }
-  }
-  return iVar1;
+  return;
 }
 

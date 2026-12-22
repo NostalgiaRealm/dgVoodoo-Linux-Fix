@@ -1,100 +1,63 @@
-# Three compact ARM64 switches recovered from table bytes
+# One ARM64 switch recovered from table bytes
 
-Three functions in the CHPE x86/ARM64 DLLs initially triggered Ghidra's ILP32 locked-varnode error while recovering an indirect branch. Their branch destinations were recovered from the unchanged binary data, then recorded as **Ghidra analysis metadata**. The decompiler subsequently produced C and a HighFunction for all three. No executable bytes or source binaries were patched for this repair.
+In the first export of 2.87.8 one function produced no accepted C: the native ARM64 function at `0x100cfd80` in the CHPE `MS/arm64_chpe_x86/D3D8.dll`. Ghidra had resolved one of its two jump tables with too many entries. The correct destinations were recovered from the unchanged binary data and recorded as **Ghidra analysis metadata**; the decompiler then produced C and a HighFunction. No executable bytes or source binaries were patched for this repair.
 
-Detection and decoding are automated in this edition. After the first export, [`plan_decompiler_repairs.py`](../scripts/plan_decompiler_repairs.py) finds every function that only produced an assembly fallback, matches the `adr`/`ldrsb`/`add … lsl #2`/`br` shape, decodes the table from the unchanged mapped image and writes the result to [`inventory/decompiler_repairs.json`](../inventory/decompiler_repairs.json) together with the first-pass error text. No function address is entered by hand; a failure matching no known shape would be listed as unhandled, and that list is empty for this build.
+This differs from 2.87.5 and 2.87.6. There, three functions failed with Ghidra's ILP32 `locked varnode` error at a switch through a table of signed **bytes**. In the first pass of 2.87.8, built with a newer compiler, no view reported that error. The single failure concerns a table of signed **32-bit words**, and the symptom is different: the export itself rejected the C.
 
-The repeatable repair itself is [`RepairSwitchTable.java`](../scripts/RepairSwitchTable.java). It reads each table byte as a signed value, computes the target, checks that the target is an existing instruction inside the function, and installs a jump-table override. Its transaction is retained only if decompilation succeeds. Per-function comments record the destinations. The annotated C is the primary reading artifact; the following independent decoding corroborates its recovered control flow.
+## What went wrong
 
-## Representation
+The export checks, for every hybrid view, that each instruction the decompiler used lies inside the code ranges of the selected architecture. For this function two origins did not, and the first-pass record reads `Rejected C: 2 decompiler instruction origins outside selected architecture` ([first-pass records](../logs/first-pass/all-jobs.json), [repair plan](../inventory/decompiler_repairs.json)). Both addresses, `0x10150828` and `0x1019082c`, are in a data range of the image, far behind the function, which ends at `0x100d1323`.
 
-All three branches use this ARM64 pattern:
+The function has two table dispatches of the same form:
 
 ```text
-index = low_byte(selector) - 1
-signed_offset = sign_extend_8(table[index])
-destination = table_address + signed_offset * 4
-branch destination
+adr   xT, table
+ldrsw xV, [xT, wIndex, uxtw #2]     ; signed 32-bit word
+adr   xT, base
+add   xV, xT, xV, lsl #2
+br    xV                            ; destination = base + 4 * word
 ```
 
-A preceding comparison bounds the selector. These table bytes are **signed, scaled displacements**, not pointers or instruction bytes. The two larger functions accept selectors 1–3 at this dispatch; the smaller function accepts 1–4.
+Both tables follow the function directly. The first (`0x100d1324`, 25 words, branch at `0x100cff4c`, bound `cmp w2,#0x18`) was resolved correctly. The second starts where the first ends:
 
-| View/function entry | Indirect branch | Table VA | Indexed bytes |
-|---|---|---|---|
-| `MS/arm64_chpe_x86/D3D8.dll`, `0x10012a08` | `0x10012cec` | `0x10012da8` | `d2 d4 d7` |
-| `MS/arm64_chpe_x86/D3D9.dll`, `0x100148c0` | `0x10014bec` | `0x10014cb0` | `d0 d2 d5` |
-| `MS/arm64_chpe_x86/D3DImm.dll`, `0x1007b1f0` | `0x1007b210` | `0x1007b240` | `f5 f7 ff f9` |
+| Item | Value |
+|---|---|
+| Indirect branch | `0x100d0764` |
+| Table | `0x100d1388`, 8 words: `d2ffffffddffffffe8fffffff4ffffff000000000a000000150000001f000000` |
+| Base | `0x100d0820` |
+| Bounds check before the dispatch | `and w10,w15,#0xf0000; cmp w10,#0x70, LSL #12; b.hi 0x100d08c8 default (8 values)` |
 
-The machine-readable [table evidence](switch-table-evidence.json) preserves the supplied-image and mapped-image hashes, function and branch addresses, bytes, signed offsets, and resulting targets, plus the size and SHA-256 of each function's bytes. The table bytes and displacements are the same as in 2.87.5; only the addresses moved. In the mapped analysis images, file offset equals original RVA and the preferred base is `0x10000000`.
+The words behind the eighth entry are other data. Read as further table entries they give destinations outside the function:
 
-## D3DImm: set one bit in a selected field
+| Table index | Word | base + 4 × word | |
+|---:|---|---|---|
+| 8 | `0x00010000` | `0x10110820` | not in the function |
+| 9 | `0x00030003` | `0x1019082c` | rejected origin |
+| 10 | `0x00020002` | `0x10150828` | rejected origin |
 
-[Recovered function `0x1007b1f0`](../decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64/functions/1007b1f0_FUN_1007b1f0.c), with original instructions in its view's [assembly index](../decompiled/MS__arm64_chpe_x86__D3DImm.dll.arm64/assembly.tsv):
+Both rejected origins are therefore explained exactly by reading indexes 9 and 10 of this table. That match is the condition under which [`plan_decompiler_repairs.py`](../scripts/plan_decompiler_repairs.py) accepts a switch as the cause; a failure that does not match would be listed as unhandled, and that list is empty for this build. No function address is entered by hand.
 
-| Low byte of W2 | Signed displacement | Target | Observed action |
+**Confirmed:** the eight words decode to instruction starts inside the function; the bounds check admits eight values (`0x00000`, `0x10000`, … `0x70000` of the masked field); the over-read explains both rejected origins. **Inferred, not traced:** that the index register `W14` holds bits 16–19 of the same value `W15` whose masked field is checked. `W14` is not set in the block before the dispatch. One `ubfx w14,w15,#0x10,#0x4` exists at `0x100d06cc` on a path that loops back, but the full data flow to the dispatch was not followed.
+
+## Repair
+
+[`RepairSwitchTable.java`](../scripts/RepairSwitchTable.java) reads each table entry from the mapped image, computes the destination, checks that it is an existing instruction inside the function, and installs a jump-table override for the one indirect branch. Its transaction is kept only if decompilation succeeds. The function's generated comment lists the destinations. The first table was left to Ghidra's own analysis.
+
+| Index | Signed word | Destination | Bytes stored at `sp+0x95`, `+0x96`, `+0x98` (each `+ 8×W13`) and change of the counter `W8` |
 |---:|---:|---|---|
-| 1 | -11 | `0x1007b214` | Select field at W0 + `0x14` |
-| 2 | -9 | `0x1007b21c` | Select field at W0 + `0x18` |
-| 3 | -1 | `0x1007b23c` | Return without a memory write |
-| 4 | -7 | `0x1007b224` | Select field at W0 + `0x1c` |
+| 0 | -46 | `0x100d0768` | bytes `W4`, `W7`, 0; count += 1 |
+| 1 | -35 | `0x100d0794` | bytes `W5`, `W22`, `W4`; count += 2 |
+| 2 | -24 | `0x100d07c0` | bytes `W1`, `0x0c`, `W5`; count += 3 |
+| 3 | -12 | `0x100d07f0` | bytes `W7`, `0x10`, `W1`; count += 4 |
+| 4 | 0 | `0x100d0820` | bytes `W7`, `W7`, `W7`; count += 1 |
+| 5 | 10 | `0x100d0848` | bytes `W7`, `W7`, `0x05`; count += 1 |
+| 6 | 21 | `0x100d0874` | bytes `W5`, `W7`, `0x06`; count += 1 |
+| 7 | 31 | `0x100d089c` | bytes `W7`, `W22`, `0x07`; count += 2 |
 
-The following analyst pseudocode describes its memory effect, without asserting an original source prototype or return type:
+Every case stores three bytes into the same 8-byte record on the stack, selected by `W13`, and adds to a running count in `W8`; all continue at `0x100d08cc`. An out-of-range field goes to `0x100d08c8`, which clears `W19` first. This describes the instructions only ([assembly index](../decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64/assembly.tsv)); what the record and the registers mean in the original source was not established.
 
-```c
-selector = (uint8_t)entry_W2;
-switch (selector) {
-    case 1: field32 = (uint32_t)(entry_W0 + 0x14); break;
-    case 2: field32 = (uint32_t)(entry_W0 + 0x18); break;
-    case 4: field32 = (uint32_t)(entry_W0 + 0x1c); break;
-    default: return;  // Includes selector 3, which has its own table entry.
-}
-address = zero_extend_32_to_64(field32);
-store_u32_le(address,
-             load_u32_le(address) | (UINT32_C(1) << (entry_W1 & 31)));
-```
+[Recovered function `0x100cfd80`](../decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64/functions/100cfd80_FUN_100cfd80.c) is the reading artifact. The machine-readable [table evidence](switch-table-evidence.json) keeps the supplied-image and mapped-image hashes, function and branch addresses, table bytes, signed values, destinations, the over-read evidence and the size and SHA-256 of the function's bytes. In the mapped analysis images, file offset equals original RVA and the preferred base is `0x10000000`. The [hybrid audit](../inventory/hybrid_export_audit.json) re-reads the table from the image and checks every destination against the exported instructions.
 
-The pointer arithmetic wraps to 32 bits because the original adds write W10 before using X10 as the address. The variable 32-bit shift uses the low five shift-count bits. The table's explicit no-op entry for selector 3 must not be silently mapped to the third writable field.
+## Limits
 
-## D3D8 and D3D9: modifier dispatch within larger routines
-
-The two larger functions have closely matching control flow, including an embedded three-way dispatch:
-
-- [D3D8 `0x10012a08`](../decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64/functions/10012a08_FUN_10012a08.c), [assembly index](../decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64/assembly.tsv)
-- [D3D9 `0x100148c0`](../decompiled/MS__arm64_chpe_x86__D3D9.dll.arm64/functions/100148c0_FUN_100148c0.c), [assembly index](../decompiled/MS__arm64_chpe_x86__D3D9.dll.arm64/assembly.tsv)
-
-Both save the entry W4 low byte in W23, then use W23 as the selector at the recovered switch. W21 holds the entry W0 low 32 bits, and W22 holds the entry W1 low 32 bits. W20 at the switch is a value produced by earlier calls; it is not necessarily the entry W2.
-
-| W23 | D3D8 signed offset → target | D3D9 signed offset → target | X1 literal value | W4 argument |
-|---:|---|---|---|---|
-| 1 | -46 → `0x10012cf0` | -48 → `0x10014bf0` | `0x0000570200100700` | `0x110` |
-| 2 | -44 → `0x10012cf8` | -46 → `0x10014bf8` | `0x0000540200100700` | `0x100` |
-| 3 | -41 → `0x10012d04` | -43 → `0x10014c04` | `0x0000560200100700` | `0x110` |
-
-The 64-bit literals are loaded from D3D8 addresses `0x10012de0`, `0x10012de8`, `0x10012df0`, and D3D9 addresses `0x10014ce8`, `0x10014cf0`, `0x10014cf8`, respectively. The evidence JSON lists the selector 1 and 3 literals; the selector 2 literal was read from the mapped images for this note. They are literal call arguments; these notes do not reinterpret them as pointers or assign unverified opcode names.
-
-Concise analyst pseudocode for this dispatch alone:
-
-```c
-switch (W23) {
-    case 1: token64 = UINT64_C(0x0000570200100700); offset32 = 0x110; break;
-    case 2: token64 = UINT64_C(0x0000540200100700); offset32 = 0x100; break;
-    case 3: token64 = UINT64_C(0x0000560200100700); offset32 = 0x110; break;
-    default: goto after_modifier_dispatch;
-}
-W0 = W22;
-X1 = token64;
-W2 = W20;
-W3 = load_u32_le(zero_extend_32_to_64((uint32_t)(W21 + 4)))
-     | UINT32_C(0x80000000);
-W4 = offset32;
-W5 = 0;
-BL(/* D3D8: 0x10002350; D3D9: 0x10002470 */);
-after_modifier_dispatch:
-/* Continue the containing function; this default is not a function return. */
-```
-
-Here W-register assignments zero-extend the corresponding X register. `BL` denotes a call with the shown machine-register state, not a recovered C prototype. Other argument registers, callee effects, and the broader meaning of the values are intentionally not invented. The full decompiled functions retain the earlier table/cache work, other call sites, and final return construction.
-
-One concrete difference remains visible after the shared switch: D3D9 also saves the entry W7 low byte and consults it in the final conditional-copy path; D3D8 has no corresponding test. Similar instruction sequences therefore should not be replaced by one assumed shared original function. Both return a value through X0 assembled from their maintained state, and their 32-bit address arithmetic must be preserved when interpreting the CHPE ILP32 output.
-
-This is a control-flow recovery backed by static bytes. It does not establish original class names, full calling conventions, or runtime behavior, and it does not make inferred decompiler types authoritative.
+This is a control-flow recovery backed by static bytes. It does not establish original class names, calling conventions or runtime behaviour, and it does not make inferred decompiler types authoritative. Other functions in the CHPE ARM64 views use the same word-table form and the older byte-table form and decompiled without a repair; their tables were not decoded independently. A table that Ghidra over-reads into words whose destinations happen to fall inside ARM64 code would not be caught by the origin check.

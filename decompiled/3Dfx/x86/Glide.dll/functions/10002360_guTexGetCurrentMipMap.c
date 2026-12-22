@@ -16,10 +16,10 @@ undefined4 guTexGetCurrentMipMap(int param_1)
   undefined4 uVar3;
   
                     /* 0x2360  135  _guTexGetCurrentMipMap@4 */
-  puVar2 = FUN_10012af0();
+  puVar2 = FUN_10013102();
   uVar3 = 0xffffffff;
+  piVar1 = (int *)(puVar2 + 0x38);
   if (puVar2[0x3c] != '\0') {
-    piVar1 = (int *)(puVar2 + 0x38);
     LOCK();
     *piVar1 = *piVar1 + 1;
     UNLOCK();

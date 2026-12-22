@@ -1,88 +1,85 @@
 /*
  * FUN_1000e1b0 at 1000e1b0
  * undefined FUN_1000e1b0(void)
- * Address ranges: 1000e1b0-1000e387
+ * Address ranges: 1000e1b0-1000e3b3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 FUN_1000e1b0(int param_1,char param_2,undefined4 param_3,int param_4)
+undefined1 FUN_1000e1b0(int param_1,int param_2)
 
 {
-  int iVar1;
-  int iVar2;
-  int iVar3;
-  int iVar4;
-  longlong *plVar5;
-  bool bVar6;
-  bool bVar7;
-  int *piVar8;
-  int iVar9;
+  int *piVar1;
+  uint *puVar2;
+  undefined4 uVar3;
+  bool bVar4;
+  undefined1 uVar5;
+  uint uVar6;
+  undefined4 uVar7;
+  int iVar8;
+  uint uVar9;
   uint uVar10;
-  undefined4 uVar11;
-  undefined4 local_50;
-  undefined4 local_4c [3];
   
-  local_50 = param_3;
-  if (((*(uint *)(param_1 + 0xb0c) >> 2 & 1) == 0) && (*(int *)(DAT_1013d014 + 0x20) == 0)) {
-    bVar6 = false;
-    *(undefined4 *)(DAT_1013d014 + 0x1c) = 1;
+  if (((*(uint *)(param_1 + 0xb0c) >> 2 & 1) == 0) && (*(int *)(DAT_1015d114 + 0x20) == 0)) {
+    bVar4 = false;
+    *(undefined4 *)(DAT_1015d114 + 0x1c) = 1;
   }
   else {
-    bVar6 = true;
-    iVar9 = (*(code *)PTR_FUN_10134120)(DAT_1013d014);
-    if (iVar9 == 0) {
-      FUN_100065f0(0);
+    bVar4 = true;
+    iVar8 = (*(code *)PTR_FUN_10154124)(DAT_1015d114);
+    if (iVar8 == 0) {
+      FUN_10006d80(0);
+      bVar4 = true;
     }
   }
-  piVar8 = (int *)FUN_1000ec40(param_1 + 0xb84,&local_50);
-  if (piVar8 == (int *)0x0) {
-    local_4c[0] = FUN_100febf0(0x408);
-    iVar9 = FUN_1000ecd0(param_1 + 0xb84,&local_50,local_4c);
-    piVar8 = (int *)(iVar9 + 4);
-    FUN_100ff690(*piVar8,0,0x408);
-  }
-  uVar11 = 0x8007000e;
-  if (piVar8 != (int *)0x0) {
+  uVar5 = 0;
+  if (*(int *)(param_1 + 0xb20) != 0) {
+    piVar1 = (int *)(param_1 + 0xad0);
+    uVar5 = FUN_1001e120(*(undefined4 *)*piVar1);
+    puVar2 = (uint *)(param_1 + 0xad4);
     uVar10 = 0;
-    if (param_2 == '\0') {
+    if (*puVar2 != 0) {
+      uVar9 = 1;
       do {
-        if (*(char *)(param_4 + 3 + uVar10 * 4) != -1) goto LAB_1000e348;
+        uVar6 = FUN_1001df20(*(undefined4 *)(*piVar1 + uVar10 * 4));
         uVar10 = uVar10 + 1;
-      } while (uVar10 < 0x100);
-      if (uVar10 != 0x100) goto LAB_1000e348;
+        uVar9 = uVar6 & 0xff & uVar9;
+      } while (uVar10 < *puVar2);
+      if (uVar9 == 0) {
+        uVar3 = *(undefined4 *)*piVar1;
+        uVar7 = FUN_10036790(uVar3);
+        FUN_10036800(uVar3,uVar7);
+        if (*puVar2 != 0) {
+          uVar10 = 0;
+          do {
+            FUN_1001e0c0(*(undefined4 *)(*piVar1 + uVar10 * 4),param_2 != 0);
+            uVar10 = uVar10 + 1;
+          } while (uVar10 < *puVar2);
+        }
+        goto LAB_1000e370;
+      }
     }
-    iVar9 = *piVar8;
-    bVar7 = false;
+    if (param_2 == 0) {
+      iVar8 = FUN_10036790(*(undefined4 *)*piVar1);
+    }
+    else {
+      iVar8 = *(int *)(param_1 + 0xb20);
+    }
+    FUN_10036800(*(undefined4 *)*piVar1,iVar8);
     uVar10 = 0;
-    do {
-      iVar1 = uVar10 * 4;
-      piVar8 = (int *)(iVar9 + uVar10 * 4);
-      iVar2 = uVar10 * 4;
-      iVar3 = uVar10 * 4;
-      iVar4 = uVar10 * 4;
-      uVar10 = uVar10 + 1;
-      iVar1 = CONCAT31(CONCAT21(CONCAT11(*(undefined1 *)(param_4 + 3 + iVar1),
-                                         *(undefined1 *)(param_4 + iVar2)),
-                                *(undefined1 *)(param_4 + 1 + iVar3)),
-                       *(undefined1 *)(param_4 + 2 + iVar4));
-      iVar2 = *piVar8;
-      *piVar8 = iVar1;
-      bVar7 = (bool)(iVar1 != iVar2 | bVar7);
-    } while (uVar10 < 0x100);
-    if (bVar7) {
-      plVar5 = (longlong *)(iVar9 + 0x400);
-      *plVar5 = *plVar5 + 1;
-      *(undefined4 *)(param_1 + 0x58a8) = 0xff;
+    if (*puVar2 != 0) {
+      do {
+        FUN_1001e0c0(*(undefined4 *)(*piVar1 + uVar10 * 4),0);
+        uVar10 = uVar10 + 1;
+      } while (uVar10 < *puVar2);
     }
-    uVar11 = 0;
   }
-LAB_1000e348:
-  if (bVar6) {
-    (*(code *)PTR_FUN_101340bc)(DAT_1013d014);
+LAB_1000e370:
+  if (bVar4) {
+    (*(code *)PTR_FUN_101540c0)(DAT_1015d114);
   }
   else {
-    *(undefined4 *)(DAT_1013d014 + 0x1c) = 0;
+    *(undefined4 *)(DAT_1015d114 + 0x1c) = 0;
   }
-  return uVar11;
+  return uVar5;
 }
 

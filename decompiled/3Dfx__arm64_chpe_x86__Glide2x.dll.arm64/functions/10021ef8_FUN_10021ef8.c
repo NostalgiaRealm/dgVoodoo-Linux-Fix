@@ -1,0 +1,46 @@
+/*
+ * FUN_10021ef8 at 10021ef8
+ * undefined FUN_10021ef8(void)
+ * Address ranges: 10021ef8-10022057
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_10021ef8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5,undefined4 param_6,int param_7,undefined4 param_8)
+
+{
+  int *piVar1;
+  int iVar2;
+  code *extraout_w11;
+  
+  *(undefined1 *)(param_1 + 0x58) = 0;
+  *(bool *)(param_1 + 0x59) = param_7 != 0;
+  iVar2 = (*(code *)PTR_FUN_100a6094)(param_2);
+  piVar1 = (int *)(param_1 + 0x44);
+  *piVar1 = iVar2;
+  if (iVar2 != 0) {
+    iVar2 = (*(code *)PTR_FUN_100a6070)(iVar2,s__fxSplashInit_24_1009f990);
+    *(int *)(param_1 + 0x48) = iVar2;
+    if (iVar2 != 0) {
+      iVar2 = (*(code *)PTR_FUN_100a6070)(*piVar1,s__fxSplashShutdown_0_1009f9a8);
+      *(int *)(param_1 + 0x4c) = iVar2;
+      if (iVar2 != 0) {
+        iVar2 = (*(code *)PTR_FUN_100a6070)(*piVar1,s__fxSplashPlug_16_1009f9c0);
+        *(int *)(param_1 + 0x50) = iVar2;
+        if (iVar2 != 0) {
+          iVar2 = (*(code *)PTR_FUN_100a6070)(*piVar1,s__fxSplash_20_1009f9d8);
+          *(int *)(param_1 + 0x54) = iVar2;
+          if (iVar2 != 0) {
+            (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+            (*extraout_w11)(param_3,param_4,param_5,param_6,1,param_8);
+            return;
+          }
+        }
+      }
+    }
+    (*(code *)PTR_FUN_100a6044)(*piVar1);
+    *piVar1 = 0;
+  }
+  return;
+}
+

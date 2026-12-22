@@ -1,36 +1,18 @@
 /*
  * FUN_1800e2578 at 1800e2578
- * undefined8 __fastcall FUN_1800e2578(int param_1)
- * Address ranges: 1800e2578-1800e25c1
+ * undefined __fastcall FUN_1800e2578(longlong param_1, undefined8 param_2, undefined4 param_3, undefined4 param_4)
+ * Address ranges: 1800e2578-1800e25b3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_1800e2578(int param_1)
+void FUN_1800e2578(longlong param_1,undefined8 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  int iVar1;
-  
-  if (param_1 < 0x4d) {
-    if (param_1 == 0x4c) {
-      return 4;
-    }
-    if ((param_1 == 0x44) || (iVar1 = param_1 + -0x45, iVar1 == 0)) {
-      return 1;
-    }
-  }
-  else {
-    if (param_1 == 0x4d) {
-      return 4;
-    }
-    iVar1 = param_1 + -0x4e;
-    if (iVar1 == 0) {
-      return 4;
-    }
-  }
-  if ((((iVar1 != 1) && (iVar1 != 2)) && (iVar1 != 3)) &&
-     (((iVar1 != 4 && (iVar1 != 5)) && (iVar1 != 6)))) {
-    return 1;
-  }
-  return 4;
+  FUN_1800e09e0(param_1);
+                    /* WARNING: Could not recover jumptable at 0x0001800e25ad. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(**(longlong **)(param_1 + 0x688) + 0x1a0))
+            (*(longlong **)(param_1 + 0x688),param_2,param_3,param_4);
+  return;
 }
 

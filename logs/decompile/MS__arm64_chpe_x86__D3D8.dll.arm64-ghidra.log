@@ -1,16 +1,16 @@
-2026-12-08 16:18:35 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-08 16:18:35 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3D8.dll.arm64-ghidra.log  
-2026-12-08 16:18:35 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
-2026-12-08 16:18:35 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
-2026-12-08 16:18:35 INFO  (ClassSearcher) Searching for classes...  
-2026-12-08 16:18:35 INFO  (ClassSearcher) Class search complete (715 ms)  
-2026-12-08 16:18:35 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
-2026-12-08 16:18:35 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
-2026-12-08 16:18:35 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
-2026-12-08 16:18:35 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
-2026-12-08 16:18:37 INFO  (AnalyzeHeadless) Headless startup complete (2517 ms)  
-2026-12-08 16:18:37 INFO  (ClassSearcher) Class searcher loaded 211 extension points (114 false positives)  
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+2026-12-22 16:08:05 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-22 16:08:05 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3D8.dll.arm64-ghidra.log  
+2026-12-22 16:08:05 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-22 16:08:05 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-12-22 16:08:05 INFO  (ClassSearcher) Searching for classes...  
+2026-12-22 16:08:06 INFO  (ClassSearcher) Class search complete (846 ms)  
+2026-12-22 16:08:06 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-22 16:08:06 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-22 16:08:06 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-22 16:08:06 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-22 16:08:07 INFO  (AnalyzeHeadless) Headless startup complete (2923 ms)  
+2026-12-22 16:08:07 INFO  (ClassSearcher) Class searcher loaded 211 extension points (114 false positives)  
+2026-12-22 16:08:07 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
@@ -18,6 +18,7 @@
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
@@ -31,164 +32,151 @@
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
-2026-12-08 16:18:37 INFO  (DefaultProject) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:18:37 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10000000")  
-2026-12-08 16:18:37 INFO  (ProgramLoader) Using Loader: Raw Binary  
-2026-12-08 16:18:37 INFO  (ProgramLoader) Using Language/Compiler: AARCH64:LE:32:ilp32:default  
-2026-12-08 16:18:37 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.labels.tsv'   
-2026-12-08 16:18:37 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/PrepareHybrid.java  
-2026-12-08 16:18:42 INFO  (GhidraScript) PrepareHybrid.java> HYBRID SEEDED 3855 functions within 1185044 architecture code bytes  
-2026-12-08 16:18:42 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10069c88: Unable to read bytes at ram:10481fb4  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10026f38, pcode error at 10027164: Unable to resolve constructor at 10027164  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10026f38: Unable to read bytes at ram:b6f3ce58  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10026f38, pcode error at 697e8d8c: Could not follow disassembly flow into non-existing memory at 697e8d8c  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012da8: Unable to resolve constructor at 10012da8  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dc4: Unable to resolve constructor at 10012dc4  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012df0: Unable to resolve constructor at 10012df0  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012de0: Unable to resolve constructor at 10012de0  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dc8: Unable to resolve constructor at 10012dc8  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012df8: Unable to resolve constructor at 10012df8  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dd0: Unable to resolve constructor at 10012dd0  
-2026-12-08 16:18:45 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012de8: Unable to resolve constructor at 10012de8  
-2026-12-08 16:18:50 WARN  (DecompileCallback) Decompiling 100272b8: Unable to read bytes at ram:b6f3ce58  
-2026-12-08 16:18:50 WARN  (DecompileCallback) Decompiling 100272b8, pcode error at 697e8d8c: Could not follow disassembly flow into non-existing memory at 697e8d8c  
-2026-12-08 16:18:59 DEBUG (FidAnalyzer) No FID Libraries apply for language AARCH64:LE:32:ilp32  
-2026-12-08 16:18:59 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
-2026-12-08 16:18:59 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
-2026-12-08 16:19:00 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
-2026-12-08 16:19:06 INFO  (AutoAnalysisManager) -----------------------------------------------------
+2026-12-22 16:08:07 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-22 16:08:07 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
+2026-12-22 16:08:08 INFO  (DefaultProject) Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
+2026-12-22 16:08:08 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-22 16:08:08 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
+2026-12-22 16:08:08 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:08:08 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10000000")  
+2026-12-22 16:08:08 INFO  (ProgramLoader) Using Loader: Raw Binary  
+2026-12-22 16:08:08 INFO  (ProgramLoader) Using Language/Compiler: AARCH64:LE:32:ilp32:default  
+2026-12-22 16:08:08 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-12-22 16:08:08 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-22 16:08:08 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.labels.tsv'   
+2026-12-22 16:08:08 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/PrepareHybrid.java  
+2026-12-22 16:08:14 INFO  (GhidraScript) PrepareHybrid.java> HYBRID SEEDED 3786 functions within 1314452 architecture code bytes  
+2026-12-22 16:08:14 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 100cfd80: Unable to read bytes at ram:102d0840  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 100cfd80, pcode error at 10150828: Unable to resolve constructor at 10150828  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:08:17 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:08:29 DEBUG (FidAnalyzer) No FID Libraries apply for language AARCH64:LE:32:ilp32  
+2026-12-22 16:08:29 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
+2026-12-22 16:08:29 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-12-22 16:08:29 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-12-22 16:08:37 INFO  (AutoAnalysisManager) -----------------------------------------------------
     AARCH64 ELF PLT Thunks                     0.000 secs
-    ASCII Strings                              0.364 secs
-    Apply Data Archives                        0.337 secs
-    Basic Constant Reference Analyzer          4.805 secs
-    Call Convention ID                         0.017 secs
-    Call-Fixup Installer                       0.015 secs
-    Create Address Tables                      0.180 secs
-    Create Address Tables - One Time           0.174 secs
-    Create Function                            0.019 secs
-    Data Reference                             0.088 secs
-    Decompiler Switch Analysis                11.647 secs
+    ASCII Strings                              0.399 secs
+    Apply Data Archives                        0.349 secs
+    Basic Constant Reference Analyzer          5.126 secs
+    Call Convention ID                         0.018 secs
+    Call-Fixup Installer                       0.010 secs
+    Create Address Tables                      0.202 secs
+    Create Address Tables - One Time           0.213 secs
+    Create Function                            0.025 secs
+    Data Reference                             0.015 secs
+    Decompiler Switch Analysis                 9.175 secs
     Demangler GNU                              0.021 secs
-    Disassemble Entry Points                   0.031 secs
-    Embedded Media                             0.040 secs
-    External Entry References                  0.001 secs
-    Function ID                                0.011 secs
-    Non-Returning Functions - Discovered       0.122 secs
-    Reference                                  0.194 secs
-    Shared Return Calls                        0.187 secs
-    Stack                                      5.427 secs
-    Subroutine References                      0.108 secs
+    Disassemble Entry Points                   0.028 secs
+    Embedded Media                             0.042 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.010 secs
+    Non-Returning Functions - Discovered       0.127 secs
+    Reference                                  0.222 secs
+    Shared Return Calls                        0.161 secs
+    Stack                                      6.283 secs
+    Subroutine References                      0.089 secs
 -----------------------------------------------------
-     Total Time   23 secs
+     Total Time   22 secs
 -----------------------------------------------------
   
-2026-12-08 16:19:06 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:19:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv'   
-2026-12-08 16:19:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ReconcileHybridSeeds.java  
-2026-12-08 16:19:06 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
-2026-12-08 16:19:06 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
-2026-12-08 16:19:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv'   
-2026-12-08 16:19:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/TrimHybrid.java  
-2026-12-08 16:19:06 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
-2026-12-08 16:19:06 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
-2026-12-08 16:19:06 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
-2026-12-08 16:19:06 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
-2026-12-08 16:19:06 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RecoverFunctions.java  
-2026-12-08 16:19:07 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:19:07 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64' 'restricted'   
-2026-12-08 16:19:07 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ExportAll.java  
-2026-12-08 16:19:09 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
-2026-12-08 16:19:11 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012da8: Unable to resolve constructor at 10012da8  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dc4: Unable to resolve constructor at 10012dc4  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012df0: Unable to resolve constructor at 10012df0  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012de0: Unable to resolve constructor at 10012de0  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dc8: Unable to resolve constructor at 10012dc8  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012df8: Unable to resolve constructor at 10012df8  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dd0: Unable to resolve constructor at 10012dd0  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012de8: Unable to resolve constructor at 10012de8  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012da8: Unable to resolve constructor at 10012da8  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dc4: Unable to resolve constructor at 10012dc4  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012df0: Unable to resolve constructor at 10012df0  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012de0: Unable to resolve constructor at 10012de0  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dc8: Unable to resolve constructor at 10012dc8  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012df8: Unable to resolve constructor at 10012df8  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dd0: Unable to resolve constructor at 10012dd0  
-2026-12-08 16:19:12 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012de8: Unable to resolve constructor at 10012de8  
-2026-12-08 16:19:13 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=199, fallback=1  
-2026-12-08 16:19:15 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=299, fallback=1  
-2026-12-08 16:19:15 WARN  (DecompileCallback) Decompiling 10026f38, pcode error at 10027164: Unable to resolve constructor at 10027164  
-2026-12-08 16:19:16 WARN  (DecompileCallback) Decompiling 10026f38: Unable to read bytes at ram:b6f3ce58  
-2026-12-08 16:19:16 WARN  (DecompileCallback) Decompiling 10026f38, pcode error at 697e8d8c: Could not follow disassembly flow into non-existing memory at 697e8d8c  
-2026-12-08 16:19:23 WARN  (DecompileCallback) Decompiling 100272b8: Unable to read bytes at ram:b6f3ce58  
-2026-12-08 16:19:23 WARN  (DecompileCallback) Decompiling 100272b8, pcode error at 697e8d8c: Could not follow disassembly flow into non-existing memory at 697e8d8c  
-2026-12-08 16:19:30 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=399, fallback=1  
-2026-12-08 16:19:31 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=499, fallback=1  
-2026-12-08 16:19:35 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=599, fallback=1  
-2026-12-08 16:19:37 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=699, fallback=1  
-2026-12-08 16:19:38 WARN  (DecompileCallback) Decompiling 10069c88: Unable to read bytes at ram:10481fb4  
-2026-12-08 16:19:38 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=799, fallback=1  
-2026-12-08 16:19:49 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=899, fallback=1  
-2026-12-08 16:19:52 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=999, fallback=1  
-2026-12-08 16:19:53 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1099, fallback=1  
-2026-12-08 16:19:53 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1199, fallback=1  
-2026-12-08 16:19:56 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1299, fallback=1  
-2026-12-08 16:19:56 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1399, fallback=1  
-2026-12-08 16:19:58 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1499, fallback=1  
-2026-12-08 16:19:59 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1599, fallback=1  
-2026-12-08 16:20:00 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1699, fallback=1  
-2026-12-08 16:20:01 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1799, fallback=1  
-2026-12-08 16:20:02 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1899, fallback=1  
-2026-12-08 16:20:02 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=1999, fallback=1  
-2026-12-08 16:20:03 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2099, fallback=1  
-2026-12-08 16:20:06 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2199, fallback=1  
-2026-12-08 16:20:06 INFO  (GhidraScript) ExportAll.java> Exported 2300 functions; decompiled=2299, fallback=1  
-2026-12-08 16:20:07 INFO  (GhidraScript) ExportAll.java> Exported 2400 functions; decompiled=2399, fallback=1  
-2026-12-08 16:20:07 INFO  (GhidraScript) ExportAll.java> Exported 2500 functions; decompiled=2499, fallback=1  
-2026-12-08 16:20:07 INFO  (GhidraScript) ExportAll.java> Exported 2600 functions; decompiled=2599, fallback=1  
-2026-12-08 16:20:07 INFO  (GhidraScript) ExportAll.java> Exported 2700 functions; decompiled=2699, fallback=1  
-2026-12-08 16:20:07 INFO  (GhidraScript) ExportAll.java> Exported 2800 functions; decompiled=2799, fallback=1  
-2026-12-08 16:20:08 INFO  (GhidraScript) ExportAll.java> Exported 2900 functions; decompiled=2899, fallback=1  
-2026-12-08 16:20:08 INFO  (GhidraScript) ExportAll.java> Exported 3000 functions; decompiled=2999, fallback=1  
-2026-12-08 16:20:08 INFO  (GhidraScript) ExportAll.java> Exported 3100 functions; decompiled=3099, fallback=1  
-2026-12-08 16:20:08 INFO  (GhidraScript) ExportAll.java> Exported 3200 functions; decompiled=3199, fallback=1  
-2026-12-08 16:20:08 INFO  (GhidraScript) ExportAll.java> Exported 3300 functions; decompiled=3299, fallback=1  
-2026-12-08 16:20:09 INFO  (GhidraScript) ExportAll.java> Exported 3400 functions; decompiled=3399, fallback=1  
-2026-12-08 16:20:09 INFO  (GhidraScript) ExportAll.java> Exported 3500 functions; decompiled=3499, fallback=1  
-2026-12-08 16:20:09 INFO  (GhidraScript) ExportAll.java> Exported 3600 functions; decompiled=3599, fallback=1  
-2026-12-08 16:20:09 INFO  (GhidraScript) ExportAll.java> Exported 3700 functions; decompiled=3699, fallback=1  
-2026-12-08 16:20:09 INFO  (GhidraScript) ExportAll.java> Exported 3800 functions; decompiled=3799, fallback=1  
-2026-12-08 16:20:10 INFO  (GhidraScript) ExportAll.java> Exported 3900 functions; decompiled=3899, fallback=1  
-2026-12-08 16:20:10 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=3998 decompiled=3997 fallback=1 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
-2026-12-08 16:20:10 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:20:10 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:20:10 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin: file created (rick)  
-2026-12-08 16:20:10 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (analysis:/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin)  
-2026-12-08 16:20:10 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
-2026-12-08 16:26:24 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
-2026-12-08 16:26:24 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3D8.dll.arm64-ghidra.log  
-2026-12-08 16:26:24 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
-2026-12-08 16:26:24 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
-2026-12-08 16:26:24 INFO  (ClassSearcher) Searching for classes...  
-2026-12-08 16:26:25 INFO  (ClassSearcher) Class search complete (818 ms)  
-2026-12-08 16:26:25 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
-2026-12-08 16:26:25 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
-2026-12-08 16:26:25 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
-2026-12-08 16:26:25 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
-2026-12-08 16:26:26 INFO  (AnalyzeHeadless) Headless startup complete (2548 ms)  
-2026-12-08 16:26:26 INFO  (ClassSearcher) Class searcher loaded 211 extension points (114 false positives)  
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv'   
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ReconcileHybridSeeds.java  
+2026-12-22 16:08:37 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:08:37 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv'   
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/TrimHybrid.java  
+2026-12-22 16:08:37 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
+2026-12-22 16:08:37 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 4 instruction bytes outside architecture ranges  
+2026-12-22 16:08:37 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RecoverFunctions.java  
+2026-12-22 16:08:37 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64' 'restricted'   
+2026-12-22 16:08:37 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ExportAll.java  
+2026-12-22 16:08:40 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
+2026-12-22 16:08:42 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:08:45 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:08:45 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:08:45 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:08:46 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:08:46 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:08:46 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:08:46 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:08:53 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:08:55 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:09:01 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:09:03 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:09:11 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:09:11 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:09:11 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:09:11 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:09:11 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:09:12 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:09:20 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:09:21 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:09:22 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:09:23 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:09:24 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:09:24 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 16:09:26 WARN  (DecompileCallback) Decompiling 100cfd80: Unable to read bytes at ram:102d0840  
+2026-12-22 16:09:26 WARN  (DecompileCallback) Decompiling 100cfd80, pcode error at 10150828: Unable to resolve constructor at 10150828  
+2026-12-22 16:09:27 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1499, fallback=1  
+2026-12-22 16:09:29 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1599, fallback=1  
+2026-12-22 16:09:30 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1699, fallback=1  
+2026-12-22 16:09:31 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1799, fallback=1  
+2026-12-22 16:09:32 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1899, fallback=1  
+2026-12-22 16:09:33 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=1999, fallback=1  
+2026-12-22 16:09:34 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2099, fallback=1  
+2026-12-22 16:09:35 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2199, fallback=1  
+2026-12-22 16:09:35 INFO  (GhidraScript) ExportAll.java> Exported 2300 functions; decompiled=2299, fallback=1  
+2026-12-22 16:09:35 INFO  (GhidraScript) ExportAll.java> Exported 2400 functions; decompiled=2399, fallback=1  
+2026-12-22 16:09:35 INFO  (GhidraScript) ExportAll.java> Exported 2500 functions; decompiled=2499, fallback=1  
+2026-12-22 16:09:36 INFO  (GhidraScript) ExportAll.java> Exported 2600 functions; decompiled=2599, fallback=1  
+2026-12-22 16:09:36 INFO  (GhidraScript) ExportAll.java> Exported 2700 functions; decompiled=2699, fallback=1  
+2026-12-22 16:09:36 INFO  (GhidraScript) ExportAll.java> Exported 2800 functions; decompiled=2799, fallback=1  
+2026-12-22 16:09:36 INFO  (GhidraScript) ExportAll.java> Exported 2900 functions; decompiled=2899, fallback=1  
+2026-12-22 16:09:36 INFO  (GhidraScript) ExportAll.java> Exported 3000 functions; decompiled=2999, fallback=1  
+2026-12-22 16:09:37 INFO  (GhidraScript) ExportAll.java> Exported 3100 functions; decompiled=3099, fallback=1  
+2026-12-22 16:09:37 INFO  (GhidraScript) ExportAll.java> Exported 3200 functions; decompiled=3199, fallback=1  
+2026-12-22 16:09:37 INFO  (GhidraScript) ExportAll.java> Exported 3300 functions; decompiled=3299, fallback=1  
+2026-12-22 16:09:37 INFO  (GhidraScript) ExportAll.java> Exported 3400 functions; decompiled=3399, fallback=1  
+2026-12-22 16:09:37 INFO  (GhidraScript) ExportAll.java> Exported 3500 functions; decompiled=3499, fallback=1  
+2026-12-22 16:09:37 INFO  (GhidraScript) ExportAll.java> Exported 3600 functions; decompiled=3599, fallback=1  
+2026-12-22 16:09:38 INFO  (GhidraScript) ExportAll.java> Exported 3700 functions; decompiled=3699, fallback=1  
+2026-12-22 16:09:38 INFO  (GhidraScript) ExportAll.java> Exported 3800 functions; decompiled=3799, fallback=1  
+2026-12-22 16:09:38 INFO  (GhidraScript) ExportAll.java> Exported 3900 functions; decompiled=3899, fallback=1  
+2026-12-22 16:09:38 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=3911 decompiled=3910 fallback=1 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
+2026-12-22 16:09:38 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:09:38 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:09:38 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin: file created (rick)  
+2026-12-22 16:09:38 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (analysis:/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin)  
+2026-12-22 16:09:38 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-12-22 16:13:13 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-22 16:13:13 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3D8.dll.arm64-ghidra.log  
+2026-12-22 16:13:13 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-22 16:13:13 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-12-22 16:13:13 INFO  (ClassSearcher) Searching for classes...  
+2026-12-22 16:13:14 INFO  (ClassSearcher) Class search complete (776 ms)  
+2026-12-22 16:13:14 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-22 16:13:14 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-22 16:13:14 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-22 16:13:14 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-22 16:13:16 INFO  (AnalyzeHeadless) Headless startup complete (2672 ms)  
+2026-12-22 16:13:16 INFO  (ClassSearcher) Class searcher loaded 211 extension points (114 false positives)  
+2026-12-22 16:13:16 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
@@ -196,6 +184,7 @@
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
@@ -209,282 +198,2477 @@
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
-2026-12-08 16:26:26 INFO  (HeadlessProject) Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:26:26 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10000000")  
-2026-12-08 16:26:26 INFO  (ProgramLoader) Using Loader: Raw Binary  
-2026-12-08 16:26:26 INFO  (ProgramLoader) Using Language/Compiler: AARCH64:LE:32:ilp32:default  
-2026-12-08 16:26:26 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
-2026-12-08 16:26:26 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin: file deleted (rick)  
-2026-12-08 16:26:26 INFO  (GhidraFileData) Deleted local file MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:26:26 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.labels.tsv'   
-2026-12-08 16:26:26 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/PrepareHybrid.java  
-2026-12-08 16:26:31 INFO  (GhidraScript) PrepareHybrid.java> HYBRID SEEDED 3855 functions within 1185044 architecture code bytes  
-2026-12-08 16:26:31 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012da8: Unable to resolve constructor at 10012da8  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dc4: Unable to resolve constructor at 10012dc4  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012df0: Unable to resolve constructor at 10012df0  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012de0: Unable to resolve constructor at 10012de0  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dc8: Unable to resolve constructor at 10012dc8  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012df8: Unable to resolve constructor at 10012df8  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012dd0: Unable to resolve constructor at 10012dd0  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 10012a08, pcode error at 10012de8: Unable to resolve constructor at 10012de8  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 100272b8: Unable to read bytes at ram:b6f3ce58  
-2026-12-08 16:26:34 WARN  (DecompileCallback) Decompiling 100272b8, pcode error at 697e8d8c: Could not follow disassembly flow into non-existing memory at 697e8d8c  
-2026-12-08 16:26:38 WARN  (DecompileCallback) Decompiling 10069c88: Unable to read bytes at ram:10481fb4  
-2026-12-08 16:26:38 WARN  (DecompileCallback) Decompiling 10026f38, pcode error at 10027164: Unable to resolve constructor at 10027164  
-2026-12-08 16:26:38 WARN  (DecompileCallback) Decompiling 10026f38: Unable to read bytes at ram:b6f3ce58  
-2026-12-08 16:26:38 WARN  (DecompileCallback) Decompiling 10026f38, pcode error at 697e8d8c: Could not follow disassembly flow into non-existing memory at 697e8d8c  
-2026-12-08 16:26:50 DEBUG (FidAnalyzer) No FID Libraries apply for language AARCH64:LE:32:ilp32  
-2026-12-08 16:26:50 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
-2026-12-08 16:26:50 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
-2026-12-08 16:26:50 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
-2026-12-08 16:26:56 INFO  (AutoAnalysisManager) -----------------------------------------------------
+2026-12-22 16:13:16 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-22 16:13:16 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
+2026-12-22 16:13:16 INFO  (HeadlessProject) Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
+2026-12-22 16:13:16 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-12-22 16:13:16 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
+2026-12-22 16:13:16 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:13:16 INFO  (ProgramLoader) Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10000000")  
+2026-12-22 16:13:16 INFO  (ProgramLoader) Using Loader: Raw Binary  
+2026-12-22 16:13:16 INFO  (ProgramLoader) Using Language/Compiler: AARCH64:LE:32:ilp32:default  
+2026-12-22 16:13:16 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-12-22 16:13:16 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-12-22 16:13:16 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin: file deleted (rick)  
+2026-12-22 16:13:16 INFO  (GhidraFileData) Deleted local file MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:13:16 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:13:16 INFO  (HeadlessAnalyzer) REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.labels.tsv'   
+2026-12-22 16:13:17 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/PrepareHybrid.java  
+2026-12-22 16:13:23 INFO  (GhidraScript) PrepareHybrid.java> HYBRID SEEDED 3786 functions within 1314452 architecture code bytes  
+2026-12-22 16:13:23 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:13:26 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:13:26 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:13:26 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:13:26 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:13:26 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:13:27 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:13:27 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:13:27 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:13:27 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:13:27 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:13:27 WARN  (DecompileCallback) Decompiling 100cfd80: Unable to read bytes at ram:102d0840  
+2026-12-22 16:13:27 WARN  (DecompileCallback) Decompiling 100cfd80, pcode error at 10150828: Unable to resolve constructor at 10150828  
+2026-12-22 16:13:38 DEBUG (FidAnalyzer) No FID Libraries apply for language AARCH64:LE:32:ilp32  
+2026-12-22 16:13:38 INFO  (PackedDatabaseCache) Packed database cache: /var/tmp/rick-ghidra/packed-db-cache  
+2026-12-22 16:13:38 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-12-22 16:13:39 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-12-22 16:13:45 INFO  (AutoAnalysisManager) -----------------------------------------------------
     AARCH64 ELF PLT Thunks                     0.000 secs
-    ASCII Strings                              0.347 secs
-    Apply Data Archives                        0.323 secs
-    Basic Constant Reference Analyzer          4.817 secs
+    ASCII Strings                              0.355 secs
+    Apply Data Archives                        0.360 secs
+    Basic Constant Reference Analyzer          5.199 secs
     Call Convention ID                         0.018 secs
-    Call-Fixup Installer                       0.011 secs
-    Create Address Tables                      0.265 secs
-    Create Address Tables - One Time           0.140 secs
-    Create Function                            0.023 secs
-    Data Reference                             0.016 secs
-    Decompiler Switch Analysis                12.591 secs
-    Demangler GNU                              0.025 secs
-    Disassemble Entry Points                   0.030 secs
+    Call-Fixup Installer                       0.010 secs
+    Create Address Tables                      0.168 secs
+    Create Address Tables - One Time           0.242 secs
+    Create Function                            0.024 secs
+    Data Reference                             0.012 secs
+    Decompiler Switch Analysis                 8.999 secs
+    Demangler GNU                              0.023 secs
+    Disassemble Entry Points                   0.034 secs
     Embedded Media                             0.035 secs
     External Entry References                  0.000 secs
-    Function ID                                0.013 secs
-    Non-Returning Functions - Discovered       0.120 secs
-    Reference                                  0.214 secs
-    Shared Return Calls                        0.173 secs
-    Stack                                      5.466 secs
-    Subroutine References                      0.086 secs
+    Function ID                                0.011 secs
+    Non-Returning Functions - Discovered       0.149 secs
+    Reference                                  0.230 secs
+    Shared Return Calls                        0.166 secs
+    Stack                                      5.579 secs
+    Subroutine References                      0.129 secs
 -----------------------------------------------------
-     Total Time   24 secs
+     Total Time   21 secs
 -----------------------------------------------------
   
-2026-12-08 16:26:56 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:26:56 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv'   
-2026-12-08 16:26:56 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ReconcileHybridSeeds.java  
-2026-12-08 16:26:56 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
-2026-12-08 16:26:56 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
-2026-12-08 16:26:56 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv'   
-2026-12-08 16:26:56 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/TrimHybrid.java  
-2026-12-08 16:26:56 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
-2026-12-08 16:26:57 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
-2026-12-08 16:26:57 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
-2026-12-08 16:26:57 INFO  (HeadlessAnalyzer) REPORT: Execute script: RepairSwitchTable.java '10012a08' '10012cec' '10012da8' '3'   
-2026-12-08 16:26:57 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RepairSwitchTable.java  
-2026-12-08 16:26:57 INFO  (GhidraScript) RepairSwitchTable.java> SWITCH REPAIR success=true   
-2026-12-08 16:26:57 INFO  (GhidraScript) RepairSwitchTable.java> 
+2026-12-22 16:13:45 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:13:45 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv'   
+2026-12-22 16:13:45 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ReconcileHybridSeeds.java  
+2026-12-22 16:13:45 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:13:45 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:13:45 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv'   
+2026-12-22 16:13:45 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/TrimHybrid.java  
+2026-12-22 16:13:45 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
+2026-12-22 16:13:45 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 4 instruction bytes outside architecture ranges  
+2026-12-22 16:13:45 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:13:45 INFO  (HeadlessAnalyzer) REPORT: Execute script: RepairSwitchTable.java '100cfd80' '100d0764' '100d1388' '8' '4' '100d0820'   
+2026-12-22 16:13:45 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RepairSwitchTable.java  
+2026-12-22 16:13:47 INFO  (GhidraScript) RepairSwitchTable.java> SWITCH REPAIR success=true   
+2026-12-22 16:13:47 INFO  (GhidraScript) RepairSwitchTable.java> 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
-ulonglong FUN_10012a08(uint *param_1,ulonglong param_2,ushort param_3,char param_4,byte param_5,
-                      byte param_6,char param_7)
+undefined4
+FUN_100cfd80(undefined8 param_1,undefined8 param_2,undefined4 param_3,int param_4,ulonglong param_5)
 
 {
-  ushort *puVar1;
-  bool bVar2;
-  int iVar3;
-  char cVar4;
-  uint uVar5;
-  ulonglong extraout_x1;
-  ulonglong extraout_x1_00;
-  undefined8 uVar6;
-  undefined8 uVar7;
-  uint uVar8;
-  byte bVar9;
-  ushort uVar10;
-  uint uVar11;
-  ulonglong uVar12;
-  ulonglong uVar13;
-  ulonglong uVar14;
-  int iVar15;
-  undefined1 auVar16 [16];
-  undefined8 local_48;
+  uint *puVar1;
+  uint *puVar2;
+  undefined1 *puVar3;
+  uint uVar4;
+  char cVar5;
+  uint uVar6;
+  undefined4 *puVar7;
+  uint *puVar8;
+  ulonglong uVar9;
+  bool bVar10;
+  bool bVar11;
+  int iVar12;
+  bool bVar13;
+  undefined2 uVar14;
+  uint uVar15;
+  uint uVar16;
+  int *piVar17;
+  int iVar18;
+  int iVar19;
+  undefined4 uVar20;
+  int extraout_w1;
+  uint extraout_w1_00;
+  byte bVar21;
+  byte bVar22;
+  int iVar23;
+  undefined8 uVar24;
+  uint uVar25;
+  byte bVar26;
+  uint uVar27;
+  byte *pbVar28;
+  undefined8 uVar29;
+  uint uVar30;
+  ulonglong uVar31;
+  uint *puVar32;
+  uint uVar33;
+  int iVar34;
+  int iVar35;
+  undefined4 uVar36;
+  longlong lVar37;
+  longlong lVar38;
+  undefined1 uVar39;
+  uint extraout_w11;
+  code *extraout_w11_00;
+  uint uVar40;
+  uint uVar41;
+  int extraout_w15;
+  uint uVar42;
+  int iVar43;
+  ulonglong uVar44;
+  uint uVar45;
+  uint uVar46;
+  uint local_50 [4];
   
-  uVar5 = (uint)param_6;
-  uVar14 = param_2 & 0xffffffff;
-  if (param_6 == 0) {
-LAB_10012be4:
-    local_48 = FUN_100129b0(param_1,param_2,param_3);
-    iVar15 = (int)(local_48 >> 0x20);
-    uVar12 = local_48 & 0xffffffff;
+  uVar15 = FUN_100013c0();
+  uVar36 = DAT_100d13d0;
+  iVar12 = extraout_w15 * -0x10;
+  puVar8 = local_50 + extraout_w15 * -4;
+  local_50[extraout_w15 * -4 + 1] = uVar15;
+  *(undefined4 *)(&stack0x00000024 + iVar12) = uVar36;
+  *(int *)(&stack0xffffffd4 + iVar12) = extraout_w1;
+  *(undefined4 *)(&stack0xffffffc0 + iVar12) = param_3;
+  *(int *)(&stack0x0000001c + iVar12) = param_4;
+  if ((extraout_w1 == 0) || (param_4 == 0)) goto LAB_100d1300;
+  uVar15 = *(uint *)(uVar15 - 0x4dd4);
+  *(uint *)(&stack0xffffffe0 + iVar12) = (uint)param_5 & 0xe0;
+  if ((((uVar15 >> 6 & 1) == 0) || ((param_5 & 0xe0) != 0)) &&
+     ((((uVar15 >> 5 & 1) == 0 || (*(int *)(&stack0xffffffe0 + iVar12) != 0)) &&
+      (((uVar15 >> 7 & 1) == 0 || (*(int *)(&stack0xffffffe0 + iVar12) != 0)))))) goto LAB_100d1300;
+  if (((uVar15 >> 2 & 1) == 0) && (*(int *)(DAT_1015d114 + 0x20) == 0)) {
+    uVar36 = 0;
+    *(undefined4 *)(DAT_1015d114 + 0x1c) = 1;
+LAB_100cfe28:
+    *(undefined4 *)(&stack0x00000020 + iVar12) = uVar36;
   }
   else {
-    uVar11 = 0;
-    uVar10 = *(ushort *)(&DAT_1012b15e + (uint)param_6 * 2);
-    uVar8 = (uint)uVar10;
-    do {
-      if (param_1[uVar11 + 0x16] == (uint)uVar10) {
-        uVar12 = (ulonglong)uVar11;
-        goto LAB_10012ab8;
-      }
-      uVar11 = uVar11 + 1;
-    } while (uVar11 < 0x10);
-    uVar5 = (uint)param_6;
-    uVar8 = (uint)uVar10;
-    auVar16 = FUN_10012e78(param_1,param_2,uVar10,0);
-    param_2 = auVar16._8_8_;
-    uVar12 = auVar16._0_8_ & 0xffffffff;
-    *(undefined2 *)((int)param_1 + uVar5 * 2 + 0xa6) = 0xffff;
-LAB_10012ab8:
-    puVar1 = (ushort *)((int)param_1 + uVar5 * 2 + 0xa6);
-    uVar11 = (uint)uVar12;
-    if (*puVar1 != param_3) {
-      uVar10 = param_3;
-      if (0x3ff < (ushort)(param_3 - 0x26)) {
-        uVar10 = 0xfffe;
-      }
-      *puVar1 = uVar10;
-      if ((uVar8 + 0xfbd7 & 0xffff) < 4) {
-        FUN_10002350(uVar14,_caseD_a,uVar12,*param_1 | 0x80000000,(uVar5 + 0x10a3) * 4,0);
-      }
-      if ((ushort)(param_3 - 0x26) < 0x400) {
-        if (param_3 != 0x26) {
-          FUN_10002350(uVar14,_BYTE_10012db8,uVar12,0xffffffff,0,param_3 - 0x26);
+    uVar36 = 1;
+    iVar34 = (*(code *)PTR_FUN_10154124)(DAT_1015d114);
+    if (iVar34 != 0) goto LAB_100cfe28;
+    FUN_10006d80(0);
+    *(undefined4 *)(&stack0x00000020 + iVar12) = 1;
+  }
+  **(undefined4 **)(&stack0x0000001c + iVar12) = 0;
+  FUN_1011ec60(&stack0x00000d70 + iVar12,0,0x4858);
+  piVar17 = *(int **)(&stack0xffffffc0 + iVar12);
+  *(undefined4 *)(&stack0xffffffc4 + iVar12) = 0;
+  if (piVar17 != (int *)0x0) {
+    iVar18 = 0;
+    uVar14 = FUN_100035e0(*(undefined4 *)(local_50[extraout_w15 * -4 + 1] + 0x10),
+                          *(undefined4 *)(local_50[extraout_w15 * -4 + 1] - 0x4ddc));
+    uVar29 = _UINT_100d13b0;
+    uVar24 = _UINT_100d13a8;
+    iVar34 = *piVar17;
+    *(undefined8 *)(&stack0x000001a0 + iVar12) = DAT_100d13b8;
+    *(undefined8 *)(&stack0x000001b4 + iVar12) = uVar29;
+    *(undefined8 *)(&stack0x000001ac + iVar12) = uVar24;
+    iVar43 = DAT_100d13d4;
+    *(undefined2 *)(&stack0x000001a8 + iVar12) = uVar14;
+    *(undefined2 *)(&stack0x000001aa + iVar12) = uVar14;
+    (&stack0x000055c5)[iVar12] = (char)iVar34;
+    *(undefined8 *)(&stack0x00000008 + iVar12) = 0;
+    *(undefined8 *)(&stack0x00000000 + iVar12) = 0;
+    bVar13 = iVar34 + 0x1ff00U < 2;
+    uVar15 = (uint)bVar13;
+    *(undefined4 *)(&stack0x00000010 + iVar12) = 0;
+    (&stack0x000055c4)[iVar12] = 1;
+    puVar32 = (uint *)(piVar17 + 1);
+    if (bVar13) {
+      *puVar8 = 0;
+      local_50[extraout_w15 * -4 + 3] = 0;
+      *(undefined1 **)(&stack0xffffffd0 + iVar12) = &stack0x00004d70 + iVar12;
+      *(undefined4 *)(&stack0xffffffd8 + iVar12) = 0;
+LAB_100cfef8:
+      if (*puVar8 != 0) goto LAB_100d0424;
+      *(undefined8 *)(&stack0x00000008 + iVar12) = 0x100000000;
+      *(undefined2 *)(&stack0x00000010 + iVar12) = 0xf0f;
+      uVar33 = *puVar32;
+      bVar13 = true;
+      uVar25 = uVar33 & 0xffff;
+      *(int *)(*(int *)(&stack0xffffffd0 + iVar12) + 0x850) =
+           *(int *)(*(int *)(&stack0xffffffd0 + iVar12) + 0x850) + 1;
+      uVar16 = uVar33 & 0xffff0000;
+      switch(uVar25) {
+      case 0:
+LAB_100d0094:
+        uVar25 = 1;
+        goto LAB_100d0098;
+      case 1:
+        goto switchD_100cff4c_caseD_1;
+      case 2:
+      case 5:
+      case 10:
+      case 0xb:
+      case 0xc:
+      case 0xd:
+        goto switchD_100cff4c_caseD_2;
+      case 3:
+      case 0x12:
+switchD_100cff4c_caseD_3:
+        bVar26 = (&stack0x00000010)[iVar12];
+        uVar15 = 0;
+        uVar33 = *(uint *)(&stack0x00000008 + iVar12);
+        break;
+      case 4:
+        uVar33 = 3;
+        goto LAB_100d00ac;
+      case 6:
+      case 7:
+      case 0xe:
+      case 0xf:
+switchD_100cff4c_caseD_6:
+        *(undefined2 *)(&stack0x00000011 + iVar12) = 8;
+        goto LAB_100d00a4;
+      case 8:
+        uVar14 = 7;
+        goto LAB_100cff8c;
+      case 9:
+        goto switchD_100cff4c_caseD_9;
+      case 0x10:
+        *(undefined2 *)(&stack0x00000011 + iVar12) = 0xb;
+LAB_100d00a4:
+        bVar13 = false;
+switchD_100cff4c_caseD_1:
+        uVar33 = 1;
+        goto LAB_100d00ac;
+      case 0x11:
+        uVar14 = 0xe;
+LAB_100cff8c:
+        *(undefined2 *)(&stack0x00000011 + iVar12) = uVar14;
+        bVar13 = false;
+        uVar33 = 2;
+        goto LAB_100d00ac;
+      case 0x13:
+        *(undefined2 *)(&stack0x00000010 + iVar12) = 0x303;
+        bVar26 = 3;
+        uVar33 = 1;
+        break;
+      case 0x14:
+        *(undefined8 *)(&stack0x00000008 + iVar12) = DAT_100d13c0;
+        bVar13 = false;
+        goto switchD_100cff4c_caseD_2;
+      case 0x15:
+        goto LAB_100cffe4;
+      case 0x16:
+        *(undefined2 *)(&stack0x00000011 + iVar12) = 7;
+        *(undefined8 *)(&stack0x00000008 + iVar12) = DAT_100d13c0;
+        goto switchD_100cff4c_caseD_9;
+      case 0x17:
+        *(undefined2 *)(&stack0x00000010 + iVar12) = 0x707;
+LAB_100cffe4:
+        bVar26 = 7;
+        uVar24 = DAT_100d13c8;
+LAB_100cffe8:
+        *(undefined8 *)(&stack0x00000008 + iVar12) = uVar24;
+        bVar13 = false;
+        uVar33 = 2;
+        break;
+      case 0x18:
+        *(undefined2 *)(&stack0x00000010 + iVar12) = 0x703;
+        bVar26 = 3;
+        uVar24 = 0x200000002;
+        goto LAB_100cffe8;
+      default:
+        if ((uVar25 == 0x4e) || (uVar25 == 0x4f)) goto switchD_100cff4c_caseD_6;
+        if (uVar25 == 0xfffe) {
+          puVar32 = puVar32 + (uVar33 >> 0x10);
+          goto LAB_100d0094;
         }
-        FUN_10002350(uVar14,_BYTE_10012dc0,uVar12,0xffffffff,0,0x400);
+        if (uVar25 != 0xffff) goto switchD_100cff4c_caseD_3;
+        uVar25 = (uint)(uVar16 == 0);
+        *puVar8 = 1;
+        uVar15 = (uint)(uVar16 == 0);
+LAB_100d0098:
+        puVar32 = puVar32 + 1;
+        uVar15 = uVar15 & uVar25;
+        goto LAB_100d0420;
       }
-      FUN_10002350(uVar14,0x8d0200000000,uVar12,uVar11 | (uVar11 | 0xffc00000) << 8,0,0);
-      param_2 = extraout_x1;
-      if ((ushort)(param_3 - 0x26) < 0x400) {
-        FUN_10002350(uVar14,_caseD_5e,uVar12,param_1[1] | 0x80000000,0x1e0,0);
-        param_2 = extraout_x1_00;
+LAB_100d00b4:
+      uVar4 = local_50[extraout_w15 * -4 + 3];
+      uVar46 = puVar32[1];
+      uVar42 = (uint)(uVar16 == 0);
+      local_50[extraout_w15 * -4 + 3] = uVar4 + 1;
+      uVar40 = uVar46 & 0x70000000;
+      uVar27 = uVar46 & 0x1fff;
+      uVar41 = uVar46 >> 0x10 & 0xf;
+      if ((uVar16 == 0) && (uVar4 + 1 < 0x81 && (int)uVar46 < 0)) {
+        uVar16 = uVar46 & 0xf0000;
+        if ((uVar16 == 0) || (bVar22 = 1, uVar16 != 0x10000 && uVar40 == 0x30000000)) {
+          bVar22 = 0;
+        }
+        if ((uVar25 != 0x13) || (bVar21 = 0, (uVar16 - 0x20000 & 0xfffeffff) == 0)) {
+          bVar21 = 1;
+        }
+        if (((((((uVar40 != 0x30000000 && uVar40 != 0) && uVar40 != 0x40000000) &&
+               uVar40 != 0x50000000) && uVar40 != 0x60000000) || (!(bool)(bVar21 & bVar22))) ||
+            ((uVar46 & 0xf000000) != 0 || (uVar46 & 0xf00000) != 0)) ||
+           (*(ushort *)
+             (&stack0x000001a0 + ((uint)(iVar34 != iVar43) | (uVar46 >> 0x1c & 7) << 1) * 2 + iVar12
+             ) <= uVar27)) goto LAB_100d01b4;
+        if (uVar40 != 0) {
+          uVar41 = uVar41 & bVar26;
+        }
+        if (bVar13) {
+          uVar25 = uVar41 & (byte)(&stack0x00000011)[iVar12];
+        }
+        else {
+          uVar25 = (uint)(byte)(&stack0x00000011)[iVar12];
+        }
+        uVar42 = 1;
+      }
+      else {
+LAB_100d01b4:
+        uVar25 = (uint)(byte)(&stack0x00000011)[iVar12];
+      }
+      if (uVar33 != 0) {
+        uVar4 = *(uint *)(&stack0x0000000c + iVar12);
+        uVar16 = 0;
+        *(uint *)(&stack0x00000018 + iVar12) = uVar41;
+        *(uint *)(&stack0xffffffc8 + iVar12) = uVar27;
+        *(uint *)(&stack0xffffffcc + iVar12) = uVar40;
+        local_50[extraout_w15 * -4 + 2] = uVar15;
+        do {
+          if (uVar42 == 0) {
+            uVar15 = local_50[extraout_w15 * -4 + 2];
+            uVar42 = 0;
+            goto LAB_100d0414;
+          }
+          uVar42 = 0;
+          uVar15 = puVar32[uVar16 + 2];
+          if ((int)uVar15 < 0) {
+            uVar40 = uVar15 & 0x70000000;
+            if ((uVar15 & 0x40000000) == 0) {
+              bVar26 = 1;
+              if (uVar40 != 0x20000000) goto LAB_100d020c;
+LAB_100d0218:
+              bVar13 = true;
+            }
+            else {
+              bVar26 = 0;
+LAB_100d020c:
+              if ((uVar15 >> 0xd & 1) == 0) goto LAB_100d0218;
+              bVar13 = false;
+            }
+            uVar27 = uVar15 & 0xff0000;
+            uVar41 = 1 << (ulonglong)(uVar27 >> 0x14 & 3);
+            if ((uVar25 & 4) == 0) {
+              uVar41 = 0;
+            }
+            uVar46 = 1 << (ulonglong)(uVar27 >> 0x12 & 3);
+            if ((uVar25 & 2) == 0) {
+              uVar46 = 0;
+            }
+            uVar45 = 1 << (ulonglong)(uVar27 >> 0x10 & 3);
+            if ((uVar25 & 1) == 0) {
+              uVar45 = 0;
+            }
+            uVar6 = 1 << (ulonglong)(uVar27 >> 0x16);
+            if ((uVar25 & 8) == 0) {
+              uVar6 = 0;
+            }
+            if ((((bool)((uVar40 != 0x30000000 || uVar27 == 0) & bVar26)) && (bVar13)) &&
+               (((uVar15 & 0xe000000) == 0 &&
+                (uVar27 = uVar15 & 0x1fff,
+                uVar27 < *(ushort *)
+                          (&stack0x000001a0 +
+                          ((uint)(iVar34 != iVar43) | (uVar15 >> 0x1c & 7) << 1) * 2 + iVar12))))) {
+              uVar6 = uVar41 | uVar46 | uVar45 | uVar6;
+              uVar41 = 0xff;
+              uVar45 = uVar6 & 0xff;
+              uVar46 = 1;
+              if ((uVar16 != uVar33 - 1) || (uVar46 = uVar4, uVar4 != 0)) {
+                uVar30 = 0;
+                do {
+                  if (uVar40 == 0) {
+                    pbVar28 = &stack0x00000d90 + uVar30 + uVar27 + iVar12;
+LAB_100d0344:
+                    uVar41 = *pbVar28 & uVar41;
+                  }
+                  else {
+                    if (uVar40 == 0x10000000) {
+                      pbVar28 = &stack0x00000d80 + uVar30 + uVar27 + iVar12;
+                    }
+                    else {
+                      if (uVar40 != 0x20000000) {
+                        if (uVar40 == 0x30000000) {
+                          pbVar28 = &stack0x00000db0 + uVar30 + uVar27 + iVar12;
+                          goto LAB_100d0344;
+                        }
+                        goto LAB_100d034c;
+                      }
+                      pbVar28 = &stack0x00000db1 + uVar30 + uVar27 + iVar12;
+                    }
+                    uVar41 = uVar41 & 0xf;
+                    *pbVar28 = *pbVar28 | (byte)uVar6;
+                  }
+LAB_100d034c:
+                  uVar30 = uVar30 + 1;
+                } while (uVar30 < uVar46);
+              }
+              if (uVar45 == (uVar41 & uVar45)) {
+                if ((uVar15 >> 0xd & 1) != 0) {
+                  (&stack0x000011be)[iVar12] = 1;
+                }
+                uVar42 = 1;
+              }
+            }
+          }
+          uVar16 = uVar16 + 1;
+        } while (uVar16 < uVar33);
+        uVar15 = local_50[extraout_w15 * -4 + 2];
+        uVar27 = *(uint *)(&stack0xffffffc8 + iVar12);
+        uVar40 = *(uint *)(&stack0xffffffcc + iVar12);
+        uVar41 = *(uint *)(&stack0x00000018 + iVar12);
+      }
+      if (uVar42 != 0) {
+        if (uVar40 == 0) {
+          pbVar28 = &stack0x00000d90 + uVar27 + iVar12;
+        }
+        else if (uVar40 == 0x30000000) {
+          pbVar28 = &stack0x00000db0 + uVar27 + iVar12;
+        }
+        else if (uVar40 == 0x40000000) {
+          pbVar28 = &stack0x000011b1 + uVar27 + iVar12;
+        }
+        else if (uVar40 == 0x50000000) {
+          pbVar28 = &stack0x000011b4 + uVar27 + iVar12;
+        }
+        else {
+          if (uVar40 != 0x60000000) goto LAB_100d0414;
+          pbVar28 = &stack0x000011b6 + uVar27 + iVar12;
+        }
+        *pbVar28 = *pbVar28 | (byte)uVar41;
+      }
+LAB_100d0414:
+      puVar32 = puVar32 + uVar33 + 2;
+      uVar15 = uVar42 & uVar15;
+LAB_100d0420:
+      if (uVar15 == 0) goto LAB_100d0424;
+      goto LAB_100cfef8;
+    }
+    goto LAB_100d0428;
+  }
+  uVar15 = 1;
+  iVar18 = 1;
+LAB_100d04d0:
+  if (uVar15 != 0) {
+    puVar32 = *(uint **)(&stack0xffffffd4 + iVar12);
+    FUN_1008a1a0(&stack0x00000030 + iVar12);
+    uVar33 = local_50[extraout_w15 * -4 + 1];
+    uVar25 = *(uint *)(&stack0x00000038 + iVar12);
+    *(undefined4 *)(&stack0xffffffc8 + iVar12) = 0;
+    iVar43 = 0;
+    *(undefined8 *)(&stack0x000000e8 + iVar12) = 0;
+    *(undefined8 *)(&stack0x000000e0 + iVar12) = 0;
+    uVar16 = 0xffffffff;
+    *(uint *)(&stack0xffffffd8 + iVar12) = uVar33 - 0x4dd0;
+    iVar34 = 0;
+    bVar10 = false;
+    bVar11 = false;
+    bVar13 = false;
+    uVar33 = 0;
+LAB_100d052c:
+    do {
+      if (bVar13) {
+        *(uint *)(&stack0xffffffc8 + iVar12) = uVar33;
+        if (iVar18 == 0) {
+          *puVar8 = 2;
+          *(undefined4 *)(&stack0x00000034 + iVar12) = 2;
+          uVar15 = 0;
+          goto LAB_100d09f8;
+        }
+        uVar16 = FUN_100c8da0(local_50[extraout_w15 * -4 + 1] - 0x58e0,&stack0x00000030 + iVar12);
+        if ((&stack0x00000048)[iVar12] == '\x02') {
+          uVar33 = 1;
+          if ((&stack0x0000005c)[iVar12] != -1) {
+            uVar33 = 2;
+          }
+          *puVar8 = uVar33;
+          *(uint *)(&stack0x00000034 + iVar12) = uVar33;
+        }
+        else {
+          *puVar8 = 0;
+          *(undefined4 *)(&stack0x00000034 + iVar12) = 0;
+        }
+        if ((uVar16 & 0xff & uVar15) != 0) goto LAB_100d0a20;
+        break;
+      }
+      uVar40 = *puVar32;
+      puVar32 = puVar32 + 1;
+      if (uVar40 < 0x20000000) {
+        uVar15 = uVar40 == 0 & uVar15;
+        goto LAB_100d097c;
+      }
+      uVar27 = uVar40 >> 0x1d;
+      if (uVar27 == 1) {
+        uVar16 = uVar40 & 0xf;
+        cVar5 = (&stack0x000000e0)[uVar16 + iVar12];
+        (&stack0x000000e0)[uVar16 + iVar12] = '\x01';
+        if ((uVar40 & 0x1ffffff0) != 0) {
+          uVar15 = 0;
+        }
+        uVar15 = cVar5 == '\0' & uVar15;
+        bVar10 = true;
+        iVar34 = 0;
+        goto LAB_100d097c;
+      }
+      if (uVar27 == 2) {
+        uVar27 = uVar40 & 0x1f;
+        if ((uVar16 == 0xffffffff) || (uVar41 = 1, (uVar40 & DAT_100d13d8) != 0)) {
+          uVar41 = 0;
+        }
+        if (0x10 < uVar27) {
+          uVar41 = 0;
+        }
+        uVar4 = uVar40 & 0x10000000;
+        if ((uVar4 == 0) && ((&stack0x00000044)[uVar27 * 8 + iVar12] != -1)) {
+          uVar15 = 0;
+        }
+        else {
+          uVar15 = uVar41 & uVar15;
+        }
+        if ((iVar18 != 0) && (uVar4 != 0)) break;
+        uVar15 = uVar15 & (bVar11 || bVar10);
+        if (uVar15 == 0) goto LAB_100d097c;
+        uVar41 = uVar40 >> 0x10 & 0xf;
+        if (uVar4 != 0) {
+          iVar35 = uVar41 << 2;
+          if (uVar16 != 0) {
+            iVar35 = 0;
+          }
+          iVar43 = iVar35 + iVar43;
+          iVar34 = uVar41 + iVar34;
+          goto LAB_100d052c;
+        }
+        if ((&stack0x00000044)[uVar27 * 8 + iVar12] != -1) {
+          uVar15 = 0;
+        }
+        if (uVar15 == 0) goto LAB_100d097c;
+        (&stack0x00000044)[uVar27 * 8 + iVar12] = (char)uVar16;
+        (&stack0x00000047)[uVar27 * 8 + iVar12] = (char)iVar34;
+        if (uVar27 < 0x11) {
+          uVar39 = (&DAT_1014ba68)[uVar27];
+        }
+        else {
+          uVar39 = 0xff;
+        }
+        (&stack0x00000049)[uVar27 * 8 + iVar12] = uVar39;
+        uVar33 = 1 << (ulonglong)(uVar16 & 0x1f) | uVar33;
+        if (0x70000 < (uVar40 & 0xf0000)) {
+          uVar15 = 0;
+          goto LAB_100d08cc;
+        }
+                    /* WARNING: Switch is manually overridden */
+        switch(uVar41) {
+        case 0:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 1;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 0;
+          goto LAB_100d078c;
+        case 1:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 2;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 8;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 1;
+          goto LAB_100d07b8;
+        case 2:
+          iVar34 = iVar34 + 3;
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 3;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 0xc;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 2;
+          break;
+        case 3:
+          iVar34 = iVar34 + 4;
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 0x10;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 3;
+          break;
+        case 4:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 4;
+          goto LAB_100d078c;
+        case 5:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 4;
+          puVar3 = &stack0x00000048 + uVar27 * 8 + iVar12;
+          uVar39 = 5;
+          goto LAB_100d086c;
+        case 6:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 2;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 4;
+          puVar3 = &stack0x00000048 + uVar27 * 8 + iVar12;
+          uVar39 = 6;
+LAB_100d086c:
+          *puVar3 = uVar39;
+LAB_100d078c:
+          iVar34 = iVar34 + 1;
+          break;
+        case 7:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 8;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 7;
+LAB_100d07b8:
+          iVar34 = iVar34 + 2;
+        }
+LAB_100d08cc:
+        (&stack0x0000004a)[uVar27 * 8 + iVar12] =
+             *(undefined1 *)((byte)(&stack0x00000048)[uVar27 * 8 + iVar12] + 0x1014ba80);
+        if (uVar16 == 0) {
+          uVar25 = (uint)(byte)(&stack0x00000046)[uVar27 * 8 + iVar12];
+        }
+        else {
+          uVar25 = 0;
+        }
+        iVar43 = uVar25 + iVar43;
+        (&stack0x000000cc)[*(int *)(&stack0x00000038 + iVar12) + iVar12] = (char)uVar27;
+        bVar11 = true;
+        uVar25 = *(int *)(&stack0x00000038 + iVar12) + 1;
+        *(uint *)(&stack0x00000038 + iVar12) = uVar25;
+        bVar10 = false;
+      }
+      else {
+        if (uVar27 == 3) break;
+        if (uVar27 == 4) {
+          uVar27 = uVar40 & 0x7f;
+          uVar41 = (uint)((uVar40 & 0x1ffff80) == 0 && !bVar10);
+          if (**(uint **)(&stack0xffffffd8 + iVar12) <= uVar27) {
+            uVar41 = 0;
+          }
+          uVar15 = uVar41 & uVar15;
+          if (uVar15 != 0) {
+            uVar41 = uVar40 >> 0x19 & 0xf;
+            uVar40 = 0;
+            uVar4 = uVar27;
+            if (uVar41 != 0) {
+              do {
+                uVar46 = *puVar32;
+                (&stack0x000011bf)[uVar40 + uVar27 + iVar12] = 1;
+                uVar40 = uVar40 + 1;
+                *(uint *)(&stack0x000015c0 + uVar4 * 0x10 + iVar12) = uVar46;
+                puVar1 = puVar32 + 2;
+                *(uint *)(&stack0x000015c4 + uVar4 * 0x10 + iVar12) = puVar32[1];
+                puVar2 = puVar32 + 3;
+                puVar32 = puVar32 + 4;
+                *(uint *)(&stack0x000015c8 + uVar4 * 0x10 + iVar12) = *puVar1;
+                *(uint *)(&stack0x000015cc + uVar4 * 0x10 + iVar12) = *puVar2;
+                uVar4 = uVar4 + 1;
+              } while (uVar40 < uVar41);
+            }
+          }
+          bVar10 = false;
+          bVar11 = false;
+          goto LAB_100d097c;
+        }
+        if (uVar27 != 7) break;
+        uVar15 = (uint)(uVar40 == 0xffffffff);
+        bVar13 = true;
+      }
+LAB_100d097c:
+    } while (uVar15 != 0);
+  }
+  goto LAB_100d12d0;
+switchD_100cff4c_caseD_9:
+  bVar13 = false;
+switchD_100cff4c_caseD_2:
+  uVar33 = 2;
+LAB_100d00ac:
+  bVar26 = (&stack0x00000010)[iVar12];
+  goto LAB_100d00b4;
+LAB_100d0424:
+  iVar18 = *(int *)(&stack0xffffffd8 + iVar12);
+LAB_100d0428:
+  uVar25 = 0;
+  do {
+    if ((&stack0x00000d80)[uVar25 + iVar12] != '\0') {
+      (&stack0x00000d70)[uVar25 + iVar12] = (&DAT_1014ba68)[uVar25];
+    }
+    uVar25 = uVar25 + 1;
+  } while (uVar25 < 0x10);
+  uVar15 = ((&stack0x000011b1)[iVar12] & 3) == 3 & uVar15;
+  if (uVar15 != 0) {
+    *(int *)(&stack0xffffffc4 + iVar12) = (int)puVar32 - *(int *)(&stack0xffffffc0 + iVar12) >> 2;
+  }
+  if (*(uint *)(*(int *)(local_50[extraout_w15 * -4 + 1] + 0x14) + 0xc4) <
+      ((uint)(byte)(&stack0x000055c5)[iVar12] | ((byte)(&stack0x000055c4)[iVar12] | 0xfffffe00) << 8
+      )) {
+    uVar15 = 0;
+  }
+  goto LAB_100d04d0;
+LAB_100d0bac:
+  uVar33 = uVar33 + 1;
+  if (uVar16 <= uVar33) goto code_r0x100d0bb8;
+  goto LAB_100d0b58;
+code_r0x100d0bb8:
+  iVar43 = *(int *)(&stack0xffffffcc + iVar12);
+  uVar25 = *(uint *)(&stack0xffffffd0 + iVar12);
+  goto LAB_100d0bbc;
+  while (uVar15 = uVar15 + 1, uVar15 < 0x10) {
+LAB_100d09f8:
+    if (((&stack0x00000d80)[uVar15 + iVar12] != '\0') &&
+       ((&stack0x00000044)[uVar15 * 8 + iVar12] == -1)) goto LAB_100d12d0;
+  }
+LAB_100d0a20:
+  iVar34 = *(int *)(&stack0xffffffd4 + iVar12);
+  local_50[extraout_w15 * -4 + 2] = 3;
+  local_50[extraout_w15 * -4 + 3] = 3;
+  uVar15 = (int)puVar32 - iVar34 >> 2;
+  uVar44 = (ulonglong)uVar15;
+  uVar16 = *(uint *)(local_50[extraout_w15 * -4 + 1] + 0x34);
+  if (uVar16 != 0) {
+    uVar40 = 0;
+    uVar33 = 3;
+    do {
+      uVar27 = *(uint *)((uVar40 * 0x9a0 | 0x14) + *(int *)(local_50[extraout_w15 * -4 + 1] + 0x30))
+      ;
+      if (uVar27 == uVar33) {
+        uVar33 = uVar33 + 2;
+        local_50[extraout_w15 * -4 + 3] = uVar33;
+      }
+      else if (uVar33 < uVar27) break;
+      uVar40 = uVar40 + 1;
+    } while (uVar40 < uVar16);
+    local_50[extraout_w15 * -4 + 2] = uVar33;
+  }
+  *(undefined8 *)(&stack0x000000e0 + iVar12) = 0;
+  if (*(int *)(&stack0xffffffc0 + iVar12) != 0) {
+    uVar16 = local_50[extraout_w15 * -4 + 1];
+    lVar38 = 0;
+    uVar31 = 0;
+    if (uVar15 != 0) {
+      do {
+        iVar34 = (int)uVar31;
+        uVar9 = uVar31 & 1;
+        uVar33 = iVar34 + 1;
+        uVar31 = (ulonglong)uVar33;
+        lVar38 = ((ulonglong)*(uint *)(*(int *)(&stack0xffffffd4 + iVar12) + iVar34 * 4) <<
+                 (uVar9 << 5)) + lVar38;
+      } while (uVar33 < uVar15);
+    }
+    lVar37 = 0;
+    uVar31 = 0;
+    if (*(uint *)(&stack0xffffffc4 + iVar12) != 0) {
+      do {
+        iVar34 = (int)uVar31;
+        uVar9 = uVar31 & 1;
+        uVar33 = iVar34 + 1;
+        uVar31 = (ulonglong)uVar33;
+        lVar37 = ((ulonglong)*(uint *)(*(int *)(&stack0xffffffc0 + iVar12) + iVar34 * 4) <<
+                 (uVar9 << 5)) + lVar37;
+      } while (uVar33 < *(uint *)(&stack0xffffffc4 + iVar12));
+    }
+    *(longlong *)(&stack0x000000e0 + iVar12) = lVar37 + lVar38;
+    *(longlong *)(&stack0xffffffd8 + iVar12) = lVar37 + lVar38;
+    piVar17 = (int *)FUN_100d3718(uVar16 + 0x18,&stack0xffffffd8 + iVar12);
+    *(int **)(&stack0xffffffd8 + iVar12) = piVar17;
+    if (piVar17 != (int *)0x0) {
+      piVar17 = (int *)*piVar17;
+      uVar16 = piVar17[1];
+      if (uVar16 != 0) {
+        *(int *)(&stack0xffffffcc + iVar12) = iVar43;
+        *(uint *)(&stack0xffffffd0 + iVar12) = uVar25;
+        uVar25 = *(uint *)(&stack0xffffffc4 + iVar12);
+        iVar34 = *piVar17;
+        uVar36 = *(undefined4 *)(&stack0xffffffd4 + iVar12);
+        uVar33 = 0;
+LAB_100d0b58:
+        puVar7 = (undefined4 *)(iVar34 + uVar33 * 0x990);
+        if ((((puVar7[0x25c] != uVar15) || (puVar7[0x25d] != uVar25)) ||
+            (iVar18 = FUN_1011ebe0(uVar36,puVar7[0x25e],(uVar44 & 0x3fffffff) << 2), iVar18 != 0))
+           || (iVar18 = FUN_1011ebe0(*(undefined4 *)(&stack0xffffffc0 + iVar12),puVar7[0x25f],
+                                     ((ulonglong)uVar25 & 0x3fffffff) << 2), iVar18 != 0))
+        goto LAB_100d0bac;
+        uVar16 = local_50[extraout_w15 * -4 + 2];
+        iVar43 = *(int *)(&stack0xffffffcc + iVar12);
+        uVar25 = *(uint *)(&stack0xffffffd0 + iVar12);
+        puVar7[1] = uVar16;
+        puVar7[0x2d] = uVar16 | 0x80000000;
+        *puVar7 = *(undefined4 *)(&stack0xffffffe0 + iVar12);
+        iVar34 = local_50[extraout_w15 * -4 + 1] + 0x2c;
+        FUN_100d3838(iVar34,local_50 + extraout_w15 * -4 + 3,puVar7);
+        piVar17 = (int *)**(int **)(&stack0xffffffd8 + iVar12);
+        puVar32 = (uint *)(piVar17 + 1);
+        uVar16 = *puVar32;
+        if (uVar33 < uVar16) {
+          uVar33 = uVar33 + 1;
+          if (uVar33 < uVar16) {
+            *(int *)(&stack0xffffffd8 + iVar12) = iVar34;
+            do {
+              iVar34 = *piVar17 + uVar33 * 0x990;
+              FUN_1011ec30(iVar34 + -0x990,iVar34,0x990);
+              uVar16 = *puVar32;
+              uVar33 = uVar33 + 1;
+            } while (uVar33 < uVar16);
+            iVar34 = *(int *)(&stack0xffffffd8 + iVar12);
+          }
+          *puVar32 = uVar16 - 1;
+        }
+        iVar34 = FUN_100d37a8(iVar34,local_50 + extraout_w15 * -4 + 3);
+        if (iVar34 == 0) {
+          local_50[extraout_w15 * -4 + 2] = local_50[extraout_w15 * -4 + 3];
+          goto LAB_100d0bbc;
+        }
+        goto LAB_100d128c;
       }
     }
-    if (uVar11 == 0xffffffff) goto LAB_10012be4;
-    uVar11 = *param_1 | (uVar11 & 0xff | _caseD_c4 << 8) << 8;
-    uVar12 = (ulonglong)uVar11;
-    uVar5 = 0x26;
-    if (0x3ff < (ushort)(param_3 - 0x26)) {
-      uVar5 = (uint)param_3;
-    }
-    iVar15 = uVar5 << 4;
-    local_48 = CONCAT44(iVar15,uVar11);
   }
-  if (param_4 == -0x1c && param_5 == 0) {
-    bVar2 = false;
-    uVar13 = uVar12;
-    goto LAB_10012d38;
+LAB_100d0bbc:
+  iVar34 = uVar15 * 4;
+  if (uVar15 >> 0x1e != 0) {
+    iVar34 = -1;
   }
-  bVar2 = true;
-  cVar4 = FUN_10012e30(param_1,uVar12);
-  local_48 = FUN_10012878(param_1,uVar14,0xffff);
-  uVar13 = local_48 & 0xffffffff;
-  uVar5 = (uint)uVar12;
-  if (-1 < (int)uVar5) {
-    iVar3 = (int)uVar5 >> 3;
-    if (cVar4 == '\0') {
-      bVar9 = *(byte *)((int)param_1 + iVar3 + 0x14) & ((byte)(1 << (ulonglong)(uVar5 & 7)) ^ 0xff);
+  iVar34 = FUN_1011e290(iVar34);
+  *(int *)(&stack0xffffffcc + iVar12) = iVar34;
+  if (iVar34 != 0) {
+    iVar18 = 0;
+    *(undefined8 *)(&stack0x000001c8 + iVar12) = *(undefined8 *)(&stack0x00000038 + iVar12);
+    *(undefined8 *)(&stack0x000001c0 + iVar12) = *(undefined8 *)(&stack0x00000030 + iVar12);
+    *(undefined8 *)(&stack0x000001d8 + iVar12) = *(undefined8 *)(&stack0x00000048 + iVar12);
+    *(undefined8 *)(&stack0x000001d0 + iVar12) = *(undefined8 *)(&stack0x00000040 + iVar12);
+    *(undefined8 *)(&stack0x000001e8 + iVar12) = *(undefined8 *)(&stack0x00000058 + iVar12);
+    *(undefined8 *)(&stack0x000001e0 + iVar12) = *(undefined8 *)(&stack0x00000050 + iVar12);
+    *(undefined8 *)(&stack0x000001f8 + iVar12) = *(undefined8 *)(&stack0x00000068 + iVar12);
+    *(undefined8 *)(&stack0x000001f0 + iVar12) = *(undefined8 *)(&stack0x00000060 + iVar12);
+    *(undefined8 *)(&stack0x00000208 + iVar12) = *(undefined8 *)(&stack0x00000078 + iVar12);
+    *(undefined8 *)(&stack0x00000200 + iVar12) = *(undefined8 *)(&stack0x00000070 + iVar12);
+    *(undefined8 *)(&stack0x00000218 + iVar12) = *(undefined8 *)(&stack0x00000088 + iVar12);
+    *(undefined8 *)(&stack0x00000210 + iVar12) = *(undefined8 *)(&stack0x00000080 + iVar12);
+    *(undefined8 *)(&stack0x00000228 + iVar12) = *(undefined8 *)(&stack0x00000098 + iVar12);
+    *(undefined8 *)(&stack0x00000220 + iVar12) = *(undefined8 *)(&stack0x00000090 + iVar12);
+    *(undefined8 *)(&stack0x00000238 + iVar12) = *(undefined8 *)(&stack0x000000a8 + iVar12);
+    *(undefined8 *)(&stack0x00000230 + iVar12) = *(undefined8 *)(&stack0x000000a0 + iVar12);
+    *(undefined8 *)(&stack0x00000248 + iVar12) = *(undefined8 *)(&stack0x000000b8 + iVar12);
+    *(undefined8 *)(&stack0x00000240 + iVar12) = *(undefined8 *)(&stack0x000000b0 + iVar12);
+    *(undefined8 *)(&stack0x00000258 + iVar12) = *(undefined8 *)(&stack0x000000c8 + iVar12);
+    *(undefined8 *)(&stack0x00000250 + iVar12) = *(undefined8 *)(&stack0x000000c0 + iVar12);
+    *(undefined8 *)(&stack0x00000268 + iVar12) = *(undefined8 *)(&stack0x000000d8 + iVar12);
+    *(undefined8 *)(&stack0x00000260 + iVar12) = *(undefined8 *)(&stack0x000000d0 + iVar12);
+    if (*(int *)(&stack0x00000040 + iVar12) == 1) {
+      *(undefined8 *)(&stack0x000000f8 + iVar12) = *(undefined8 *)(&stack0x00000038 + iVar12);
+      *(undefined8 *)(&stack0x000000f0 + iVar12) = *(undefined8 *)(&stack0x00000030 + iVar12);
+      *(undefined8 *)(&stack0x00000108 + iVar12) = *(undefined8 *)(&stack0x00000048 + iVar12);
+      *(undefined8 *)(&stack0x00000100 + iVar12) = *(undefined8 *)(&stack0x00000040 + iVar12);
+      *(undefined8 *)(&stack0x00000118 + iVar12) = *(undefined8 *)(&stack0x00000058 + iVar12);
+      *(undefined8 *)(&stack0x00000110 + iVar12) = *(undefined8 *)(&stack0x00000050 + iVar12);
+      *(undefined8 *)(&stack0x00000128 + iVar12) = *(undefined8 *)(&stack0x00000068 + iVar12);
+      *(undefined8 *)(&stack0x00000120 + iVar12) = *(undefined8 *)(&stack0x00000060 + iVar12);
+      *(undefined8 *)(&stack0x00000138 + iVar12) = *(undefined8 *)(&stack0x00000078 + iVar12);
+      *(undefined8 *)(&stack0x00000130 + iVar12) = *(undefined8 *)(&stack0x00000070 + iVar12);
+      *(undefined8 *)(&stack0x00000148 + iVar12) = *(undefined8 *)(&stack0x00000088 + iVar12);
+      *(undefined8 *)(&stack0x00000140 + iVar12) = *(undefined8 *)(&stack0x00000080 + iVar12);
+      *(undefined8 *)(&stack0x00000158 + iVar12) = *(undefined8 *)(&stack0x00000098 + iVar12);
+      *(undefined8 *)(&stack0x00000150 + iVar12) = *(undefined8 *)(&stack0x00000090 + iVar12);
+      *(undefined8 *)(&stack0x00000168 + iVar12) = *(undefined8 *)(&stack0x000000a8 + iVar12);
+      *(undefined8 *)(&stack0x00000160 + iVar12) = *(undefined8 *)(&stack0x000000a0 + iVar12);
+      *(undefined8 *)(&stack0x00000178 + iVar12) = *(undefined8 *)(&stack0x000000b8 + iVar12);
+      *(undefined8 *)(&stack0x00000170 + iVar12) = *(undefined8 *)(&stack0x000000b0 + iVar12);
+      *(undefined8 *)(&stack0x00000188 + iVar12) = *(undefined8 *)(&stack0x000000c8 + iVar12);
+      *(undefined8 *)(&stack0x00000180 + iVar12) = *(undefined8 *)(&stack0x000000c0 + iVar12);
+      *(undefined8 *)(&stack0x00000198 + iVar12) = *(undefined8 *)(&stack0x000000d8 + iVar12);
+      *(undefined8 *)(&stack0x00000190 + iVar12) = *(undefined8 *)(&stack0x000000d0 + iVar12);
     }
     else {
-      bVar9 = *(byte *)((int)param_1 + iVar3 + 0x14) | (byte)(1 << (ulonglong)(uVar5 & 7));
+      FUN_1008a1a0(&stack0x000000f0 + iVar12);
+      *(uint *)(&stack0x000000f8 + iVar12) = uVar25;
+      uVar16 = *puVar8;
+      *(undefined4 *)(&stack0x000000f0 + iVar12) = *(undefined4 *)(&stack0x00000030 + iVar12);
+      *(uint *)(&stack0x000000f4 + iVar12) = uVar16;
+      *(undefined4 *)(&stack0x00000100 + iVar12) = 1;
+      iVar34 = 0;
+      uVar16 = 0;
+      if (uVar25 != 0) {
+        *puVar8 = uVar15;
+        do {
+          bVar26 = (&stack0x0000025c)[uVar16 + iVar12];
+          iVar35 = uVar16 + iVar12;
+          uVar16 = uVar16 + 1;
+          (&stack0x0000018c)[iVar35] = bVar26;
+          uVar15 = (uint)bVar26;
+          (&stack0x00000104)[(uint)bVar26 * 8 + iVar12] = 0;
+          uVar39 = (&stack0x000001d8)[uVar15 * 8 + iVar12];
+          (&stack0x00000105)[uVar15 * 8 + iVar12] = (&stack0x000001d5)[uVar15 * 8 + iVar12];
+          bVar22 = (&stack0x000001d6)[uVar15 * 8 + iVar12];
+          uVar15 = (uint)bVar26;
+          (&stack0x00000106)[uVar15 * 8 + iVar12] = bVar22;
+          (&stack0x00000107)[uVar15 * 8 + iVar12] = (char)iVar34;
+          iVar34 = iVar34 + (uint)(bVar22 >> 2);
+          (&stack0x00000108)[uVar15 * 8 + iVar12] = uVar39;
+          (&stack0x00000109)[uVar15 * 8 + iVar12] = (&stack0x000001d9)[uVar15 * 8 + iVar12];
+        } while (uVar16 < uVar25);
+        uVar44 = (ulonglong)*puVar8;
+      }
+      *(int *)(&stack0x000000fc + iVar12) = iVar34 << 2;
     }
-    *(byte *)((int)param_1 + iVar3 + 0x14) = bVar9;
-  }
-  FUN_10002350(uVar14,_caseD_69,uVar13,uVar12,iVar15,0);
-  if (param_4 != -0x1c) {
-    FUN_10002350(uVar14,_BYTE_10012dd8,uVar13,uVar13,0,param_4);
-  }
-  if (param_5 != 0 && param_5 < 3 || param_5 == 3) {
-                    /* WARNING: Switch is manually overridden */
-    switch(param_5) {
-    case 1:
-      uVar6 = _caseD_e5;
-      break;
-    case 2:
-      uVar7 = 0x100;
-      uVar6 = _caseD_9;
-      goto LAB_10012d0c;
-    case 3:
-      uVar6 = _caseD_60;
+    iVar34 = *(int *)(&stack0xffffffc0 + iVar12);
+    *(undefined4 *)(&stack0xffffffd0 + iVar12) = 0;
+    if (iVar34 == 0) {
+      uVar36 = *(undefined4 *)(&stack0xffffffc8 + iVar12);
+      iVar19 = 0;
+      iVar35 = 0;
+      bVar13 = true;
+LAB_100d117c:
+      if (bVar13) {
+        uVar15 = local_50[extraout_w15 * -4 + 2];
+        *(int *)(&stack0x000001cc + iVar12) = iVar43;
+        *(undefined4 *)(&stack0x000001d0 + iVar12) = uVar36;
+        uVar25 = local_50[extraout_w15 * -4 + 1];
+        *(uint *)(&stack0x000001c0 + iVar12) = uVar15;
+        *(uint *)(&stack0x000000f0 + iVar12) = uVar15 | 0x80000000;
+        *(undefined4 *)(&stack0x000003e0 + iVar12) = *(undefined4 *)(&stack0xffffffe0 + iVar12);
+        *(undefined8 *)(&stack0x000003ec + iVar12) = *(undefined8 *)(&stack0x000001c8 + iVar12);
+        *(undefined8 *)(&stack0x000003e4 + iVar12) = *(undefined8 *)(&stack0x000001c0 + iVar12);
+        *(undefined8 *)(&stack0x000003fc + iVar12) = *(undefined8 *)(&stack0x000001d8 + iVar12);
+        *(undefined8 *)(&stack0x000003f4 + iVar12) = *(undefined8 *)(&stack0x000001d0 + iVar12);
+        *(undefined8 *)(&stack0x0000040c + iVar12) = *(undefined8 *)(&stack0x000001e8 + iVar12);
+        *(undefined8 *)(&stack0x00000404 + iVar12) = *(undefined8 *)(&stack0x000001e0 + iVar12);
+        *(undefined8 *)(&stack0x0000041c + iVar12) = *(undefined8 *)(&stack0x000001f8 + iVar12);
+        *(undefined8 *)(&stack0x00000414 + iVar12) = *(undefined8 *)(&stack0x000001f0 + iVar12);
+        *(undefined8 *)(&stack0x0000042c + iVar12) = *(undefined8 *)(&stack0x00000208 + iVar12);
+        *(undefined8 *)(&stack0x00000424 + iVar12) = *(undefined8 *)(&stack0x00000200 + iVar12);
+        *(undefined8 *)(&stack0x0000043c + iVar12) = *(undefined8 *)(&stack0x00000218 + iVar12);
+        *(undefined8 *)(&stack0x00000434 + iVar12) = *(undefined8 *)(&stack0x00000210 + iVar12);
+        *(undefined8 *)(&stack0x0000044c + iVar12) = *(undefined8 *)(&stack0x00000228 + iVar12);
+        *(undefined8 *)(&stack0x00000444 + iVar12) = *(undefined8 *)(&stack0x00000220 + iVar12);
+        *(undefined8 *)(&stack0x0000045c + iVar12) = *(undefined8 *)(&stack0x00000238 + iVar12);
+        *(undefined8 *)(&stack0x00000454 + iVar12) = *(undefined8 *)(&stack0x00000230 + iVar12);
+        *(undefined8 *)(&stack0x0000046c + iVar12) = *(undefined8 *)(&stack0x00000248 + iVar12);
+        *(undefined8 *)(&stack0x00000464 + iVar12) = *(undefined8 *)(&stack0x00000240 + iVar12);
+        *(undefined8 *)(&stack0x0000047c + iVar12) = *(undefined8 *)(&stack0x00000258 + iVar12);
+        *(undefined8 *)(&stack0x00000474 + iVar12) = *(undefined8 *)(&stack0x00000250 + iVar12);
+        *(undefined8 *)(&stack0x0000048c + iVar12) = *(undefined8 *)(&stack0x00000268 + iVar12);
+        *(undefined8 *)(&stack0x00000484 + iVar12) = *(undefined8 *)(&stack0x00000260 + iVar12);
+        *(undefined8 *)(&stack0x0000049c + iVar12) = *(undefined8 *)(&stack0x000000f8 + iVar12);
+        *(undefined8 *)(&stack0x00000494 + iVar12) = *(undefined8 *)(&stack0x000000f0 + iVar12);
+        *(undefined8 *)(&stack0x000004ac + iVar12) = *(undefined8 *)(&stack0x00000108 + iVar12);
+        *(undefined8 *)(&stack0x000004a4 + iVar12) = *(undefined8 *)(&stack0x00000100 + iVar12);
+        *(undefined8 *)(&stack0x000004bc + iVar12) = *(undefined8 *)(&stack0x00000118 + iVar12);
+        *(undefined8 *)(&stack0x000004b4 + iVar12) = *(undefined8 *)(&stack0x00000110 + iVar12);
+        *(undefined8 *)(&stack0x000004cc + iVar12) = *(undefined8 *)(&stack0x00000128 + iVar12);
+        *(undefined8 *)(&stack0x000004c4 + iVar12) = *(undefined8 *)(&stack0x00000120 + iVar12);
+        *(undefined8 *)(&stack0x000004dc + iVar12) = *(undefined8 *)(&stack0x00000138 + iVar12);
+        *(undefined8 *)(&stack0x000004d4 + iVar12) = *(undefined8 *)(&stack0x00000130 + iVar12);
+        *(undefined8 *)(&stack0x000004ec + iVar12) = *(undefined8 *)(&stack0x00000148 + iVar12);
+        *(undefined8 *)(&stack0x000004e4 + iVar12) = *(undefined8 *)(&stack0x00000140 + iVar12);
+        *(undefined8 *)(&stack0x000004fc + iVar12) = *(undefined8 *)(&stack0x00000158 + iVar12);
+        *(undefined8 *)(&stack0x000004f4 + iVar12) = *(undefined8 *)(&stack0x00000150 + iVar12);
+        *(undefined8 *)(&stack0x0000050c + iVar12) = *(undefined8 *)(&stack0x00000168 + iVar12);
+        *(undefined8 *)(&stack0x00000504 + iVar12) = *(undefined8 *)(&stack0x00000160 + iVar12);
+        *(undefined8 *)(&stack0x0000051c + iVar12) = *(undefined8 *)(&stack0x00000178 + iVar12);
+        *(undefined8 *)(&stack0x00000514 + iVar12) = *(undefined8 *)(&stack0x00000170 + iVar12);
+        *(undefined8 *)(&stack0x0000052c + iVar12) = *(undefined8 *)(&stack0x00000188 + iVar12);
+        *(undefined8 *)(&stack0x00000524 + iVar12) = *(undefined8 *)(&stack0x00000180 + iVar12);
+        *(undefined8 *)(&stack0x0000053c + iVar12) = *(undefined8 *)(&stack0x00000198 + iVar12);
+        *(undefined8 *)(&stack0x00000534 + iVar12) = *(undefined8 *)(&stack0x00000190 + iVar12);
+        *(undefined4 *)(&stack0x00000544 + iVar12) = *(undefined4 *)(&stack0xffffffd0 + iVar12);
+        *(int *)(&stack0x00000548 + iVar12) = iVar19;
+        *(undefined2 *)(&stack0x0000054c + iVar12) = 0xffff;
+        uVar36 = *(undefined4 *)(uVar25 + 0x28);
+        *(undefined4 *)(&stack0x00000d64 + iVar12) = 0;
+        FUN_1000ba50(uVar36,&stack0x000011bf + iVar12,&stack0x0000054c + iVar12,0x400);
+        uVar36 = *(undefined4 *)(&stack0xffffffcc + iVar12);
+        FUN_1011ec30(uVar36,*(undefined4 *)(&stack0xffffffd4 + iVar12),(uVar44 & 0x3fffffff) << 2);
+        *(undefined4 *)(&stack0x00000d58 + iVar12) = uVar36;
+        *(int *)(&stack0x00000d5c + iVar12) = iVar35;
+        *(int *)(&stack0x00000d60 + iVar12) = iVar18;
+        *(int *)(&stack0x00000d50 + iVar12) = (int)uVar44;
+        *(undefined4 *)(&stack0x00000d54 + iVar12) = *(undefined4 *)(&stack0xffffffc4 + iVar12);
+        *(undefined8 *)(&stack0x00000d68 + iVar12) = *(undefined8 *)(&stack0x000000e0 + iVar12);
+        iVar34 = FUN_100d3838(uVar25 + 0x2c,local_50 + extraout_w15 * -4 + 3,
+                              &stack0x000003e0 + iVar12);
+        iVar34 = iVar34 + 8;
+        if (iVar34 != 0) {
+LAB_100d128c:
+          *(undefined4 *)(&stack0x00000024 + iVar12) = 0;
+          **(undefined4 **)(&stack0x0000001c + iVar12) = *(undefined4 *)(iVar34 + 4);
+          goto LAB_100d12d0;
+        }
+      }
     }
-    uVar7 = 0x110;
-LAB_10012d0c:
-    FUN_10002350(uVar14,uVar6,uVar13,param_1[1] | 0x80000000,uVar7,0);
+    else {
+      iVar35 = *(uint *)(&stack0xffffffc4 + iVar12) * 4;
+      if (*(uint *)(&stack0xffffffc4 + iVar12) >> 0x1e != 0) {
+        iVar35 = -1;
+      }
+      iVar35 = FUN_1011e290(iVar35);
+      iVar19 = FUN_1011e1a0(0x4858);
+      if ((iVar35 != 0) && (iVar19 != 0)) {
+        uVar36 = (undefined4)((ulonglong)*(uint *)(&stack0x000055c0 + iVar12) * 0x14);
+        if ((ulonglong)*(uint *)(&stack0x000055c0 + iVar12) * 0x14 >> 0x20 != 0) {
+          uVar36 = 0xffffffff;
+        }
+        iVar18 = FUN_1011e290(uVar36);
+        if (iVar18 == 0) {
+          uVar36 = *(undefined4 *)(&stack0xffffffc8 + iVar12);
+        }
+        else {
+          FUN_1011ec60(iVar18,0,((ulonglong)(uint)(*(int *)(&stack0x000055c0 + iVar12) * 5) &
+                                0x3fffffff) << 2);
+          puVar32 = (uint *)(iVar34 + 4);
+          *(int *)(&stack0x00000018 + iVar12) = iVar19;
+          *(int *)(&stack0xffffffd8 + iVar12) = iVar35;
+          uVar36 = *(undefined4 *)(&stack0xffffffc8 + iVar12);
+          *puVar8 = (uint)uVar44;
+          iVar34 = 0;
+LAB_100d0e98:
+          while( true ) {
+            uVar25 = *puVar32;
+            uVar15 = uVar25 & 0xffff;
+            if (0x11 < uVar15) break;
+            if ((DAT_100d13dc >> (ulonglong)(uVar25 & 0x1f) & 1) != 0) goto LAB_100d0eb8;
+LAB_100d0fc0:
+            if ((DAT_100d13e0 >> (ulonglong)(uVar25 & 0x1f) & 1) == 0) goto LAB_100d0fcc;
+LAB_100d1038:
+            iVar35 = 1;
+            uVar24 = 0xc;
+            uVar44 = 4;
+LAB_100d0ec4:
+            iVar23 = (int)uVar24;
+            uVar15 = 0;
+            iVar19 = iVar34 * 0x14;
+            *(char *)(iVar19 + iVar18) = (char)uVar25;
+            uVar25 = puVar32[1];
+            uVar16 = 0;
+            if (iVar35 != 0) {
+              uVar31 = (ulonglong)(uint)(iVar34 * 5);
+              uVar29 = 0x1000000;
+              do {
+                uVar14 = FUN_10017ea0(puVar32[uVar15 + 2]);
+                iVar23 = (int)uVar24;
+                iVar35 = uVar15 + (int)uVar31 * 2;
+                uVar15 = uVar15 + 1;
+                *(undefined2 *)(iVar18 + iVar35 * 2 + 1) = uVar14;
+                iVar35 = iVar19 + iVar18;
+                iVar19 = iVar19 + 1;
+                *(bool *)(iVar35 + 10) = (extraout_w11 & 0xf000000) == (uint)uVar29;
+                *(byte *)(iVar35 + 0xd) = (byte)(extraout_w11 >> 0xd) & 1;
+                *(char *)(iVar35 + 7) = (char)(extraout_w11 >> 0x10);
+                uVar16 = extraout_w1_00;
+              } while (uVar15 < extraout_w1_00);
+            }
+            puVar32 = (uint *)((int)puVar32 + iVar23);
+            if (uVar16 < 3) {
+              FUN_1011ec60(((uVar16 + iVar34 * 10) * 2 | 1) + iVar18,0xffff,
+                           uVar44 & 0xfffffffffffffffe);
+            }
+            uVar14 = FUN_10017ea0(uVar25);
+            *(undefined2 *)(iVar18 + iVar34 * 0x14 + 0x11) = uVar14;
+            *(byte *)(iVar18 + iVar34 * 0x14 + 0x10) = (byte)(uVar25 >> 0x10) & 0xf;
+            iVar34 = iVar34 + 1;
+          }
+          if (uVar15 < 0x14) goto LAB_100d0fc0;
+LAB_100d0fcc:
+          if (uVar15 - 0x14 < 5) {
+LAB_100d0eb8:
+            uVar44 = 2;
+            uVar24 = 0x10;
+            iVar35 = 2;
+            goto LAB_100d0ec4;
+          }
+          if (uVar15 - 0x4e < 2) goto LAB_100d1038;
+          if (uVar15 == 0xfffe) {
+            puVar32 = puVar32 + (uVar25 >> 0x10) + 1;
+            goto LAB_100d0e98;
+          }
+          if (uVar15 != 0xffff) {
+            if (uVar15 != 0) {
+              if (uVar15 == 4) {
+                iVar35 = 3;
+                uVar24 = 0x14;
+                uVar44 = 0;
+              }
+              else {
+                iVar35 = 0;
+                uVar24 = 8;
+                uVar44 = 6;
+              }
+              goto LAB_100d0ec4;
+            }
+            puVar32 = puVar32 + 1;
+            goto LAB_100d0e98;
+          }
+          uVar44 = (ulonglong)*puVar8;
+          iVar35 = *(int *)(&stack0xffffffd8 + iVar12);
+          iVar19 = *(int *)(&stack0x00000018 + iVar12);
+          *(undefined1 *)(iVar18 + iVar34 * 0x14) = 0xff;
+        }
+        bVar13 = iVar18 != 0;
+        if (iVar18 != 0) {
+          if (*(uint *)(&stack0xffffffc4 + iVar12) != 0) {
+            FUN_1011ec30(iVar35,*(undefined4 *)(&stack0xffffffc0 + iVar12),
+                         ((ulonglong)*(uint *)(&stack0xffffffc4 + iVar12) & 0x3fffffff) << 2);
+          }
+          FUN_1011ec30(iVar19,&stack0x00000d70 + iVar12,0x4858);
+          *(undefined4 *)(&stack0x000003d0 + iVar12) = 0;
+          *(undefined8 *)(&stack0x00000278 + iVar12) = *(undefined8 *)(&stack0x00000038 + iVar12);
+          *(undefined8 *)(&stack0x00000270 + iVar12) = *(undefined8 *)(&stack0x00000030 + iVar12);
+          *(undefined8 *)(&stack0x00000288 + iVar12) = *(undefined8 *)(&stack0x00000048 + iVar12);
+          *(undefined8 *)(&stack0x00000280 + iVar12) = *(undefined8 *)(&stack0x00000040 + iVar12);
+          *(undefined8 *)(&stack0x00000298 + iVar12) = *(undefined8 *)(&stack0x00000058 + iVar12);
+          *(undefined8 *)(&stack0x00000290 + iVar12) = *(undefined8 *)(&stack0x00000050 + iVar12);
+          *(undefined8 *)(&stack0x000002a8 + iVar12) = *(undefined8 *)(&stack0x00000068 + iVar12);
+          *(undefined8 *)(&stack0x000002a0 + iVar12) = *(undefined8 *)(&stack0x00000060 + iVar12);
+          *(undefined8 *)(&stack0x000002b8 + iVar12) = *(undefined8 *)(&stack0x00000078 + iVar12);
+          *(undefined8 *)(&stack0x000002b0 + iVar12) = *(undefined8 *)(&stack0x00000070 + iVar12);
+          *(undefined8 *)(&stack0x000002c8 + iVar12) = *(undefined8 *)(&stack0x00000088 + iVar12);
+          *(undefined8 *)(&stack0x000002c0 + iVar12) = *(undefined8 *)(&stack0x00000080 + iVar12);
+          *(undefined8 *)(&stack0x000002d8 + iVar12) = *(undefined8 *)(&stack0x00000098 + iVar12);
+          *(undefined8 *)(&stack0x000002d0 + iVar12) = *(undefined8 *)(&stack0x00000090 + iVar12);
+          *(undefined8 *)(&stack0x000002e8 + iVar12) = *(undefined8 *)(&stack0x000000a8 + iVar12);
+          *(undefined8 *)(&stack0x000002e0 + iVar12) = *(undefined8 *)(&stack0x000000a0 + iVar12);
+          *(undefined8 *)(&stack0x000002f8 + iVar12) = *(undefined8 *)(&stack0x000000b8 + iVar12);
+          *(undefined8 *)(&stack0x000002f0 + iVar12) = *(undefined8 *)(&stack0x000000b0 + iVar12);
+          *(undefined8 *)(&stack0x00000308 + iVar12) = *(undefined8 *)(&stack0x000000c8 + iVar12);
+          *(undefined8 *)(&stack0x00000300 + iVar12) = *(undefined8 *)(&stack0x000000c0 + iVar12);
+          *(undefined8 *)(&stack0x00000318 + iVar12) = *(undefined8 *)(&stack0x000000d8 + iVar12);
+          *(undefined8 *)(&stack0x00000310 + iVar12) = *(undefined8 *)(&stack0x000000d0 + iVar12);
+          *(undefined8 *)(&stack0x00000328 + iVar12) = *(undefined8 *)(&stack0x000000f8 + iVar12);
+          *(undefined8 *)(&stack0x00000320 + iVar12) = *(undefined8 *)(&stack0x000000f0 + iVar12);
+          *(undefined8 *)(&stack0x00000338 + iVar12) = *(undefined8 *)(&stack0x00000108 + iVar12);
+          *(undefined8 *)(&stack0x00000330 + iVar12) = *(undefined8 *)(&stack0x00000100 + iVar12);
+          *(undefined8 *)(&stack0x00000348 + iVar12) = *(undefined8 *)(&stack0x00000118 + iVar12);
+          *(undefined8 *)(&stack0x00000340 + iVar12) = *(undefined8 *)(&stack0x00000110 + iVar12);
+          *(undefined8 *)(&stack0x00000358 + iVar12) = *(undefined8 *)(&stack0x00000128 + iVar12);
+          *(undefined8 *)(&stack0x00000350 + iVar12) = *(undefined8 *)(&stack0x00000120 + iVar12);
+          *(undefined8 *)(&stack0x00000368 + iVar12) = *(undefined8 *)(&stack0x00000138 + iVar12);
+          *(undefined8 *)(&stack0x00000360 + iVar12) = *(undefined8 *)(&stack0x00000130 + iVar12);
+          *(undefined8 *)(&stack0x00000378 + iVar12) = *(undefined8 *)(&stack0x00000148 + iVar12);
+          *(undefined8 *)(&stack0x00000370 + iVar12) = *(undefined8 *)(&stack0x00000140 + iVar12);
+          *(undefined8 *)(&stack0x00000388 + iVar12) = *(undefined8 *)(&stack0x00000158 + iVar12);
+          *(undefined8 *)(&stack0x00000380 + iVar12) = *(undefined8 *)(&stack0x00000150 + iVar12);
+          *(undefined8 *)(&stack0x00000398 + iVar12) = *(undefined8 *)(&stack0x00000168 + iVar12);
+          *(undefined8 *)(&stack0x00000390 + iVar12) = *(undefined8 *)(&stack0x00000160 + iVar12);
+          *(undefined8 *)(&stack0x000003a8 + iVar12) = *(undefined8 *)(&stack0x00000178 + iVar12);
+          *(undefined8 *)(&stack0x000003a0 + iVar12) = *(undefined8 *)(&stack0x00000170 + iVar12);
+          *(undefined8 *)(&stack0x000003b8 + iVar12) = *(undefined8 *)(&stack0x00000188 + iVar12);
+          *(undefined8 *)(&stack0x000003b0 + iVar12) = *(undefined8 *)(&stack0x00000180 + iVar12);
+          *(undefined8 *)(&stack0x000003c8 + iVar12) = *(undefined8 *)(&stack0x00000198 + iVar12);
+          *(undefined8 *)(&stack0x000003c0 + iVar12) = *(undefined8 *)(&stack0x00000190 + iVar12);
+          uVar20 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+          iVar34 = (*extraout_w11_00)(uVar20,iVar35,iVar19,&stack0x00000270 + iVar12);
+          bVar13 = iVar34 != 0;
+          *(int *)(&stack0xffffffd0 + iVar12) = iVar34;
+        }
+        goto LAB_100d117c;
+      }
+    }
+    FUN_1011e240(iVar18,0);
+    FUN_1011e240(iVar19,0x4858);
+    FUN_1011e2b0(*(undefined4 *)(&stack0xffffffcc + iVar12));
+    FUN_1011e2b0(iVar35);
   }
-  local_48 = local_48 & 0xffffffff;
-  iVar15 = 0;
-LAB_10012d38:
-  if ((param_7 != '\0') &&
-     ((((int)(uint)uVar13 < 0 || (!bVar2)) &&
-      (uVar5 = FUN_10012878(param_1,uVar14,0xffff), (uint)uVar13 != uVar5)))) {
-    FUN_10002350(uVar14,_caseD_69,uVar5,uVar13,iVar15,0);
-    local_48 = (ulonglong)uVar5;
+LAB_100d12d0:
+  if (*(int *)(&stack0x00000020 + iVar12) == 0) {
+    *(undefined4 *)(DAT_1015d114 + 0x1c) = 0;
   }
-  return local_48;
+  else {
+    (*(code *)PTR_FUN_101540c0)(DAT_1015d114);
+  }
+LAB_100d1300:
+  return *(undefined4 *)(&stack0x00000024 + iVar12);
 }
 
   
-2026-12-08 16:26:57 INFO  (HeadlessAnalyzer) REPORT: Execute script: RepairDecompilerFailure.java '10012a08'   
-2026-12-08 16:26:57 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RepairDecompilerFailure.java  
-2026-12-08 16:26:57 INFO  (GhidraScript) RepairDecompilerFailure.java> REPAIR unnecessary: function already decompiles  
-2026-12-08 16:26:57 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
-2026-12-08 16:26:57 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RecoverFunctions.java  
-2026-12-08 16:26:57 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
-2026-12-08 16:26:57 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64' 'restricted'   
-2026-12-08 16:26:57 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ExportAll.java  
-2026-12-08 16:27:00 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
-2026-12-08 16:27:01 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
-2026-12-08 16:27:04 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
-2026-12-08 16:27:05 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
-2026-12-08 16:27:06 WARN  (DecompileCallback) Decompiling 10026f38, pcode error at 10027164: Unable to resolve constructor at 10027164  
-2026-12-08 16:27:06 WARN  (DecompileCallback) Decompiling 10026f38: Unable to read bytes at ram:b6f3ce58  
-2026-12-08 16:27:06 WARN  (DecompileCallback) Decompiling 10026f38, pcode error at 697e8d8c: Could not follow disassembly flow into non-existing memory at 697e8d8c  
-2026-12-08 16:27:13 WARN  (DecompileCallback) Decompiling 100272b8: Unable to read bytes at ram:b6f3ce58  
-2026-12-08 16:27:13 WARN  (DecompileCallback) Decompiling 100272b8, pcode error at 697e8d8c: Could not follow disassembly flow into non-existing memory at 697e8d8c  
-2026-12-08 16:27:19 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
-2026-12-08 16:27:20 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
-2026-12-08 16:27:24 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
-2026-12-08 16:27:25 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
-2026-12-08 16:27:26 WARN  (DecompileCallback) Decompiling 10069c88: Unable to read bytes at ram:10481fb4  
-2026-12-08 16:27:26 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
-2026-12-08 16:27:36 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
-2026-12-08 16:27:39 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
-2026-12-08 16:27:40 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
-2026-12-08 16:27:41 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
-2026-12-08 16:27:43 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
-2026-12-08 16:27:44 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
-2026-12-08 16:27:45 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
-2026-12-08 16:27:46 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
-2026-12-08 16:27:48 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
-2026-12-08 16:27:49 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
-2026-12-08 16:27:50 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
-2026-12-08 16:27:50 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
-2026-12-08 16:27:51 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
-2026-12-08 16:27:53 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
-2026-12-08 16:27:54 INFO  (GhidraScript) ExportAll.java> Exported 2300 functions; decompiled=2300, fallback=0  
-2026-12-08 16:27:54 INFO  (GhidraScript) ExportAll.java> Exported 2400 functions; decompiled=2400, fallback=0  
-2026-12-08 16:27:54 INFO  (GhidraScript) ExportAll.java> Exported 2500 functions; decompiled=2500, fallback=0  
-2026-12-08 16:27:54 INFO  (GhidraScript) ExportAll.java> Exported 2600 functions; decompiled=2600, fallback=0  
-2026-12-08 16:27:54 INFO  (GhidraScript) ExportAll.java> Exported 2700 functions; decompiled=2700, fallback=0  
-2026-12-08 16:27:55 INFO  (GhidraScript) ExportAll.java> Exported 2800 functions; decompiled=2800, fallback=0  
-2026-12-08 16:27:55 INFO  (GhidraScript) ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0  
-2026-12-08 16:27:55 INFO  (GhidraScript) ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0  
-2026-12-08 16:27:55 INFO  (GhidraScript) ExportAll.java> Exported 3100 functions; decompiled=3100, fallback=0  
-2026-12-08 16:27:55 INFO  (GhidraScript) ExportAll.java> Exported 3200 functions; decompiled=3200, fallback=0  
-2026-12-08 16:27:55 INFO  (GhidraScript) ExportAll.java> Exported 3300 functions; decompiled=3300, fallback=0  
-2026-12-08 16:27:56 INFO  (GhidraScript) ExportAll.java> Exported 3400 functions; decompiled=3400, fallback=0  
-2026-12-08 16:27:56 INFO  (GhidraScript) ExportAll.java> Exported 3500 functions; decompiled=3500, fallback=0  
-2026-12-08 16:27:56 INFO  (GhidraScript) ExportAll.java> Exported 3600 functions; decompiled=3600, fallback=0  
-2026-12-08 16:27:56 INFO  (GhidraScript) ExportAll.java> Exported 3700 functions; decompiled=3700, fallback=0  
-2026-12-08 16:27:56 INFO  (GhidraScript) ExportAll.java> Exported 3800 functions; decompiled=3800, fallback=0  
-2026-12-08 16:27:56 INFO  (GhidraScript) ExportAll.java> Exported 3900 functions; decompiled=3900, fallback=0  
-2026-12-08 16:27:57 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=3998 decompiled=3998 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
-2026-12-08 16:27:57 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:27:57 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
-2026-12-08 16:27:57 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin: file created (rick)  
-2026-12-08 16:27:57 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (analysis:/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin)  
-2026-12-08 16:27:57 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-12-22 16:13:47 INFO  (HeadlessAnalyzer) REPORT: Execute script: RepairDecompilerFailure.java '100cfd80'   
+2026-12-22 16:13:47 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RepairDecompilerFailure.java  
+2026-12-22 16:13:47 INFO  (GhidraScript) RepairDecompilerFailure.java> REPAIR unnecessary: function already decompiles  
+2026-12-22 16:13:47 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
+2026-12-22 16:13:48 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RecoverFunctions.java  
+2026-12-22 16:13:48 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:13:48 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64' 'restricted'   
+2026-12-22 16:13:48 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ExportAll.java  
+2026-12-22 16:13:50 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
+2026-12-22 16:13:52 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:13:55 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:13:55 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:13:55 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:13:55 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:13:55 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:13:55 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:13:56 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:14:01 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:14:03 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:14:09 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:14:10 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:14:18 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:14:18 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:14:18 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:14:18 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:14:18 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:14:19 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:14:26 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:14:27 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:14:28 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:14:29 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:14:30 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:14:30 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 16:14:32 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-22 16:14:34 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
+2026-12-22 16:14:35 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
+2026-12-22 16:14:36 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
+2026-12-22 16:14:36 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
+2026-12-22 16:14:37 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
+2026-12-22 16:14:38 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
+2026-12-22 16:14:38 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
+2026-12-22 16:14:39 INFO  (GhidraScript) ExportAll.java> Exported 2300 functions; decompiled=2300, fallback=0  
+2026-12-22 16:14:39 INFO  (GhidraScript) ExportAll.java> Exported 2400 functions; decompiled=2400, fallback=0  
+2026-12-22 16:14:39 INFO  (GhidraScript) ExportAll.java> Exported 2500 functions; decompiled=2500, fallback=0  
+2026-12-22 16:14:39 INFO  (GhidraScript) ExportAll.java> Exported 2600 functions; decompiled=2600, fallback=0  
+2026-12-22 16:14:39 INFO  (GhidraScript) ExportAll.java> Exported 2700 functions; decompiled=2700, fallback=0  
+2026-12-22 16:14:39 INFO  (GhidraScript) ExportAll.java> Exported 2800 functions; decompiled=2800, fallback=0  
+2026-12-22 16:14:40 INFO  (GhidraScript) ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0  
+2026-12-22 16:14:40 INFO  (GhidraScript) ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0  
+2026-12-22 16:14:40 INFO  (GhidraScript) ExportAll.java> Exported 3100 functions; decompiled=3100, fallback=0  
+2026-12-22 16:14:40 INFO  (GhidraScript) ExportAll.java> Exported 3200 functions; decompiled=3200, fallback=0  
+2026-12-22 16:14:40 INFO  (GhidraScript) ExportAll.java> Exported 3300 functions; decompiled=3300, fallback=0  
+2026-12-22 16:14:40 INFO  (GhidraScript) ExportAll.java> Exported 3400 functions; decompiled=3400, fallback=0  
+2026-12-22 16:14:41 INFO  (GhidraScript) ExportAll.java> Exported 3500 functions; decompiled=3500, fallback=0  
+2026-12-22 16:14:41 INFO  (GhidraScript) ExportAll.java> Exported 3600 functions; decompiled=3600, fallback=0  
+2026-12-22 16:14:41 INFO  (GhidraScript) ExportAll.java> Exported 3700 functions; decompiled=3700, fallback=0  
+2026-12-22 16:14:41 INFO  (GhidraScript) ExportAll.java> Exported 3800 functions; decompiled=3800, fallback=0  
+2026-12-22 16:14:41 INFO  (GhidraScript) ExportAll.java> Exported 3900 functions; decompiled=3900, fallback=0  
+2026-12-22 16:14:41 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=3911 decompiled=3911 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
+2026-12-22 16:14:41 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:14:41 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:14:41 INFO  (LocalFileSystem) /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin: file created (rick)  
+2026-12-22 16:14:41 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (analysis:/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin)  
+2026-12-22 16:14:41 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-12-22 16:22:05 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-12-22 16:22:05 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3D8.dll.arm64-ghidra.log  
+2026-12-22 16:22:05 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-12-22 16:22:05 INFO  (Preferences) Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-12-22 16:22:05 INFO  (ClassSearcher) Searching for classes...  
+2026-12-22 16:22:06 INFO  (ClassSearcher) Class search complete (827 ms)  
+2026-12-22 16:22:06 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-12-22 16:22:06 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-12-22 16:22:06 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-12-22 16:22:06 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-12-22 16:22:06 INFO  (AnalyzeHeadless) Headless startup complete (1722 ms)  
+2026-12-22 16:22:06 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-12-22 16:22:06 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-12-22 16:22:06 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-12-22 16:22:06 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
+2026-12-22 16:22:06 INFO  (HeadlessProject) Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis  
+2026-12-22 16:22:08 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  
+2026-12-22 16:22:08 INFO  (HeadlessAnalyzer) REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv'   
+2026-12-22 16:22:08 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ReconcileHybridSeeds.java  
+2026-12-22 16:22:08 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv  
+2026-12-22 16:22:08 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers  
+2026-12-22 16:22:08 INFO  (GhidraScript) ReconcileHybridSeeds.java> HYBRID CODE REFERENCE RECOVERY created 0 candidate functions from documented adrp+add references  
+2026-12-22 16:22:08 INFO  (HeadlessAnalyzer) REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv'   
+2026-12-22 16:22:08 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/TrimHybrid.java  
+2026-12-22 16:22:08 WARN  (AutoAnalysisManager) AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread  
+2026-12-22 16:22:09 INFO  (GhidraScript) TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges  
+2026-12-22 16:22:09 INFO  (GhidraScript) TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv  
+2026-12-22 16:22:09 INFO  (HeadlessAnalyzer) REPORT: Execute script: RepairSwitchTable.java '100cfd80' '100d0764' '100d1388' '8' '4' '100d0820'   
+2026-12-22 16:22:09 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RepairSwitchTable.java  
+2026-12-22 16:22:10 INFO  (GhidraScript) RepairSwitchTable.java> SWITCH REPAIR success=true   
+2026-12-22 16:22:10 INFO  (GhidraScript) RepairSwitchTable.java> 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+/* Inspection switch repair: indirect branch 100d0764 uses signed 32-bit word displacements from
+   table 100d1388, multiplied by four and added to base 100d0820. Explicit destinations from
+   unchanged bytes: 0 -> 100d0768 (signed 32-bit word -46), 1 -> 100d0794 (signed 32-bit word -35),
+   2 -> 100d07c0 (signed 32-bit word -24), 3 -> 100d07f0 (signed 32-bit word -12), 4 -> 100d0820
+   (signed 32-bit word 0), 5 -> 100d0848 (signed 32-bit word 10), 6 -> 100d0874 (signed 32-bit word
+   21), 7 -> 100d089c (signed 32-bit word 31). This analysis-only jump-table override limits the
+   table to the 8 entries the preceding bounds check allows; without it Ghidra read further words as
+   destinations outside the function; types remain inferred. */
+
+undefined4
+FUN_100cfd80(undefined8 param_1,undefined8 param_2,undefined4 param_3,int param_4,ulonglong param_5)
+
+{
+  uint *puVar1;
+  uint *puVar2;
+  undefined1 *puVar3;
+  uint uVar4;
+  char cVar5;
+  uint uVar6;
+  undefined4 *puVar7;
+  uint *puVar8;
+  ulonglong uVar9;
+  bool bVar10;
+  bool bVar11;
+  int iVar12;
+  bool bVar13;
+  undefined2 uVar14;
+  uint uVar15;
+  uint uVar16;
+  int *piVar17;
+  int iVar18;
+  int iVar19;
+  undefined4 uVar20;
+  int extraout_w1;
+  uint extraout_w1_00;
+  byte bVar21;
+  byte bVar22;
+  int iVar23;
+  undefined8 uVar24;
+  uint uVar25;
+  byte bVar26;
+  uint uVar27;
+  byte *pbVar28;
+  undefined8 uVar29;
+  uint uVar30;
+  ulonglong uVar31;
+  uint *puVar32;
+  uint uVar33;
+  int iVar34;
+  int iVar35;
+  undefined4 uVar36;
+  longlong lVar37;
+  longlong lVar38;
+  undefined1 uVar39;
+  uint extraout_w11;
+  code *extraout_w11_00;
+  uint uVar40;
+  uint uVar41;
+  int extraout_w15;
+  uint uVar42;
+  int iVar43;
+  ulonglong uVar44;
+  uint uVar45;
+  uint uVar46;
+  uint local_50 [4];
+  
+  uVar15 = FUN_100013c0();
+  uVar36 = DAT_100d13d0;
+  iVar12 = extraout_w15 * -0x10;
+  puVar8 = local_50 + extraout_w15 * -4;
+  local_50[extraout_w15 * -4 + 1] = uVar15;
+  *(undefined4 *)(&stack0x00000024 + iVar12) = uVar36;
+  *(int *)(&stack0xffffffd4 + iVar12) = extraout_w1;
+  *(undefined4 *)(&stack0xffffffc0 + iVar12) = param_3;
+  *(int *)(&stack0x0000001c + iVar12) = param_4;
+  if ((extraout_w1 == 0) || (param_4 == 0)) goto LAB_100d1300;
+  uVar15 = *(uint *)(uVar15 - 0x4dd4);
+  *(uint *)(&stack0xffffffe0 + iVar12) = (uint)param_5 & 0xe0;
+  if ((((uVar15 >> 6 & 1) == 0) || ((param_5 & 0xe0) != 0)) &&
+     ((((uVar15 >> 5 & 1) == 0 || (*(int *)(&stack0xffffffe0 + iVar12) != 0)) &&
+      (((uVar15 >> 7 & 1) == 0 || (*(int *)(&stack0xffffffe0 + iVar12) != 0)))))) goto LAB_100d1300;
+  if (((uVar15 >> 2 & 1) == 0) && (*(int *)(DAT_1015d114 + 0x20) == 0)) {
+    uVar36 = 0;
+    *(undefined4 *)(DAT_1015d114 + 0x1c) = 1;
+LAB_100cfe28:
+    *(undefined4 *)(&stack0x00000020 + iVar12) = uVar36;
+  }
+  else {
+    uVar36 = 1;
+    iVar34 = (*(code *)PTR_FUN_10154124)(DAT_1015d114);
+    if (iVar34 != 0) goto LAB_100cfe28;
+    FUN_10006d80(0);
+    *(undefined4 *)(&stack0x00000020 + iVar12) = 1;
+  }
+  **(undefined4 **)(&stack0x0000001c + iVar12) = 0;
+  FUN_1011ec60(&stack0x00000d70 + iVar12,0,0x4858);
+  piVar17 = *(int **)(&stack0xffffffc0 + iVar12);
+  *(undefined4 *)(&stack0xffffffc4 + iVar12) = 0;
+  if (piVar17 != (int *)0x0) {
+    iVar18 = 0;
+    uVar14 = FUN_100035e0(*(undefined4 *)(local_50[extraout_w15 * -4 + 1] + 0x10),
+                          *(undefined4 *)(local_50[extraout_w15 * -4 + 1] - 0x4ddc));
+    uVar29 = _UINT_100d13b0;
+    uVar24 = _UINT_100d13a8;
+    iVar34 = *piVar17;
+    *(undefined8 *)(&stack0x000001a0 + iVar12) = DAT_100d13b8;
+    *(undefined8 *)(&stack0x000001b4 + iVar12) = uVar29;
+    *(undefined8 *)(&stack0x000001ac + iVar12) = uVar24;
+    iVar43 = DAT_100d13d4;
+    *(undefined2 *)(&stack0x000001a8 + iVar12) = uVar14;
+    *(undefined2 *)(&stack0x000001aa + iVar12) = uVar14;
+    (&stack0x000055c5)[iVar12] = (char)iVar34;
+    *(undefined8 *)(&stack0x00000008 + iVar12) = 0;
+    *(undefined8 *)(&stack0x00000000 + iVar12) = 0;
+    bVar13 = iVar34 + 0x1ff00U < 2;
+    uVar15 = (uint)bVar13;
+    *(undefined4 *)(&stack0x00000010 + iVar12) = 0;
+    (&stack0x000055c4)[iVar12] = 1;
+    puVar32 = (uint *)(piVar17 + 1);
+    if (bVar13) {
+      *puVar8 = 0;
+      local_50[extraout_w15 * -4 + 3] = 0;
+      *(undefined1 **)(&stack0xffffffd0 + iVar12) = &stack0x00004d70 + iVar12;
+      *(undefined4 *)(&stack0xffffffd8 + iVar12) = 0;
+LAB_100cfef8:
+      if (*puVar8 != 0) goto LAB_100d0424;
+      *(undefined8 *)(&stack0x00000008 + iVar12) = 0x100000000;
+      *(undefined2 *)(&stack0x00000010 + iVar12) = 0xf0f;
+      uVar33 = *puVar32;
+      bVar13 = true;
+      uVar25 = uVar33 & 0xffff;
+      *(int *)(*(int *)(&stack0xffffffd0 + iVar12) + 0x850) =
+           *(int *)(*(int *)(&stack0xffffffd0 + iVar12) + 0x850) + 1;
+      uVar16 = uVar33 & 0xffff0000;
+      switch(uVar25) {
+      case 0:
+LAB_100d0094:
+        uVar25 = 1;
+        goto LAB_100d0098;
+      case 1:
+        goto switchD_100cff4c_caseD_1;
+      case 2:
+      case 5:
+      case 10:
+      case 0xb:
+      case 0xc:
+      case 0xd:
+        goto switchD_100cff4c_caseD_2;
+      case 3:
+      case 0x12:
+switchD_100cff4c_caseD_3:
+        bVar26 = (&stack0x00000010)[iVar12];
+        uVar15 = 0;
+        uVar33 = *(uint *)(&stack0x00000008 + iVar12);
+        break;
+      case 4:
+        uVar33 = 3;
+        goto LAB_100d00ac;
+      case 6:
+      case 7:
+      case 0xe:
+      case 0xf:
+switchD_100cff4c_caseD_6:
+        *(undefined2 *)(&stack0x00000011 + iVar12) = 8;
+        goto LAB_100d00a4;
+      case 8:
+        uVar14 = 7;
+        goto LAB_100cff8c;
+      case 9:
+        goto switchD_100cff4c_caseD_9;
+      case 0x10:
+        *(undefined2 *)(&stack0x00000011 + iVar12) = 0xb;
+LAB_100d00a4:
+        bVar13 = false;
+switchD_100cff4c_caseD_1:
+        uVar33 = 1;
+        goto LAB_100d00ac;
+      case 0x11:
+        uVar14 = 0xe;
+LAB_100cff8c:
+        *(undefined2 *)(&stack0x00000011 + iVar12) = uVar14;
+        bVar13 = false;
+        uVar33 = 2;
+        goto LAB_100d00ac;
+      case 0x13:
+        *(undefined2 *)(&stack0x00000010 + iVar12) = 0x303;
+        bVar26 = 3;
+        uVar33 = 1;
+        break;
+      case 0x14:
+        *(undefined8 *)(&stack0x00000008 + iVar12) = DAT_100d13c0;
+        bVar13 = false;
+        goto switchD_100cff4c_caseD_2;
+      case 0x15:
+        goto LAB_100cffe4;
+      case 0x16:
+        *(undefined2 *)(&stack0x00000011 + iVar12) = 7;
+        *(undefined8 *)(&stack0x00000008 + iVar12) = DAT_100d13c0;
+        goto switchD_100cff4c_caseD_9;
+      case 0x17:
+        *(undefined2 *)(&stack0x00000010 + iVar12) = 0x707;
+LAB_100cffe4:
+        bVar26 = 7;
+        uVar24 = DAT_100d13c8;
+LAB_100cffe8:
+        *(undefined8 *)(&stack0x00000008 + iVar12) = uVar24;
+        bVar13 = false;
+        uVar33 = 2;
+        break;
+      case 0x18:
+        *(undefined2 *)(&stack0x00000010 + iVar12) = 0x703;
+        bVar26 = 3;
+        uVar24 = 0x200000002;
+        goto LAB_100cffe8;
+      default:
+        if ((uVar25 == 0x4e) || (uVar25 == 0x4f)) goto switchD_100cff4c_caseD_6;
+        if (uVar25 == 0xfffe) {
+          puVar32 = puVar32 + (uVar33 >> 0x10);
+          goto LAB_100d0094;
+        }
+        if (uVar25 != 0xffff) goto switchD_100cff4c_caseD_3;
+        uVar25 = (uint)(uVar16 == 0);
+        *puVar8 = 1;
+        uVar15 = (uint)(uVar16 == 0);
+LAB_100d0098:
+        puVar32 = puVar32 + 1;
+        uVar15 = uVar15 & uVar25;
+        goto LAB_100d0420;
+      }
+LAB_100d00b4:
+      uVar4 = local_50[extraout_w15 * -4 + 3];
+      uVar46 = puVar32[1];
+      uVar42 = (uint)(uVar16 == 0);
+      local_50[extraout_w15 * -4 + 3] = uVar4 + 1;
+      uVar40 = uVar46 & 0x70000000;
+      uVar27 = uVar46 & 0x1fff;
+      uVar41 = uVar46 >> 0x10 & 0xf;
+      if ((uVar16 == 0) && (uVar4 + 1 < 0x81 && (int)uVar46 < 0)) {
+        uVar16 = uVar46 & 0xf0000;
+        if ((uVar16 == 0) || (bVar22 = 1, uVar16 != 0x10000 && uVar40 == 0x30000000)) {
+          bVar22 = 0;
+        }
+        if ((uVar25 != 0x13) || (bVar21 = 0, (uVar16 - 0x20000 & 0xfffeffff) == 0)) {
+          bVar21 = 1;
+        }
+        if (((((((uVar40 != 0x30000000 && uVar40 != 0) && uVar40 != 0x40000000) &&
+               uVar40 != 0x50000000) && uVar40 != 0x60000000) || (!(bool)(bVar21 & bVar22))) ||
+            ((uVar46 & 0xf000000) != 0 || (uVar46 & 0xf00000) != 0)) ||
+           (*(ushort *)
+             (&stack0x000001a0 + ((uint)(iVar34 != iVar43) | (uVar46 >> 0x1c & 7) << 1) * 2 + iVar12
+             ) <= uVar27)) goto LAB_100d01b4;
+        if (uVar40 != 0) {
+          uVar41 = uVar41 & bVar26;
+        }
+        if (bVar13) {
+          uVar25 = uVar41 & (byte)(&stack0x00000011)[iVar12];
+        }
+        else {
+          uVar25 = (uint)(byte)(&stack0x00000011)[iVar12];
+        }
+        uVar42 = 1;
+      }
+      else {
+LAB_100d01b4:
+        uVar25 = (uint)(byte)(&stack0x00000011)[iVar12];
+      }
+      if (uVar33 != 0) {
+        uVar4 = *(uint *)(&stack0x0000000c + iVar12);
+        uVar16 = 0;
+        *(uint *)(&stack0x00000018 + iVar12) = uVar41;
+        *(uint *)(&stack0xffffffc8 + iVar12) = uVar27;
+        *(uint *)(&stack0xffffffcc + iVar12) = uVar40;
+        local_50[extraout_w15 * -4 + 2] = uVar15;
+        do {
+          if (uVar42 == 0) {
+            uVar15 = local_50[extraout_w15 * -4 + 2];
+            uVar42 = 0;
+            goto LAB_100d0414;
+          }
+          uVar42 = 0;
+          uVar15 = puVar32[uVar16 + 2];
+          if ((int)uVar15 < 0) {
+            uVar40 = uVar15 & 0x70000000;
+            if ((uVar15 & 0x40000000) == 0) {
+              bVar26 = 1;
+              if (uVar40 != 0x20000000) goto LAB_100d020c;
+LAB_100d0218:
+              bVar13 = true;
+            }
+            else {
+              bVar26 = 0;
+LAB_100d020c:
+              if ((uVar15 >> 0xd & 1) == 0) goto LAB_100d0218;
+              bVar13 = false;
+            }
+            uVar27 = uVar15 & 0xff0000;
+            uVar41 = 1 << (ulonglong)(uVar27 >> 0x14 & 3);
+            if ((uVar25 & 4) == 0) {
+              uVar41 = 0;
+            }
+            uVar46 = 1 << (ulonglong)(uVar27 >> 0x12 & 3);
+            if ((uVar25 & 2) == 0) {
+              uVar46 = 0;
+            }
+            uVar45 = 1 << (ulonglong)(uVar27 >> 0x10 & 3);
+            if ((uVar25 & 1) == 0) {
+              uVar45 = 0;
+            }
+            uVar6 = 1 << (ulonglong)(uVar27 >> 0x16);
+            if ((uVar25 & 8) == 0) {
+              uVar6 = 0;
+            }
+            if ((((bool)((uVar40 != 0x30000000 || uVar27 == 0) & bVar26)) && (bVar13)) &&
+               (((uVar15 & 0xe000000) == 0 &&
+                (uVar27 = uVar15 & 0x1fff,
+                uVar27 < *(ushort *)
+                          (&stack0x000001a0 +
+                          ((uint)(iVar34 != iVar43) | (uVar15 >> 0x1c & 7) << 1) * 2 + iVar12))))) {
+              uVar6 = uVar41 | uVar46 | uVar45 | uVar6;
+              uVar41 = 0xff;
+              uVar45 = uVar6 & 0xff;
+              uVar46 = 1;
+              if ((uVar16 != uVar33 - 1) || (uVar46 = uVar4, uVar4 != 0)) {
+                uVar30 = 0;
+                do {
+                  if (uVar40 == 0) {
+                    pbVar28 = &stack0x00000d90 + uVar30 + uVar27 + iVar12;
+LAB_100d0344:
+                    uVar41 = *pbVar28 & uVar41;
+                  }
+                  else {
+                    if (uVar40 == 0x10000000) {
+                      pbVar28 = &stack0x00000d80 + uVar30 + uVar27 + iVar12;
+                    }
+                    else {
+                      if (uVar40 != 0x20000000) {
+                        if (uVar40 == 0x30000000) {
+                          pbVar28 = &stack0x00000db0 + uVar30 + uVar27 + iVar12;
+                          goto LAB_100d0344;
+                        }
+                        goto LAB_100d034c;
+                      }
+                      pbVar28 = &stack0x00000db1 + uVar30 + uVar27 + iVar12;
+                    }
+                    uVar41 = uVar41 & 0xf;
+                    *pbVar28 = *pbVar28 | (byte)uVar6;
+                  }
+LAB_100d034c:
+                  uVar30 = uVar30 + 1;
+                } while (uVar30 < uVar46);
+              }
+              if (uVar45 == (uVar41 & uVar45)) {
+                if ((uVar15 >> 0xd & 1) != 0) {
+                  (&stack0x000011be)[iVar12] = 1;
+                }
+                uVar42 = 1;
+              }
+            }
+          }
+          uVar16 = uVar16 + 1;
+        } while (uVar16 < uVar33);
+        uVar15 = local_50[extraout_w15 * -4 + 2];
+        uVar27 = *(uint *)(&stack0xffffffc8 + iVar12);
+        uVar40 = *(uint *)(&stack0xffffffcc + iVar12);
+        uVar41 = *(uint *)(&stack0x00000018 + iVar12);
+      }
+      if (uVar42 != 0) {
+        if (uVar40 == 0) {
+          pbVar28 = &stack0x00000d90 + uVar27 + iVar12;
+        }
+        else if (uVar40 == 0x30000000) {
+          pbVar28 = &stack0x00000db0 + uVar27 + iVar12;
+        }
+        else if (uVar40 == 0x40000000) {
+          pbVar28 = &stack0x000011b1 + uVar27 + iVar12;
+        }
+        else if (uVar40 == 0x50000000) {
+          pbVar28 = &stack0x000011b4 + uVar27 + iVar12;
+        }
+        else {
+          if (uVar40 != 0x60000000) goto LAB_100d0414;
+          pbVar28 = &stack0x000011b6 + uVar27 + iVar12;
+        }
+        *pbVar28 = *pbVar28 | (byte)uVar41;
+      }
+LAB_100d0414:
+      puVar32 = puVar32 + uVar33 + 2;
+      uVar15 = uVar42 & uVar15;
+LAB_100d0420:
+      if (uVar15 == 0) goto LAB_100d0424;
+      goto LAB_100cfef8;
+    }
+    goto LAB_100d0428;
+  }
+  uVar15 = 1;
+  iVar18 = 1;
+LAB_100d04d0:
+  if (uVar15 != 0) {
+    puVar32 = *(uint **)(&stack0xffffffd4 + iVar12);
+    FUN_1008a1a0(&stack0x00000030 + iVar12);
+    uVar33 = local_50[extraout_w15 * -4 + 1];
+    uVar25 = *(uint *)(&stack0x00000038 + iVar12);
+    *(undefined4 *)(&stack0xffffffc8 + iVar12) = 0;
+    iVar43 = 0;
+    *(undefined8 *)(&stack0x000000e8 + iVar12) = 0;
+    *(undefined8 *)(&stack0x000000e0 + iVar12) = 0;
+    uVar16 = 0xffffffff;
+    *(uint *)(&stack0xffffffd8 + iVar12) = uVar33 - 0x4dd0;
+    iVar34 = 0;
+    bVar10 = false;
+    bVar11 = false;
+    bVar13 = false;
+    uVar33 = 0;
+LAB_100d052c:
+    do {
+      if (bVar13) {
+        *(uint *)(&stack0xffffffc8 + iVar12) = uVar33;
+        if (iVar18 == 0) {
+          *puVar8 = 2;
+          *(undefined4 *)(&stack0x00000034 + iVar12) = 2;
+          uVar15 = 0;
+          goto LAB_100d09f8;
+        }
+        uVar16 = FUN_100c8da0(local_50[extraout_w15 * -4 + 1] - 0x58e0,&stack0x00000030 + iVar12);
+        if ((&stack0x00000048)[iVar12] == '\x02') {
+          uVar33 = 1;
+          if ((&stack0x0000005c)[iVar12] != -1) {
+            uVar33 = 2;
+          }
+          *puVar8 = uVar33;
+          *(uint *)(&stack0x00000034 + iVar12) = uVar33;
+        }
+        else {
+          *puVar8 = 0;
+          *(undefined4 *)(&stack0x00000034 + iVar12) = 0;
+        }
+        if ((uVar16 & 0xff & uVar15) != 0) goto LAB_100d0a20;
+        break;
+      }
+      uVar40 = *puVar32;
+      puVar32 = puVar32 + 1;
+      if (uVar40 < 0x20000000) {
+        uVar15 = uVar40 == 0 & uVar15;
+        goto LAB_100d097c;
+      }
+      uVar27 = uVar40 >> 0x1d;
+      if (uVar27 == 1) {
+        uVar16 = uVar40 & 0xf;
+        cVar5 = (&stack0x000000e0)[uVar16 + iVar12];
+        (&stack0x000000e0)[uVar16 + iVar12] = '\x01';
+        if ((uVar40 & 0x1ffffff0) != 0) {
+          uVar15 = 0;
+        }
+        uVar15 = cVar5 == '\0' & uVar15;
+        bVar10 = true;
+        iVar34 = 0;
+        goto LAB_100d097c;
+      }
+      if (uVar27 == 2) {
+        uVar27 = uVar40 & 0x1f;
+        if ((uVar16 == 0xffffffff) || (uVar41 = 1, (uVar40 & DAT_100d13d8) != 0)) {
+          uVar41 = 0;
+        }
+        if (0x10 < uVar27) {
+          uVar41 = 0;
+        }
+        uVar4 = uVar40 & 0x10000000;
+        if ((uVar4 == 0) && ((&stack0x00000044)[uVar27 * 8 + iVar12] != -1)) {
+          uVar15 = 0;
+        }
+        else {
+          uVar15 = uVar41 & uVar15;
+        }
+        if ((iVar18 != 0) && (uVar4 != 0)) break;
+        uVar15 = uVar15 & (bVar11 || bVar10);
+        if (uVar15 == 0) goto LAB_100d097c;
+        uVar41 = uVar40 >> 0x10 & 0xf;
+        if (uVar4 != 0) {
+          iVar35 = uVar41 << 2;
+          if (uVar16 != 0) {
+            iVar35 = 0;
+          }
+          iVar43 = iVar35 + iVar43;
+          iVar34 = uVar41 + iVar34;
+          goto LAB_100d052c;
+        }
+        if ((&stack0x00000044)[uVar27 * 8 + iVar12] != -1) {
+          uVar15 = 0;
+        }
+        if (uVar15 == 0) goto LAB_100d097c;
+        (&stack0x00000044)[uVar27 * 8 + iVar12] = (char)uVar16;
+        (&stack0x00000047)[uVar27 * 8 + iVar12] = (char)iVar34;
+        if (uVar27 < 0x11) {
+          uVar39 = (&DAT_1014ba68)[uVar27];
+        }
+        else {
+          uVar39 = 0xff;
+        }
+        (&stack0x00000049)[uVar27 * 8 + iVar12] = uVar39;
+        uVar33 = 1 << (ulonglong)(uVar16 & 0x1f) | uVar33;
+        if (0x70000 < (uVar40 & 0xf0000)) {
+          uVar15 = 0;
+          goto LAB_100d08cc;
+        }
+                    /* WARNING: Switch is manually overridden */
+        switch(uVar41) {
+        case 0:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 1;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 0;
+          goto LAB_100d078c;
+        case 1:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 2;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 8;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 1;
+          goto LAB_100d07b8;
+        case 2:
+          iVar34 = iVar34 + 3;
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 3;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 0xc;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 2;
+          break;
+        case 3:
+          iVar34 = iVar34 + 4;
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 0x10;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 3;
+          break;
+        case 4:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 4;
+          goto LAB_100d078c;
+        case 5:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 4;
+          puVar3 = &stack0x00000048 + uVar27 * 8 + iVar12;
+          uVar39 = 5;
+          goto LAB_100d086c;
+        case 6:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 2;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 4;
+          puVar3 = &stack0x00000048 + uVar27 * 8 + iVar12;
+          uVar39 = 6;
+LAB_100d086c:
+          *puVar3 = uVar39;
+LAB_100d078c:
+          iVar34 = iVar34 + 1;
+          break;
+        case 7:
+          (&stack0x00000045)[uVar27 * 8 + iVar12] = 4;
+          (&stack0x00000046)[uVar27 * 8 + iVar12] = 8;
+          (&stack0x00000048)[uVar27 * 8 + iVar12] = 7;
+LAB_100d07b8:
+          iVar34 = iVar34 + 2;
+        }
+LAB_100d08cc:
+        (&stack0x0000004a)[uVar27 * 8 + iVar12] =
+             *(undefined1 *)((byte)(&stack0x00000048)[uVar27 * 8 + iVar12] + 0x1014ba80);
+        if (uVar16 == 0) {
+          uVar25 = (uint)(byte)(&stack0x00000046)[uVar27 * 8 + iVar12];
+        }
+        else {
+          uVar25 = 0;
+        }
+        iVar43 = uVar25 + iVar43;
+        (&stack0x000000cc)[*(int *)(&stack0x00000038 + iVar12) + iVar12] = (char)uVar27;
+        bVar11 = true;
+        uVar25 = *(int *)(&stack0x00000038 + iVar12) + 1;
+        *(uint *)(&stack0x00000038 + iVar12) = uVar25;
+        bVar10 = false;
+      }
+      else {
+        if (uVar27 == 3) break;
+        if (uVar27 == 4) {
+          uVar27 = uVar40 & 0x7f;
+          uVar41 = (uint)((uVar40 & 0x1ffff80) == 0 && !bVar10);
+          if (**(uint **)(&stack0xffffffd8 + iVar12) <= uVar27) {
+            uVar41 = 0;
+          }
+          uVar15 = uVar41 & uVar15;
+          if (uVar15 != 0) {
+            uVar41 = uVar40 >> 0x19 & 0xf;
+            uVar40 = 0;
+            uVar4 = uVar27;
+            if (uVar41 != 0) {
+              do {
+                uVar46 = *puVar32;
+                (&stack0x000011bf)[uVar40 + uVar27 + iVar12] = 1;
+                uVar40 = uVar40 + 1;
+                *(uint *)(&stack0x000015c0 + uVar4 * 0x10 + iVar12) = uVar46;
+                puVar1 = puVar32 + 2;
+                *(uint *)(&stack0x000015c4 + uVar4 * 0x10 + iVar12) = puVar32[1];
+                puVar2 = puVar32 + 3;
+                puVar32 = puVar32 + 4;
+                *(uint *)(&stack0x000015c8 + uVar4 * 0x10 + iVar12) = *puVar1;
+                *(uint *)(&stack0x000015cc + uVar4 * 0x10 + iVar12) = *puVar2;
+                uVar4 = uVar4 + 1;
+              } while (uVar40 < uVar41);
+            }
+          }
+          bVar10 = false;
+          bVar11 = false;
+          goto LAB_100d097c;
+        }
+        if (uVar27 != 7) break;
+        uVar15 = (uint)(uVar40 == 0xffffffff);
+        bVar13 = true;
+      }
+LAB_100d097c:
+    } while (uVar15 != 0);
+  }
+  goto LAB_100d12d0;
+switchD_100cff4c_caseD_9:
+  bVar13 = false;
+switchD_100cff4c_caseD_2:
+  uVar33 = 2;
+LAB_100d00ac:
+  bVar26 = (&stack0x00000010)[iVar12];
+  goto LAB_100d00b4;
+LAB_100d0424:
+  iVar18 = *(int *)(&stack0xffffffd8 + iVar12);
+LAB_100d0428:
+  uVar25 = 0;
+  do {
+    if ((&stack0x00000d80)[uVar25 + iVar12] != '\0') {
+      (&stack0x00000d70)[uVar25 + iVar12] = (&DAT_1014ba68)[uVar25];
+    }
+    uVar25 = uVar25 + 1;
+  } while (uVar25 < 0x10);
+  uVar15 = ((&stack0x000011b1)[iVar12] & 3) == 3 & uVar15;
+  if (uVar15 != 0) {
+    *(int *)(&stack0xffffffc4 + iVar12) = (int)puVar32 - *(int *)(&stack0xffffffc0 + iVar12) >> 2;
+  }
+  if (*(uint *)(*(int *)(local_50[extraout_w15 * -4 + 1] + 0x14) + 0xc4) <
+      ((uint)(byte)(&stack0x000055c5)[iVar12] | ((byte)(&stack0x000055c4)[iVar12] | 0xfffffe00) << 8
+      )) {
+    uVar15 = 0;
+  }
+  goto LAB_100d04d0;
+LAB_100d0bac:
+  uVar33 = uVar33 + 1;
+  if (uVar16 <= uVar33) goto code_r0x100d0bb8;
+  goto LAB_100d0b58;
+code_r0x100d0bb8:
+  iVar43 = *(int *)(&stack0xffffffcc + iVar12);
+  uVar25 = *(uint *)(&stack0xffffffd0 + iVar12);
+  goto LAB_100d0bbc;
+  while (uVar15 = uVar15 + 1, uVar15 < 0x10) {
+LAB_100d09f8:
+    if (((&stack0x00000d80)[uVar15 + iVar12] != '\0') &&
+       ((&stack0x00000044)[uVar15 * 8 + iVar12] == -1)) goto LAB_100d12d0;
+  }
+LAB_100d0a20:
+  iVar34 = *(int *)(&stack0xffffffd4 + iVar12);
+  local_50[extraout_w15 * -4 + 2] = 3;
+  local_50[extraout_w15 * -4 + 3] = 3;
+  uVar15 = (int)puVar32 - iVar34 >> 2;
+  uVar44 = (ulonglong)uVar15;
+  uVar16 = *(uint *)(local_50[extraout_w15 * -4 + 1] + 0x34);
+  if (uVar16 != 0) {
+    uVar40 = 0;
+    uVar33 = 3;
+    do {
+      uVar27 = *(uint *)((uVar40 * 0x9a0 | 0x14) + *(int *)(local_50[extraout_w15 * -4 + 1] + 0x30))
+      ;
+      if (uVar27 == uVar33) {
+        uVar33 = uVar33 + 2;
+        local_50[extraout_w15 * -4 + 3] = uVar33;
+      }
+      else if (uVar33 < uVar27) break;
+      uVar40 = uVar40 + 1;
+    } while (uVar40 < uVar16);
+    local_50[extraout_w15 * -4 + 2] = uVar33;
+  }
+  *(undefined8 *)(&stack0x000000e0 + iVar12) = 0;
+  if (*(int *)(&stack0xffffffc0 + iVar12) != 0) {
+    uVar16 = local_50[extraout_w15 * -4 + 1];
+    lVar38 = 0;
+    uVar31 = 0;
+    if (uVar15 != 0) {
+      do {
+        iVar34 = (int)uVar31;
+        uVar9 = uVar31 & 1;
+        uVar33 = iVar34 + 1;
+        uVar31 = (ulonglong)uVar33;
+        lVar38 = ((ulonglong)*(uint *)(*(int *)(&stack0xffffffd4 + iVar12) + iVar34 * 4) <<
+                 (uVar9 << 5)) + lVar38;
+      } while (uVar33 < uVar15);
+    }
+    lVar37 = 0;
+    uVar31 = 0;
+    if (*(uint *)(&stack0xffffffc4 + iVar12) != 0) {
+      do {
+        iVar34 = (int)uVar31;
+        uVar9 = uVar31 & 1;
+        uVar33 = iVar34 + 1;
+        uVar31 = (ulonglong)uVar33;
+        lVar37 = ((ulonglong)*(uint *)(*(int *)(&stack0xffffffc0 + iVar12) + iVar34 * 4) <<
+                 (uVar9 << 5)) + lVar37;
+      } while (uVar33 < *(uint *)(&stack0xffffffc4 + iVar12));
+    }
+    *(longlong *)(&stack0x000000e0 + iVar12) = lVar37 + lVar38;
+    *(longlong *)(&stack0xffffffd8 + iVar12) = lVar37 + lVar38;
+    piVar17 = (int *)FUN_100d3718(uVar16 + 0x18,&stack0xffffffd8 + iVar12);
+    *(int **)(&stack0xffffffd8 + iVar12) = piVar17;
+    if (piVar17 != (int *)0x0) {
+      piVar17 = (int *)*piVar17;
+      uVar16 = piVar17[1];
+      if (uVar16 != 0) {
+        *(int *)(&stack0xffffffcc + iVar12) = iVar43;
+        *(uint *)(&stack0xffffffd0 + iVar12) = uVar25;
+        uVar25 = *(uint *)(&stack0xffffffc4 + iVar12);
+        iVar34 = *piVar17;
+        uVar36 = *(undefined4 *)(&stack0xffffffd4 + iVar12);
+        uVar33 = 0;
+LAB_100d0b58:
+        puVar7 = (undefined4 *)(iVar34 + uVar33 * 0x990);
+        if ((((puVar7[0x25c] != uVar15) || (puVar7[0x25d] != uVar25)) ||
+            (iVar18 = FUN_1011ebe0(uVar36,puVar7[0x25e],(uVar44 & 0x3fffffff) << 2), iVar18 != 0))
+           || (iVar18 = FUN_1011ebe0(*(undefined4 *)(&stack0xffffffc0 + iVar12),puVar7[0x25f],
+                                     ((ulonglong)uVar25 & 0x3fffffff) << 2), iVar18 != 0))
+        goto LAB_100d0bac;
+        uVar16 = local_50[extraout_w15 * -4 + 2];
+        iVar43 = *(int *)(&stack0xffffffcc + iVar12);
+        uVar25 = *(uint *)(&stack0xffffffd0 + iVar12);
+        puVar7[1] = uVar16;
+        puVar7[0x2d] = uVar16 | 0x80000000;
+        *puVar7 = *(undefined4 *)(&stack0xffffffe0 + iVar12);
+        iVar34 = local_50[extraout_w15 * -4 + 1] + 0x2c;
+        FUN_100d3838(iVar34,local_50 + extraout_w15 * -4 + 3,puVar7);
+        piVar17 = (int *)**(int **)(&stack0xffffffd8 + iVar12);
+        puVar32 = (uint *)(piVar17 + 1);
+        uVar16 = *puVar32;
+        if (uVar33 < uVar16) {
+          uVar33 = uVar33 + 1;
+          if (uVar33 < uVar16) {
+            *(int *)(&stack0xffffffd8 + iVar12) = iVar34;
+            do {
+              iVar34 = *piVar17 + uVar33 * 0x990;
+              FUN_1011ec30(iVar34 + -0x990,iVar34,0x990);
+              uVar16 = *puVar32;
+              uVar33 = uVar33 + 1;
+            } while (uVar33 < uVar16);
+            iVar34 = *(int *)(&stack0xffffffd8 + iVar12);
+          }
+          *puVar32 = uVar16 - 1;
+        }
+        iVar34 = FUN_100d37a8(iVar34,local_50 + extraout_w15 * -4 + 3);
+        if (iVar34 == 0) {
+          local_50[extraout_w15 * -4 + 2] = local_50[extraout_w15 * -4 + 3];
+          goto LAB_100d0bbc;
+        }
+        goto LAB_100d128c;
+      }
+    }
+  }
+LAB_100d0bbc:
+  iVar34 = uVar15 * 4;
+  if (uVar15 >> 0x1e != 0) {
+    iVar34 = -1;
+  }
+  iVar34 = FUN_1011e290(iVar34);
+  *(int *)(&stack0xffffffcc + iVar12) = iVar34;
+  if (iVar34 != 0) {
+    iVar18 = 0;
+    *(undefined8 *)(&stack0x000001c8 + iVar12) = *(undefined8 *)(&stack0x00000038 + iVar12);
+    *(undefined8 *)(&stack0x000001c0 + iVar12) = *(undefined8 *)(&stack0x00000030 + iVar12);
+    *(undefined8 *)(&stack0x000001d8 + iVar12) = *(undefined8 *)(&stack0x00000048 + iVar12);
+    *(undefined8 *)(&stack0x000001d0 + iVar12) = *(undefined8 *)(&stack0x00000040 + iVar12);
+    *(undefined8 *)(&stack0x000001e8 + iVar12) = *(undefined8 *)(&stack0x00000058 + iVar12);
+    *(undefined8 *)(&stack0x000001e0 + iVar12) = *(undefined8 *)(&stack0x00000050 + iVar12);
+    *(undefined8 *)(&stack0x000001f8 + iVar12) = *(undefined8 *)(&stack0x00000068 + iVar12);
+    *(undefined8 *)(&stack0x000001f0 + iVar12) = *(undefined8 *)(&stack0x00000060 + iVar12);
+    *(undefined8 *)(&stack0x00000208 + iVar12) = *(undefined8 *)(&stack0x00000078 + iVar12);
+    *(undefined8 *)(&stack0x00000200 + iVar12) = *(undefined8 *)(&stack0x00000070 + iVar12);
+    *(undefined8 *)(&stack0x00000218 + iVar12) = *(undefined8 *)(&stack0x00000088 + iVar12);
+    *(undefined8 *)(&stack0x00000210 + iVar12) = *(undefined8 *)(&stack0x00000080 + iVar12);
+    *(undefined8 *)(&stack0x00000228 + iVar12) = *(undefined8 *)(&stack0x00000098 + iVar12);
+    *(undefined8 *)(&stack0x00000220 + iVar12) = *(undefined8 *)(&stack0x00000090 + iVar12);
+    *(undefined8 *)(&stack0x00000238 + iVar12) = *(undefined8 *)(&stack0x000000a8 + iVar12);
+    *(undefined8 *)(&stack0x00000230 + iVar12) = *(undefined8 *)(&stack0x000000a0 + iVar12);
+    *(undefined8 *)(&stack0x00000248 + iVar12) = *(undefined8 *)(&stack0x000000b8 + iVar12);
+    *(undefined8 *)(&stack0x00000240 + iVar12) = *(undefined8 *)(&stack0x000000b0 + iVar12);
+    *(undefined8 *)(&stack0x00000258 + iVar12) = *(undefined8 *)(&stack0x000000c8 + iVar12);
+    *(undefined8 *)(&stack0x00000250 + iVar12) = *(undefined8 *)(&stack0x000000c0 + iVar12);
+    *(undefined8 *)(&stack0x00000268 + iVar12) = *(undefined8 *)(&stack0x000000d8 + iVar12);
+    *(undefined8 *)(&stack0x00000260 + iVar12) = *(undefined8 *)(&stack0x000000d0 + iVar12);
+    if (*(int *)(&stack0x00000040 + iVar12) == 1) {
+      *(undefined8 *)(&stack0x000000f8 + iVar12) = *(undefined8 *)(&stack0x00000038 + iVar12);
+      *(undefined8 *)(&stack0x000000f0 + iVar12) = *(undefined8 *)(&stack0x00000030 + iVar12);
+      *(undefined8 *)(&stack0x00000108 + iVar12) = *(undefined8 *)(&stack0x00000048 + iVar12);
+      *(undefined8 *)(&stack0x00000100 + iVar12) = *(undefined8 *)(&stack0x00000040 + iVar12);
+      *(undefined8 *)(&stack0x00000118 + iVar12) = *(undefined8 *)(&stack0x00000058 + iVar12);
+      *(undefined8 *)(&stack0x00000110 + iVar12) = *(undefined8 *)(&stack0x00000050 + iVar12);
+      *(undefined8 *)(&stack0x00000128 + iVar12) = *(undefined8 *)(&stack0x00000068 + iVar12);
+      *(undefined8 *)(&stack0x00000120 + iVar12) = *(undefined8 *)(&stack0x00000060 + iVar12);
+      *(undefined8 *)(&stack0x00000138 + iVar12) = *(undefined8 *)(&stack0x00000078 + iVar12);
+      *(undefined8 *)(&stack0x00000130 + iVar12) = *(undefined8 *)(&stack0x00000070 + iVar12);
+      *(undefined8 *)(&stack0x00000148 + iVar12) = *(undefined8 *)(&stack0x00000088 + iVar12);
+      *(undefined8 *)(&stack0x00000140 + iVar12) = *(undefined8 *)(&stack0x00000080 + iVar12);
+      *(undefined8 *)(&stack0x00000158 + iVar12) = *(undefined8 *)(&stack0x00000098 + iVar12);
+      *(undefined8 *)(&stack0x00000150 + iVar12) = *(undefined8 *)(&stack0x00000090 + iVar12);
+      *(undefined8 *)(&stack0x00000168 + iVar12) = *(undefined8 *)(&stack0x000000a8 + iVar12);
+      *(undefined8 *)(&stack0x00000160 + iVar12) = *(undefined8 *)(&stack0x000000a0 + iVar12);
+      *(undefined8 *)(&stack0x00000178 + iVar12) = *(undefined8 *)(&stack0x000000b8 + iVar12);
+      *(undefined8 *)(&stack0x00000170 + iVar12) = *(undefined8 *)(&stack0x000000b0 + iVar12);
+      *(undefined8 *)(&stack0x00000188 + iVar12) = *(undefined8 *)(&stack0x000000c8 + iVar12);
+      *(undefined8 *)(&stack0x00000180 + iVar12) = *(undefined8 *)(&stack0x000000c0 + iVar12);
+      *(undefined8 *)(&stack0x00000198 + iVar12) = *(undefined8 *)(&stack0x000000d8 + iVar12);
+      *(undefined8 *)(&stack0x00000190 + iVar12) = *(undefined8 *)(&stack0x000000d0 + iVar12);
+    }
+    else {
+      FUN_1008a1a0(&stack0x000000f0 + iVar12);
+      *(uint *)(&stack0x000000f8 + iVar12) = uVar25;
+      uVar16 = *puVar8;
+      *(undefined4 *)(&stack0x000000f0 + iVar12) = *(undefined4 *)(&stack0x00000030 + iVar12);
+      *(uint *)(&stack0x000000f4 + iVar12) = uVar16;
+      *(undefined4 *)(&stack0x00000100 + iVar12) = 1;
+      iVar34 = 0;
+      uVar16 = 0;
+      if (uVar25 != 0) {
+        *puVar8 = uVar15;
+        do {
+          bVar26 = (&stack0x0000025c)[uVar16 + iVar12];
+          iVar35 = uVar16 + iVar12;
+          uVar16 = uVar16 + 1;
+          (&stack0x0000018c)[iVar35] = bVar26;
+          uVar15 = (uint)bVar26;
+          (&stack0x00000104)[(uint)bVar26 * 8 + iVar12] = 0;
+          uVar39 = (&stack0x000001d8)[uVar15 * 8 + iVar12];
+          (&stack0x00000105)[uVar15 * 8 + iVar12] = (&stack0x000001d5)[uVar15 * 8 + iVar12];
+          bVar22 = (&stack0x000001d6)[uVar15 * 8 + iVar12];
+          uVar15 = (uint)bVar26;
+          (&stack0x00000106)[uVar15 * 8 + iVar12] = bVar22;
+          (&stack0x00000107)[uVar15 * 8 + iVar12] = (char)iVar34;
+          iVar34 = iVar34 + (uint)(bVar22 >> 2);
+          (&stack0x00000108)[uVar15 * 8 + iVar12] = uVar39;
+          (&stack0x00000109)[uVar15 * 8 + iVar12] = (&stack0x000001d9)[uVar15 * 8 + iVar12];
+        } while (uVar16 < uVar25);
+        uVar44 = (ulonglong)*puVar8;
+      }
+      *(int *)(&stack0x000000fc + iVar12) = iVar34 << 2;
+    }
+    iVar34 = *(int *)(&stack0xffffffc0 + iVar12);
+    *(undefined4 *)(&stack0xffffffd0 + iVar12) = 0;
+    if (iVar34 == 0) {
+      uVar36 = *(undefined4 *)(&stack0xffffffc8 + iVar12);
+      iVar19 = 0;
+      iVar35 = 0;
+      bVar13 = true;
+LAB_100d117c:
+      if (bVar13) {
+        uVar15 = local_50[extraout_w15 * -4 + 2];
+        *(int *)(&stack0x000001cc + iVar12) = iVar43;
+        *(undefined4 *)(&stack0x000001d0 + iVar12) = uVar36;
+        uVar25 = local_50[extraout_w15 * -4 + 1];
+        *(uint *)(&stack0x000001c0 + iVar12) = uVar15;
+        *(uint *)(&stack0x000000f0 + iVar12) = uVar15 | 0x80000000;
+        *(undefined4 *)(&stack0x000003e0 + iVar12) = *(undefined4 *)(&stack0xffffffe0 + iVar12);
+        *(undefined8 *)(&stack0x000003ec + iVar12) = *(undefined8 *)(&stack0x000001c8 + iVar12);
+        *(undefined8 *)(&stack0x000003e4 + iVar12) = *(undefined8 *)(&stack0x000001c0 + iVar12);
+        *(undefined8 *)(&stack0x000003fc + iVar12) = *(undefined8 *)(&stack0x000001d8 + iVar12);
+        *(undefined8 *)(&stack0x000003f4 + iVar12) = *(undefined8 *)(&stack0x000001d0 + iVar12);
+        *(undefined8 *)(&stack0x0000040c + iVar12) = *(undefined8 *)(&stack0x000001e8 + iVar12);
+        *(undefined8 *)(&stack0x00000404 + iVar12) = *(undefined8 *)(&stack0x000001e0 + iVar12);
+        *(undefined8 *)(&stack0x0000041c + iVar12) = *(undefined8 *)(&stack0x000001f8 + iVar12);
+        *(undefined8 *)(&stack0x00000414 + iVar12) = *(undefined8 *)(&stack0x000001f0 + iVar12);
+        *(undefined8 *)(&stack0x0000042c + iVar12) = *(undefined8 *)(&stack0x00000208 + iVar12);
+        *(undefined8 *)(&stack0x00000424 + iVar12) = *(undefined8 *)(&stack0x00000200 + iVar12);
+        *(undefined8 *)(&stack0x0000043c + iVar12) = *(undefined8 *)(&stack0x00000218 + iVar12);
+        *(undefined8 *)(&stack0x00000434 + iVar12) = *(undefined8 *)(&stack0x00000210 + iVar12);
+        *(undefined8 *)(&stack0x0000044c + iVar12) = *(undefined8 *)(&stack0x00000228 + iVar12);
+        *(undefined8 *)(&stack0x00000444 + iVar12) = *(undefined8 *)(&stack0x00000220 + iVar12);
+        *(undefined8 *)(&stack0x0000045c + iVar12) = *(undefined8 *)(&stack0x00000238 + iVar12);
+        *(undefined8 *)(&stack0x00000454 + iVar12) = *(undefined8 *)(&stack0x00000230 + iVar12);
+        *(undefined8 *)(&stack0x0000046c + iVar12) = *(undefined8 *)(&stack0x00000248 + iVar12);
+        *(undefined8 *)(&stack0x00000464 + iVar12) = *(undefined8 *)(&stack0x00000240 + iVar12);
+        *(undefined8 *)(&stack0x0000047c + iVar12) = *(undefined8 *)(&stack0x00000258 + iVar12);
+        *(undefined8 *)(&stack0x00000474 + iVar12) = *(undefined8 *)(&stack0x00000250 + iVar12);
+        *(undefined8 *)(&stack0x0000048c + iVar12) = *(undefined8 *)(&stack0x00000268 + iVar12);
+        *(undefined8 *)(&stack0x00000484 + iVar12) = *(undefined8 *)(&stack0x00000260 + iVar12);
+        *(undefined8 *)(&stack0x0000049c + iVar12) = *(undefined8 *)(&stack0x000000f8 + iVar12);
+        *(undefined8 *)(&stack0x00000494 + iVar12) = *(undefined8 *)(&stack0x000000f0 + iVar12);
+        *(undefined8 *)(&stack0x000004ac + iVar12) = *(undefined8 *)(&stack0x00000108 + iVar12);
+        *(undefined8 *)(&stack0x000004a4 + iVar12) = *(undefined8 *)(&stack0x00000100 + iVar12);
+        *(undefined8 *)(&stack0x000004bc + iVar12) = *(undefined8 *)(&stack0x00000118 + iVar12);
+        *(undefined8 *)(&stack0x000004b4 + iVar12) = *(undefined8 *)(&stack0x00000110 + iVar12);
+        *(undefined8 *)(&stack0x000004cc + iVar12) = *(undefined8 *)(&stack0x00000128 + iVar12);
+        *(undefined8 *)(&stack0x000004c4 + iVar12) = *(undefined8 *)(&stack0x00000120 + iVar12);
+        *(undefined8 *)(&stack0x000004dc + iVar12) = *(undefined8 *)(&stack0x00000138 + iVar12);
+        *(undefined8 *)(&stack0x000004d4 + iVar12) = *(undefined8 *)(&stack0x00000130 + iVar12);
+        *(undefined8 *)(&stack0x000004ec + iVar12) = *(undefined8 *)(&stack0x00000148 + iVar12);
+        *(undefined8 *)(&stack0x000004e4 + iVar12) = *(undefined8 *)(&stack0x00000140 + iVar12);
+        *(undefined8 *)(&stack0x000004fc + iVar12) = *(undefined8 *)(&stack0x00000158 + iVar12);
+        *(undefined8 *)(&stack0x000004f4 + iVar12) = *(undefined8 *)(&stack0x00000150 + iVar12);
+        *(undefined8 *)(&stack0x0000050c + iVar12) = *(undefined8 *)(&stack0x00000168 + iVar12);
+        *(undefined8 *)(&stack0x00000504 + iVar12) = *(undefined8 *)(&stack0x00000160 + iVar12);
+        *(undefined8 *)(&stack0x0000051c + iVar12) = *(undefined8 *)(&stack0x00000178 + iVar12);
+        *(undefined8 *)(&stack0x00000514 + iVar12) = *(undefined8 *)(&stack0x00000170 + iVar12);
+        *(undefined8 *)(&stack0x0000052c + iVar12) = *(undefined8 *)(&stack0x00000188 + iVar12);
+        *(undefined8 *)(&stack0x00000524 + iVar12) = *(undefined8 *)(&stack0x00000180 + iVar12);
+        *(undefined8 *)(&stack0x0000053c + iVar12) = *(undefined8 *)(&stack0x00000198 + iVar12);
+        *(undefined8 *)(&stack0x00000534 + iVar12) = *(undefined8 *)(&stack0x00000190 + iVar12);
+        *(undefined4 *)(&stack0x00000544 + iVar12) = *(undefined4 *)(&stack0xffffffd0 + iVar12);
+        *(int *)(&stack0x00000548 + iVar12) = iVar19;
+        *(undefined2 *)(&stack0x0000054c + iVar12) = 0xffff;
+        uVar36 = *(undefined4 *)(uVar25 + 0x28);
+        *(undefined4 *)(&stack0x00000d64 + iVar12) = 0;
+        FUN_1000ba50(uVar36,&stack0x000011bf + iVar12,&stack0x0000054c + iVar12,0x400);
+        uVar36 = *(undefined4 *)(&stack0xffffffcc + iVar12);
+        FUN_1011ec30(uVar36,*(undefined4 *)(&stack0xffffffd4 + iVar12),(uVar44 & 0x3fffffff) << 2);
+        *(undefined4 *)(&stack0x00000d58 + iVar12) = uVar36;
+        *(int *)(&stack0x00000d5c + iVar12) = iVar35;
+        *(int *)(&stack0x00000d60 + iVar12) = iVar18;
+        *(int *)(&stack0x00000d50 + iVar12) = (int)uVar44;
+        *(undefined4 *)(&stack0x00000d54 + iVar12) = *(undefined4 *)(&stack0xffffffc4 + iVar12);
+        *(undefined8 *)(&stack0x00000d68 + iVar12) = *(undefined8 *)(&stack0x000000e0 + iVar12);
+        iVar34 = FUN_100d3838(uVar25 + 0x2c,local_50 + extraout_w15 * -4 + 3,
+                              &stack0x000003e0 + iVar12);
+        iVar34 = iVar34 + 8;
+        if (iVar34 != 0) {
+LAB_100d128c:
+          *(undefined4 *)(&stack0x00000024 + iVar12) = 0;
+          **(undefined4 **)(&stack0x0000001c + iVar12) = *(undefined4 *)(iVar34 + 4);
+          goto LAB_100d12d0;
+        }
+      }
+    }
+    else {
+      iVar35 = *(uint *)(&stack0xffffffc4 + iVar12) * 4;
+      if (*(uint *)(&stack0xffffffc4 + iVar12) >> 0x1e != 0) {
+        iVar35 = -1;
+      }
+      iVar35 = FUN_1011e290(iVar35);
+      iVar19 = FUN_1011e1a0(0x4858);
+      if ((iVar35 != 0) && (iVar19 != 0)) {
+        uVar36 = (undefined4)((ulonglong)*(uint *)(&stack0x000055c0 + iVar12) * 0x14);
+        if ((ulonglong)*(uint *)(&stack0x000055c0 + iVar12) * 0x14 >> 0x20 != 0) {
+          uVar36 = 0xffffffff;
+        }
+        iVar18 = FUN_1011e290(uVar36);
+        if (iVar18 == 0) {
+          uVar36 = *(undefined4 *)(&stack0xffffffc8 + iVar12);
+        }
+        else {
+          FUN_1011ec60(iVar18,0,((ulonglong)(uint)(*(int *)(&stack0x000055c0 + iVar12) * 5) &
+                                0x3fffffff) << 2);
+          puVar32 = (uint *)(iVar34 + 4);
+          *(int *)(&stack0x00000018 + iVar12) = iVar19;
+          *(int *)(&stack0xffffffd8 + iVar12) = iVar35;
+          uVar36 = *(undefined4 *)(&stack0xffffffc8 + iVar12);
+          *puVar8 = (uint)uVar44;
+          iVar34 = 0;
+LAB_100d0e98:
+          while( true ) {
+            uVar25 = *puVar32;
+            uVar15 = uVar25 & 0xffff;
+            if (0x11 < uVar15) break;
+            if ((DAT_100d13dc >> (ulonglong)(uVar25 & 0x1f) & 1) != 0) goto LAB_100d0eb8;
+LAB_100d0fc0:
+            if ((DAT_100d13e0 >> (ulonglong)(uVar25 & 0x1f) & 1) == 0) goto LAB_100d0fcc;
+LAB_100d1038:
+            iVar35 = 1;
+            uVar24 = 0xc;
+            uVar44 = 4;
+LAB_100d0ec4:
+            iVar23 = (int)uVar24;
+            uVar15 = 0;
+            iVar19 = iVar34 * 0x14;
+            *(char *)(iVar19 + iVar18) = (char)uVar25;
+            uVar25 = puVar32[1];
+            uVar16 = 0;
+            if (iVar35 != 0) {
+              uVar31 = (ulonglong)(uint)(iVar34 * 5);
+              uVar29 = 0x1000000;
+              do {
+                uVar14 = FUN_10017ea0(puVar32[uVar15 + 2]);
+                iVar23 = (int)uVar24;
+                iVar35 = uVar15 + (int)uVar31 * 2;
+                uVar15 = uVar15 + 1;
+                *(undefined2 *)(iVar18 + iVar35 * 2 + 1) = uVar14;
+                iVar35 = iVar19 + iVar18;
+                iVar19 = iVar19 + 1;
+                *(bool *)(iVar35 + 10) = (extraout_w11 & 0xf000000) == (uint)uVar29;
+                *(byte *)(iVar35 + 0xd) = (byte)(extraout_w11 >> 0xd) & 1;
+                *(char *)(iVar35 + 7) = (char)(extraout_w11 >> 0x10);
+                uVar16 = extraout_w1_00;
+              } while (uVar15 < extraout_w1_00);
+            }
+            puVar32 = (uint *)((int)puVar32 + iVar23);
+            if (uVar16 < 3) {
+              FUN_1011ec60(((uVar16 + iVar34 * 10) * 2 | 1) + iVar18,0xffff,
+                           uVar44 & 0xfffffffffffffffe);
+            }
+            uVar14 = FUN_10017ea0(uVar25);
+            *(undefined2 *)(iVar18 + iVar34 * 0x14 + 0x11) = uVar14;
+            *(byte *)(iVar18 + iVar34 * 0x14 + 0x10) = (byte)(uVar25 >> 0x10) & 0xf;
+            iVar34 = iVar34 + 1;
+          }
+          if (uVar15 < 0x14) goto LAB_100d0fc0;
+LAB_100d0fcc:
+          if (uVar15 - 0x14 < 5) {
+LAB_100d0eb8:
+            uVar44 = 2;
+            uVar24 = 0x10;
+            iVar35 = 2;
+            goto LAB_100d0ec4;
+          }
+          if (uVar15 - 0x4e < 2) goto LAB_100d1038;
+          if (uVar15 == 0xfffe) {
+            puVar32 = puVar32 + (uVar25 >> 0x10) + 1;
+            goto LAB_100d0e98;
+          }
+          if (uVar15 != 0xffff) {
+            if (uVar15 != 0) {
+              if (uVar15 == 4) {
+                iVar35 = 3;
+                uVar24 = 0x14;
+                uVar44 = 0;
+              }
+              else {
+                iVar35 = 0;
+                uVar24 = 8;
+                uVar44 = 6;
+              }
+              goto LAB_100d0ec4;
+            }
+            puVar32 = puVar32 + 1;
+            goto LAB_100d0e98;
+          }
+          uVar44 = (ulonglong)*puVar8;
+          iVar35 = *(int *)(&stack0xffffffd8 + iVar12);
+          iVar19 = *(int *)(&stack0x00000018 + iVar12);
+          *(undefined1 *)(iVar18 + iVar34 * 0x14) = 0xff;
+        }
+        bVar13 = iVar18 != 0;
+        if (iVar18 != 0) {
+          if (*(uint *)(&stack0xffffffc4 + iVar12) != 0) {
+            FUN_1011ec30(iVar35,*(undefined4 *)(&stack0xffffffc0 + iVar12),
+                         ((ulonglong)*(uint *)(&stack0xffffffc4 + iVar12) & 0x3fffffff) << 2);
+          }
+          FUN_1011ec30(iVar19,&stack0x00000d70 + iVar12,0x4858);
+          *(undefined4 *)(&stack0x000003d0 + iVar12) = 0;
+          *(undefined8 *)(&stack0x00000278 + iVar12) = *(undefined8 *)(&stack0x00000038 + iVar12);
+          *(undefined8 *)(&stack0x00000270 + iVar12) = *(undefined8 *)(&stack0x00000030 + iVar12);
+          *(undefined8 *)(&stack0x00000288 + iVar12) = *(undefined8 *)(&stack0x00000048 + iVar12);
+          *(undefined8 *)(&stack0x00000280 + iVar12) = *(undefined8 *)(&stack0x00000040 + iVar12);
+          *(undefined8 *)(&stack0x00000298 + iVar12) = *(undefined8 *)(&stack0x00000058 + iVar12);
+          *(undefined8 *)(&stack0x00000290 + iVar12) = *(undefined8 *)(&stack0x00000050 + iVar12);
+          *(undefined8 *)(&stack0x000002a8 + iVar12) = *(undefined8 *)(&stack0x00000068 + iVar12);
+          *(undefined8 *)(&stack0x000002a0 + iVar12) = *(undefined8 *)(&stack0x00000060 + iVar12);
+          *(undefined8 *)(&stack0x000002b8 + iVar12) = *(undefined8 *)(&stack0x00000078 + iVar12);
+          *(undefined8 *)(&stack0x000002b0 + iVar12) = *(undefined8 *)(&stack0x00000070 + iVar12);
+          *(undefined8 *)(&stack0x000002c8 + iVar12) = *(undefined8 *)(&stack0x00000088 + iVar12);
+          *(undefined8 *)(&stack0x000002c0 + iVar12) = *(undefined8 *)(&stack0x00000080 + iVar12);
+          *(undefined8 *)(&stack0x000002d8 + iVar12) = *(undefined8 *)(&stack0x00000098 + iVar12);
+          *(undefined8 *)(&stack0x000002d0 + iVar12) = *(undefined8 *)(&stack0x00000090 + iVar12);
+          *(undefined8 *)(&stack0x000002e8 + iVar12) = *(undefined8 *)(&stack0x000000a8 + iVar12);
+          *(undefined8 *)(&stack0x000002e0 + iVar12) = *(undefined8 *)(&stack0x000000a0 + iVar12);
+          *(undefined8 *)(&stack0x000002f8 + iVar12) = *(undefined8 *)(&stack0x000000b8 + iVar12);
+          *(undefined8 *)(&stack0x000002f0 + iVar12) = *(undefined8 *)(&stack0x000000b0 + iVar12);
+          *(undefined8 *)(&stack0x00000308 + iVar12) = *(undefined8 *)(&stack0x000000c8 + iVar12);
+          *(undefined8 *)(&stack0x00000300 + iVar12) = *(undefined8 *)(&stack0x000000c0 + iVar12);
+          *(undefined8 *)(&stack0x00000318 + iVar12) = *(undefined8 *)(&stack0x000000d8 + iVar12);
+          *(undefined8 *)(&stack0x00000310 + iVar12) = *(undefined8 *)(&stack0x000000d0 + iVar12);
+          *(undefined8 *)(&stack0x00000328 + iVar12) = *(undefined8 *)(&stack0x000000f8 + iVar12);
+          *(undefined8 *)(&stack0x00000320 + iVar12) = *(undefined8 *)(&stack0x000000f0 + iVar12);
+          *(undefined8 *)(&stack0x00000338 + iVar12) = *(undefined8 *)(&stack0x00000108 + iVar12);
+          *(undefined8 *)(&stack0x00000330 + iVar12) = *(undefined8 *)(&stack0x00000100 + iVar12);
+          *(undefined8 *)(&stack0x00000348 + iVar12) = *(undefined8 *)(&stack0x00000118 + iVar12);
+          *(undefined8 *)(&stack0x00000340 + iVar12) = *(undefined8 *)(&stack0x00000110 + iVar12);
+          *(undefined8 *)(&stack0x00000358 + iVar12) = *(undefined8 *)(&stack0x00000128 + iVar12);
+          *(undefined8 *)(&stack0x00000350 + iVar12) = *(undefined8 *)(&stack0x00000120 + iVar12);
+          *(undefined8 *)(&stack0x00000368 + iVar12) = *(undefined8 *)(&stack0x00000138 + iVar12);
+          *(undefined8 *)(&stack0x00000360 + iVar12) = *(undefined8 *)(&stack0x00000130 + iVar12);
+          *(undefined8 *)(&stack0x00000378 + iVar12) = *(undefined8 *)(&stack0x00000148 + iVar12);
+          *(undefined8 *)(&stack0x00000370 + iVar12) = *(undefined8 *)(&stack0x00000140 + iVar12);
+          *(undefined8 *)(&stack0x00000388 + iVar12) = *(undefined8 *)(&stack0x00000158 + iVar12);
+          *(undefined8 *)(&stack0x00000380 + iVar12) = *(undefined8 *)(&stack0x00000150 + iVar12);
+          *(undefined8 *)(&stack0x00000398 + iVar12) = *(undefined8 *)(&stack0x00000168 + iVar12);
+          *(undefined8 *)(&stack0x00000390 + iVar12) = *(undefined8 *)(&stack0x00000160 + iVar12);
+          *(undefined8 *)(&stack0x000003a8 + iVar12) = *(undefined8 *)(&stack0x00000178 + iVar12);
+          *(undefined8 *)(&stack0x000003a0 + iVar12) = *(undefined8 *)(&stack0x00000170 + iVar12);
+          *(undefined8 *)(&stack0x000003b8 + iVar12) = *(undefined8 *)(&stack0x00000188 + iVar12);
+          *(undefined8 *)(&stack0x000003b0 + iVar12) = *(undefined8 *)(&stack0x00000180 + iVar12);
+          *(undefined8 *)(&stack0x000003c8 + iVar12) = *(undefined8 *)(&stack0x00000198 + iVar12);
+          *(undefined8 *)(&stack0x000003c0 + iVar12) = *(undefined8 *)(&stack0x00000190 + iVar12);
+          uVar20 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+          iVar34 = (*extraout_w11_00)(uVar20,iVar35,iVar19,&stack0x00000270 + iVar12);
+          bVar13 = iVar34 != 0;
+          *(int *)(&stack0xffffffd0 + iVar12) = iVar34;
+        }
+        goto LAB_100d117c;
+      }
+    }
+    FUN_1011e240(iVar18,0);
+    FUN_1011e240(iVar19,0x4858);
+    FUN_1011e2b0(*(undefined4 *)(&stack0xffffffcc + iVar12));
+    FUN_1011e2b0(iVar35);
+  }
+LAB_100d12d0:
+  if (*(int *)(&stack0x00000020 + iVar12) == 0) {
+    *(undefined4 *)(DAT_1015d114 + 0x1c) = 0;
+  }
+  else {
+    (*(code *)PTR_FUN_101540c0)(DAT_1015d114);
+  }
+LAB_100d1300:
+  return *(undefined4 *)(&stack0x00000024 + iVar12);
+}
+
+  
+2026-12-22 16:22:10 INFO  (HeadlessAnalyzer) REPORT: Execute script: RepairDecompilerFailure.java '100cfd80'   
+2026-12-22 16:22:10 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RepairDecompilerFailure.java  
+2026-12-22 16:22:11 INFO  (GhidraScript) RepairDecompilerFailure.java> REPAIR unnecessary: function already decompiles  
+2026-12-22 16:22:11 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverFunctions.java   
+2026-12-22 16:22:11 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RecoverFunctions.java  
+2026-12-22 16:22:11 INFO  (GhidraScript) RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 16:22:11 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64' 'restricted'   
+2026-12-22 16:22:11 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ExportAll.java  
+2026-12-22 16:22:14 WARN  (DecompileCallback) Decompiling 10001000, pcode error at 10001004: Unable to resolve constructor at 10001004  
+2026-12-22 16:22:17 INFO  (GhidraScript) ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 16:22:20 INFO  (GhidraScript) ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 16:22:20 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:22:20 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:22:21 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:22:21 WARN  (DecompileCallback) Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc  
+2026-12-22 16:22:21 WARN  (DecompileCallback) Decompiling 1001faf0: Unable to read bytes at ram:60020960  
+2026-12-22 16:22:21 INFO  (GhidraScript) ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 16:22:28 INFO  (GhidraScript) ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 16:22:31 INFO  (GhidraScript) ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 16:22:37 INFO  (GhidraScript) ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 16:22:39 INFO  (GhidraScript) ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 16:22:46 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:22:46 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:22:46 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:22:46 WARN  (DecompileCallback) Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20  
+2026-12-22 16:22:46 WARN  (DecompileCallback) Decompiling 10078c38: Unable to read bytes at ram:b4090b6c  
+2026-12-22 16:22:47 INFO  (GhidraScript) ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 16:22:55 INFO  (GhidraScript) ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 16:22:56 INFO  (GhidraScript) ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 16:22:58 INFO  (GhidraScript) ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 16:22:59 INFO  (GhidraScript) ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 16:23:00 INFO  (GhidraScript) ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 16:23:01 INFO  (GhidraScript) ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 16:23:03 INFO  (GhidraScript) ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-22 16:23:06 INFO  (GhidraScript) ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
+2026-12-22 16:23:07 INFO  (GhidraScript) ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
+2026-12-22 16:23:08 INFO  (GhidraScript) ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
+2026-12-22 16:23:09 INFO  (GhidraScript) ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
+2026-12-22 16:23:10 INFO  (GhidraScript) ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
+2026-12-22 16:23:11 INFO  (GhidraScript) ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
+2026-12-22 16:23:12 INFO  (GhidraScript) ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
+2026-12-22 16:23:12 INFO  (GhidraScript) ExportAll.java> Exported 2300 functions; decompiled=2300, fallback=0  
+2026-12-22 16:23:13 INFO  (GhidraScript) ExportAll.java> Exported 2400 functions; decompiled=2400, fallback=0  
+2026-12-22 16:23:13 INFO  (GhidraScript) ExportAll.java> Exported 2500 functions; decompiled=2500, fallback=0  
+2026-12-22 16:23:13 INFO  (GhidraScript) ExportAll.java> Exported 2600 functions; decompiled=2600, fallback=0  
+2026-12-22 16:23:13 INFO  (GhidraScript) ExportAll.java> Exported 2700 functions; decompiled=2700, fallback=0  
+2026-12-22 16:23:13 INFO  (GhidraScript) ExportAll.java> Exported 2800 functions; decompiled=2800, fallback=0  
+2026-12-22 16:23:14 INFO  (GhidraScript) ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0  
+2026-12-22 16:23:14 INFO  (GhidraScript) ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0  
+2026-12-22 16:23:14 INFO  (GhidraScript) ExportAll.java> Exported 3100 functions; decompiled=3100, fallback=0  
+2026-12-22 16:23:14 INFO  (GhidraScript) ExportAll.java> Exported 3200 functions; decompiled=3200, fallback=0  
+2026-12-22 16:23:15 INFO  (GhidraScript) ExportAll.java> Exported 3300 functions; decompiled=3300, fallback=0  
+2026-12-22 16:23:15 INFO  (GhidraScript) ExportAll.java> Exported 3400 functions; decompiled=3400, fallback=0  
+2026-12-22 16:23:15 INFO  (GhidraScript) ExportAll.java> Exported 3500 functions; decompiled=3500, fallback=0  
+2026-12-22 16:23:15 INFO  (GhidraScript) ExportAll.java> Exported 3600 functions; decompiled=3600, fallback=0  
+2026-12-22 16:23:16 INFO  (GhidraScript) ExportAll.java> Exported 3700 functions; decompiled=3700, fallback=0  
+2026-12-22 16:23:16 INFO  (GhidraScript) ExportAll.java> Exported 3800 functions; decompiled=3800, fallback=0  
+2026-12-22 16:23:16 INFO  (GhidraScript) ExportAll.java> Exported 3900 functions; decompiled=3900, fallback=0  
+2026-12-22 16:23:16 INFO  (GhidraScript) ExportAll.java> EXPORT COMPLETE: functions=3911 decompiled=3911 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64  
+2026-12-22 16:23:16 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin  

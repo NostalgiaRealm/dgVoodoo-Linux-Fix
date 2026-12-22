@@ -1,7 +1,7 @@
 /*
  * FUN_18000e6b4 at 18000e6b4
  * undefined4 * __fastcall FUN_18000e6b4(undefined4 * param_1)
- * Address ranges: 18000e6b4-18000e85f
+ * Address ranges: 18000e6b4-18000e850
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -19,8 +19,8 @@ undefined4 * FUN_18000e6b4(undefined4 *param_1)
   *(undefined8 *)(param_1 + 7) = 100;
   *(undefined4 *)((longlong)param_1 + 0x2e) = 2;
   *(undefined8 *)((longlong)param_1 + 0x3a) = 2;
-  *(undefined8 *)((longlong)param_1 + 0xde) = 2;
-  *(undefined4 *)((longlong)param_1 + 0x1ce) = 2;
+  *(undefined8 *)((longlong)param_1 + 0xce) = 2;
+  *(undefined4 *)((longlong)param_1 + 0x1ba) = 2;
   *(undefined4 *)((longlong)param_1 + 0x32) = 0x800000;
   *(undefined4 *)((longlong)param_1 + 0x36) = 0x400000;
   *(undefined8 *)((longlong)param_1 + 0x42) = 0;
@@ -44,29 +44,27 @@ undefined4 * FUN_18000e6b4(undefined4 *param_1)
   *(undefined8 *)(param_1 + 0x2a) = 1;
   *(undefined8 *)(param_1 + 0x2c) = 0;
   *(undefined8 *)(param_1 + 0x2e) = 0;
-  *(undefined8 *)(param_1 + 0x30) = 0;
-  param_1[0x32] = 0;
-  *(undefined8 *)(param_1 + 0x33) = 1;
-  param_1[0x35] = 0;
-  *(undefined2 *)(param_1 + 0x36) = 0;
-  *(undefined4 *)((longlong)param_1 + 0xda) = 0;
-  *(undefined4 *)((longlong)param_1 + 0xe6) = 0;
-  *(undefined4 *)((longlong)param_1 + 0xea) = 0xffffffff;
-  *(undefined4 *)((longlong)param_1 + 0xee) = 0xffffffff;
-  *(undefined4 *)((longlong)param_1 + 0xf2) = 0xffffffff;
-  *(undefined4 *)((longlong)param_1 + 0xf6) = 0xffffffff;
-  *(undefined4 *)((longlong)param_1 + 0x1ba) = 0;
-  *(undefined8 *)((longlong)param_1 + 0x1be) = 3;
-  *(undefined8 *)((longlong)param_1 + 0x1c6) = 0;
-  *(undefined4 *)((longlong)param_1 + 0x1d2) = 7;
-  *(undefined4 *)((longlong)param_1 + 0x1d6) = 0x100;
-  *(undefined4 *)((longlong)param_1 + 0x1da) = 0x10100;
-  *(undefined1 *)((longlong)param_1 + 0x1de) = 0;
-  FUN_18005f4b4((undefined1 *)((longlong)param_1 + 0xfa),0,0xc0);
-  *(undefined1 *)((longlong)param_1 + 0x1ef) = 0;
-  *(undefined4 *)((longlong)param_1 + 0x1df) = 1;
-  *(undefined4 *)((longlong)param_1 + 0x1e3) = 1;
-  *(undefined8 *)((longlong)param_1 + 0x1e7) = 1;
+  param_1[0x30] = 0;
+  param_1[0x31] = 1;
+  *(undefined2 *)(param_1 + 0x32) = 0;
+  *(undefined4 *)((longlong)param_1 + 0xca) = 0;
+  *(undefined4 *)((longlong)param_1 + 0xd6) = 0;
+  *(undefined4 *)((longlong)param_1 + 0xda) = 0xffffffff;
+  *(undefined4 *)((longlong)param_1 + 0xde) = 0xffffffff;
+  *(undefined4 *)((longlong)param_1 + 0xe2) = 0xffffffff;
+  *(undefined4 *)((longlong)param_1 + 0xe6) = 0xffffffff;
+  *(undefined4 *)((longlong)param_1 + 0x1aa) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x1ae) = 3;
+  *(undefined4 *)((longlong)param_1 + 0x1b6) = 0;
+  *(undefined4 *)((longlong)param_1 + 0x1be) = 7;
+  *(undefined4 *)((longlong)param_1 + 0x1c2) = 0x100;
+  *(undefined4 *)((longlong)param_1 + 0x1c6) = 0x10100;
+  *(undefined1 *)((longlong)param_1 + 0x1ca) = 0;
+  FUN_18005c884((undefined1 *)((longlong)param_1 + 0xea),0,0xc0);
+  *(undefined1 *)((longlong)param_1 + 0x1db) = 0;
+  *(undefined4 *)((longlong)param_1 + 0x1cb) = 1;
+  *(undefined4 *)((longlong)param_1 + 0x1cf) = 1;
+  *(undefined8 *)((longlong)param_1 + 0x1d3) = 1;
   return param_1;
 }
 

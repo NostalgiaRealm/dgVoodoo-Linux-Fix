@@ -1,54 +1,42 @@
 /*
  * FUN_100e4e90 at 100e4e90
  * undefined FUN_100e4e90(void)
- * Address ranges: 100e4e90-100e4fbb
+ * Address ranges: 100e4e90-100e4f3b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8
-FUN_100e4e90(int param_1,uint param_2,int *param_3,undefined4 *param_4,undefined4 *param_5)
+int FUN_100e4e90(undefined4 param_1)
 
 {
-  bool bVar1;
-  int iVar2;
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  uint uVar6;
+  uint uVar7;
   
-  if (param_2 < 0x10) {
-    if (((*(uint *)(param_1 + -0x58e4) >> 2 & 1) == 0) && (*(int *)(DAT_10176b54 + 0x20) == 0)) {
-      bVar1 = false;
-      *(undefined4 *)(DAT_10176b54 + 0x1c) = 1;
-    }
-    else {
-      bVar1 = true;
-      iVar2 = (*(code *)PTR_FUN_1016d120)(DAT_10176b54);
-      if (iVar2 == 0) {
-        FUN_10007280(0);
+  iVar4 = DAT_10195abc;
+  uVar3 = DAT_10195ab8;
+  iVar5 = 0;
+  uVar6 = 0;
+  if (DAT_10195ab8 != 0) {
+    do {
+      if (iVar5 != 0) {
+        return iVar5;
       }
-    }
-    param_1 = param_1 + param_2 * 4;
-    if (*(int *)(param_1 + -0x124) == 0) {
-      iVar2 = 0;
-    }
-    else {
-      iVar2 = *(int *)(param_1 + -0x124) + 0x68;
-      if (iVar2 != 0) {
-        FUN_100eb320(iVar2);
+      iVar1 = *(int *)(iVar4 + uVar6 * 4);
+      if ((iVar1 != 0) && (uVar2 = *(uint *)(iVar1 + 0xb8), uVar2 != 0)) {
+        uVar7 = 0;
+        do {
+          if (iVar5 != 0) break;
+          iVar5 = FUN_100ea7d0(*(undefined4 *)(*(int *)(iVar1 + 0xb4) + uVar7 * 4),param_1);
+          uVar7 = uVar7 + 1;
+        } while (uVar7 < uVar2);
       }
-    }
-    *param_3 = iVar2;
-    *param_5 = *(undefined4 *)(param_1 + -0xe4);
-    *param_4 = *(undefined4 *)(param_1 + -0xa4);
-    if (bVar1) {
-      (*(code *)PTR_FUN_1016d0c0)(DAT_10176b54);
-    }
-    else {
-      *(undefined4 *)(DAT_10176b54 + 0x1c) = 0;
-    }
+      uVar6 = uVar6 + 1;
+    } while (uVar6 < uVar3);
   }
-  else {
-    *param_3 = 0;
-    *param_5 = 0;
-    *param_4 = 0;
-  }
-  return 0;
+  return iVar5;
 }
 

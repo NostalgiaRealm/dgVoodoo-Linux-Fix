@@ -1,73 +1,70 @@
 /*
  * FUN_18000b9c0 at 18000b9c0
- * undefined __cdecl FUN_18000b9c0(undefined8 * param_1, longlong param_2)
- * Address ranges: 18000b9c0-18000ba5b
+ * undefined __cdecl FUN_18000b9c0(longlong param_1, undefined8 * param_2, uint param_3, int param_4)
+ * Address ranges: 18000b9c0-18000bab7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_18000b9c0(undefined8 *param_1,longlong param_2)
+void FUN_18000b9c0(longlong param_1,undefined8 *param_2,uint param_3,int param_4)
 
 {
   longlong lVar1;
-  byte bVar2;
-  char cVar3;
-  longlong lVar4;
+  uint uVar2;
+  undefined8 *puVar3;
+  undefined8 *puVar4;
+  uint uVar5;
+  longlong lVar6;
+  longlong lVar7;
+  undefined8 *puVar8;
+  uint local_10 [4];
   
-  *(undefined4 *)(param_1 + 0x2b) = 0;
-  param_1[0x2a] = 0xffffffff00000000;
-  param_1[1] = 0;
-  *param_1 = 0;
-  param_1[3] = 0;
-  param_1[2] = 0;
-  param_1[5] = 0;
-  param_1[4] = 0;
-  param_1[7] = 0;
-  param_1[6] = 0;
-  param_1[9] = 0;
-  param_1[8] = 0;
-  param_1[0xb] = 0;
-  param_1[10] = 0;
-  param_1[0xd] = 0;
-  param_1[0xc] = 0;
-  param_1[0xf] = 0;
-  param_1[0xe] = 0;
-  param_1[0x11] = 0;
-  param_1[0x10] = 0;
-  param_1[0x13] = 0;
-  param_1[0x12] = 0;
-  param_1[0x15] = 0;
-  param_1[0x14] = 0;
-  param_1[0x17] = 0;
-  param_1[0x16] = 0;
-  param_1[0x19] = 0;
-  param_1[0x18] = 0;
-  param_1[0x1b] = 0;
-  param_1[0x1a] = 0;
-  param_1[0x1d] = 0;
-  param_1[0x1c] = 0;
-  param_1[0x1f] = 0;
-  param_1[0x1e] = 0;
-  param_1[0x21] = 0;
-  param_1[0x20] = 0;
-  param_1[0x23] = 0;
-  param_1[0x22] = 0;
-  param_1[0x25] = 0;
-  param_1[0x24] = 0;
-  param_1[0x27] = 0;
-  param_1[0x26] = 0;
-  param_1[0x29] = 0;
-  param_1[0x28] = 0;
-  lVar4 = 0;
-  do {
-    bVar2 = (&DAT_180066988)[lVar4];
-    cVar3 = (&DAT_180066978)[lVar4];
-    lVar1 = lVar4 + 1;
-    *(uint *)((longlong)param_1 + lVar4 * 0x18 + 4) = (uint)bVar2;
-    *(int *)(param_1 + lVar4 * 3 + 1) = (int)cVar3;
-    param_1[lVar4 * 3 + 2] = param_2 + (ulonglong)bVar2 * 4;
-    lVar4 = lVar1;
-  } while (lVar1 != 0xe);
-  FUN_18000ba60((longlong)param_1,param_2,0,0,1);
+  if (param_4 != 0) {
+    lVar7 = *(longlong *)(param_1 + 0x260);
+    do {
+      local_10[0] = *(uint *)(param_1 + 0x15c) & *(uint *)(param_1 + 0x158);
+      uVar5 = (local_10[0] & 0xaaaaaaaa) >> 1 | (local_10[0] & 0x55555555) << 1;
+      uVar5 = (uVar5 & 0xcccccccc) >> 2 | (uVar5 & 0x33333333) << 2;
+      uVar5 = (uVar5 & 0xf0f0f0f0) >> 4 | (uVar5 & 0xf0f0f0f) << 4;
+      uVar5 = (uVar5 & 0xff00ff00) >> 8 | (uVar5 & 0xff00ff) << 8;
+      lVar6 = LZCOUNT(uVar5 >> 0x10 | uVar5 << 0x10);
+      uVar5 = (uint)lVar6;
+      if ((1 - (uVar5 >> 5) & 0xff) != 0) {
+        *(byte *)((longlong)local_10 + (longlong)((int)uVar5 >> 3)) =
+             *(byte *)((longlong)local_10 + (longlong)((int)uVar5 >> 3)) &
+             ((byte)(1 << (ulonglong)(uVar5 & 7)) ^ 0xff);
+        puVar8 = param_2;
+        while( true ) {
+          lVar1 = param_1 + lVar6 * 0x18;
+          uVar5 = *(uint *)(lVar1 + 0x10);
+          puVar3 = (undefined8 *)(lVar7 + (ulonglong)*(uint *)(lVar1 + 0xc) * 4);
+          puVar4 = puVar8;
+          for (uVar2 = uVar5 >> 1; uVar2 != 0; uVar2 = uVar2 - 1) {
+            *puVar3 = *puVar4;
+            puVar3 = puVar3 + 1;
+            puVar4 = puVar4 + 1;
+          }
+          if ((uVar5 & 1) != 0) {
+            *(undefined4 *)puVar3 = *(undefined4 *)puVar4;
+          }
+          uVar5 = (local_10[0] & 0xaaaaaaaa) >> 1 | (local_10[0] & 0x55555555) << 1;
+          uVar5 = (uVar5 & 0xcccccccc) >> 2 | (uVar5 & 0x33333333) << 2;
+          uVar5 = (uVar5 & 0xf0f0f0f0) >> 4 | (uVar5 & 0xf0f0f0f) << 4;
+          uVar5 = (uVar5 & 0xff00ff00) >> 8 | (uVar5 & 0xff00ff) << 8;
+          lVar6 = LZCOUNT(uVar5 >> 0x10 | uVar5 << 0x10);
+          uVar5 = (uint)lVar6;
+          if ((1 - (uVar5 >> 5) & 0xff) == 0) break;
+          puVar8 = (undefined8 *)((longlong)puVar8 + (ulonglong)*(uint *)(lVar1 + 0x10) * 4);
+          *(byte *)((longlong)local_10 + (longlong)((int)uVar5 >> 3)) =
+               *(byte *)((longlong)local_10 + (longlong)((int)uVar5 >> 3)) &
+               ((byte)(1 << (ulonglong)(uVar5 & 7)) ^ 0xff);
+        }
+      }
+      param_2 = (undefined8 *)((longlong)param_2 + (ulonglong)param_3);
+      param_4 = param_4 + -1;
+      lVar7 = *(longlong *)(param_1 + 0x260) + 0x50;
+      *(longlong *)(param_1 + 0x260) = lVar7;
+    } while (param_4 != 0);
+  }
   return;
 }
 

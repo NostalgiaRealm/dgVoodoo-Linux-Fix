@@ -1,32 +1,61 @@
 /*
  * FUN_1000e8cd at 1000e8cd
- * char __thiscall FUN_1000e8cd(void * this, uint param_1, int param_2, uint param_3)
- * Address ranges: 1000e8cd-1000e92b
+ * undefined __thiscall FUN_1000e8cd(void * this, int * param_1)
+ * Address ranges: 1000e8cd-1000ea00
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-char __thiscall FUN_1000e8cd(void *this,uint param_1,int param_2,uint param_3)
+void __thiscall FUN_1000e8cd(void *this,int *param_1)
 
 {
   byte *pbVar1;
-  char cVar2;
-  void *this_00;
-  uint uVar3;
+  uint uVar2;
+  BOOL BVar3;
+  uint yBottom;
+  int iVar4;
+  uint xRight;
+  uint uVar5;
+  uint uVar6;
+  tagRECT local_18;
   
-  cVar2 = FUN_1000cf48((int)this);
-  if (cVar2 == '\0') {
-    uVar3 = FUN_1000b52e(this_00,param_1,param_2);
-    cVar2 = (char)uVar3;
+  if (*(int *)((int)this + -0x80) != 0) {
+    uVar5 = 0;
+    iVar4 = 0;
+    do {
+      if (param_1[iVar4] != *(int *)(*(int *)((int)this + -0x80) + iVar4 * 4)) {
+        if ((*(int *)((int)this + -0x6c) == 0) && (*(char *)((int)this + 0xc9) != '\0')) {
+          if ((*(int *)((int)this + 0x6c) == 0) || (*(int *)((int)this + 0x8c) == 0)) {
+            FUN_1000d347((void *)((int)this + -0x88));
+          }
+          for (; uVar5 < *(uint *)((int)this + -100); uVar5 = uVar5 + 1) {
+            for (uVar2 = 0; uVar2 < *(uint *)((int)this + -0x68); uVar2 = uVar2 + 1) {
+              uVar6 = *(int *)((int)this + -0x5c) * uVar5 + uVar2;
+              BVar3 = IsRectEmpty((RECT *)(*(int *)((int)this + -0x28) + 0xc + uVar6 * 0x1c));
+              if (BVar3 == 0) {
+                FUN_1000dac4((void *)((int)this + -0x88),uVar2,uVar5);
+                SetRectEmpty((LPRECT)(*(int *)((int)this + -0x28) + uVar6 * 0x1c + 0xc));
+                yBottom = *(uint *)((int)this + -0x70) >> ((byte)uVar2 & 0x1f);
+                xRight = *(uint *)((int)this + -0x74) >> ((byte)uVar2 & 0x1f);
+                if (yBottom == 0) {
+                  yBottom = 1;
+                }
+                if (xRight == 0) {
+                  xRight = 1;
+                }
+                SetRect(&local_18,0,0,xRight,yBottom);
+                FUN_1000e3f1((void *)((int)this + -0x88),uVar6,&local_18);
+              }
+              pbVar1 = (byte *)((int)this + ((int)(uVar6 & 0x1f) >> 3) + (uVar6 >> 5) * 4 + 0xe4);
+              *pbVar1 = *pbVar1 | '\x01' << (uVar6 & 7);
+            }
+          }
+        }
+        FUN_1000c9e4(this,param_1);
+        return;
+      }
+      iVar4 = iVar4 + 1;
+    } while (iVar4 != 0x100);
   }
-  else {
-    cVar2 = FUN_1000de63(this_00,param_1,param_2,param_3 & 0xff);
-    if (cVar2 != '\0') {
-      *(undefined1 *)((int)this + 0xdb) = 0;
-      uVar3 = *(int *)((int)this + 0x2c) * param_2 + param_1;
-      pbVar1 = (byte *)((int)this + ((int)(uVar3 & 0x1f) >> 3) + (uVar3 >> 5) * 4 + 0xcc);
-      *pbVar1 = *pbVar1 & ~('\x01' << (uVar3 & 7));
-    }
-  }
-  return cVar2;
+  return;
 }
 

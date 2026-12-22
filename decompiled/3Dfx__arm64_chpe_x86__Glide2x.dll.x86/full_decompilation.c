@@ -1,14 +1,14 @@
 /* Ghidra-generated C-like pseudocode for inspection. Not original source and not a buildable reconstruction. */
 /*
- * range_start_1008f000 at 1008f000
- * undefined range_start_1008f000(void)
- * Address ranges: 1008f000-1008f004
+ * range_start_10098000 at 10098000
+ * undefined range_start_10098000(void)
+ * Address ranges: 10098000-10098004
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Thunk: forwards to FUN_1008f005
+ * Thunk: forwards to FUN_10098005
  */
 
 
-void range_start_1008f000(void)
+void range_start_10098000(void)
 
 {
   char cVar1;
@@ -31,14 +31,14 @@ void range_start_1008f000(void)
 
 
 /*
- * FUN_1008f005 at 1008f005
- * undefined FUN_1008f005(void)
- * Address ranges: 1008f005-1008f051
+ * FUN_10098005 at 10098005
+ * undefined FUN_10098005(void)
+ * Address ranges: 10098005-10098051
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void FUN_1008f005(undefined4 param_1)
+void FUN_10098005(undefined4 param_1)
 
 {
   char cVar1;
@@ -63,14 +63,14 @@ void FUN_1008f005(undefined4 param_1)
 
 
 /*
- * FUN_1008f0e0 at 1008f0e0
- * undefined FUN_1008f0e0(void)
- * Address ranges: 1008f0e0-1008f0e2
+ * FUN_100980e0 at 100980e0
+ * undefined FUN_100980e0(void)
+ * Address ranges: 100980e0-100980e2
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void FUN_1008f0e0(void)
+void FUN_100980e0(void)
 
 {
   return;
@@ -78,9 +78,9 @@ void FUN_1008f0e0(void)
 
 
 /*
- * _ConvertAndDownLoadRLE@64 at 10091000
+ * _ConvertAndDownLoadRLE@64 at 1009a000
  * undefined _ConvertAndDownLoadRLE@64(void)
- * Address ranges: 10091000-1009100b
+ * Address ranges: 1009a000-1009a00b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -88,15 +88,15 @@ void FUN_1008f0e0(void)
 void _ConvertAndDownLoadRLE_64(void)
 
 {
-  func_0x10003db0();
+  func_0x10005350();
   return;
 }
 
 
 /*
- * _ConvertAndDownloadRle@64 at 10091010
+ * _ConvertAndDownloadRle@64 at 1009a010
  * undefined _ConvertAndDownloadRle@64(void)
- * Address ranges: 10091010-1009101b
+ * Address ranges: 1009a010-1009a01b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -104,15 +104,15 @@ void _ConvertAndDownLoadRLE_64(void)
 void _ConvertAndDownloadRle_64(void)
 
 {
-  func_0x10003db0();
+  func_0x10005350();
   return;
 }
 
 
 /*
- * _grAADrawLine@8 at 10091020
+ * _grAADrawLine@8 at 1009a020
  * undefined _grAADrawLine@8(void)
- * Address ranges: 10091020-1009102b
+ * Address ranges: 1009a020-1009a02b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -126,9 +126,9 @@ void _grAADrawLine_8(void)
 
 
 /*
- * _grAADrawPoint@4 at 10091030
+ * _grAADrawPoint@4 at 1009a030
  * undefined _grAADrawPoint@4(void)
- * Address ranges: 10091030-1009103b
+ * Address ranges: 1009a030-1009a03b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -142,9 +142,9 @@ void _grAADrawPoint_4(void)
 
 
 /*
- * _grAADrawPolygon@12 at 10091040
+ * _grAADrawPolygon@12 at 1009a040
  * undefined _grAADrawPolygon@12(void)
- * Address ranges: 10091040-1009104b
+ * Address ranges: 1009a040-1009a04b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -158,9 +158,9 @@ void _grAADrawPolygon_12(void)
 
 
 /*
- * _grAADrawPolygonVertexList@8 at 10091050
+ * _grAADrawPolygonVertexList@8 at 1009a050
  * undefined _grAADrawPolygonVertexList@8(void)
- * Address ranges: 10091050-1009105b
+ * Address ranges: 1009a050-1009a05b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -174,9 +174,9 @@ void _grAADrawPolygonVertexList_8(void)
 
 
 /*
- * _grAADrawTriangle@24 at 10091060
+ * _grAADrawTriangle@24 at 1009a060
  * undefined _grAADrawTriangle@24(void)
- * Address ranges: 10091060-1009106b
+ * Address ranges: 1009a060-1009a06b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -190,9 +190,9 @@ void _grAADrawTriangle_24(void)
 
 
 /*
- * _grAlphaBlendFunction@16 at 10091070
+ * _grAlphaBlendFunction@16 at 1009a070
  * undefined _grAlphaBlendFunction@16(void)
- * Address ranges: 10091070-1009107b
+ * Address ranges: 1009a070-1009a07b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -200,15 +200,15 @@ void _grAADrawTriangle_24(void)
 void _grAlphaBlendFunction_16(void)
 
 {
-  func_0x10002cd0();
+  func_0x10002d40();
   return;
 }
 
 
 /*
- * _grAlphaCombine@20 at 10091080
+ * _grAlphaCombine@20 at 1009a080
  * undefined _grAlphaCombine@20(void)
- * Address ranges: 10091080-1009108b
+ * Address ranges: 1009a080-1009a08b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -216,15 +216,15 @@ void _grAlphaBlendFunction_16(void)
 void _grAlphaCombine_20(void)
 
 {
-  func_0x10002d10();
+  func_0x10002e80();
   return;
 }
 
 
 /*
- * _grAlphaControlsITRGBLighting@4 at 10091090
+ * _grAlphaControlsITRGBLighting@4 at 1009a090
  * undefined _grAlphaControlsITRGBLighting@4(void)
- * Address ranges: 10091090-1009109b
+ * Address ranges: 1009a090-1009a09b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -232,15 +232,15 @@ void _grAlphaCombine_20(void)
 void _grAlphaControlsITRGBLighting_4(void)
 
 {
-  func_0x10002d50();
+  func_0x10002ec0();
   return;
 }
 
 
 /*
- * _grAlphaTestFunction@4 at 100910a0
+ * _grAlphaTestFunction@4 at 1009a0a0
  * undefined _grAlphaTestFunction@4(void)
- * Address ranges: 100910a0-100910ab
+ * Address ranges: 1009a0a0-1009a0ab
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -248,15 +248,15 @@ void _grAlphaControlsITRGBLighting_4(void)
 void _grAlphaTestFunction_4(void)
 
 {
-  func_0x10002e10();
+  func_0x10002f80();
   return;
 }
 
 
 /*
- * _grAlphaTestReferenceValue@4 at 100910b0
+ * _grAlphaTestReferenceValue@4 at 1009a0b0
  * undefined _grAlphaTestReferenceValue@4(void)
- * Address ranges: 100910b0-100910bb
+ * Address ranges: 1009a0b0-1009a0bb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -264,15 +264,15 @@ void _grAlphaTestFunction_4(void)
 void _grAlphaTestReferenceValue_4(void)
 
 {
-  func_0x10002e40();
+  func_0x10003050();
   return;
 }
 
 
 /*
- * _grBufferClear@12 at 100910c0
+ * _grBufferClear@12 at 1009a0c0
  * undefined _grBufferClear@12(void)
- * Address ranges: 100910c0-100910cb
+ * Address ranges: 1009a0c0-1009a0cb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -286,9 +286,9 @@ void _grBufferClear_12(void)
 
 
 /*
- * _grBufferNumPending@0 at 100910d0
+ * _grBufferNumPending@0 at 1009a0d0
  * undefined _grBufferNumPending@0(void)
- * Address ranges: 100910d0-100910db
+ * Address ranges: 1009a0d0-1009a0db
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -296,15 +296,15 @@ void _grBufferClear_12(void)
 void _grBufferNumPending_0(void)
 
 {
-  func_0x10001b30();
+  func_0x10001bb0();
   return;
 }
 
 
 /*
- * _grBufferSwap@4 at 100910e0
+ * _grBufferSwap@4 at 1009a0e0
  * undefined _grBufferSwap@4(void)
- * Address ranges: 100910e0-100910eb
+ * Address ranges: 1009a0e0-1009a0eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -312,15 +312,15 @@ void _grBufferNumPending_0(void)
 void _grBufferSwap_4(void)
 
 {
-  func_0x10001be0();
+  func_0x10001c60();
   return;
 }
 
 
 /*
- * _grCheckForRoom@4 at 100910f0
+ * _grCheckForRoom@4 at 1009a0f0
  * undefined _grCheckForRoom@4(void)
- * Address ranges: 100910f0-100910fb
+ * Address ranges: 1009a0f0-1009a0fb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -328,15 +328,15 @@ void _grBufferSwap_4(void)
 void _grCheckForRoom_4(void)
 
 {
-  func_0x100020c0();
+  func_0x10002140();
   return;
 }
 
 
 /*
- * _grChromakeyMode@4 at 10091100
+ * _grChromakeyMode@4 at 1009a100
  * undefined _grChromakeyMode@4(void)
- * Address ranges: 10091100-1009110b
+ * Address ranges: 1009a100-1009a10b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -344,15 +344,15 @@ void _grCheckForRoom_4(void)
 void _grChromakeyMode_4(void)
 
 {
-  func_0x10002f00();
+  func_0x10003110();
   return;
 }
 
 
 /*
- * _grChromakeyValue@4 at 10091110
+ * _grChromakeyValue@4 at 1009a110
  * undefined _grChromakeyValue@4(void)
- * Address ranges: 10091110-1009111b
+ * Address ranges: 1009a110-1009a11b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -360,15 +360,15 @@ void _grChromakeyMode_4(void)
 void _grChromakeyValue_4(void)
 
 {
-  func_0x10002f30();
+  func_0x100031e0();
   return;
 }
 
 
 /*
- * _grClipWindow@16 at 10091120
+ * _grClipWindow@16 at 1009a120
  * undefined _grClipWindow@16(void)
- * Address ranges: 10091120-1009112b
+ * Address ranges: 1009a120-1009a12b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -376,15 +376,15 @@ void _grChromakeyValue_4(void)
 void _grClipWindow_16(void)
 
 {
-  func_0x10002f60();
+  func_0x100032b0();
   return;
 }
 
 
 /*
- * _grColorCombine@20 at 10091130
+ * _grColorCombine@20 at 1009a130
  * undefined _grColorCombine@20(void)
- * Address ranges: 10091130-1009113b
+ * Address ranges: 1009a130-1009a13b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -392,15 +392,15 @@ void _grClipWindow_16(void)
 void _grColorCombine_20(void)
 
 {
-  func_0x10002fa0();
+  func_0x100033f0();
   return;
 }
 
 
 /*
- * _grColorMask@8 at 10091140
+ * _grColorMask@8 at 1009a140
  * undefined _grColorMask@8(void)
- * Address ranges: 10091140-1009114b
+ * Address ranges: 1009a140-1009a14b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -408,15 +408,15 @@ void _grColorCombine_20(void)
 void _grColorMask_8(void)
 
 {
-  func_0x10002fe0();
+  func_0x10003430();
   return;
 }
 
 
 /*
- * _grConstantColorValue4@16 at 10091150
+ * _grConstantColorValue4@16 at 1009a150
  * undefined _grConstantColorValue4@16(void)
- * Address ranges: 10091150-1009115b
+ * Address ranges: 1009a150-1009a15b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -424,15 +424,15 @@ void _grColorMask_8(void)
 void _grConstantColorValue4_16(void)
 
 {
-  func_0x100031d0();
+  func_0x100036f0();
   return;
 }
 
 
 /*
- * _grConstantColorValue@4 at 10091160
+ * _grConstantColorValue@4 at 1009a160
  * undefined _grConstantColorValue@4(void)
- * Address ranges: 10091160-1009116b
+ * Address ranges: 1009a160-1009a16b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -440,15 +440,15 @@ void _grConstantColorValue4_16(void)
 void _grConstantColorValue_4(void)
 
 {
-  func_0x10003100();
+  func_0x10003620();
   return;
 }
 
 
 /*
- * _grCullMode@4 at 10091170
+ * _grCullMode@4 at 1009a170
  * undefined _grCullMode@4(void)
- * Address ranges: 10091170-1009117b
+ * Address ranges: 1009a170-1009a17b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -456,15 +456,15 @@ void _grConstantColorValue_4(void)
 void _grCullMode_4(void)
 
 {
-  func_0x10003010();
+  func_0x10003520();
   return;
 }
 
 
 /*
- * _grDepthBiasLevel@4 at 10091180
+ * _grDepthBiasLevel@4 at 1009a180
  * undefined _grDepthBiasLevel@4(void)
- * Address ranges: 10091180-1009118b
+ * Address ranges: 1009a180-1009a18b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -472,15 +472,15 @@ void _grCullMode_4(void)
 void _grDepthBiasLevel_4(void)
 
 {
-  func_0x10003300();
+  func_0x10003820();
   return;
 }
 
 
 /*
- * _grDepthBufferFunction@4 at 10091190
+ * _grDepthBufferFunction@4 at 1009a190
  * undefined _grDepthBufferFunction@4(void)
- * Address ranges: 10091190-1009119b
+ * Address ranges: 1009a190-1009a19b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -488,15 +488,15 @@ void _grDepthBiasLevel_4(void)
 void _grDepthBufferFunction_4(void)
 
 {
-  func_0x100033c0();
+  func_0x100038f0();
   return;
 }
 
 
 /*
- * _grDepthBufferMode@4 at 100911a0
+ * _grDepthBufferMode@4 at 1009a1a0
  * undefined _grDepthBufferMode@4(void)
- * Address ranges: 100911a0-100911ab
+ * Address ranges: 1009a1a0-1009a1ab
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -504,15 +504,15 @@ void _grDepthBufferFunction_4(void)
 void _grDepthBufferMode_4(void)
 
 {
-  func_0x10003480();
+  func_0x100039b0();
   return;
 }
 
 
 /*
- * _grDepthMask@4 at 100911b0
+ * _grDepthMask@4 at 1009a1b0
  * undefined _grDepthMask@4(void)
- * Address ranges: 100911b0-100911bb
+ * Address ranges: 1009a1b0-1009a1bb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -520,15 +520,15 @@ void _grDepthBufferMode_4(void)
 void _grDepthMask_4(void)
 
 {
-  func_0x100034b0();
+  func_0x100039e0();
   return;
 }
 
 
 /*
- * _grDisableAllEffects@0 at 100911c0
+ * _grDisableAllEffects@0 at 1009a1c0
  * undefined _grDisableAllEffects@0(void)
- * Address ranges: 100911c0-100911cb
+ * Address ranges: 1009a1c0-1009a1cb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -536,15 +536,15 @@ void _grDepthMask_4(void)
 void _grDisableAllEffects_0(void)
 
 {
-  func_0x100034e0();
+  func_0x10003ab0();
   return;
 }
 
 
 /*
- * _grDitherMode@4 at 100911d0
+ * _grDitherMode@4 at 1009a1d0
  * undefined _grDitherMode@4(void)
- * Address ranges: 100911d0-100911db
+ * Address ranges: 1009a1d0-1009a1db
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -552,15 +552,15 @@ void _grDisableAllEffects_0(void)
 void _grDitherMode_4(void)
 
 {
-  func_0x10003590();
+  func_0x10003db0();
   return;
 }
 
 
 /*
- * _grDrawLine@8 at 100911e0
+ * _grDrawLine@8 at 1009a1e0
  * undefined _grDrawLine@8(void)
- * Address ranges: 100911e0-100911eb
+ * Address ranges: 1009a1e0-1009a1eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -574,9 +574,9 @@ void _grDrawLine_8(void)
 
 
 /*
- * _grDrawPlanarPolygon@12 at 100911f0
+ * _grDrawPlanarPolygon@12 at 1009a1f0
  * undefined _grDrawPlanarPolygon@12(void)
- * Address ranges: 100911f0-100911fb
+ * Address ranges: 1009a1f0-1009a1fb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -590,9 +590,9 @@ void _grDrawPlanarPolygon_12(void)
 
 
 /*
- * _grDrawPlanarPolygonVertexList@8 at 10091200
+ * _grDrawPlanarPolygonVertexList@8 at 1009a200
  * undefined _grDrawPlanarPolygonVertexList@8(void)
- * Address ranges: 10091200-1009120b
+ * Address ranges: 1009a200-1009a20b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -606,9 +606,9 @@ void _grDrawPlanarPolygonVertexList_8(void)
 
 
 /*
- * _grDrawPoint@4 at 10091210
+ * _grDrawPoint@4 at 1009a210
  * undefined _grDrawPoint@4(void)
- * Address ranges: 10091210-1009121b
+ * Address ranges: 1009a210-1009a21b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -622,9 +622,9 @@ void _grDrawPoint_4(void)
 
 
 /*
- * _grDrawPolygon@12 at 10091220
+ * _grDrawPolygon@12 at 1009a220
  * undefined _grDrawPolygon@12(void)
- * Address ranges: 10091220-1009122b
+ * Address ranges: 1009a220-1009a22b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -638,9 +638,9 @@ void _grDrawPolygon_12(void)
 
 
 /*
- * _grDrawPolygonVertexList@8 at 10091230
+ * _grDrawPolygonVertexList@8 at 1009a230
  * undefined _grDrawPolygonVertexList@8(void)
- * Address ranges: 10091230-1009123b
+ * Address ranges: 1009a230-1009a23b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -654,9 +654,9 @@ void _grDrawPolygonVertexList_8(void)
 
 
 /*
- * _grDrawTriangle@12 at 10091240
+ * _grDrawTriangle@12 at 1009a240
  * undefined _grDrawTriangle@12(void)
- * Address ranges: 10091240-1009124b
+ * Address ranges: 1009a240-1009a24b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -670,9 +670,9 @@ void _grDrawTriangle_12(void)
 
 
 /*
- * _grErrorSetCallback@4 at 10091250
+ * _grErrorSetCallback@4 at 1009a250
  * undefined _grErrorSetCallback@4(void)
- * Address ranges: 10091250-1009125b
+ * Address ranges: 1009a250-1009a25b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -680,15 +680,15 @@ void _grDrawTriangle_12(void)
 void _grErrorSetCallback_4(void)
 
 {
-  func_0x100020c0();
+  func_0x10002140();
   return;
 }
 
 
 /*
- * _grFogColorValue@4 at 10091260
+ * _grFogColorValue@4 at 1009a260
  * undefined _grFogColorValue@4(void)
- * Address ranges: 10091260-1009126b
+ * Address ranges: 1009a260-1009a26b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -696,15 +696,15 @@ void _grErrorSetCallback_4(void)
 void _grFogColorValue_4(void)
 
 {
-  func_0x100035c0();
+  func_0x10003e70();
   return;
 }
 
 
 /*
- * _grFogMode@4 at 10091270
+ * _grFogMode@4 at 1009a270
  * undefined _grFogMode@4(void)
- * Address ranges: 10091270-1009127b
+ * Address ranges: 1009a270-1009a27b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -712,15 +712,15 @@ void _grFogColorValue_4(void)
 void _grFogMode_4(void)
 
 {
-  func_0x10003690();
+  func_0x10003f40();
   return;
 }
 
 
 /*
- * _grFogTable@4 at 10091280
+ * _grFogTable@4 at 1009a280
  * undefined _grFogTable@4(void)
- * Address ranges: 10091280-1009128b
+ * Address ranges: 1009a280-1009a28b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -728,15 +728,15 @@ void _grFogMode_4(void)
 void _grFogTable_4(void)
 
 {
-  func_0x100036c0();
+  func_0x10004000();
   return;
 }
 
 
 /*
- * _grGammaCorrectionValue@4 at 10091290
+ * _grGammaCorrectionValue@4 at 1009a290
  * undefined _grGammaCorrectionValue@4(void)
- * Address ranges: 10091290-1009129b
+ * Address ranges: 1009a290-1009a29b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -744,15 +744,15 @@ void _grFogTable_4(void)
 void _grGammaCorrectionValue_4(void)
 
 {
-  func_0x10003780();
+  func_0x100040c0();
   return;
 }
 
 
 /*
- * _grGlideGetState@4 at 100912a0
+ * _grGlideGetState@4 at 1009a2a0
  * undefined _grGlideGetState@4(void)
- * Address ranges: 100912a0-100912ab
+ * Address ranges: 1009a2a0-1009a2ab
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -760,15 +760,15 @@ void _grGammaCorrectionValue_4(void)
 void _grGlideGetState_4(void)
 
 {
-  func_0x10004450();
+  func_0x10006050();
   return;
 }
 
 
 /*
- * _grGlideGetVersion@4 at 100912b0
+ * _grGlideGetVersion@4 at 1009a2b0
  * undefined _grGlideGetVersion@4(void)
- * Address ranges: 100912b0-100912bb
+ * Address ranges: 1009a2b0-1009a2bb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -776,15 +776,15 @@ void _grGlideGetState_4(void)
 void _grGlideGetVersion_4(void)
 
 {
-  func_0x10004420();
+  func_0x10006020();
   return;
 }
 
 
 /*
- * _grGlideInit@0 at 100912c0
+ * _grGlideInit@0 at 1009a2c0
  * undefined _grGlideInit@0(void)
- * Address ranges: 100912c0-100912cb
+ * Address ranges: 1009a2c0-1009a2cb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -792,15 +792,15 @@ void _grGlideGetVersion_4(void)
 void _grGlideInit_0(void)
 
 {
-  func_0x100043f0();
+  func_0x10005ea0();
   return;
 }
 
 
 /*
- * _grGlideSetState@4 at 100912d0
+ * _grGlideSetState@4 at 1009a2d0
  * undefined _grGlideSetState@4(void)
- * Address ranges: 100912d0-100912db
+ * Address ranges: 1009a2d0-1009a2db
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -808,15 +808,15 @@ void _grGlideInit_0(void)
 void _grGlideSetState_4(void)
 
 {
-  func_0x10004480();
+  func_0x10006110();
   return;
 }
 
 
 /*
- * _grGlideShamelessPlug@4 at 100912e0
+ * _grGlideShamelessPlug@4 at 1009a2e0
  * undefined _grGlideShamelessPlug@4(void)
- * Address ranges: 100912e0-100912eb
+ * Address ranges: 1009a2e0-1009a2eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -824,15 +824,15 @@ void _grGlideSetState_4(void)
 void _grGlideShamelessPlug_4(void)
 
 {
-  func_0x100044b0();
+  func_0x10006260();
   return;
 }
 
 
 /*
- * _grGlideShutdown@0 at 100912f0
+ * _grGlideShutdown@0 at 1009a2f0
  * undefined _grGlideShutdown@0(void)
- * Address ranges: 100912f0-100912fb
+ * Address ranges: 1009a2f0-1009a2fb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -840,15 +840,15 @@ void _grGlideShamelessPlug_4(void)
 void _grGlideShutdown_0(void)
 
 {
-  func_0x10004410();
+  func_0x10005ec0();
   return;
 }
 
 
 /*
- * _grHints@8 at 10091300
+ * _grHints@8 at 1009a300
  * undefined _grHints@8(void)
- * Address ranges: 10091300-1009130b
+ * Address ranges: 1009a300-1009a30b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -856,15 +856,15 @@ void _grGlideShutdown_0(void)
 void _grHints_8(void)
 
 {
-  func_0x100044e0();
+  func_0x10006290();
   return;
 }
 
 
 /*
- * _grLfbConstantAlpha@4 at 10091310
+ * _grLfbConstantAlpha@4 at 1009a310
  * undefined _grLfbConstantAlpha@4(void)
- * Address ranges: 10091310-1009131b
+ * Address ranges: 1009a310-1009a31b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -872,15 +872,15 @@ void _grHints_8(void)
 void _grLfbConstantAlpha_4(void)
 
 {
-  func_0x10004140();
+  func_0x100059a0();
   return;
 }
 
 
 /*
- * _grLfbConstantDepth@4 at 10091320
+ * _grLfbConstantDepth@4 at 1009a320
  * undefined _grLfbConstantDepth@4(void)
- * Address ranges: 10091320-1009132b
+ * Address ranges: 1009a320-1009a32b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -888,15 +888,15 @@ void _grLfbConstantAlpha_4(void)
 void _grLfbConstantDepth_4(void)
 
 {
-  func_0x10004170();
+  func_0x10005a60();
   return;
 }
 
 
 /*
- * _grLfbLock@24 at 10091330
+ * _grLfbLock@24 at 1009a330
  * undefined _grLfbLock@24(void)
- * Address ranges: 10091330-1009133b
+ * Address ranges: 1009a330-1009a33b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -904,15 +904,15 @@ void _grLfbConstantDepth_4(void)
 void _grLfbLock_24(void)
 
 {
-  func_0x10003f70();
+  func_0x100057d0();
   return;
 }
 
 
 /*
- * _grLfbReadRegion@28 at 10091340
+ * _grLfbReadRegion@28 at 1009a340
  * undefined _grLfbReadRegion@28(void)
- * Address ranges: 10091340-1009134b
+ * Address ranges: 1009a340-1009a34b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -920,804 +920,20 @@ void _grLfbLock_24(void)
 void _grLfbReadRegion_28(void)
 
 {
-  func_0x100042d0();
+  func_0x10005d80();
   return;
 }
 
 
 /*
- * _grLfbUnlock@8 at 10091350
+ * _grLfbUnlock@8 at 1009a350
  * undefined _grLfbUnlock@8(void)
- * Address ranges: 10091350-1009135b
+ * Address ranges: 1009a350-1009a35b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
 void _grLfbUnlock_8(void)
-
-{
-  func_0x10004040();
-  return;
-}
-
-
-/*
- * _grLfbWriteColorFormat@4 at 10091360
- * undefined _grLfbWriteColorFormat@4(void)
- * Address ranges: 10091360-1009136b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grLfbWriteColorFormat_4(void)
-
-{
-  func_0x10004240();
-  return;
-}
-
-
-/*
- * _grLfbWriteColorSwizzle@8 at 10091370
- * undefined _grLfbWriteColorSwizzle@8(void)
- * Address ranges: 10091370-1009137b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grLfbWriteColorSwizzle_8(void)
-
-{
-  func_0x10004230();
-  return;
-}
-
-
-/*
- * _grLfbWriteRegion@32 at 10091380
- * undefined _grLfbWriteRegion@32(void)
- * Address ranges: 10091380-1009138b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grLfbWriteRegion_32(void)
-
-{
-  func_0x10004270();
-  return;
-}
-
-
-/*
- * _grRenderBuffer@4 at 10091390
- * undefined _grRenderBuffer@4(void)
- * Address ranges: 10091390-1009139b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grRenderBuffer_4(void)
-
-{
-  func_0x10002090();
-  return;
-}
-
-
-/*
- * _grResetTriStats@0 at 100913a0
- * undefined _grResetTriStats@0(void)
- * Address ranges: 100913a0-100913ab
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grResetTriStats_0(void)
-
-{
-  func_0x10002b70();
-  return;
-}
-
-
-/*
- * _grSplash@20 at 100913b0
- * undefined _grSplash@20(void)
- * Address ranges: 100913b0-100913bb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSplash_20(void)
-
-{
-  func_0x10003830();
-  return;
-}
-
-
-/*
- * _grSstConfigPipeLine@12 at 100913c0
- * undefined _grSstConfigPipeLine@12(void)
- * Address ranges: 100913c0-100913cb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstConfigPipeLine_12(void)
-
-{
-  func_0x100059e0();
-  return;
-}
-
-
-/*
- * _grSstConfigPipeline@12 at 100913d0
- * undefined _grSstConfigPipeline@12(void)
- * Address ranges: 100913d0-100913db
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstConfigPipeline_12(void)
-
-{
-  func_0x100059e0();
-  return;
-}
-
-
-/*
- * _grSstControl@4 at 100913e0
- * undefined _grSstControl@4(void)
- * Address ranges: 100913e0-100913eb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstControl_4(void)
-
-{
-  func_0x100024c0();
-  return;
-}
-
-
-/*
- * _grSstDetectResources@0 at 100913f0
- * undefined _grSstDetectResources@0(void)
- * Address ranges: 100913f0-100913fb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstDetectResources_0(void)
-
-{
-  func_0x100059c0();
-  return;
-}
-
-
-/*
- * _grSstIdle@0 at 10091400
- * undefined _grSstIdle@0(void)
- * Address ranges: 10091400-1009140b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstIdle_0(void)
-
-{
-  func_0x100020d0();
-  return;
-}
-
-
-/*
- * _grSstIsBusy@0 at 10091410
- * undefined _grSstIsBusy@0(void)
- * Address ranges: 10091410-1009141b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstIsBusy_0(void)
-
-{
-  func_0x100022d0();
-  return;
-}
-
-
-/*
- * _grSstOrigin@4 at 10091420
- * undefined _grSstOrigin@4(void)
- * Address ranges: 10091420-1009142b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstOrigin_4(void)
-
-{
-  func_0x10002740();
-  return;
-}
-
-
-/*
- * _grSstPerfStats@4 at 10091430
- * undefined _grSstPerfStats@4(void)
- * Address ranges: 10091430-1009143b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstPerfStats_4(void)
-
-{
-  func_0x100029d0();
-  return;
-}
-
-
-/*
- * _grSstQueryBoards@4 at 10091440
- * undefined _grSstQueryBoards@4(void)
- * Address ranges: 10091440-1009144b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstQueryBoards_4(void)
-
-{
-  func_0x100026e0();
-  return;
-}
-
-
-/*
- * _grSstQueryHardware@4 at 10091450
- * undefined _grSstQueryHardware@4(void)
- * Address ranges: 10091450-1009145b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstQueryHardware_4(void)
-
-{
-  func_0x100024d0();
-  return;
-}
-
-
-/*
- * _grSstResetPerfStats@0 at 10091460
- * undefined _grSstResetPerfStats@0(void)
- * Address ranges: 10091460-1009146b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstResetPerfStats_0(void)
-
-{
-  func_0x10002ad0();
-  return;
-}
-
-
-/*
- * _grSstScreenHeight@0 at 10091470
- * undefined _grSstScreenHeight@0(void)
- * Address ranges: 10091470-1009147b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstScreenHeight_0(void)
-
-{
-  func_0x10002880();
-  return;
-}
-
-
-/*
- * _grSstScreenWidth@0 at 10091480
- * undefined _grSstScreenWidth@0(void)
- * Address ranges: 10091480-1009148b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstScreenWidth_0(void)
-
-{
-  func_0x100028d0();
-  return;
-}
-
-
-/*
- * _grSstSelect@4 at 10091490
- * undefined _grSstSelect@4(void)
- * Address ranges: 10091490-1009149b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstSelect_4(void)
-
-{
-  func_0x100020c0();
-  return;
-}
-
-
-/*
- * _grSstStatus@0 at 100914a0
- * undefined _grSstStatus@0(void)
- * Address ranges: 100914a0-100914ab
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstStatus_0(void)
-
-{
-  func_0x10002920();
-  return;
-}
-
-
-/*
- * _grSstVRetraceOn@0 at 100914b0
- * undefined _grSstVRetraceOn@0(void)
- * Address ranges: 100914b0-100914bb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstVRetraceOn_0(void)
-
-{
-  func_0x10002220();
-  return;
-}
-
-
-/*
- * _grSstVidMode@8 at 100914c0
- * undefined _grSstVidMode@8(void)
- * Address ranges: 100914c0-100914cb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstVidMode_8(void)
-
-{
-  func_0x10004230();
-  return;
-}
-
-
-/*
- * _grSstVideoLine@0 at 100914d0
- * undefined _grSstVideoLine@0(void)
- * Address ranges: 100914d0-100914db
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstVideoLine_0(void)
-
-{
-  func_0x10002170();
-  return;
-}
-
-
-/*
- * _grSstWinClose@0 at 100914e0
- * undefined _grSstWinClose@0(void)
- * Address ranges: 100914e0-100914eb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstWinClose_0(void)
-
-{
-  func_0x100024a0();
-  return;
-}
-
-
-/*
- * _grSstWinOpen@28 at 100914f0
- * undefined _grSstWinOpen@28(void)
- * Address ranges: 100914f0-100914fb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grSstWinOpen_28(void)
-
-{
-  func_0x10002380();
-  return;
-}
-
-
-/*
- * _grTexCalcMemRequired@16 at 10091500
- * undefined _grTexCalcMemRequired@16(void)
- * Address ranges: 10091500-1009150b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexCalcMemRequired_16(void)
-
-{
-  func_0x10003890();
-  return;
-}
-
-
-/*
- * _grTexClampMode@12 at 10091510
- * undefined _grTexClampMode@12(void)
- * Address ranges: 10091510-1009151b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexClampMode_12(void)
-
-{
-  func_0x10003aa0();
-  return;
-}
-
-
-/*
- * _grTexCombine@28 at 10091520
- * undefined _grTexCombine@28(void)
- * Address ranges: 10091520-1009152b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexCombine_28(void)
-
-{
-  func_0x10003ad0();
-  return;
-}
-
-
-/*
- * _grTexCombineFunction@8 at 10091530
- * undefined _grTexCombineFunction@8(void)
- * Address ranges: 10091530-1009153b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexCombineFunction_8(void)
-
-{
-  func_0x10004ec0();
-  return;
-}
-
-
-/*
- * _grTexDetailControl@16 at 10091540
- * undefined _grTexDetailControl@16(void)
- * Address ranges: 10091540-1009154b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexDetailControl_16(void)
-
-{
-  func_0x10003b10();
-  return;
-}
-
-
-/*
- * _grTexDownloadMipMap@16 at 10091550
- * undefined _grTexDownloadMipMap@16(void)
- * Address ranges: 10091550-1009155b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexDownloadMipMap_16(void)
-
-{
-  func_0x10003cc0();
-  return;
-}
-
-
-/*
- * _grTexDownloadMipMapLevel@32 at 10091560
- * undefined _grTexDownloadMipMapLevel@32(void)
- * Address ranges: 10091560-1009156b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexDownloadMipMapLevel_32(void)
-
-{
-  func_0x10003d00();
-  return;
-}
-
-
-/*
- * _grTexDownloadMipMapLevelPartial@40 at 10091570
- * undefined _grTexDownloadMipMapLevelPartial@40(void)
- * Address ranges: 10091570-1009157b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexDownloadMipMapLevelPartial_40(void)
-
-{
-  func_0x10003d50();
-  return;
-}
-
-
-/*
- * _grTexDownloadTable@12 at 10091580
- * undefined _grTexDownloadTable@12(void)
- * Address ranges: 10091580-1009158b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexDownloadTable_12(void)
-
-{
-  func_0x10003dc0();
-  return;
-}
-
-
-/*
- * _grTexDownloadTablePartial@20 at 10091590
- * undefined _grTexDownloadTablePartial@20(void)
- * Address ranges: 10091590-1009159b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexDownloadTablePartial_20(void)
-
-{
-  func_0x10003df0();
-  return;
-}
-
-
-/*
- * _grTexFilterMode@12 at 100915a0
- * undefined _grTexFilterMode@12(void)
- * Address ranges: 100915a0-100915ab
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexFilterMode_12(void)
-
-{
-  func_0x10003c60();
-  return;
-}
-
-
-/*
- * _grTexLodBiasValue@8 at 100915b0
- * undefined _grTexLodBiasValue@8(void)
- * Address ranges: 100915b0-100915bb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexLodBiasValue_8(void)
-
-{
-  func_0x10003c90();
-  return;
-}
-
-
-/*
- * _grTexMaxAddress@4 at 100915c0
- * undefined _grTexMaxAddress@4(void)
- * Address ranges: 100915c0-100915cb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexMaxAddress_4(void)
-
-{
-  func_0x10003950();
-  return;
-}
-
-
-/*
- * _grTexMinAddress@4 at 100915d0
- * undefined _grTexMinAddress@4(void)
- * Address ranges: 100915d0-100915db
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexMinAddress_4(void)
-
-{
-  func_0x10003930();
-  return;
-}
-
-
-/*
- * _grTexMipMapMode@12 at 100915e0
- * undefined _grTexMipMapMode@12(void)
- * Address ranges: 100915e0-100915eb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexMipMapMode_12(void)
-
-{
-  func_0x10003e30();
-  return;
-}
-
-
-/*
- * _grTexMultibase@8 at 100915f0
- * undefined _grTexMultibase@8(void)
- * Address ranges: 100915f0-100915fb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexMultibase_8(void)
-
-{
-  func_0x10003e60();
-  return;
-}
-
-
-/*
- * _grTexMultibaseAddress@20 at 10091600
- * undefined _grTexMultibaseAddress@20(void)
- * Address ranges: 10091600-1009160b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexMultibaseAddress_20(void)
-
-{
-  func_0x10003f20();
-  return;
-}
-
-
-/*
- * _grTexNCCTable@8 at 10091610
- * undefined _grTexNCCTable@8(void)
- * Address ranges: 10091610-1009161b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexNCCTable_8(void)
-
-{
-  func_0x10003980();
-  return;
-}
-
-
-/*
- * _grTexSource@16 at 10091620
- * undefined _grTexSource@16(void)
- * Address ranges: 10091620-1009162b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexSource_16(void)
-
-{
-  func_0x10003a60();
-  return;
-}
-
-
-/*
- * _grTexTextureMemRequired@8 at 10091630
- * undefined _grTexTextureMemRequired@8(void)
- * Address ranges: 10091630-1009163b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTexTextureMemRequired_8(void)
-
-{
-  func_0x100038e0();
-  return;
-}
-
-
-/*
- * _grTriStats@8 at 10091640
- * undefined _grTriStats@8(void)
- * Address ranges: 10091640-1009164b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _grTriStats_8(void)
-
-{
-  func_0x10002c10();
-  return;
-}
-
-
-/*
- * _gu3dfGetInfo@8 at 10091650
- * undefined _gu3dfGetInfo@8(void)
- * Address ranges: 10091650-1009165b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _gu3dfGetInfo_8(void)
-
-{
-  func_0x10005850();
-  return;
-}
-
-
-/*
- * _gu3dfLoad@8 at 10091660
- * undefined _gu3dfLoad@8(void)
- * Address ranges: 10091660-1009166b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _gu3dfLoad_8(void)
 
 {
   func_0x100058a0();
@@ -1726,222 +942,494 @@ void _gu3dfLoad_8(void)
 
 
 /*
- * _guAADrawTriangleWithClip@12 at 10091670
- * undefined _guAADrawTriangleWithClip@12(void)
- * Address ranges: 10091670-1009167b
+ * _grLfbWriteColorFormat@4 at 1009a360
+ * undefined _grLfbWriteColorFormat@4(void)
+ * Address ranges: 1009a360-1009a36b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guAADrawTriangleWithClip_12(void)
+void _grLfbWriteColorFormat_4(void)
 
 {
-  func_0x10005600();
+  func_0x10005b30();
   return;
 }
 
 
 /*
- * _guAlphaSource@4 at 10091680
- * undefined _guAlphaSource@4(void)
- * Address ranges: 10091680-1009168b
+ * _grLfbWriteColorSwizzle@8 at 1009a370
+ * undefined _grLfbWriteColorSwizzle@8(void)
+ * Address ranges: 1009a370-1009a37b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guAlphaSource_4(void)
+void _grLfbWriteColorSwizzle_8(void)
 
 {
-  func_0x100045c0();
+  func_0x10005b20();
   return;
 }
 
 
 /*
- * _guColorCombineFunction@4 at 10091690
- * undefined _guColorCombineFunction@4(void)
- * Address ranges: 10091690-1009169b
+ * _grLfbWriteRegion@32 at 1009a380
+ * undefined _grLfbWriteRegion@32(void)
+ * Address ranges: 1009a380-1009a38b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guColorCombineFunction_4(void)
+void _grLfbWriteRegion_32(void)
 
 {
-  func_0x10004660();
+  func_0x10005bf0();
   return;
 }
 
 
 /*
- * _guDrawPolygonVertexListWithClip@8 at 100916a0
- * undefined _guDrawPolygonVertexListWithClip@8(void)
- * Address ranges: 100916a0-100916ab
+ * _grRenderBuffer@4 at 1009a390
+ * undefined _grRenderBuffer@4(void)
+ * Address ranges: 1009a390-1009a39b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guDrawPolygonVertexListWithClip_8(void)
+void _grRenderBuffer_4(void)
 
 {
-  func_0x10005760();
+  func_0x10002110();
   return;
 }
 
 
 /*
- * _guDrawTriangleWithClip@12 at 100916b0
- * undefined _guDrawTriangleWithClip@12(void)
- * Address ranges: 100916b0-100916bb
+ * _grResetTriStats@0 at 1009a3a0
+ * undefined _grResetTriStats@0(void)
+ * Address ranges: 1009a3a0-1009a3ab
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guDrawTriangleWithClip_12(void)
+void _grResetTriStats_0(void)
 
 {
-  func_0x100056b0();
+  func_0x10002be0();
   return;
 }
 
 
 /*
- * _guEncodeRLE16@16 at 100916c0
- * undefined _guEncodeRLE16@16(void)
- * Address ranges: 100916c0-100916cb
+ * _grSplash@20 at 1009a3b0
+ * undefined _grSplash@20(void)
+ * Address ranges: 1009a3b0-1009a3bb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guEncodeRLE16_16(void)
+void _grSplash_20(void)
 
 {
-  func_0x10005a10();
+  func_0x10004210();
   return;
 }
 
 
 /*
- * _guEndianSwapBytes@4 at 100916d0
- * undefined _guEndianSwapBytes@4(void)
- * Address ranges: 100916d0-100916db
+ * _grSstConfigPipeLine@12 at 1009a3c0
+ * undefined _grSstConfigPipeLine@12(void)
+ * Address ranges: 1009a3c0-1009a3cb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guEndianSwapBytes_4(void)
+void _grSstConfigPipeLine_12(void)
 
 {
-  func_0x10005830();
+  func_0x10008180();
   return;
 }
 
 
 /*
- * _guEndianSwapWords@4 at 100916e0
- * undefined _guEndianSwapWords@4(void)
- * Address ranges: 100916e0-100916eb
+ * _grSstConfigPipeline@12 at 1009a3d0
+ * undefined _grSstConfigPipeline@12(void)
+ * Address ranges: 1009a3d0-1009a3db
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guEndianSwapWords_4(void)
+void _grSstConfigPipeline_12(void)
 
 {
-  func_0x10005820();
+  func_0x10008180();
   return;
 }
 
 
 /*
- * _guFbReadRegion@24 at 100916f0
- * undefined _guFbReadRegion@24(void)
- * Address ranges: 100916f0-100916fb
+ * _grSstControl@4 at 1009a3e0
+ * undefined _grSstControl@4(void)
+ * Address ranges: 1009a3e0-1009a3eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guFbReadRegion_24(void)
+void _grSstControl_4(void)
 
 {
-  func_0x10003f60();
+  func_0x10002540();
   return;
 }
 
 
 /*
- * _guFbWriteRegion@24 at 10091700
- * undefined _guFbWriteRegion@24(void)
- * Address ranges: 10091700-1009170b
+ * _grSstDetectResources@0 at 1009a3f0
+ * undefined _grSstDetectResources@0(void)
+ * Address ranges: 1009a3f0-1009a3fb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guFbWriteRegion_24(void)
+void _grSstDetectResources_0(void)
 
 {
-  func_0x10003f60();
+  func_0x10008160();
   return;
 }
 
 
 /*
- * _guFogGenerateExp2@8 at 10091710
- * undefined _guFogGenerateExp2@8(void)
- * Address ranges: 10091710-1009171b
+ * _grSstIdle@0 at 1009a400
+ * undefined _grSstIdle@0(void)
+ * Address ranges: 1009a400-1009a40b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guFogGenerateExp2_8(void)
+void _grSstIdle_0(void)
 
 {
-  func_0x100048f0();
+  func_0x10002150();
   return;
 }
 
 
 /*
- * _guFogGenerateExp@8 at 10091720
- * undefined _guFogGenerateExp@8(void)
- * Address ranges: 10091720-1009172b
+ * _grSstIsBusy@0 at 1009a410
+ * undefined _grSstIsBusy@0(void)
+ * Address ranges: 1009a410-1009a41b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guFogGenerateExp_8(void)
+void _grSstIsBusy_0(void)
 
 {
-  func_0x10004830();
+  func_0x10002350();
   return;
 }
 
 
 /*
- * _guFogGenerateLinear@12 at 10091730
- * undefined _guFogGenerateLinear@12(void)
- * Address ranges: 10091730-1009173b
+ * _grSstOrigin@4 at 1009a420
+ * undefined _grSstOrigin@4(void)
+ * Address ranges: 1009a420-1009a42b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guFogGenerateLinear_12(void)
+void _grSstOrigin_4(void)
 
 {
-  func_0x100049c0();
+  func_0x100027b0();
   return;
 }
 
 
 /*
- * _guFogTableIndexToW@4 at 10091740
- * undefined _guFogTableIndexToW@4(void)
- * Address ranges: 10091740-1009174b
+ * _grSstPerfStats@4 at 1009a430
+ * undefined _grSstPerfStats@4(void)
+ * Address ranges: 1009a430-1009a43b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guFogTableIndexToW_4(void)
+void _grSstPerfStats_4(void)
+
+{
+  func_0x10002a40();
+  return;
+}
+
+
+/*
+ * _grSstQueryBoards@4 at 1009a440
+ * undefined _grSstQueryBoards@4(void)
+ * Address ranges: 1009a440-1009a44b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstQueryBoards_4(void)
+
+{
+  func_0x10002750();
+  return;
+}
+
+
+/*
+ * _grSstQueryHardware@4 at 1009a450
+ * undefined _grSstQueryHardware@4(void)
+ * Address ranges: 1009a450-1009a45b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstQueryHardware_4(void)
+
+{
+  func_0x10002550();
+  return;
+}
+
+
+/*
+ * _grSstResetPerfStats@0 at 1009a460
+ * undefined _grSstResetPerfStats@0(void)
+ * Address ranges: 1009a460-1009a46b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstResetPerfStats_0(void)
+
+{
+  func_0x10002b40();
+  return;
+}
+
+
+/*
+ * _grSstScreenHeight@0 at 1009a470
+ * undefined _grSstScreenHeight@0(void)
+ * Address ranges: 1009a470-1009a47b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstScreenHeight_0(void)
+
+{
+  func_0x100028f0();
+  return;
+}
+
+
+/*
+ * _grSstScreenWidth@0 at 1009a480
+ * undefined _grSstScreenWidth@0(void)
+ * Address ranges: 1009a480-1009a48b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstScreenWidth_0(void)
+
+{
+  func_0x10002940();
+  return;
+}
+
+
+/*
+ * _grSstSelect@4 at 1009a490
+ * undefined _grSstSelect@4(void)
+ * Address ranges: 1009a490-1009a49b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstSelect_4(void)
+
+{
+  func_0x10002140();
+  return;
+}
+
+
+/*
+ * _grSstStatus@0 at 1009a4a0
+ * undefined _grSstStatus@0(void)
+ * Address ranges: 1009a4a0-1009a4ab
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstStatus_0(void)
+
+{
+  func_0x10002990();
+  return;
+}
+
+
+/*
+ * _grSstVRetraceOn@0 at 1009a4b0
+ * undefined _grSstVRetraceOn@0(void)
+ * Address ranges: 1009a4b0-1009a4bb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstVRetraceOn_0(void)
+
+{
+  func_0x100022a0();
+  return;
+}
+
+
+/*
+ * _grSstVidMode@8 at 1009a4c0
+ * undefined _grSstVidMode@8(void)
+ * Address ranges: 1009a4c0-1009a4cb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstVidMode_8(void)
+
+{
+  func_0x10005b20();
+  return;
+}
+
+
+/*
+ * _grSstVideoLine@0 at 1009a4d0
+ * undefined _grSstVideoLine@0(void)
+ * Address ranges: 1009a4d0-1009a4db
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstVideoLine_0(void)
+
+{
+  func_0x100021f0();
+  return;
+}
+
+
+/*
+ * _grSstWinClose@0 at 1009a4e0
+ * undefined _grSstWinClose@0(void)
+ * Address ranges: 1009a4e0-1009a4eb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstWinClose_0(void)
+
+{
+  func_0x10002520();
+  return;
+}
+
+
+/*
+ * _grSstWinOpen@28 at 1009a4f0
+ * undefined _grSstWinOpen@28(void)
+ * Address ranges: 1009a4f0-1009a4fb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grSstWinOpen_28(void)
+
+{
+  func_0x10002400();
+  return;
+}
+
+
+/*
+ * _grTexCalcMemRequired@16 at 1009a500
+ * undefined _grTexCalcMemRequired@16(void)
+ * Address ranges: 1009a500-1009a50b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexCalcMemRequired_16(void)
+
+{
+  func_0x10004270();
+  return;
+}
+
+
+/*
+ * _grTexClampMode@12 at 1009a510
+ * undefined _grTexClampMode@12(void)
+ * Address ranges: 1009a510-1009a51b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexClampMode_12(void)
+
+{
+  func_0x10004680();
+  return;
+}
+
+
+/*
+ * _grTexCombine@28 at 1009a520
+ * undefined _grTexCombine@28(void)
+ * Address ranges: 1009a520-1009a52b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexCombine_28(void)
+
+{
+  func_0x100047a0();
+  return;
+}
+
+
+/*
+ * _grTexCombineFunction@8 at 1009a530
+ * undefined _grTexCombineFunction@8(void)
+ * Address ranges: 1009a530-1009a53b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexCombineFunction_8(void)
+
+{
+  func_0x10006d00();
+  return;
+}
+
+
+/*
+ * _grTexDetailControl@16 at 1009a540
+ * undefined _grTexDetailControl@16(void)
+ * Address ranges: 1009a540-1009a54b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexDetailControl_16(void)
 
 {
   func_0x100047e0();
@@ -1950,286 +1438,158 @@ void _guFogTableIndexToW_4(void)
 
 
 /*
- * _guMPDrawTriangle@12 at 10091750
- * undefined _guMPDrawTriangle@12(void)
- * Address ranges: 10091750-1009175b
+ * _grTexDownloadMipMap@16 at 1009a550
+ * undefined _grTexDownloadMipMap@16(void)
+ * Address ranges: 1009a550-1009a55b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guMPDrawTriangle_12(void)
+void _grTexDownloadMipMap_16(void)
 
 {
-  func_0x100059e0();
+  func_0x10004b70();
   return;
 }
 
 
 /*
- * _guMPInit@0 at 10091760
- * undefined _guMPInit@0(void)
- * Address ranges: 10091760-1009176b
+ * _grTexDownloadMipMapLevel@32 at 1009a560
+ * undefined _grTexDownloadMipMapLevel@32(void)
+ * Address ranges: 1009a560-1009a56b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guMPInit_0(void)
+void _grTexDownloadMipMapLevel_32(void)
 
 {
-  func_0x100059d0();
+  func_0x10004e70();
   return;
 }
 
 
 /*
- * _guMPTexCombineFunction@4 at 10091770
- * undefined _guMPTexCombineFunction@4(void)
- * Address ranges: 10091770-1009177b
+ * _grTexDownloadMipMapLevelPartial@40 at 1009a570
+ * undefined _grTexDownloadMipMapLevelPartial@40(void)
+ * Address ranges: 1009a570-1009a57b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guMPTexCombineFunction_4(void)
+void _grTexDownloadMipMapLevelPartial_40(void)
 
 {
-  func_0x100020c0();
+  func_0x100050f0();
   return;
 }
 
 
 /*
- * _guMPTexSource@8 at 10091780
- * undefined _guMPTexSource@8(void)
- * Address ranges: 10091780-1009178b
+ * _grTexDownloadTable@12 at 1009a580
+ * undefined _grTexDownloadTable@12(void)
+ * Address ranges: 1009a580-1009a58b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guMPTexSource_8(void)
+void _grTexDownloadTable_12(void)
 
 {
-  func_0x10004230();
+  func_0x10005360();
   return;
 }
 
 
 /*
- * _guMovieSetName@4 at 10091790
- * undefined _guMovieSetName@4(void)
- * Address ranges: 10091790-1009179b
+ * _grTexDownloadTablePartial@20 at 1009a590
+ * undefined _grTexDownloadTablePartial@20(void)
+ * Address ranges: 1009a590-1009a59b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guMovieSetName_4(void)
+void _grTexDownloadTablePartial_20(void)
 
 {
-  func_0x100020c0();
+  func_0x100053f0();
   return;
 }
 
 
 /*
- * _guMovieStart@0 at 100917a0
- * undefined _guMovieStart@0(void)
- * Address ranges: 100917a0-100917ab
+ * _grTexFilterMode@12 at 1009a5a0
+ * undefined _grTexFilterMode@12(void)
+ * Address ranges: 1009a5a0-1009a5ab
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guMovieStart_0(void)
+void _grTexFilterMode_12(void)
 
 {
-  func_0x100059d0();
+  func_0x10004930();
   return;
 }
 
 
 /*
- * _guMovieStop@0 at 100917b0
- * undefined _guMovieStop@0(void)
- * Address ranges: 100917b0-100917bb
+ * _grTexLodBiasValue@8 at 1009a5b0
+ * undefined _grTexLodBiasValue@8(void)
+ * Address ranges: 1009a5b0-1009a5bb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guMovieStop_0(void)
+void _grTexLodBiasValue_8(void)
 
 {
-  func_0x100059d0();
+  func_0x10004a50();
   return;
 }
 
 
 /*
- * _guTexAllocateMemory@60 at 100917c0
- * undefined _guTexAllocateMemory@60(void)
- * Address ranges: 100917c0-100917cb
+ * _grTexMaxAddress@4 at 1009a5c0
+ * undefined _grTexMaxAddress@4(void)
+ * Address ranges: 1009a5c0-1009a5cb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guTexAllocateMemory_60(void)
+void _grTexMaxAddress_4(void)
 
 {
-  func_0x10004a60();
+  func_0x10004330();
   return;
 }
 
 
 /*
- * _guTexChangeAttributes@48 at 100917d0
- * undefined _guTexChangeAttributes@48(void)
- * Address ranges: 100917d0-100917db
+ * _grTexMinAddress@4 at 1009a5d0
+ * undefined _grTexMinAddress@4(void)
+ * Address ranges: 1009a5d0-1009a5db
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guTexChangeAttributes_48(void)
+void _grTexMinAddress_4(void)
 
 {
-  func_0x10004ca0();
+  func_0x10004310();
   return;
 }
 
 
 /*
- * _guTexCombineFunction@8 at 100917e0
- * undefined _guTexCombineFunction@8(void)
- * Address ranges: 100917e0-100917eb
+ * _grTexMipMapMode@12 at 1009a5e0
+ * undefined _grTexMipMapMode@12(void)
+ * Address ranges: 1009a5e0-1009a5eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void _guTexCombineFunction_8(void)
-
-{
-  func_0x10004ec0();
-  return;
-}
-
-
-/*
- * _guTexCreateColorMipMap@0 at 100917f0
- * undefined _guTexCreateColorMipMap@0(void)
- * Address ranges: 100917f0-100917fb
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _guTexCreateColorMipMap_0(void)
-
-{
-  func_0x10005a20();
-  return;
-}
-
-
-/*
- * _guTexDownloadMipMap@12 at 10091800
- * undefined _guTexDownloadMipMap@12(void)
- * Address ranges: 10091800-1009180b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _guTexDownloadMipMap_12(void)
-
-{
-  func_0x10005100();
-  return;
-}
-
-
-/*
- * _guTexDownloadMipMapLevel@12 at 10091810
- * undefined _guTexDownloadMipMapLevel@12(void)
- * Address ranges: 10091810-1009181b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _guTexDownloadMipMapLevel_12(void)
-
-{
-  func_0x100052a0();
-  return;
-}
-
-
-/*
- * _guTexGetCurrentMipMap@4 at 10091820
- * undefined _guTexGetCurrentMipMap@4(void)
- * Address ranges: 10091820-1009182b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _guTexGetCurrentMipMap_4(void)
-
-{
-  func_0x10004ed0();
-  return;
-}
-
-
-/*
- * _guTexGetMipMapInfo@4 at 10091830
- * undefined _guTexGetMipMapInfo@4(void)
- * Address ranges: 10091830-1009183b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _guTexGetMipMapInfo_4(void)
-
-{
-  func_0x10004f70();
-  return;
-}
-
-
-/*
- * _guTexMemQueryAvail@4 at 10091840
- * undefined _guTexMemQueryAvail@4(void)
- * Address ranges: 10091840-1009184b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _guTexMemQueryAvail_4(void)
-
-{
-  func_0x10005010();
-  return;
-}
-
-
-/*
- * _guTexMemReset@0 at 10091850
- * undefined _guTexMemReset@0(void)
- * Address ranges: 10091850-1009185b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _guTexMemReset_0(void)
-
-{
-  func_0x100050c0();
-  return;
-}
-
-
-/*
- * _guTexSource@4 at 10091860
- * undefined _guTexSource@4(void)
- * Address ranges: 10091860-1009186b
- * Origin: Ghidra decompiler; identifiers and types may be inferred.
- */
-
-
-void _guTexSource_4(void)
+void _grTexMipMapMode_12(void)
 
 {
   func_0x10005430();
@@ -2238,9 +1598,649 @@ void _guTexSource_4(void)
 
 
 /*
- * _pciClose@0 at 10091870
+ * _grTexMultibase@8 at 1009a5f0
+ * undefined _grTexMultibase@8(void)
+ * Address ranges: 1009a5f0-1009a5fb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexMultibase_8(void)
+
+{
+  func_0x10005550();
+  return;
+}
+
+
+/*
+ * _grTexMultibaseAddress@20 at 1009a600
+ * undefined _grTexMultibaseAddress@20(void)
+ * Address ranges: 1009a600-1009a60b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexMultibaseAddress_20(void)
+
+{
+  func_0x10005610();
+  return;
+}
+
+
+/*
+ * _grTexNCCTable@8 at 1009a610
+ * undefined _grTexNCCTable@8(void)
+ * Address ranges: 1009a610-1009a61b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexNCCTable_8(void)
+
+{
+  func_0x10004400();
+  return;
+}
+
+
+/*
+ * _grTexSource@16 at 1009a620
+ * undefined _grTexSource@16(void)
+ * Address ranges: 1009a620-1009a62b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexSource_16(void)
+
+{
+  func_0x100044e0();
+  return;
+}
+
+
+/*
+ * _grTexTextureMemRequired@8 at 1009a630
+ * undefined _grTexTextureMemRequired@8(void)
+ * Address ranges: 1009a630-1009a63b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTexTextureMemRequired_8(void)
+
+{
+  func_0x100042c0();
+  return;
+}
+
+
+/*
+ * _grTriStats@8 at 1009a640
+ * undefined _grTriStats@8(void)
+ * Address ranges: 1009a640-1009a64b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _grTriStats_8(void)
+
+{
+  func_0x10002c80();
+  return;
+}
+
+
+/*
+ * _gu3dfGetInfo@8 at 1009a650
+ * undefined _gu3dfGetInfo@8(void)
+ * Address ranges: 1009a650-1009a65b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _gu3dfGetInfo_8(void)
+
+{
+  func_0x10008000();
+  return;
+}
+
+
+/*
+ * _gu3dfLoad@8 at 1009a660
+ * undefined _gu3dfLoad@8(void)
+ * Address ranges: 1009a660-1009a66b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _gu3dfLoad_8(void)
+
+{
+  func_0x10008050();
+  return;
+}
+
+
+/*
+ * _guAADrawTriangleWithClip@12 at 1009a670
+ * undefined _guAADrawTriangleWithClip@12(void)
+ * Address ranges: 1009a670-1009a67b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guAADrawTriangleWithClip_12(void)
+
+{
+  func_0x10007db0();
+  return;
+}
+
+
+/*
+ * _guAlphaSource@4 at 1009a680
+ * undefined _guAlphaSource@4(void)
+ * Address ranges: 1009a680-1009a68b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guAlphaSource_4(void)
+
+{
+  func_0x10006370();
+  return;
+}
+
+
+/*
+ * _guColorCombineFunction@4 at 1009a690
+ * undefined _guColorCombineFunction@4(void)
+ * Address ranges: 1009a690-1009a69b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guColorCombineFunction_4(void)
+
+{
+  func_0x10006410();
+  return;
+}
+
+
+/*
+ * _guDrawPolygonVertexListWithClip@8 at 1009a6a0
+ * undefined _guDrawPolygonVertexListWithClip@8(void)
+ * Address ranges: 1009a6a0-1009a6ab
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guDrawPolygonVertexListWithClip_8(void)
+
+{
+  func_0x10007f10();
+  return;
+}
+
+
+/*
+ * _guDrawTriangleWithClip@12 at 1009a6b0
+ * undefined _guDrawTriangleWithClip@12(void)
+ * Address ranges: 1009a6b0-1009a6bb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guDrawTriangleWithClip_12(void)
+
+{
+  func_0x10007e60();
+  return;
+}
+
+
+/*
+ * _guEncodeRLE16@16 at 1009a6c0
+ * undefined _guEncodeRLE16@16(void)
+ * Address ranges: 1009a6c0-1009a6cb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guEncodeRLE16_16(void)
+
+{
+  func_0x100081b0();
+  return;
+}
+
+
+/*
+ * _guEndianSwapBytes@4 at 1009a6d0
+ * undefined _guEndianSwapBytes@4(void)
+ * Address ranges: 1009a6d0-1009a6db
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guEndianSwapBytes_4(void)
+
+{
+  func_0x10007fe0();
+  return;
+}
+
+
+/*
+ * _guEndianSwapWords@4 at 1009a6e0
+ * undefined _guEndianSwapWords@4(void)
+ * Address ranges: 1009a6e0-1009a6eb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guEndianSwapWords_4(void)
+
+{
+  func_0x10007fd0();
+  return;
+}
+
+
+/*
+ * _guFbReadRegion@24 at 1009a6f0
+ * undefined _guFbReadRegion@24(void)
+ * Address ranges: 1009a6f0-1009a6fb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guFbReadRegion_24(void)
+
+{
+  func_0x100057c0();
+  return;
+}
+
+
+/*
+ * _guFbWriteRegion@24 at 1009a700
+ * undefined _guFbWriteRegion@24(void)
+ * Address ranges: 1009a700-1009a70b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guFbWriteRegion_24(void)
+
+{
+  func_0x100057c0();
+  return;
+}
+
+
+/*
+ * _guFogGenerateExp2@8 at 1009a710
+ * undefined _guFogGenerateExp2@8(void)
+ * Address ranges: 1009a710-1009a71b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guFogGenerateExp2_8(void)
+
+{
+  func_0x100066a0();
+  return;
+}
+
+
+/*
+ * _guFogGenerateExp@8 at 1009a720
+ * undefined _guFogGenerateExp@8(void)
+ * Address ranges: 1009a720-1009a72b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guFogGenerateExp_8(void)
+
+{
+  func_0x100065e0();
+  return;
+}
+
+
+/*
+ * _guFogGenerateLinear@12 at 1009a730
+ * undefined _guFogGenerateLinear@12(void)
+ * Address ranges: 1009a730-1009a73b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guFogGenerateLinear_12(void)
+
+{
+  func_0x10006770();
+  return;
+}
+
+
+/*
+ * _guFogTableIndexToW@4 at 1009a740
+ * undefined _guFogTableIndexToW@4(void)
+ * Address ranges: 1009a740-1009a74b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guFogTableIndexToW_4(void)
+
+{
+  func_0x10006590();
+  return;
+}
+
+
+/*
+ * _guMPDrawTriangle@12 at 1009a750
+ * undefined _guMPDrawTriangle@12(void)
+ * Address ranges: 1009a750-1009a75b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guMPDrawTriangle_12(void)
+
+{
+  func_0x10008180();
+  return;
+}
+
+
+/*
+ * _guMPInit@0 at 1009a760
+ * undefined _guMPInit@0(void)
+ * Address ranges: 1009a760-1009a76b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guMPInit_0(void)
+
+{
+  func_0x10008170();
+  return;
+}
+
+
+/*
+ * _guMPTexCombineFunction@4 at 1009a770
+ * undefined _guMPTexCombineFunction@4(void)
+ * Address ranges: 1009a770-1009a77b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guMPTexCombineFunction_4(void)
+
+{
+  func_0x10002140();
+  return;
+}
+
+
+/*
+ * _guMPTexSource@8 at 1009a780
+ * undefined _guMPTexSource@8(void)
+ * Address ranges: 1009a780-1009a78b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guMPTexSource_8(void)
+
+{
+  func_0x10005b20();
+  return;
+}
+
+
+/*
+ * _guMovieSetName@4 at 1009a790
+ * undefined _guMovieSetName@4(void)
+ * Address ranges: 1009a790-1009a79b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guMovieSetName_4(void)
+
+{
+  func_0x10002140();
+  return;
+}
+
+
+/*
+ * _guMovieStart@0 at 1009a7a0
+ * undefined _guMovieStart@0(void)
+ * Address ranges: 1009a7a0-1009a7ab
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guMovieStart_0(void)
+
+{
+  func_0x10008170();
+  return;
+}
+
+
+/*
+ * _guMovieStop@0 at 1009a7b0
+ * undefined _guMovieStop@0(void)
+ * Address ranges: 1009a7b0-1009a7bb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guMovieStop_0(void)
+
+{
+  func_0x10008170();
+  return;
+}
+
+
+/*
+ * _guTexAllocateMemory@60 at 1009a7c0
+ * undefined _guTexAllocateMemory@60(void)
+ * Address ranges: 1009a7c0-1009a7cb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexAllocateMemory_60(void)
+
+{
+  func_0x10006810();
+  return;
+}
+
+
+/*
+ * _guTexChangeAttributes@48 at 1009a7d0
+ * undefined _guTexChangeAttributes@48(void)
+ * Address ranges: 1009a7d0-1009a7db
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexChangeAttributes_48(void)
+
+{
+  func_0x10006ae0();
+  return;
+}
+
+
+/*
+ * _guTexCombineFunction@8 at 1009a7e0
+ * undefined _guTexCombineFunction@8(void)
+ * Address ranges: 1009a7e0-1009a7eb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexCombineFunction_8(void)
+
+{
+  func_0x10006d00();
+  return;
+}
+
+
+/*
+ * _guTexCreateColorMipMap@0 at 1009a7f0
+ * undefined _guTexCreateColorMipMap@0(void)
+ * Address ranges: 1009a7f0-1009a7fb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexCreateColorMipMap_0(void)
+
+{
+  func_0x100081c0();
+  return;
+}
+
+
+/*
+ * _guTexDownloadMipMap@12 at 1009a800
+ * undefined _guTexDownloadMipMap@12(void)
+ * Address ranges: 1009a800-1009a80b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexDownloadMipMap_12(void)
+
+{
+  func_0x100070c0();
+  return;
+}
+
+
+/*
+ * _guTexDownloadMipMapLevel@12 at 1009a810
+ * undefined _guTexDownloadMipMapLevel@12(void)
+ * Address ranges: 1009a810-1009a81b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexDownloadMipMapLevel_12(void)
+
+{
+  func_0x10007570();
+  return;
+}
+
+
+/*
+ * _guTexGetCurrentMipMap@4 at 1009a820
+ * undefined _guTexGetCurrentMipMap@4(void)
+ * Address ranges: 1009a820-1009a82b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexGetCurrentMipMap_4(void)
+
+{
+  func_0x10006df0();
+  return;
+}
+
+
+/*
+ * _guTexGetMipMapInfo@4 at 1009a830
+ * undefined _guTexGetMipMapInfo@4(void)
+ * Address ranges: 1009a830-1009a83b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexGetMipMapInfo_4(void)
+
+{
+  func_0x10006ea0();
+  return;
+}
+
+
+/*
+ * _guTexMemQueryAvail@4 at 1009a840
+ * undefined _guTexMemQueryAvail@4(void)
+ * Address ranges: 1009a840-1009a84b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexMemQueryAvail_4(void)
+
+{
+  func_0x10006f40();
+  return;
+}
+
+
+/*
+ * _guTexMemReset@0 at 1009a850
+ * undefined _guTexMemReset@0(void)
+ * Address ranges: 1009a850-1009a85b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexMemReset_0(void)
+
+{
+  func_0x10007080();
+  return;
+}
+
+
+/*
+ * _guTexSource@4 at 1009a860
+ * undefined _guTexSource@4(void)
+ * Address ranges: 1009a860-1009a86b
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+
+void _guTexSource_4(void)
+
+{
+  func_0x100077b0();
+  return;
+}
+
+
+/*
+ * _pciClose@0 at 1009a870
  * undefined _pciClose@0(void)
- * Address ranges: 10091870-1009187b
+ * Address ranges: 1009a870-1009a87b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2248,15 +2248,15 @@ void _guTexSource_4(void)
 void _pciClose_0(void)
 
 {
-  func_0x100059d0();
+  func_0x10008170();
   return;
 }
 
 
 /*
- * _pciDeviceExists@4 at 10091880
+ * _pciDeviceExists@4 at 1009a880
  * undefined _pciDeviceExists@4(void)
- * Address ranges: 10091880-1009188b
+ * Address ranges: 1009a880-1009a88b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2264,15 +2264,15 @@ void _pciClose_0(void)
 void _pciDeviceExists_4(void)
 
 {
-  func_0x100020c0();
+  func_0x10002140();
   return;
 }
 
 
 /*
- * _pciFindCard@12 at 10091890
+ * _pciFindCard@12 at 1009a890
  * undefined _pciFindCard@12(void)
- * Address ranges: 10091890-1009189b
+ * Address ranges: 1009a890-1009a89b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2280,15 +2280,15 @@ void _pciDeviceExists_4(void)
 void _pciFindCard_12(void)
 
 {
-  func_0x100059e0();
+  func_0x10008180();
   return;
 }
 
 
 /*
- * _pciFindCardMulti@16 at 100918a0
+ * _pciFindCardMulti@16 at 1009a8a0
  * undefined _pciFindCardMulti@16(void)
- * Address ranges: 100918a0-100918ab
+ * Address ranges: 1009a8a0-1009a8ab
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2296,15 +2296,15 @@ void _pciFindCard_12(void)
 void _pciFindCardMulti_16(void)
 
 {
-  func_0x100059f0();
+  func_0x10008190();
   return;
 }
 
 
 /*
- * _pciFindFreeMTRR@4 at 100918b0
+ * _pciFindFreeMTRR@4 at 1009a8b0
  * undefined _pciFindFreeMTRR@4(void)
- * Address ranges: 100918b0-100918bb
+ * Address ranges: 1009a8b0-1009a8bb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2312,15 +2312,15 @@ void _pciFindCardMulti_16(void)
 void _pciFindFreeMTRR_4(void)
 
 {
-  func_0x100020c0();
+  func_0x10002140();
   return;
 }
 
 
 /*
- * _pciFindFreeMTRRMatch@16 at 100918c0
+ * _pciFindFreeMTRRMatch@16 at 1009a8c0
  * undefined _pciFindFreeMTRRMatch@16(void)
- * Address ranges: 100918c0-100918cb
+ * Address ranges: 1009a8c0-1009a8cb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2328,15 +2328,15 @@ void _pciFindFreeMTRR_4(void)
 void _pciFindFreeMTRRMatch_16(void)
 
 {
-  func_0x100059f0();
+  func_0x10008190();
   return;
 }
 
 
 /*
- * _pciFindMTRRMatch@16 at 100918d0
+ * _pciFindMTRRMatch@16 at 1009a8d0
  * undefined _pciFindMTRRMatch@16(void)
- * Address ranges: 100918d0-100918db
+ * Address ranges: 1009a8d0-1009a8db
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2344,15 +2344,15 @@ void _pciFindFreeMTRRMatch_16(void)
 void _pciFindMTRRMatch_16(void)
 
 {
-  func_0x100059f0();
+  func_0x10008190();
   return;
 }
 
 
 /*
- * _pciGetConfigData@20 at 100918e0
+ * _pciGetConfigData@20 at 1009a8e0
  * undefined _pciGetConfigData@20(void)
- * Address ranges: 100918e0-100918eb
+ * Address ranges: 1009a8e0-1009a8eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2360,15 +2360,15 @@ void _pciFindMTRRMatch_16(void)
 void _pciGetConfigData_20(void)
 
 {
-  func_0x10005a00();
+  func_0x100081a0();
   return;
 }
 
 
 /*
- * _pciGetErrorCode@0 at 100918f0
+ * _pciGetErrorCode@0 at 1009a8f0
  * undefined _pciGetErrorCode@0(void)
- * Address ranges: 100918f0-100918fb
+ * Address ranges: 1009a8f0-1009a8fb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2376,15 +2376,15 @@ void _pciGetConfigData_20(void)
 void _pciGetErrorCode_0(void)
 
 {
-  func_0x100059d0();
+  func_0x10008170();
   return;
 }
 
 
 /*
- * _pciGetErrorString@0 at 10091900
+ * _pciGetErrorString@0 at 1009a900
  * undefined _pciGetErrorString@0(void)
- * Address ranges: 10091900-1009190b
+ * Address ranges: 1009a900-1009a90b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2392,15 +2392,15 @@ void _pciGetErrorCode_0(void)
 void _pciGetErrorString_0(void)
 
 {
-  func_0x100059d0();
+  func_0x10008170();
   return;
 }
 
 
 /*
- * _pciMapCard@20 at 10091910
+ * _pciMapCard@20 at 1009a910
  * undefined _pciMapCard@20(void)
- * Address ranges: 10091910-1009191b
+ * Address ranges: 1009a910-1009a91b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2408,15 +2408,15 @@ void _pciGetErrorString_0(void)
 void _pciMapCard_20(void)
 
 {
-  func_0x10005a00();
+  func_0x100081a0();
   return;
 }
 
 
 /*
- * _pciMapCardMulti@24 at 10091920
+ * _pciMapCardMulti@24 at 1009a920
  * undefined _pciMapCardMulti@24(void)
- * Address ranges: 10091920-1009192b
+ * Address ranges: 1009a920-1009a92b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2424,15 +2424,15 @@ void _pciMapCard_20(void)
 void _pciMapCardMulti_24(void)
 
 {
-  func_0x10003f60();
+  func_0x100057c0();
   return;
 }
 
 
 /*
- * _pciMapPhysicalToLinear@12 at 10091930
+ * _pciMapPhysicalToLinear@12 at 1009a930
  * undefined _pciMapPhysicalToLinear@12(void)
- * Address ranges: 10091930-1009193b
+ * Address ranges: 1009a930-1009a93b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2440,15 +2440,15 @@ void _pciMapCardMulti_24(void)
 void _pciMapPhysicalToLinear_12(void)
 
 {
-  func_0x100059e0();
+  func_0x10008180();
   return;
 }
 
 
 /*
- * _pciOpen@0 at 10091940
+ * _pciOpen@0 at 1009a940
  * undefined _pciOpen@0(void)
- * Address ranges: 10091940-1009194b
+ * Address ranges: 1009a940-1009a94b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2456,15 +2456,15 @@ void _pciMapPhysicalToLinear_12(void)
 void _pciOpen_0(void)
 
 {
-  func_0x100059d0();
+  func_0x10008170();
   return;
 }
 
 
 /*
- * _pciOpenEx@0 at 10091950
+ * _pciOpenEx@0 at 1009a950
  * undefined _pciOpenEx@0(void)
- * Address ranges: 10091950-1009195b
+ * Address ranges: 1009a950-1009a95b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2472,15 +2472,15 @@ void _pciOpen_0(void)
 void _pciOpenEx_0(void)
 
 {
-  func_0x100059d0();
+  func_0x10008170();
   return;
 }
 
 
 /*
- * _pciSetConfigData@20 at 10091960
+ * _pciSetConfigData@20 at 1009a960
  * undefined _pciSetConfigData@20(void)
- * Address ranges: 10091960-1009196b
+ * Address ranges: 1009a960-1009a96b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2488,15 +2488,15 @@ void _pciOpenEx_0(void)
 void _pciSetConfigData_20(void)
 
 {
-  func_0x10005a00();
+  func_0x100081a0();
   return;
 }
 
 
 /*
- * _pciSetMTRR@16 at 10091970
+ * _pciSetMTRR@16 at 1009a970
  * undefined _pciSetMTRR@16(void)
- * Address ranges: 10091970-1009197b
+ * Address ranges: 1009a970-1009a97b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2504,15 +2504,15 @@ void _pciSetConfigData_20(void)
 void _pciSetMTRR_16(void)
 
 {
-  func_0x100059f0();
+  func_0x10008190();
   return;
 }
 
 
 /*
- * _pciUnmapPhysical@8 at 10091980
+ * _pciUnmapPhysical@8 at 1009a980
  * undefined _pciUnmapPhysical@8(void)
- * Address ranges: 10091980-1009198b
+ * Address ranges: 1009a980-1009a98b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2520,15 +2520,15 @@ void _pciSetMTRR_16(void)
 void _pciUnmapPhysical_8(void)
 
 {
-  func_0x10004230();
+  func_0x10005b20();
   return;
 }
 
 
 /*
- * _pioInByte@4 at 10091990
+ * _pioInByte@4 at 1009a990
  * undefined _pioInByte@4(void)
- * Address ranges: 10091990-1009199b
+ * Address ranges: 1009a990-1009a99b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2536,15 +2536,15 @@ void _pciUnmapPhysical_8(void)
 void _pioInByte_4(void)
 
 {
-  func_0x100020c0();
+  func_0x10002140();
   return;
 }
 
 
 /*
- * _pioInLong@4 at 100919a0
+ * _pioInLong@4 at 1009a9a0
  * undefined _pioInLong@4(void)
- * Address ranges: 100919a0-100919ab
+ * Address ranges: 1009a9a0-1009a9ab
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2552,15 +2552,15 @@ void _pioInByte_4(void)
 void _pioInLong_4(void)
 
 {
-  func_0x100020c0();
+  func_0x10002140();
   return;
 }
 
 
 /*
- * _pioInWord@4 at 100919b0
+ * _pioInWord@4 at 1009a9b0
  * undefined _pioInWord@4(void)
- * Address ranges: 100919b0-100919bb
+ * Address ranges: 1009a9b0-1009a9bb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2568,15 +2568,15 @@ void _pioInLong_4(void)
 void _pioInWord_4(void)
 
 {
-  func_0x100020c0();
+  func_0x10002140();
   return;
 }
 
 
 /*
- * _pioOutByte@8 at 100919c0
+ * _pioOutByte@8 at 1009a9c0
  * undefined _pioOutByte@8(void)
- * Address ranges: 100919c0-100919cb
+ * Address ranges: 1009a9c0-1009a9cb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2584,15 +2584,15 @@ void _pioInWord_4(void)
 void _pioOutByte_8(void)
 
 {
-  func_0x10004230();
+  func_0x10005b20();
   return;
 }
 
 
 /*
- * _pioOutLong@8 at 100919d0
+ * _pioOutLong@8 at 1009a9d0
  * undefined _pioOutLong@8(void)
- * Address ranges: 100919d0-100919db
+ * Address ranges: 1009a9d0-1009a9db
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2600,15 +2600,15 @@ void _pioOutByte_8(void)
 void _pioOutLong_8(void)
 
 {
-  func_0x10004230();
+  func_0x10005b20();
   return;
 }
 
 
 /*
- * _pioOutWord@8 at 100919e0
+ * _pioOutWord@8 at 1009a9e0
  * undefined _pioOutWord@8(void)
- * Address ranges: 100919e0-100919eb
+ * Address ranges: 1009a9e0-1009a9eb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -2616,7 +2616,7 @@ void _pioOutLong_8(void)
 void _pioOutWord_8(void)
 
 {
-  func_0x10004230();
+  func_0x10005b20();
   return;
 }
 

@@ -1,46 +1,41 @@
 /*
  * FUN_1004d1eb at 1004d1eb
- * undefined __thiscall FUN_1004d1eb(void * this, int param_1)
- * Address ranges: 1004d1eb-1004d2b3
+ * undefined __thiscall FUN_1004d1eb(void * this, int param_1, int param_2, uint param_3)
+ * Address ranges: 1004d1eb-1004d2af
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_1004d1eb(void *this,int param_1)
+void __thiscall FUN_1004d1eb(void *this,int param_1,int param_2,uint param_3)
 
 {
+  void *this_00;
   undefined4 *puVar1;
-  LPCRITICAL_SECTION lpCriticalSection;
-  int iVar2;
-  int iVar3;
-  int iVar4;
+  uint uVar2;
   uint local_8;
   
-  local_8 = 0;
-  do {
-    iVar3 = local_8 * 0x38;
-    if (*(int *)((int)this + iVar3 + 0x2dc) != 0) {
-      lpCriticalSection = (LPCRITICAL_SECTION)((int)this + iVar3 + 0x2f0);
-      EnterCriticalSection(lpCriticalSection);
-      for (iVar4 = *(int *)((int)this + iVar3 + 0x2e4); iVar4 != 0; iVar4 = iVar4 + -1) {
-        iVar2 = (**(code **)(**(int **)(*(int *)((int)this + iVar3 + 0x2e0) + -4 + iVar4 * 4) + 8))
-                          ();
-        if (iVar2 == param_1) {
-          puVar1 = *(undefined4 **)(*(int *)((int)this + iVar3 + 0x2e0) + -4 + iVar4 * 4);
-          if (puVar1 != (undefined4 *)0x0) {
-            (**(code **)*puVar1)(1);
-          }
-          FUN_1004d2b4((void *)(iVar3 + 0x2e0 + (int)this),iVar4 - 1);
+  local_8 = param_3;
+  this_00 = (void *)((int)this + 0x28);
+  puVar1 = (undefined4 *)FUN_1004d3fe(this_00,&local_8);
+  if (puVar1 != (undefined4 *)0x0) {
+    uVar2 = param_1 + -1 + *(int *)((int)this + 0x18) & -*(int *)((int)this + 0x18);
+    if (uVar2 != 0) {
+      FUN_10053ae3(puVar1[4],puVar1[5],(param_2 - param_3) / *(uint *)((int)this + 0x18),
+                   ((uVar2 - param_3) + param_2) / *(uint *)((int)this + 0x18));
+      puVar1[8] = puVar1[8] - uVar2 / *(uint *)((int)this + 0x18);
+    }
+    if ((puVar1[8] == 0) &&
+       (((puVar1[3] != 0 || (*(uint *)((int)this + 0x1c) < (uint)puVar1[2])) &&
+        (*(int *)((int)this + 0x20) == 0)))) {
+      FUN_1004d183(puVar1);
+      uVar2 = FUN_1004d554(this_00,param_3,0);
+      if (uVar2 != *(uint *)((int)this + 0x30)) {
+        if ((*(uint *)(uVar2 * 0x38 + *(int *)((int)this + 0x2c)) == param_3) &&
+           (*(int *)(uVar2 * 0x38 + 4 + *(int *)((int)this + 0x2c)) == 0)) {
+          FUN_1004d438(this_00,uVar2);
         }
       }
-      iVar3 = *(int *)((int)this + local_8 * 0x38 + 0x30c);
-      while (iVar3 == param_1) {
-        Sleep(0);
-        iVar3 = *(int *)((int)this + local_8 * 0x38 + 0x30c);
-      }
-      LeaveCriticalSection(lpCriticalSection);
     }
-    local_8 = local_8 + 1;
-  } while (local_8 < 8);
+  }
   return;
 }
 

@@ -11,9 +11,10 @@
    inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences;
    instruction bytes unchanged. */
 
-bool FUN_180118300(longlong param_1)
+void FUN_180118300(longlong param_1,undefined8 param_2,undefined8 param_3)
 
 {
-  return *(char *)(param_1 + 0xf9) == '\0';
+  FUN_18012e340(*(undefined4 *)(param_1 + 0xa0),param_2,param_1 + -0x48,param_3);
+  return;
 }
 

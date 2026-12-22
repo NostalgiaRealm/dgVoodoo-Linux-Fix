@@ -1,0 +1,14 @@
+/*
+ * _grGlideGetVersion@4 at 1009b2b0
+ * undefined _grGlideGetVersion@4(void)
+ * Address ranges: 1009b2b0-1009b2bb
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void _grGlideGetVersion_4(void)
+
+{
+  func_0x10006c80();
+  return;
+}
+

@@ -1,0 +1,17 @@
+/*
+ * FUN_1007883c at 1007883c
+ * undefined __thiscall FUN_1007883c(void * this, int param_1, RECT * param_2)
+ * Address ranges: 1007883c-1007885c
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __thiscall FUN_1007883c(void *this,int param_1,RECT *param_2)
+
+{
+  LPRECT lprcDst;
+  
+  lprcDst = (LPRECT)(*(int *)((int)this + 0x80) + param_1 * 0x1c + 0xc);
+  UnionRect(lprcDst,lprcDst,param_2);
+  return;
+}
+

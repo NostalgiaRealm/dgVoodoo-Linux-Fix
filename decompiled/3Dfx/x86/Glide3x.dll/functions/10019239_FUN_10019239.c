@@ -8,7 +8,7 @@
 void __cdecl FUN_10019239(undefined4 *param_1)
 
 {
-  FUN_1000f03e((void *)*param_1,param_1[1],param_1[2],param_1[3],param_1[4]);
+  FUN_1000efcc((void *)*param_1,param_1[1],param_1[2],param_1[3],param_1[4]);
   return;
 }
 

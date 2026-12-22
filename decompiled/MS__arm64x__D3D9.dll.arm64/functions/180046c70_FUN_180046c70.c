@@ -1,51 +1,29 @@
 /*
  * FUN_180046c70 at 180046c70
  * undefined FUN_180046c70(void)
- * Address ranges: 180046c70-180046d63
+ * Address ranges: 180046c70-180046d23
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180046c70(longlong param_1,undefined4 param_2)
+void FUN_180046c70(undefined8 param_1,undefined4 param_2,longlong param_3,longlong param_4,
+                  undefined8 param_5,undefined4 param_6,undefined4 param_7,undefined1 param_8)
 
 {
-  code *pcVar1;
-  undefined8 *puVar2;
-  longlong *plVar3;
-  undefined8 *puVar4;
-  longlong lVar5;
+  undefined1 *puVar1;
+  longlong local_50;
+  undefined4 local_48;
   
-  lVar5 = *(longlong *)(param_1 + 0xf6e0);
-  FUN_180101a50(lVar5 + 0x12c0);
-  if (*(char *)(lVar5 + 0x1500) != '\0') {
-    puVar2 = (undefined8 *)FUN_180101920(lVar5 + 0x12c0,0x10);
-    pcVar1 = __imp_KERNEL32_dll_Sleep;
-    if (puVar2 != (undefined8 *)0x0) {
-      FUN_1800015a0(lVar5 + 0x1300);
-      puVar2[1] = 0x10;
-      puVar2[2] = param_1;
-      puVar4 = (undefined8 *)((longlong)puVar2 + 0x23U & 0xfffffffffffffff8);
-      *(undefined4 *)(puVar2 + 3) = param_2;
-      *puVar4 = 0;
-      *puVar2 = FUN_180046d68;
-      *(undefined8 **)(lVar5 + (ulonglong)*(uint *)(lVar5 + 0x14fc) * 0x28 + 0x1390) = puVar4;
-      pcVar1 = __imp_KERNEL32_dll_SetEvent;
-      if (*(char *)(lVar5 + 0x1501) != '\0') {
-        *(undefined4 *)(lVar5 + 0x12c0) = 0;
-        (*pcVar1)(*(undefined8 *)(lVar5 + 0x1380));
-        return;
-      }
-      goto LAB_180046d4c;
-    }
-    *(undefined4 *)(lVar5 + 0x12c0) = 0;
-    (*pcVar1)(100);
-    FUN_180101a50(lVar5 + 0x12c0);
+  FUN_1800417c0();
+  local_50 = 0;
+  if (param_4 != 0) {
+    local_50 = param_4 + -0x30;
   }
-  plVar3 = *(longlong **)(lVar5 + 0x14e0);
-  *plVar3 = param_1;
-  *(undefined4 *)(plVar3 + 1) = param_2;
-  FUN_180046d68();
-LAB_180046d4c:
-  *(undefined4 *)(lVar5 + 0x12c0) = 0;
+  local_48 = *(undefined4 *)(param_3 + 0x10);
+  puVar1 = &DAT_0000004c;
+  if (param_4 != 0) {
+    puVar1 = (undefined1 *)(param_4 + 0x1c);
+  }
+  FUN_18005ac90(param_1,param_2,param_3,0,&local_50,param_5,param_6,param_7,param_8,0,*puVar1);
   return;
 }
 

@@ -1,27 +1,37 @@
 /*
  * FUN_1004818b at 1004818b
- * undefined __thiscall FUN_1004818b(void * this, int param_1)
- * Address ranges: 1004818b-100481db
+ * undefined4 __thiscall FUN_1004818b(void * this, LPCSTR param_1)
+ * Address ranges: 1004818b-100481ec
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_1004818b(void *this,int param_1)
+undefined4 __thiscall FUN_1004818b(void *this,LPCSTR param_1)
 
 {
-  uint uVar1;
-  uint local_20 [7];
+  ATOM AVar1;
+  undefined2 extraout_var;
+  WNDCLASSEXA local_34;
   
-  if (*(int *)((int)this + 0x518) != 0) {
-    FUN_1004d13d(param_1,local_20);
-    uVar1 = 0;
-    if (*(int *)((int)this + 0x518) != 0) {
-      do {
-        (**(code **)(**(int **)(*(int *)((int)this + 0x514) + uVar1 * 4) + 0x18))
-                  (*(undefined4 *)(param_1 + 8),param_1,local_20);
-        uVar1 = uVar1 + 1;
-      } while (uVar1 < *(uint *)((int)this + 0x518));
-    }
+  local_34.cbSize = 0x30;
+  local_34.style = 0;
+  if (this == (void *)0x0) {
+    local_34.lpfnWndProc = (WNDPROC)0x0;
   }
-  return;
+  else {
+    local_34.lpfnWndProc = (WNDPROC)((int)this + -8);
+  }
+  local_34.cbClsExtra = 0;
+  local_34.cbWndExtra = 0;
+  local_34.hInstance = GetModuleHandleW((LPCWSTR)0x0);
+  local_34.lpszClassName = param_1;
+  local_34.hIcon = (HICON)0x0;
+  local_34.hCursor = (HCURSOR)0x0;
+  local_34.hbrBackground = (HBRUSH)0x0;
+  local_34.lpszMenuName = (LPCSTR)0x0;
+  local_34.hIconSm = (HICON)0x0;
+  AVar1 = RegisterClassExA(&local_34);
+  *(undefined4 *)((int)this + 8) = 0;
+  *(ATOM *)((int)this + 4) = AVar1;
+  return CONCAT31((int3)(CONCAT22(extraout_var,AVar1) >> 8),AVar1 != 0);
 }
 

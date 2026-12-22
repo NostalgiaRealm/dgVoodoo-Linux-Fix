@@ -1,26 +1,73 @@
 /*
  * FUN_10048eb2 at 10048eb2
- * undefined __cdecl FUN_10048eb2(int * param_1)
- * Address ranges: 10048eb2-10048f10
+ * undefined __thiscall FUN_10048eb2(void * this, int * param_1)
+ * Address ranges: 10048eb2-10048f7e
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __cdecl FUN_10048eb2(int *param_1)
+void __thiscall FUN_10048eb2(void *this,int *param_1)
 
 {
-  LPVOID pvVar1;
-  int local_260;
-  int local_25c [148];
-  int *local_c;
-  undefined1 local_8;
+  undefined4 *puVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  int *piVar5;
+  int *piVar6;
+  int *piVar7;
+  int *piVar8;
+  int local_4c [17];
+  void *local_8;
   
-  FUN_100d0300(local_25c,0,0x250);
-  local_c = &local_260;
-  pvVar1 = (LPVOID)param_1[1];
-  local_260 = param_1[2];
-  local_8 = local_260 != 0;
-  FUN_1004b3b6((void *)(*param_1 + 0xf708),&local_c);
-  FUN_100d019c(pvVar1);
+  iVar4 = *(int *)((int)this + 0xf6b8);
+  piVar5 = local_4c;
+  for (iVar2 = 0x11; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *piVar5 = *param_1;
+    param_1 = param_1 + 1;
+    piVar5 = piVar5 + 1;
+  }
+  piVar5 = (int *)(iVar4 + 0x11c0);
+  local_8 = this;
+  FUN_100cf2d0(piVar5);
+  if (*(char *)(iVar4 + 0x1328) != '\0') {
+    puVar1 = (undefined4 *)FUN_100cf1d0(piVar5,0x48);
+    if (puVar1 != (undefined4 *)0x0) {
+      LOCK();
+      *(int *)(iVar4 + 0x1200) = *(int *)(iVar4 + 0x1200) + 1;
+      UNLOCK();
+      puVar1[1] = 0x48;
+      puVar1[2] = local_8;
+      piVar6 = local_4c;
+      piVar8 = puVar1 + 3;
+      for (iVar2 = 0x11; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *piVar8 = *piVar6;
+        piVar6 = piVar6 + 1;
+        piVar8 = piVar8 + 1;
+      }
+      puVar3 = (undefined4 *)((int)puVar1 + 0x53U & 0xfffffffc);
+      *puVar3 = 0;
+      *puVar1 = FUN_10048f7f;
+      piVar5[*(int *)(iVar4 + 0x1324) * 5 + 0x2a] = (int)puVar3;
+      if (*(char *)(iVar4 + 0x1329) != '\0') {
+        *piVar5 = 0;
+        SetEvent(*(HANDLE *)(iVar4 + 0x1260));
+        return;
+      }
+      goto LAB_10048f72;
+    }
+    FUN_10039243(piVar5);
+  }
+  piVar6 = *(int **)(iVar4 + 0x1310);
+  *piVar6 = (int)local_8;
+  piVar7 = local_4c;
+  piVar8 = piVar6;
+  for (iVar4 = 0x11; piVar8 = piVar8 + 1, iVar4 != 0; iVar4 = iVar4 + -1) {
+    *piVar8 = *piVar7;
+    piVar7 = piVar7 + 1;
+  }
+  FUN_10048f7f(piVar6);
+LAB_10048f72:
+  *piVar5 = 0;
   return;
 }
 

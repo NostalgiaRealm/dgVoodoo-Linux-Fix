@@ -1,69 +1,48 @@
 /*
  * FUN_100a53d2 at 100a53d2
- * undefined4 __fastcall FUN_100a53d2(undefined4 param_1, int * param_2, undefined4 param_3, undefined4 param_4, undefined4 * param_5, int param_6)
- * Address ranges: 100a53d2-100a54a6
+ * undefined4 __fastcall FUN_100a53d2(undefined4 param_1, int * param_2, undefined4 param_3, undefined4 param_4, undefined1 * param_5, int param_6)
+ * Address ranges: 100a53d2-100a546a
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-uint __fastcall
+undefined4 __fastcall
 FUN_100a53d2(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 param_4,
-            undefined4 *param_5,int param_6)
+            undefined1 *param_5,int param_6)
 
 {
   uint in_EAX;
-  byte *pbVar1;
+  int iVar1;
   int iVar2;
-  undefined4 *puVar3;
-  uint uVar4;
-  undefined1 uVar5;
   
-  uVar5 = 1;
-  if (param_6 == 1) {
-    pbVar1 = (byte *)(**(code **)(*param_2 + 0x28))(param_3,param_4,0);
-    iVar2 = FUN_100d0803(pbVar1,&DAT_100d8490);
-    puVar3 = param_5;
-    if (iVar2 == 0) {
-      *param_5 = 1;
-    }
-    else {
-      iVar2 = FUN_100d0803(pbVar1,(byte *)"appdriven");
-      if (iVar2 == 0) {
-        *param_5 = 0;
-      }
-      else {
-        iVar2 = FUN_100d0803(pbVar1,&DAT_100d84a0);
-        if (iVar2 == 0) {
-          *param_5 = 2;
-        }
-        else {
-          iVar2 = FUN_100d0803(pbVar1,&DAT_100d84a4);
-          if (iVar2 == 0) {
-            *param_5 = 4;
-          }
-          else {
-            iVar2 = FUN_100d0803(pbVar1,&DAT_100d84a8);
-            if (iVar2 == 0) {
-              *param_5 = 8;
-            }
-            else {
-              puVar3 = (undefined4 *)FUN_100d0803(pbVar1,&DAT_100d84ac);
-              if (puVar3 == (undefined4 *)0x0) {
-                *param_5 = 0x10;
-                puVar3 = param_5;
-              }
-              else {
-                uVar5 = 0;
-              }
-            }
-          }
-        }
-      }
-    }
-    uVar4 = CONCAT31((int3)((uint)puVar3 >> 8),uVar5);
+  if (param_6 != 1) {
+LAB_100a5464:
+    return in_EAX & 0xffffff00;
   }
-  else {
-    uVar4 = in_EAX & 0xffffff00;
+  iVar1 = (**(code **)(*param_2 + 0x28))(param_3,param_4,0);
+  iVar2 = 0;
+  do {
+    if (*(char *)(iVar1 + iVar2) != (&DAT_100d8908)[iVar2]) {
+      iVar2 = 0;
+      goto LAB_100a541d;
+    }
+    iVar2 = iVar2 + 1;
+  } while (iVar2 != 5);
+  *param_5 = 1;
+  param_5 = &DAT_100d8908;
+  goto LAB_100a5412;
+  while (iVar2 = iVar2 + 1, iVar2 != 6) {
+LAB_100a541d:
+    if (*(char *)(iVar1 + iVar2) != "false"[iVar2]) {
+      param_6 = 0;
+      in_EAX = (**(code **)(*param_2 + 0x2c))(param_3,param_4,0,&param_6);
+      if (((char)in_EAX == '\0') || ((param_6 != 0 && (in_EAX = param_6, param_6 != 1))))
+      goto LAB_100a5464;
+      *param_5 = param_6 != 0;
+      goto LAB_100a5412;
+    }
   }
-  return uVar4;
+  *param_5 = 0;
+LAB_100a5412:
+  return CONCAT31((int3)((uint)param_5 >> 8),1);
 }
 

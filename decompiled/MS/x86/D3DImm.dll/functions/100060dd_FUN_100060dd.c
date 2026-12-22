@@ -1,11 +1,11 @@
 /*
  * FUN_100060dd at 100060dd
  * undefined __thiscall FUN_100060dd(void * this, undefined4 param_1, int param_2, uint param_3)
- * Address ranges: 100060dd-10006167
+ * Address ranges: 100060dd-10006163
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-/* WARNING: Switch with 1 destination removed at 0x10006161 */
+/* WARNING: Switch with 1 destination removed at 0x1000615d */
 /* WARNING: Exceeded maximum restarts with more pending */
 
 void __thiscall FUN_100060dd(void *this,undefined4 param_1,int param_2,uint param_3)
@@ -15,13 +15,13 @@ void __thiscall FUN_100060dd(void *this,undefined4 param_1,int param_2,uint para
   uint uVar2;
   
   if (param_2 == 0x10) {
-    param_3 = FUN_10005def(this,param_3);
+    param_3 = FUN_10005df3(this,param_3);
   }
   else if (param_2 == 0x11) {
-    param_3 = FUN_10005e4f(this,param_3);
+    param_3 = FUN_10005e53(this,param_3);
   }
   else if (param_2 == 0x12) {
-    param_3 = FUN_10005eaf(this,param_3);
+    param_3 = FUN_10005eb3(this,param_3);
   }
   else if (param_2 == 0x15) {
     uVar1 = *(uint *)(*(int *)((int)this + 0xc) + 0x7dc);

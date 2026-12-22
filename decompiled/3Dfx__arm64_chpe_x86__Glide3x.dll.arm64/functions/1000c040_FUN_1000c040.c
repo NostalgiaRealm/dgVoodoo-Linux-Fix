@@ -1,0 +1,34 @@
+/*
+ * FUN_1000c040 at 1000c040
+ * undefined FUN_1000c040(void)
+ * Address ranges: 1000c040-1000c0d3
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_1000c040(int param_1)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  
+  piVar1 = (int *)(param_1 + 0xc);
+  if (*piVar1 != 0) {
+    piVar2 = (int *)(param_1 + 0x1c);
+    iVar5 = 0;
+    iVar4 = 0;
+    if (0 < *(int *)(*piVar2 + 0x797)) {
+      do {
+        *(int *)(*piVar1 + iVar4 * 0x4e8 + 0x31c) = iVar5;
+        iVar3 = iVar4 * 0x4e8;
+        iVar4 = iVar4 + 1;
+        *(undefined4 *)(*piVar1 + iVar3 + 800) = *(undefined4 *)(*piVar2 + 0x793);
+        iVar5 = *(int *)(*piVar2 + 0x793) + iVar5;
+      } while (iVar4 < *(int *)(*piVar2 + 0x797));
+    }
+  }
+  return;
+}
+

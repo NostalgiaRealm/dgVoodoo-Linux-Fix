@@ -1,31 +1,20 @@
 /*
  * FUN_10060600 at 10060600
- * undefined4 __thiscall FUN_10060600(void * this, DWORD param_1, LPCVOID param_2, DWORD * param_3)
- * Address ranges: 10060600-1006065f
+ * undefined4 * __thiscall FUN_10060600(void * this, byte param_1)
+ * Address ranges: 10060600-10060637
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 __thiscall FUN_10060600(void *this,DWORD param_1,LPCVOID param_2,DWORD *param_3)
+undefined4 * __thiscall FUN_10060600(void *this,byte param_1)
 
 {
-  HANDLE hFile;
-  BOOL BVar1;
-  DWORD local_8;
-  
-  hFile = *(HANDLE *)((int)this + 4);
-  local_8 = 0;
-  if ((hFile != (HANDLE)0x0) && (hFile != (HANDLE)0xffffffff)) {
-    BVar1 = WriteFile(hFile,param_2,param_1,&local_8,(LPOVERLAPPED)0x0);
-    if (BVar1 == 1) {
-      if (param_3 != (DWORD *)0x0) {
-        *param_3 = local_8;
-        return 0;
-      }
-      if (local_8 == param_1) {
-        return 0;
-      }
-    }
+  *(undefined ***)this = &PTR_FUN_100673e4;
+  if ((*(HANDLE *)((int)this + 4) != (HANDLE)0x0) && (*(char *)((int)this + 8) != '\0')) {
+    CloseHandle(*(HANDLE *)((int)this + 4));
   }
-  return 1;
+  if ((param_1 & 1) != 0) {
+    FUN_10061061(this);
+  }
+  return this;
 }
 

@@ -1,53 +1,38 @@
 /*
  * FUN_100544a7 at 100544a7
- * uint __thiscall FUN_100544a7(void * this, uint * param_1)
- * Address ranges: 100544a7-10054528
+ * undefined __thiscall FUN_100544a7(void * this, int * param_1)
+ * Address ranges: 100544a7-10054536
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-uint __thiscall FUN_100544a7(void *this,uint *param_1)
+void __thiscall FUN_100544a7(void *this,int *param_1)
 
 {
-  uint uVar1;
-  uint uVar2;
-  uint uVar3;
-  int iVar4;
-  uint uVar5;
-  int iVar6;
-  undefined4 *puVar7;
-  undefined4 *puVar8;
+  int iVar1;
+  int *this_00;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
   
-  uVar1 = *param_1;
-  uVar2 = param_1[1];
-  uVar3 = FUN_100547db(this,uVar1,uVar2);
-  uVar5 = uVar3;
-  if (uVar3 != *(uint *)((int)this + 8)) {
-    iVar4 = *(int *)this;
-    iVar6 = uVar3 * 0x18;
-    uVar5 = uVar1;
-    if ((*(uint *)(iVar6 + iVar4) == uVar1) &&
-       (uVar5 = uVar2, *(uint *)(iVar6 + 4 + iVar4) == uVar2)) {
-      puVar7 = *(undefined4 **)(iVar6 + 0x10 + iVar4);
-      if (puVar7 != (undefined4 *)0x0) {
-        thunk_FUN_1005c92c((LPVOID)*puVar7);
-        FUN_1005c92c(puVar7);
+  iVar3 = *(int *)((int)this + 0x14);
+  while (iVar3 != 0) {
+    iVar1 = *(int *)((int)this + 0xc);
+    iVar3 = iVar3 + -1;
+    this_00 = *(int **)(iVar3 * 0x18 + 0x10 + iVar1);
+    uVar4 = this_00[1];
+    while (uVar4 != 0) {
+      iVar2 = uVar4 * 0x74;
+      uVar4 = uVar4 - 1;
+      if (*(int *)(*this_00 + -0x4c + iVar2) == *param_1) {
+        FUN_10055a1e(*(void **)this,*(uint *)(*this_00 + -4 + iVar2),FUN_10054237,'\x01');
+        FUN_10054998(this_00,uVar4);
+        *(int *)((int)this + 0x18) = *(int *)((int)this + 0x18) + -1;
       }
-      while( true ) {
-        uVar3 = uVar3 + 1;
-        if (*(uint *)((int)this + 8) <= uVar3) break;
-        puVar7 = (undefined4 *)(uVar3 * 0x18 + *(int *)this);
-        puVar8 = puVar7 + -6;
-        for (iVar4 = 6; iVar4 != 0; iVar4 = iVar4 + -1) {
-          *puVar8 = *puVar7;
-          puVar7 = puVar7 + 1;
-          puVar8 = puVar8 + 1;
-        }
-      }
-      iVar4 = *(uint *)((int)this + 8) - 1;
-      *(int *)((int)this + 8) = iVar4;
-      return CONCAT31((int3)((uint)iVar4 >> 8),1);
+    }
+    if (this_00[1] == 0) {
+      FUN_10054617((void *)((int)this + 0xc),(uint *)(iVar1 + 8 + iVar3 * 0x18));
     }
   }
-  return uVar5 & 0xffffff00;
+  return;
 }
 

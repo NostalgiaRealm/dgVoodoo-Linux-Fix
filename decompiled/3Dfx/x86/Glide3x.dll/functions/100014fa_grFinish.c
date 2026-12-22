@@ -15,7 +15,7 @@ void grFinish(void)
   undefined *puVar2;
   
                     /* 0x14fa  35  _grFinish@0 */
-  puVar2 = FUN_1000508f();
+  puVar2 = FUN_100050b6();
   if (puVar2[0x3c] != '\0') {
     piVar1 = (int *)(puVar2 + 0x38);
     LOCK();

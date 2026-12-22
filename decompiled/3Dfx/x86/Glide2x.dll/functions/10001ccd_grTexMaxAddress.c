@@ -14,8 +14,8 @@ void grTexMaxAddress(int param_1)
   undefined *this;
   
                     /* 0x1ccd  93  _grTexMaxAddress@4 */
-  this = FUN_100127a0();
-  FUN_10013f4a(this,param_1);
+  this = FUN_10012dc2();
+  FUN_10014528(this,param_1);
   return;
 }
 

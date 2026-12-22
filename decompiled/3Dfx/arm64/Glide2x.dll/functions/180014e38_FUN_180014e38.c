@@ -1,7 +1,7 @@
 /*
  * FUN_180014e38 at 180014e38
  * undefined __cdecl FUN_180014e38(undefined4 * param_1, undefined4 * param_2)
- * Address ranges: 180014e38-180015233
+ * Address ranges: 180014e38-180015213
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -120,12 +120,34 @@ void FUN_180014e38(undefined4 *param_1,undefined4 *param_2)
   *(undefined4 *)((longlong)param_1 + 0x1e3) = param_2[0x6c];
   *(undefined2 *)(param_1 + 0x7e) = 0;
   *(undefined1 *)((longlong)param_1 + 0x1fa) = 0;
-  FUN_180060470((undefined1 *)((longlong)param_1 + 0x10b),0,0xc0);
+  *(undefined8 *)((longlong)param_1 + 0x113) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x10b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x123) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x11b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x133) = 0;
+  *(undefined8 *)((longlong)param_1 + 299) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x143) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x13b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x153) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x14b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x163) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x15b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x173) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x16b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x183) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x17b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x193) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x18b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x1a3) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x19b) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x1b3) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x1ab) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x1c3) = 0;
+  *(undefined8 *)((longlong)param_1 + 0x1bb) = 0;
   lVar5 = 0;
   do {
     lVar1 = lVar5 + 1;
-    *(undefined4 *)((undefined1 *)((longlong)param_1 + 0x10b) + lVar5 * 0xc) =
-         param_2[lVar5 * 3 + 0x37];
+    *(undefined4 *)((longlong)param_1 + 0x10b + lVar5 * 0xc) = param_2[lVar5 * 3 + 0x37];
     *(undefined4 *)((longlong)param_1 + lVar5 * 0xc + 0x10f) = param_2[lVar5 * 3 + 0x38];
     *(undefined4 *)((longlong)param_1 + lVar5 * 0xc + 0x113) = param_2[lVar5 * 3 + 0x39];
     lVar5 = lVar1;

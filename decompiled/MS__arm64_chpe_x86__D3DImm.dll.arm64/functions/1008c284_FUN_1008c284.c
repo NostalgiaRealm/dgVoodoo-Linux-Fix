@@ -5,23 +5,27 @@
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1008c284(undefined4 param_1)
+void FUN_1008c284(int param_1)
 
 {
-  int in_w5;
-  uint *unaff_w28;
-  undefined4 unaff_000040e4;
-  ulonglong unaff_x29;
+  uint *puVar1;
+  uint uVar2;
+  int unaff_w28;
   
-  *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 0x10) = unaff_x29 | (ulonglong)*unaff_w28 << 0x20;
-  *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 8) = CONCAT44(unaff_000040e4,unaff_w28);
-  if (-1 < in_w5) {
-    param_1 = (*DAT_1009b028)();
+  uVar2 = *(uint *)(unaff_w28 + 8);
+  if (*(uint *)(unaff_w28 + 4) < *(uint *)(param_1 + 0x14)) {
+    *(uint *)(param_1 + 0x14) = *(uint *)(unaff_w28 + 4);
   }
-  FUN_10060b20(param_1,unaff_w28[1],unaff_w28[2],unaff_w28[3],unaff_w28[4]);
-                    /* WARNING: Could not recover jumptable at 0x1008c2c0. Too many branches */
+  puVar1 = (uint *)(param_1 + 0x18);
+  if (*puVar1 < uVar2) {
+    *puVar1 = uVar2;
+    if (*(uint *)(param_1 + 0x10) < uVar2) {
+      *puVar1 = *(uint *)(param_1 + 0x10);
+    }
+  }
+                    /* WARNING: Could not recover jumptable at 0x1008c2d0. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(0x14);
+  (*__hybrid_WowA64DispatchRetLeafFunctionPointer)(0xc);
   return;
 }
 

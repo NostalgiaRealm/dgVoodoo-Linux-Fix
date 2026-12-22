@@ -1,32 +1,58 @@
 /*
  * FUN_100afb70 at 100afb70
  * undefined FUN_100afb70(void)
- * Address ranges: 100afb70-100afc27
+ * Address ranges: 100afb70-100afcfb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_100afb70(undefined4 param_1,int param_2)
+void FUN_100afb70(int param_1,int param_2)
 
 {
-  if (param_2 == 0) {
-    FUN_100aefc0();
-    (*(code *)PTR_FUN_10134068)(DAT_1013d014);
-    DAT_1013d014 = (undefined *)0x0;
+  code *pcVar1;
+  int iVar2;
+  code *extraout_w11;
+  uint uVar3;
+  uint uVar4;
+  
+  FUN_1011cea0(*(int *)(param_1 + -0x7c) + 0x11c0);
+  pcVar1 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
+  if (*(int *)(param_1 + -0x30) != 0) {
+    uVar4 = 0;
+    if (*(uint *)(param_1 + -0x9c) != 0) {
+      do {
+        uVar3 = 0;
+        if (*(uint *)(param_1 + -0xa0) != 0) {
+          do {
+            (*pcVar1)();
+            (*extraout_w11)(param_1 + -0xc0,uVar3,uVar4,1);
+            uVar3 = uVar3 + 1;
+          } while (uVar3 < *(uint *)(param_1 + -0xa0));
+        }
+        uVar4 = uVar4 + 1;
+      } while (uVar4 < *(uint *)(param_1 + -0x9c));
+    }
+    FUN_100a9ff0(param_1 + -0x3c,1,1);
   }
-  else if (param_2 == 1) {
-    DAT_1013d014 = &DAT_10138780;
-    DAT_1013d010 = param_1;
-    DAT_1013d284 = param_1;
-    (*(code *)PTR_FUN_101340b8)(&DAT_10138780);
-    DAT_10138798 = 0;
-    DAT_1013879c = 0;
-    DAT_101387a0 = 0;
-    DAT_1013cf24 = &DAT_10138780;
-    DAT_10137b50 = 0x100000001;
-    DAT_10137b58 = 1;
-    PTR_DAT_10137b5c = s__dgVoodoo__1012d010;
-    DAT_10137b60 = 1;
+  if (((param_2 != 0) && (*(char *)(param_1 + -0x83) == '\0')) &&
+     (*(int *)(param_1 + -0x8c) - 1U < 2)) {
+    iVar2 = *(int *)(param_1 + -0xb4);
+    if (iVar2 == 0) {
+      uVar4 = *(int *)(param_1 + -0xa0) * *(int *)(param_1 + -0x9c);
+      iVar2 = uVar4 * 8;
+      if (uVar4 >> 0x1d != 0) {
+        iVar2 = -1;
+      }
+      iVar2 = FUN_1011e290(iVar2);
+      *(int *)(param_1 + -0xb4) = iVar2;
+      if (iVar2 == 0) {
+        return;
+      }
+    }
+    FUN_1011ec30(iVar2,param_2,
+                 ((ulonglong)(uint)(*(int *)(param_1 + -0xa0) * *(int *)(param_1 + -0x9c)) &
+                 0x1fffffff) << 3);
+    *(char *)(param_1 + -0x83) = '\x01';
   }
-  return 1;
+  return;
 }
 

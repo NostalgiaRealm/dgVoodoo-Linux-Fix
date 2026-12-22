@@ -1,0 +1,32 @@
+/*
+ * FUN_1005931a at 1005931a
+ * undefined __stdcall FUN_1005931a(int * param_1, int * param_2, undefined4 param_3, uint param_4)
+ * Address ranges: 1005931a-100594cd
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_1005931a(int *param_1,int *param_2,undefined4 param_3,uint param_4)
+
+{
+  uint uVar1;
+  
+  if ((param_4 >> 0x18 & 1) != 0) {
+    FUN_100c3a43((int)param_1,4,'\x01');
+    FUN_100c3a43((int)param_1,4,'\0');
+    uVar1 = 0;
+    do {
+      FUN_100c47f1(param_1,param_2,0x11);
+      uVar1 = uVar1 + 1;
+    } while (uVar1 < 6);
+    FUN_100c47f1(param_1,param_2,0x31);
+    FUN_100c47f1(param_1,param_2,0x31);
+    FUN_100c47f1(param_1,param_2,1);
+    FUN_100c47f1(param_1,param_2,1);
+    FUN_100c47f1(param_1,param_2,0x3c);
+    FUN_100c47f1(param_1,param_2,0x3c);
+    FUN_100c47f1(param_1,param_2,0x3c);
+    FUN_100c47f1(param_1,param_2,0x4000d);
+  }
+  return;
+}
+

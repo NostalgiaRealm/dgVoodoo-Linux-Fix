@@ -12,9 +12,9 @@ void grLfbBypassMode(int param_1)
 
 {
                     /* 0x1ef4  51  _grLfbBypassMode@4 */
-  if (DAT_10059764 != (param_1 != 1)) {
-    DAT_10059764 = (uint)(param_1 != 1);
-    FUN_100042b9();
+  if (DAT_1005a764 != (param_1 != 1)) {
+    DAT_1005a764 = (uint)(param_1 != 1);
+    FUN_100042e6();
   }
   return;
 }

@@ -1,44 +1,24 @@
 /*
  * FUN_10068400 at 10068400
  * undefined FUN_10068400(void)
- * Address ranges: 10068400-10068507
+ * Address ranges: 10068400-10068483
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 * FUN_10068400(undefined8 *param_1)
+void FUN_10068400(int param_1,int param_2,longlong param_3)
 
 {
-  uint uVar1;
-  uint uVar2;
-  float fVar3;
+  longlong *plVar1;
+  undefined4 uVar2;
+  code *extraout_w11;
   
-  *param_1 = 0;
-  param_1[1] = 0;
-  param_1[2] = 0;
-  param_1[3] = 0x100000001;
-  param_1[4] = 0;
-  param_1[5] = 0;
-  param_1[6] = 0;
-  param_1[0x187] = 0;
-  param_1[0x188] = 0;
-  *(undefined4 *)(param_1 + 0x189) = 1;
-  param_1[0x1a7] = 0;
-  param_1[0x1a8] = 0;
-  param_1[0x1a9] = 0;
-  param_1[0x1aa] = 0;
-  *(undefined4 *)(param_1 + 0x1ab) = 0x100;
-  *(undefined2 *)((int)param_1 + 0xd5d) = 0;
-  *(undefined4 *)(param_1 + 0x1ac) = 0;
-  (*(code *)PTR_FUN_1009d1e8)(param_1 + 0x1a5);
-  uVar2 = 0;
-  do {
-    fVar3 = (float)uVar2 / 255.0;
-    *(float *)((int)param_1 + uVar2 * 0xc + 0x40) = fVar3;
-    uVar1 = uVar2 + 1;
-    *(float *)((int)param_1 + (uVar2 + 5) * 0xc) = fVar3;
-    *(float *)((int)param_1 + uVar2 * 0xc + 0x38) = fVar3;
-    uVar2 = uVar1;
-  } while (uVar1 < 0x100);
-  return param_1;
+  plVar1 = (longlong *)(param_1 + param_2 * 8 + 0x138);
+  if (param_3 != *plVar1) {
+    FUN_100666e8(param_1);
+    uVar2 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+    (*extraout_w11)(uVar2,param_2,param_3);
+    *plVar1 = param_3;
+  }
+  return;
 }
 

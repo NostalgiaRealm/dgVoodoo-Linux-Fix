@@ -1,0 +1,85 @@
+/*
+ * FUN_1000f100 at 1000f100
+ * undefined FUN_1000f100(void)
+ * Address ranges: 1000f100-1000f303
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined1 FUN_1000f100(int param_1,int param_2)
+
+{
+  int *piVar1;
+  uint *puVar2;
+  undefined4 uVar3;
+  bool bVar4;
+  undefined1 uVar5;
+  uint uVar6;
+  undefined4 uVar7;
+  int iVar8;
+  uint uVar9;
+  uint uVar10;
+  
+  if (((*(uint *)(param_1 + 0xdd0) >> 2 & 1) == 0) && (*(int *)(DAT_1019ac54 + 0x20) == 0)) {
+    bVar4 = false;
+    *(undefined4 *)(DAT_1019ac54 + 0x1c) = 1;
+  }
+  else {
+    bVar4 = true;
+    iVar8 = (*(code *)PTR_FUN_10191124)(DAT_1019ac54);
+    if (iVar8 == 0) {
+      FUN_10007af0(0);
+      bVar4 = true;
+    }
+  }
+  uVar5 = 0;
+  if (*(int *)(param_1 + 0xde4) != 0) {
+    piVar1 = (int *)(param_1 + 0xd94);
+    uVar5 = FUN_10023b10(*(undefined4 *)*piVar1);
+    puVar2 = (uint *)(param_1 + 0xd98);
+    uVar10 = 0;
+    if (*puVar2 != 0) {
+      uVar9 = 1;
+      do {
+        uVar6 = FUN_10023910(*(undefined4 *)(*piVar1 + uVar10 * 4));
+        uVar10 = uVar10 + 1;
+        uVar9 = uVar6 & 0xff & uVar9;
+      } while (uVar10 < *puVar2);
+      if (uVar9 == 0) {
+        uVar3 = *(undefined4 *)*piVar1;
+        uVar7 = FUN_1003fe00(uVar3);
+        FUN_1003fe70(uVar3,uVar7);
+        if (*puVar2 != 0) {
+          uVar10 = 0;
+          do {
+            FUN_10023ab0(*(undefined4 *)(*piVar1 + uVar10 * 4),param_2 != 0);
+            uVar10 = uVar10 + 1;
+          } while (uVar10 < *puVar2);
+        }
+        goto LAB_1000f2c0;
+      }
+    }
+    if (param_2 == 0) {
+      iVar8 = FUN_1003fe00(*(undefined4 *)*piVar1);
+    }
+    else {
+      iVar8 = *(int *)(param_1 + 0xde4);
+    }
+    FUN_1003fe70(*(undefined4 *)*piVar1,iVar8);
+    uVar10 = 0;
+    if (*puVar2 != 0) {
+      do {
+        FUN_10023ab0(*(undefined4 *)(*piVar1 + uVar10 * 4),0);
+        uVar10 = uVar10 + 1;
+      } while (uVar10 < *puVar2);
+    }
+  }
+LAB_1000f2c0:
+  if (bVar4) {
+    (*(code *)PTR_FUN_101910c4)(DAT_1019ac54);
+  }
+  else {
+    *(undefined4 *)(DAT_1019ac54 + 0x1c) = 0;
+  }
+  return uVar5;
+}
+

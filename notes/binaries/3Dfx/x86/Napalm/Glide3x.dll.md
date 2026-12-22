@@ -5,9 +5,9 @@ Glide API implementation. Useful roots include initialization/shutdown, context/
 ## Identity
 
 - Machine/format: x86, PE32.
-- Preferred image base: `0x10000000`; entry RVA: `0x5590d`.
-- Supplied SHA-256: `239e79baf5bfc7d35be9da27a54a8c94c1a993d4f77182f64818754d8e82a216`.
-- Prepared SHA-256: `239e79baf5bfc7d35be9da27a54a8c94c1a993d4f77182f64818754d8e82a216`.
+- Preferred image base: `0x10000000`; entry RVA: `0x5608d`.
+- Supplied SHA-256: `5f6b2582b2f1fccfd9d28578fd419ae4290a3142f5d11dcbe3f133e3859137ed`.
+- Prepared SHA-256: `5f6b2582b2f1fccfd9d28578fd419ae4290a3142f5d11dcbe3f133e3859137ed`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../../../../inventory/metadata/3Dfx/x86/Napalm/Glide3x.dll.json).
 
@@ -17,7 +17,7 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [x86](../../../../../decompiled/3Dfx/x86/Napalm/Glide3x.dll/full_decompilation.c) | 1,689 | 1,689 | 0 | 1,688 | 1,943 |
+| [x86](../../../../../decompiled/3Dfx/x86/Napalm/Glide3x.dll/full_decompilation.c) | 1,687 | 1,687 | 0 | 1,680 | 1,631 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
 
@@ -37,7 +37,7 @@ These changes were already present in the input. This run decompiles that fixed 
 
 | Predicate RVA | Patched instruction RVA | Expected bytes | Decompiled entry |
 |---|---|---|---|
-| `0x52870` | `0x528bb` | `b000` | [x86](../../../../../decompiled/3Dfx/x86/Napalm/Glide3x.dll/functions/10052870_FUN_10052870.c) |
+| `0x52f22` | `0x52f67` | `b000` | [x86](../../../../../decompiled/3Dfx/x86/Napalm/Glide3x.dll/functions/10052f22_FUN_10052f22.c) |
 
 ## Export map
 

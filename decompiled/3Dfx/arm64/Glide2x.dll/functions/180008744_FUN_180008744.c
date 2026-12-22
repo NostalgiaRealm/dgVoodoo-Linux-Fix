@@ -13,7 +13,7 @@ undefined8 * FUN_180008744(undefined8 *param_1,ulonglong param_2)
     CloseHandle((HANDLE)param_1[1]);
   }
   if ((param_2 & 1) != 0) {
-    FUN_18005fcd8(param_1);
+    FUN_18005fca0(param_1);
   }
   return param_1;
 }

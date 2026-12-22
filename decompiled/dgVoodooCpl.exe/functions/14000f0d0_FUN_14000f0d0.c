@@ -1,37 +1,21 @@
 /*
  * FUN_14000f0d0 at 14000f0d0
- * undefined __fastcall FUN_14000f0d0(longlong param_1, int param_2)
- * Address ranges: 14000f0d0-14000f153
+ * undefined __fastcall FUN_14000f0d0(longlong param_1, int param_2, int param_3, uint param_4)
+ * Address ranges: 14000f0d0-14000f11f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_14000f0d0(longlong param_1,int param_2)
+void FUN_14000f0d0(longlong param_1,int param_2,int param_3,uint param_4)
 
 {
-  undefined4 local_58;
-  undefined4 local_54;
-  HWND local_50;
-  HWND local_48;
-  undefined8 local_40;
-  undefined8 local_38;
-  undefined8 uStack_30;
-  undefined8 local_28;
-  longlong local_20;
-  undefined8 local_18;
+  HWND hwnd;
+  SCROLLINFO local_28;
   
-  local_48 = (HWND)0x0;
-  local_40 = 0;
-  local_50 = *(HWND *)(param_1 + 0x18);
-  local_38 = 0;
-  uStack_30 = 0;
-  local_20 = 0;
-  local_18 = 0;
-  local_58 = 0x48;
-  local_54 = 0x111;
-  local_28 = 0xffffffffffffffff;
-  local_48 = GetDlgItem(local_50,param_2);
-  local_20 = (longlong)param_2;
-  SendMessageW(*(HWND *)(param_1 + 0x20),0x432,0,(LPARAM)&local_58);
+  hwnd = GetDlgItem(*(HWND *)(param_1 + 0x18),param_2);
+  local_28.cbSize = 0x1c;
+  local_28.fMask = 4;
+  local_28.nPos = param_3;
+  SetScrollInfo(hwnd,2,&local_28,param_4 & 0xff);
   return;
 }
 

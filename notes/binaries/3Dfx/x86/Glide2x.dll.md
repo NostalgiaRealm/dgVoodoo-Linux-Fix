@@ -5,9 +5,9 @@ Glide API implementation. Useful roots include initialization/shutdown, context/
 ## Identity
 
 - Machine/format: x86, PE32.
-- Preferred image base: `0x10000000`; entry RVA: `0x4f89d`.
-- Supplied SHA-256: `9704f6fbe40ff2a3756d876f320945ecaaf4626fb0004451c68d91213d1cafa1`.
-- Prepared SHA-256: `9704f6fbe40ff2a3756d876f320945ecaaf4626fb0004451c68d91213d1cafa1`.
+- Preferred image base: `0x10000000`; entry RVA: `0x5001d`.
+- Supplied SHA-256: `5f023fa0028c296243827cb305bbc6adcf81430704123be19980bafeb87359d1`.
+- Prepared SHA-256: `5f023fa0028c296243827cb305bbc6adcf81430704123be19980bafeb87359d1`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../../../inventory/metadata/3Dfx/x86/Glide2x.dll.json).
 
@@ -17,7 +17,7 @@ C-like pseudocode retains inferred types and generated internal names. Addresses
 
 | View | Functions | C output | Assembly fallback | Instructions outside functions (bytes) | Executable bytes without instructions |
 |---|---:|---:|---:|---:|---:|
-| [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/full_decompilation.c) | 1,594 | 1,594 | 0 | 1,722 | 1,805 |
+| [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/full_decompilation.c) | 1,591 | 1,591 | 0 | 1,717 | 1,494 |
 
 Bytes without instructions can include padding, embedded data and undiscovered code. They are not automatically missing functions. Instructions outside function bodies remain visible in the assembly export.
 
@@ -37,7 +37,7 @@ These changes were already present in the input. This run decompiles that fixed 
 
 | Predicate RVA | Patched instruction RVA | Expected bytes | Decompiled entry |
 |---|---|---|---|
-| `0x4c95f` | `0x4c9aa` | `b000` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1004c95f_FUN_1004c95f.c) |
+| `0x4d013` | `0x4d058` | `b000` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1004d013_FUN_1004d013.c) |
 
 ## Export map
 
@@ -105,10 +105,10 @@ This table preserves the original PE export names and aliases. Links use the fun
 | 58 | `_grRenderBuffer@4` | `0x14e4` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100014e4_grRenderBuffer.c) |
 | 59 | `_grResetTriStats@0` | `0x175f` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000175f_grResetTriStats.c) |
 | 60 | `_grSplash@20` | `0x1c30` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001c30_grSplash.c) |
-| 61 | `_grSstConfigPipeLine@12` | `0x25d9` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d9_grSstConfigPipeLine.c) |
-| 62 | `_grSstConfigPipeline@12` | `0x25d9` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d9_grSstConfigPipeLine.c) |
+| 61 | `_grSstConfigPipeLine@12` | `0x25d5` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d5_grSstConfigPipeLine.c) |
+| 62 | `_grSstConfigPipeline@12` | `0x25d5` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d5_grSstConfigPipeLine.c) |
 | 63 | `_grSstControl@4` | `0x1616` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001616_grSstControl.c) |
-| 64 | `_grSstDetectResources@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_grSstDetectResources.c) |
+| 64 | `_grSstDetectResources@0` | `0x25ce` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025ce_grSstDetectResources.c) |
 | 65 | `_grSstIdle@0` | `0x14fd` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100014fd_grSstIdle.c) |
 | 66 | `_grSstIsBusy@0` | `0x1569` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001569_grSstIsBusy.c) |
 | 67 | `_grSstOrigin@4` | `0x165b` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000165b_grSstOrigin.c) |
@@ -146,57 +146,57 @@ This table preserves the original PE export names and aliases. Links use the fun
 | 99 | `_grTexSource@16` | `0x1d31` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001d31_grTexSource.c) |
 | 100 | `_grTexTextureMemRequired@8` | `0x1c98` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001c98_grTexTextureMemRequired.c) |
 | 101 | `_grTriStats@8` | `0x1781` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001781_grTriStats.c) |
-| 102 | `_gu3dfGetInfo@8` | `0x258d` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000258d_gu3dfGetInfo.c) |
-| 103 | `_gu3dfLoad@8` | `0x25c0` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025c0_gu3dfLoad.c) |
-| 104 | `_guAADrawTriangleWithClip@12` | `0x24cc` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100024cc_guAADrawTriangleWithClip.c) |
+| 102 | `_gu3dfGetInfo@8` | `0x2589` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002589_gu3dfGetInfo.c) |
+| 103 | `_gu3dfLoad@8` | `0x25bc` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025bc_gu3dfLoad.c) |
+| 104 | `_guAADrawTriangleWithClip@12` | `0x24c8` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100024c8_guAADrawTriangleWithClip.c) |
 | 105 | `_guAlphaSource@4` | `0x21a3` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100021a3_guAlphaSource.c) |
 | 106 | `_guColorCombineFunction@4` | `0x21ef` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100021ef_guColorCombineFunction.c) |
-| 107 | `_guDrawPolygonVertexListWithClip@8` | `0x2530` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002530_guDrawPolygonVertexListWithClip.c) |
-| 108 | `_guDrawTriangleWithClip@12` | `0x24fd` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100024fd_guDrawTriangleWithClip.c) |
-| 109 | `_guEncodeRLE16@16` | `0x25e2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025e2_guEncodeRLE16.c) |
-| 110 | `_guEndianSwapBytes@4` | `0x257e` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000257e_guEndianSwapBytes.c) |
-| 111 | `_guEndianSwapWords@4` | `0x2571` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002571_guEndianSwapWords.c) |
+| 107 | `_guDrawPolygonVertexListWithClip@8` | `0x252c` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000252c_guDrawPolygonVertexListWithClip.c) |
+| 108 | `_guDrawTriangleWithClip@12` | `0x24f9` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100024f9_guDrawTriangleWithClip.c) |
+| 109 | `_guEncodeRLE16@16` | `0x25de` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025de_guEncodeRLE16.c) |
+| 110 | `_guEndianSwapBytes@4` | `0x257a` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000257a_guEndianSwapBytes.c) |
+| 111 | `_guEndianSwapWords@4` | `0x256d` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000256d_guEndianSwapWords.c) |
 | 112 | `_guFbReadRegion@24` | `0x1f66` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001f66_guFbReadRegion.c) |
 | 113 | `_guFbWriteRegion@24` | `0x1f66` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001f66_guFbReadRegion.c) |
 | 114 | `_guFogGenerateExp2@8` | `0x229b` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000229b_guFogGenerateExp2.c) |
 | 115 | `_guFogGenerateExp@8` | `0x220d` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000220d_guFogGenerateExp.c) |
 | 116 | `_guFogGenerateLinear@12` | `0x22b2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100022b2_guFogGenerateLinear.c) |
 | 117 | `_guFogTableIndexToW@4` | `0x21fe` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100021fe_guFogTableIndexToW.c) |
-| 118 | `_guMPDrawTriangle@12` | `0x25d9` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d9_grSstConfigPipeLine.c) |
-| 119 | `_guMPInit@0` | `0x25d6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d6_guMPInit.c) |
+| 118 | `_guMPDrawTriangle@12` | `0x25d5` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d5_grSstConfigPipeLine.c) |
+| 119 | `_guMPInit@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_guMPInit.c) |
 | 120 | `_guMPTexCombineFunction@4` | `0x14fa` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100014fa_grCheckForRoom.c) |
 | 121 | `_guMPTexSource@8` | `0x2068` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002068_grLfbWriteColorSwizzle.c) |
 | 122 | `_guMovieSetName@4` | `0x14fa` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100014fa_grCheckForRoom.c) |
-| 123 | `_guMovieStart@0` | `0x25d6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d6_guMPInit.c) |
-| 124 | `_guMovieStop@0` | `0x25d6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d6_guMPInit.c) |
+| 123 | `_guMovieStart@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_guMPInit.c) |
+| 124 | `_guMovieStop@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_guMPInit.c) |
 | 125 | `_guTexAllocateMemory@60` | `0x2307` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002307_guTexAllocateMemory.c) |
 | 126 | `_guTexChangeAttributes@48` | `0x234a` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000234a_guTexChangeAttributes.c) |
 | 127 | `_guTexCombineFunction@8` | `0x2381` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002381_grTexCombineFunction.c) |
-| 128 | `_guTexCreateColorMipMap@0` | `0x25e7` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025e7_guTexCreateColorMipMap.c) |
-| 129 | `_guTexDownloadMipMap@12` | `0x247e` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000247e_guTexDownloadMipMap.c) |
-| 130 | `_guTexDownloadMipMapLevel@12` | `0x249a` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000249a_guTexDownloadMipMapLevel.c) |
+| 128 | `_guTexCreateColorMipMap@0` | `0x25e3` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025e3_guTexCreateColorMipMap.c) |
+| 129 | `_guTexDownloadMipMap@12` | `0x247a` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000247a_guTexDownloadMipMap.c) |
+| 130 | `_guTexDownloadMipMapLevel@12` | `0x2496` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002496_guTexDownloadMipMapLevel.c) |
 | 131 | `_guTexGetCurrentMipMap@4` | `0x239a` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/1000239a_guTexGetCurrentMipMap.c) |
 | 132 | `_guTexGetMipMapInfo@4` | `0x23d8` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100023d8_guTexGetMipMapInfo.c) |
 | 133 | `_guTexMemQueryAvail@4` | `0x2413` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002413_guTexMemQueryAvail.c) |
-| 134 | `_guTexMemReset@0` | `0x2455` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002455_guTexMemReset.c) |
-| 135 | `_guTexSource@4` | `0x24b6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100024b6_guTexSource.c) |
-| 136 | `_pciClose@0` | `0x25d6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d6_guMPInit.c) |
+| 134 | `_guTexMemReset@0` | `0x2451` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002451_guTexMemReset.c) |
+| 135 | `_guTexSource@4` | `0x24b2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100024b2_guTexSource.c) |
+| 136 | `_pciClose@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_guMPInit.c) |
 | 137 | `_pciDeviceExists@4` | `0x14fa` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100014fa_grCheckForRoom.c) |
-| 138 | `_pciFindCard@12` | `0x25d9` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d9_grSstConfigPipeLine.c) |
-| 139 | `_pciFindCardMulti@16` | `0x25dc` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025dc_pciFindCardMulti.c) |
+| 138 | `_pciFindCard@12` | `0x25d5` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d5_grSstConfigPipeLine.c) |
+| 139 | `_pciFindCardMulti@16` | `0x25d8` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d8_pciFindCardMulti.c) |
 | 140 | `_pciFindFreeMTRR@4` | `0x14fa` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100014fa_grCheckForRoom.c) |
-| 141 | `_pciFindFreeMTRRMatch@16` | `0x25dc` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025dc_pciFindCardMulti.c) |
-| 142 | `_pciFindMTRRMatch@16` | `0x25dc` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025dc_pciFindCardMulti.c) |
-| 143 | `_pciGetConfigData@20` | `0x25df` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025df_pciGetConfigData.c) |
-| 144 | `_pciGetErrorCode@0` | `0x25d6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d6_guMPInit.c) |
-| 145 | `_pciGetErrorString@0` | `0x25d6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d6_guMPInit.c) |
-| 146 | `_pciMapCard@20` | `0x25df` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025df_pciGetConfigData.c) |
+| 141 | `_pciFindFreeMTRRMatch@16` | `0x25d8` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d8_pciFindCardMulti.c) |
+| 142 | `_pciFindMTRRMatch@16` | `0x25d8` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d8_pciFindCardMulti.c) |
+| 143 | `_pciGetConfigData@20` | `0x25db` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025db_pciGetConfigData.c) |
+| 144 | `_pciGetErrorCode@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_guMPInit.c) |
+| 145 | `_pciGetErrorString@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_guMPInit.c) |
+| 146 | `_pciMapCard@20` | `0x25db` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025db_pciGetConfigData.c) |
 | 147 | `_pciMapCardMulti@24` | `0x1f66` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10001f66_guFbReadRegion.c) |
-| 148 | `_pciMapPhysicalToLinear@12` | `0x25d9` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d9_grSstConfigPipeLine.c) |
-| 149 | `_pciOpen@0` | `0x25d6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d6_guMPInit.c) |
-| 150 | `_pciOpenEx@0` | `0x25d6` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d6_guMPInit.c) |
-| 151 | `_pciSetConfigData@20` | `0x25df` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025df_pciGetConfigData.c) |
-| 152 | `_pciSetMTRR@16` | `0x25dc` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025dc_pciFindCardMulti.c) |
+| 148 | `_pciMapPhysicalToLinear@12` | `0x25d5` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d5_grSstConfigPipeLine.c) |
+| 149 | `_pciOpen@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_guMPInit.c) |
+| 150 | `_pciOpenEx@0` | `0x25d2` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d2_guMPInit.c) |
+| 151 | `_pciSetConfigData@20` | `0x25db` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025db_pciGetConfigData.c) |
+| 152 | `_pciSetMTRR@16` | `0x25d8` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100025d8_pciFindCardMulti.c) |
 | 153 | `_pciUnmapPhysical@8` | `0x2068` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/10002068_grLfbWriteColorSwizzle.c) |
 | 154 | `_pioInByte@4` | `0x14fa` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100014fa_grCheckForRoom.c) |
 | 155 | `_pioInLong@4` | `0x14fa` | [x86](../../../../decompiled/3Dfx/x86/Glide2x.dll/functions/100014fa_grCheckForRoom.c) |

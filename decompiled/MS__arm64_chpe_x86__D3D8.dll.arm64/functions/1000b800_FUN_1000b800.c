@@ -1,0 +1,35 @@
+/*
+ * FUN_1000b800 at 1000b800
+ * undefined FUN_1000b800(void)
+ * Address ranges: 1000b800-1000b8f3
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined8
+FUN_1000b800(int param_1,uint param_2,uint param_3,uint param_4,uint param_5,undefined4 param_6)
+
+{
+  bool bVar1;
+  uint uVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  undefined8 uVar6;
+  
+  uVar2 = FUN_10003330(param_6);
+  uVar3 = FUN_100033c0(param_6);
+  iVar4 = FUN_10003270(param_6);
+  if (((uVar2 - 1 & param_2) != 0 && uVar2 <= param_2) ||
+     (bVar1 = true, (uVar3 - 1 & param_3) != 0 && uVar3 <= param_3)) {
+    bVar1 = false;
+  }
+  if ((((param_2 == 0) || (param_3 == 0)) ||
+      (iVar5 = FUN_10004be0(*(undefined4 *)(param_1 + 0xacc),*(undefined4 *)(param_1 + 0xb04)),
+      *(uint *)(iVar5 + 0x58) < param_2)) ||
+     ((*(uint *)(iVar5 + 0x5c) < param_3 || (uVar6 = 1, !bVar1 && 0 < iVar4 || param_5 < param_4))))
+  {
+    uVar6 = 0;
+  }
+  return uVar6;
+}
+

@@ -19,7 +19,7 @@ import tempfile
 import pefile
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from upx_header import recover_length
+from upx_header import recover_header
 
 MARKER = '.prepare_binaries-owned'
 ARCH = {0x14c: 'x86', 0x8664: 'x64', 0xaa64: 'ARM64', 0xa641: 'ARM64EC', 0xa64e: 'ARM64X'}
@@ -166,20 +166,18 @@ def repair_erased_upx(data):
         changes.append({'offset':offset,'offset_hex':hex(offset),'before_hex':before.hex(),
                         'after_hex':after.hex(),'reason':reason})
         work[offset:offset+len(after)]=after
-    # dgVoodoo2 2.87.6+: the pack header's uncompressed-length field is scrambled too.
-    recovered=recover_length(work, second.PointerToRawData)
+    # dgVoodoo2 2.87.6 scrambles the pack header's uncompressed length; 2.87.8 overwrites the whole header.
+    recovered=recover_header(work, second.PointerToRawData, second.SizeOfRawData, pe.FILE_HEADER.Machine)
     if recovered:
-        offset,before,after,details=recovered
+        offset,before,after,reason,details=recovered
         changes.append({'offset':offset,'offset_hex':hex(offset),'before_hex':before.hex(),'after_hex':after.hex(),
-                        'reason':'Restore scrambled uncompressed length in the UPX pack header '
-                                 '(decoded from the NRV2E stream; verified against header checksum and both Adler-32 values)',
-                        'verification':details})
+                        'reason':reason,'verification':details})
         work[offset:offset+len(after)]=after
     return bytes(work), changes
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source',type=Path,default=Path(__file__).resolve().parents[2]/'dgVoodoo2_87_6_FIXED')
+    parser.add_argument('--source',type=Path,default=Path(__file__).resolve().parents[2]/'dgVoodoo2_87_8_FIXED')
     parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1])
     parser.add_argument('--upx',default=shutil.which('upx'))
     args=parser.parse_args(); source=args.source.resolve(); output=args.output.resolve()
@@ -295,9 +293,12 @@ def main():
               'The supplied `Wine-fix/patch_dgvoodoo.py` already documents restoration of erased identifiers. '
               'For the remaining packed image this run first asserted two empty section names, zero raw size for section 0, '
               'and four zero bytes 32 bytes before section 1 raw data. The 8-byte names were changed to `UPX0` and `UPX1` '
-              '(zero padded), and the four-byte pack-header magic to `UPX!`. From dgVoodoo2 2.87.6 on, the uncompressed-length '
-              'field of the pack header is scrambled as well; `scripts/upx_header.py` decodes the NRV2E stream to obtain the real '
-              'length and accepts it only when the stored header checksum and both stored Adler-32 values agree. '
+              '(zero padded), and the four-byte pack-header magic to `UPX!`. dgVoodoo2 2.87.6 additionally scrambled the '
+              'uncompressed-length field of the pack header; 2.87.8 overwrites all 28 bytes of it. `scripts/upx_header.py` '
+              'decodes the NRV2E stream to obtain both lengths and both Adler-32 values and reads the filter and its marker '
+              'byte from the decompression stub. Because a rebuilt header cannot be checked against anything stored in the '
+              'file, the unpacked result was verified by running the original stub in an emulator '
+              '(`provenance/Wine-fix/evidence/unpack-emulation.json`). '
               'The repaired copy was validated using `upx -t` '
               'before `upx -d` decompressed it. The original, repaired packed copy, and decompressed image are retained separately. '
               'Exact offsets, before/after bytes, hashes, commands, output, and status are in `manifest.json`.', '',

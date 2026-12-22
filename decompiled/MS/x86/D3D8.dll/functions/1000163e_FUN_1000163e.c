@@ -1,0 +1,74 @@
+/*
+ * FUN_1000163e at 1000163e
+ * undefined __thiscall FUN_1000163e(void * this, undefined4 * param_1)
+ * Address ranges: 1000163e-1000177f
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __thiscall FUN_1000163e(void *this,undefined4 *param_1)
+
+{
+  int *piVar1;
+  uint uVar2;
+  int iVar3;
+  uint *puVar4;
+  int *piVar5;
+  uint uVar6;
+  
+  piVar1 = DAT_100bc2b4;
+  uVar2 = (**(code **)(*DAT_100bc2b4 + 0x28))(&DAT_100b02e0);
+  if (uVar2 != 0) {
+    iVar3 = (**(code **)*param_1)();
+    uVar6 = 0;
+    if (iVar3 == 0) {
+      puVar4 = param_1 + -7;
+      if (param_1 == (undefined4 *)0x0) {
+        puVar4 = (uint *)&DAT_00000054;
+      }
+      if ((*puVar4 & 0x203) == 0) {
+        for (; uVar6 < uVar2; uVar6 = uVar6 + 1) {
+          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100b02e0,uVar6);
+          if (piVar5 != (int *)0x0) {
+            (**(code **)(*piVar5 + 0xc))
+                      (-(uint)(*(int *)((int)this + 0xacc) != 0) &
+                       *(int *)((int)this + 0xacc) + 0x60U,param_1);
+          }
+        }
+      }
+    }
+    else if (iVar3 == 1) {
+      puVar4 = param_1 + -7;
+      if (param_1 == (undefined4 *)0x0) {
+        puVar4 = (uint *)&DAT_00000054;
+      }
+      if ((*puVar4 & 0x203) == 0) {
+        for (; uVar6 < uVar2; uVar6 = uVar6 + 1) {
+          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100b02e0,uVar6);
+          if (piVar5 != (int *)0x0) {
+            (**(code **)(*piVar5 + 0x10))
+                      (-(uint)(*(int *)((int)this + 0xacc) != 0) &
+                       *(int *)((int)this + 0xacc) + 0x60U,param_1);
+          }
+        }
+      }
+    }
+    else if (iVar3 == 2) {
+      puVar4 = param_1 + -7;
+      if (param_1 == (undefined4 *)0x0) {
+        puVar4 = (uint *)&DAT_000000a4;
+      }
+      if ((*puVar4 & 0x200) == 0) {
+        for (; uVar6 < uVar2; uVar6 = uVar6 + 1) {
+          piVar5 = (int *)(**(code **)(*piVar1 + 0x2c))(&DAT_100b02e0,uVar6);
+          if (piVar5 != (int *)0x0) {
+            (**(code **)(*piVar5 + 0x14))
+                      (-(uint)(*(int *)((int)this + 0xacc) != 0) &
+                       *(int *)((int)this + 0xacc) + 0x60U,param_1);
+          }
+        }
+      }
+    }
+  }
+  return;
+}
+

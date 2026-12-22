@@ -1,54 +1,27 @@
 /*
  * FUN_100abfe0 at 100abfe0
  * undefined FUN_100abfe0(void)
- * Address ranges: 100abfe0-100ac1f7
+ * Address ranges: 100abfe0-100ac073
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_100abfe0(undefined8 param_1,int param_2,undefined4 param_3,undefined4 param_4,int *param_5,
-                int *param_6,uint param_7)
+void FUN_100abfe0(int param_1,int param_2,int param_3)
 
 {
-  code *pcVar1;
-  undefined1 uVar2;
+  int *piVar1;
+  undefined4 uVar2;
   code *extraout_w11;
-  code *extraout_w11_00;
-  code *extraout_w11_01;
-  code *extraout_w11_02;
-  float fVar3;
-  float fVar4;
+  int local_10;
+  int local_c;
   
-  pcVar1 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
-  (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-  fVar3 = (float)(*extraout_w11)(param_4);
-  (*pcVar1)();
-  fVar4 = (float)(*extraout_w11_00)(param_4);
-  if ((fVar3 != 1.0) || (uVar2 = 0, fVar4 != 1.0)) {
-    uVar2 = 1;
+  if ((*(int *)(param_1 + 0x98) != 0) && (1 < *(int *)(param_1 + 0x1c) - 0x19U)) {
+    piVar1 = (int *)(*(int *)(param_1 + 0x98) +
+                    (param_2 + *(int *)(param_1 + 0x2c) * param_3) * 0x20);
+    local_10 = *piVar1;
+    local_c = piVar1[1] + *piVar1;
+    uVar2 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+    (*extraout_w11)(uVar2,0,&local_10);
   }
-  *(undefined1 *)(param_2 + 0x20) = uVar2;
-  if ((param_7 & 1) == 0) {
-    fVar3 = 1.0;
-    fVar4 = 1.0;
-  }
-  (*(code *)PTR_FUN_1013426c)
-            (param_2 + 0x10,(int)((float)*param_6 * fVar3),(int)((float)param_6[1] * fVar4),
-             (int)((float)param_6[2] * fVar3),(int)((float)param_6[3] * fVar4));
-  (*pcVar1)();
-  fVar3 = (float)(*extraout_w11_01)(param_3);
-  (*pcVar1)();
-  fVar4 = (float)(*extraout_w11_02)(param_3);
-  if ((fVar3 != 1.0) || (uVar2 = 0, fVar4 != 1.0)) {
-    uVar2 = 1;
-  }
-  *(undefined1 *)(param_2 + 0x21) = uVar2;
-  if ((param_7 & 2) == 0) {
-    fVar3 = 1.0;
-    fVar4 = 1.0;
-  }
-  (*(code *)PTR_FUN_1013426c)
-            (param_2,(int)((float)*param_5 * fVar3),(int)((float)param_5[1] * fVar4),
-             (int)((float)param_5[2] * fVar3),(int)((float)param_5[3] * fVar4));
-  return param_2;
+  return;
 }
 

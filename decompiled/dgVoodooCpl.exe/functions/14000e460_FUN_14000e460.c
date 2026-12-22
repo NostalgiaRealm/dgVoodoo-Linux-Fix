@@ -1,23 +1,36 @@
 /*
  * FUN_14000e460 at 14000e460
- * LRESULT __fastcall FUN_14000e460(longlong param_1, int param_2)
- * Address ranges: 14000e460-14000e493
+ * longlong __fastcall FUN_14000e460(longlong * param_1, longlong param_2, undefined8 param_3, undefined8 param_4, ulonglong param_5)
+ * Address ranges: 14000e460-14000e4aa
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-LRESULT FUN_14000e460(longlong param_1,int param_2)
+longlong FUN_14000e460(longlong *param_1,longlong param_2,undefined8 param_3,undefined8 param_4,
+                      ulonglong param_5)
 
 {
-  HWND hWnd;
-  LRESULT LVar1;
-  LRESULT LVar2;
+  longlong lVar1;
+  uint uVar2;
   
-  hWnd = GetDlgItem(*(HWND *)(param_1 + 0x18),param_2);
-  LVar1 = SendMessageW(hWnd,0x146,0,0);
-  LVar2 = 0;
-  if (LVar1 != -1) {
-    LVar2 = LVar1;
+  uVar2 = (uint)(param_5 >> 0x10) & 0xffff;
+  if (uVar2 == 1) {
+                    /* WARNING: Could not recover jumptable at 0x00014000e4a8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    lVar1 = (**(code **)*param_1)(param_1,param_5 & 0xffff);
+    return lVar1;
   }
-  return LVar2;
+  if (uVar2 != 4) {
+    if ((uVar2 == 5) && (*(char *)(param_2 + 0x3c) != '\0')) {
+                    /* WARNING: Could not recover jumptable at 0x00014000e48f. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+      lVar1 = (**(code **)(*param_1 + 0x10))(param_1,param_5 & 0xffff);
+      return lVar1;
+    }
+    return (param_5 >> 0x18) << 8;
+  }
+                    /* WARNING: Could not recover jumptable at 0x00014000e49d. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  lVar1 = (**(code **)(*param_1 + 8))(param_1,param_5 & 0xffff);
+  return lVar1;
 }
 

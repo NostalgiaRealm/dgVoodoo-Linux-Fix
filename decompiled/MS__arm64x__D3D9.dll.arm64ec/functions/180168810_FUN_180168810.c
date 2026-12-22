@@ -1,246 +1,95 @@
 /*
  * FUN_180168810 at 180168810
  * undefined FUN_180168810(void)
- * Address ranges: 180168810-180168813
+ * Address ranges: 180168810-180168ad3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
- * Analysis note: Recovered candidate function at an already-decoded orphan instruction range referenced by aligned pointer(s) in non-executable PE data. Exact pointer locations are in inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences; instruction bytes unchanged.
  */
 
-/* Recovered candidate function at an already-decoded orphan instruction range referenced by aligned
-   pointer(s) in non-executable PE data. Exact pointer locations are in
-   inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences;
-   instruction bytes unchanged. */
-
-void FUN_180168810(undefined8 param_1,undefined8 param_2,ulonglong param_3)
+void FUN_180168810(float param_1,longlong param_2,uint param_3,longlong param_4,uint param_5,
+                  uint param_6,undefined1 param_7)
 
 {
-  undefined8 *puVar1;
-  undefined8 uVar2;
-  longlong lVar3;
-  uint uVar4;
-  undefined8 *puVar5;
-  longlong lVar7;
-  code *extraout_x11;
-  undefined8 uVar8;
-  undefined8 uVar9;
-  undefined8 uVar10;
-  undefined8 *puVar6;
+  int *piVar1;
+  uint uVar2;
+  bool bVar3;
+  undefined1 uVar4;
+  float *pfVar5;
+  ulonglong uVar6;
   
-  if (param_3 != 0) {
-    uVar2 = (*(code *)__hybrid_os_arm64x_dispatch_icall)(0x180225000);
-    (*extraout_x11)(uVar2,0);
-    if (*(char *)(param_3 + 0x1ebec) == '\0') {
-      puVar1 = (undefined8 *)(param_3 + 0xf5d0);
-      puVar5 = puVar1;
-      do {
-        puVar6 = puVar5;
-        puVar5 = puVar6 + 4;
-        puVar6[1] = 0xffffffffffffffff;
-        *puVar6 = 0xffffffffffffffff;
-        puVar6[3] = 0xffffffffffffffff;
-        puVar6[2] = 0xffffffffffffffff;
-      } while (puVar5 != (undefined8 *)(param_3 + 0x1eb90));
-      puVar6[5] = 0xffffffffffffffff;
-      *puVar5 = 0xffffffffffffffff;
-      uVar4 = 0;
-      if (((undefined8 *)(param_3 + 0xf5cc) < puVar1) || (param_3 + 0x1eb9c < param_3)) {
-        lVar7 = 0;
-        do {
-          lVar3 = lVar7 * 4;
-          uVar8 = ((undefined8 *)(lVar3 + param_3))[1];
-          uVar2 = *(undefined8 *)(lVar3 + param_3);
-          lVar7 = lVar7 + 0x10;
-          uVar10 = ((undefined8 *)(lVar3 + (longlong)puVar1))[1];
-          uVar9 = *(undefined8 *)(lVar3 + (longlong)puVar1);
-          ((undefined8 *)(lVar3 + (longlong)puVar1))[1] =
-               CONCAT17(~((byte)((ulonglong)uVar8 >> 0x38) ^ (byte)((ulonglong)uVar10 >> 0x38)),
-                        CONCAT16(~((byte)((ulonglong)uVar8 >> 0x30) ^
-                                  (byte)((ulonglong)uVar10 >> 0x30)),
-                                 CONCAT15(~((byte)((ulonglong)uVar8 >> 0x28) ^
-                                           (byte)((ulonglong)uVar10 >> 0x28)),
-                                          CONCAT14(~((byte)((ulonglong)uVar8 >> 0x20) ^
-                                                    (byte)((ulonglong)uVar10 >> 0x20)),
-                                                   CONCAT13(~((byte)((ulonglong)uVar8 >> 0x18) ^
-                                                             (byte)((ulonglong)uVar10 >> 0x18)),
-                                                            CONCAT12(~((byte)((ulonglong)uVar8 >>
-                                                                             0x10) ^
-                                                                      (byte)((ulonglong)uVar10 >>
-                                                                            0x10)),
-                                                                     CONCAT11(~((byte)((ulonglong)
-                                                                                       uVar8 >> 8) ^
-                                                                               (byte)((ulonglong)
-                                                                                      uVar10 >> 8)),
-                                                                              ~((byte)uVar8 ^
-                                                                               (byte)uVar10))))))));
-          *(undefined8 *)(lVar3 + (longlong)puVar1) =
-               CONCAT17(~((byte)((ulonglong)uVar2 >> 0x38) ^ (byte)((ulonglong)uVar9 >> 0x38)),
-                        CONCAT16(~((byte)((ulonglong)uVar2 >> 0x30) ^
-                                  (byte)((ulonglong)uVar9 >> 0x30)),
-                                 CONCAT15(~((byte)((ulonglong)uVar2 >> 0x28) ^
-                                           (byte)((ulonglong)uVar9 >> 0x28)),
-                                          CONCAT14(~((byte)((ulonglong)uVar2 >> 0x20) ^
-                                                    (byte)((ulonglong)uVar9 >> 0x20)),
-                                                   CONCAT13(~((byte)((ulonglong)uVar2 >> 0x18) ^
-                                                             (byte)((ulonglong)uVar9 >> 0x18)),
-                                                            CONCAT12(~((byte)((ulonglong)uVar2 >>
-                                                                             0x10) ^
-                                                                      (byte)((ulonglong)uVar9 >>
-                                                                            0x10)),
-                                                                     CONCAT11(~((byte)((ulonglong)
-                                                                                       uVar2 >> 8) ^
-                                                                               (byte)((ulonglong)
-                                                                                      uVar9 >> 8)),
-                                                                              ~((byte)uVar2 ^
-                                                                               (byte)uVar9))))))));
-          lVar3 = (ulonglong)(uVar4 + 4) * 4;
-          uVar8 = ((undefined8 *)(lVar3 + param_3))[1];
-          uVar2 = *(undefined8 *)(lVar3 + param_3);
-          uVar10 = ((undefined8 *)(lVar3 + (longlong)puVar1))[1];
-          uVar9 = *(undefined8 *)(lVar3 + (longlong)puVar1);
-          ((undefined8 *)(lVar3 + (longlong)puVar1))[1] =
-               CONCAT17(~((byte)((ulonglong)uVar8 >> 0x38) ^ (byte)((ulonglong)uVar10 >> 0x38)),
-                        CONCAT16(~((byte)((ulonglong)uVar8 >> 0x30) ^
-                                  (byte)((ulonglong)uVar10 >> 0x30)),
-                                 CONCAT15(~((byte)((ulonglong)uVar8 >> 0x28) ^
-                                           (byte)((ulonglong)uVar10 >> 0x28)),
-                                          CONCAT14(~((byte)((ulonglong)uVar8 >> 0x20) ^
-                                                    (byte)((ulonglong)uVar10 >> 0x20)),
-                                                   CONCAT13(~((byte)((ulonglong)uVar8 >> 0x18) ^
-                                                             (byte)((ulonglong)uVar10 >> 0x18)),
-                                                            CONCAT12(~((byte)((ulonglong)uVar8 >>
-                                                                             0x10) ^
-                                                                      (byte)((ulonglong)uVar10 >>
-                                                                            0x10)),
-                                                                     CONCAT11(~((byte)((ulonglong)
-                                                                                       uVar8 >> 8) ^
-                                                                               (byte)((ulonglong)
-                                                                                      uVar10 >> 8)),
-                                                                              ~((byte)uVar8 ^
-                                                                               (byte)uVar10))))))));
-          *(undefined8 *)(lVar3 + (longlong)puVar1) =
-               CONCAT17(~((byte)((ulonglong)uVar2 >> 0x38) ^ (byte)((ulonglong)uVar9 >> 0x38)),
-                        CONCAT16(~((byte)((ulonglong)uVar2 >> 0x30) ^
-                                  (byte)((ulonglong)uVar9 >> 0x30)),
-                                 CONCAT15(~((byte)((ulonglong)uVar2 >> 0x28) ^
-                                           (byte)((ulonglong)uVar9 >> 0x28)),
-                                          CONCAT14(~((byte)((ulonglong)uVar2 >> 0x20) ^
-                                                    (byte)((ulonglong)uVar9 >> 0x20)),
-                                                   CONCAT13(~((byte)((ulonglong)uVar2 >> 0x18) ^
-                                                             (byte)((ulonglong)uVar9 >> 0x18)),
-                                                            CONCAT12(~((byte)((ulonglong)uVar2 >>
-                                                                             0x10) ^
-                                                                      (byte)((ulonglong)uVar9 >>
-                                                                            0x10)),
-                                                                     CONCAT11(~((byte)((ulonglong)
-                                                                                       uVar2 >> 8) ^
-                                                                               (byte)((ulonglong)
-                                                                                      uVar9 >> 8)),
-                                                                              ~((byte)uVar2 ^
-                                                                               (byte)uVar9))))))));
-          lVar3 = (ulonglong)(uVar4 + 8) * 4;
-          uVar8 = ((undefined8 *)(lVar3 + param_3))[1];
-          uVar2 = *(undefined8 *)(lVar3 + param_3);
-          uVar10 = ((undefined8 *)(lVar3 + (longlong)puVar1))[1];
-          uVar9 = *(undefined8 *)(lVar3 + (longlong)puVar1);
-          ((undefined8 *)(lVar3 + (longlong)puVar1))[1] =
-               CONCAT17(~((byte)((ulonglong)uVar8 >> 0x38) ^ (byte)((ulonglong)uVar10 >> 0x38)),
-                        CONCAT16(~((byte)((ulonglong)uVar8 >> 0x30) ^
-                                  (byte)((ulonglong)uVar10 >> 0x30)),
-                                 CONCAT15(~((byte)((ulonglong)uVar8 >> 0x28) ^
-                                           (byte)((ulonglong)uVar10 >> 0x28)),
-                                          CONCAT14(~((byte)((ulonglong)uVar8 >> 0x20) ^
-                                                    (byte)((ulonglong)uVar10 >> 0x20)),
-                                                   CONCAT13(~((byte)((ulonglong)uVar8 >> 0x18) ^
-                                                             (byte)((ulonglong)uVar10 >> 0x18)),
-                                                            CONCAT12(~((byte)((ulonglong)uVar8 >>
-                                                                             0x10) ^
-                                                                      (byte)((ulonglong)uVar10 >>
-                                                                            0x10)),
-                                                                     CONCAT11(~((byte)((ulonglong)
-                                                                                       uVar8 >> 8) ^
-                                                                               (byte)((ulonglong)
-                                                                                      uVar10 >> 8)),
-                                                                              ~((byte)uVar8 ^
-                                                                               (byte)uVar10))))))));
-          *(undefined8 *)(lVar3 + (longlong)puVar1) =
-               CONCAT17(~((byte)((ulonglong)uVar2 >> 0x38) ^ (byte)((ulonglong)uVar9 >> 0x38)),
-                        CONCAT16(~((byte)((ulonglong)uVar2 >> 0x30) ^
-                                  (byte)((ulonglong)uVar9 >> 0x30)),
-                                 CONCAT15(~((byte)((ulonglong)uVar2 >> 0x28) ^
-                                           (byte)((ulonglong)uVar9 >> 0x28)),
-                                          CONCAT14(~((byte)((ulonglong)uVar2 >> 0x20) ^
-                                                    (byte)((ulonglong)uVar9 >> 0x20)),
-                                                   CONCAT13(~((byte)((ulonglong)uVar2 >> 0x18) ^
-                                                             (byte)((ulonglong)uVar9 >> 0x18)),
-                                                            CONCAT12(~((byte)((ulonglong)uVar2 >>
-                                                                             0x10) ^
-                                                                      (byte)((ulonglong)uVar9 >>
-                                                                            0x10)),
-                                                                     CONCAT11(~((byte)((ulonglong)
-                                                                                       uVar2 >> 8) ^
-                                                                               (byte)((ulonglong)
-                                                                                      uVar9 >> 8)),
-                                                                              ~((byte)uVar2 ^
-                                                                               (byte)uVar9))))))));
-          lVar3 = (ulonglong)(uVar4 + 0xc) * 4;
-          uVar8 = ((undefined8 *)(lVar3 + param_3))[1];
-          uVar2 = *(undefined8 *)(lVar3 + param_3);
-          uVar4 = uVar4 + 0x10;
-          uVar10 = ((undefined8 *)(lVar3 + (longlong)puVar1))[1];
-          uVar9 = *(undefined8 *)(lVar3 + (longlong)puVar1);
-          ((undefined8 *)(lVar3 + (longlong)puVar1))[1] =
-               CONCAT17(~((byte)((ulonglong)uVar8 >> 0x38) ^ (byte)((ulonglong)uVar10 >> 0x38)),
-                        CONCAT16(~((byte)((ulonglong)uVar8 >> 0x30) ^
-                                  (byte)((ulonglong)uVar10 >> 0x30)),
-                                 CONCAT15(~((byte)((ulonglong)uVar8 >> 0x28) ^
-                                           (byte)((ulonglong)uVar10 >> 0x28)),
-                                          CONCAT14(~((byte)((ulonglong)uVar8 >> 0x20) ^
-                                                    (byte)((ulonglong)uVar10 >> 0x20)),
-                                                   CONCAT13(~((byte)((ulonglong)uVar8 >> 0x18) ^
-                                                             (byte)((ulonglong)uVar10 >> 0x18)),
-                                                            CONCAT12(~((byte)((ulonglong)uVar8 >>
-                                                                             0x10) ^
-                                                                      (byte)((ulonglong)uVar10 >>
-                                                                            0x10)),
-                                                                     CONCAT11(~((byte)((ulonglong)
-                                                                                       uVar8 >> 8) ^
-                                                                               (byte)((ulonglong)
-                                                                                      uVar10 >> 8)),
-                                                                              ~((byte)uVar8 ^
-                                                                               (byte)uVar10))))))));
-          *(undefined8 *)(lVar3 + (longlong)puVar1) =
-               CONCAT17(~((byte)((ulonglong)uVar2 >> 0x38) ^ (byte)((ulonglong)uVar9 >> 0x38)),
-                        CONCAT16(~((byte)((ulonglong)uVar2 >> 0x30) ^
-                                  (byte)((ulonglong)uVar9 >> 0x30)),
-                                 CONCAT15(~((byte)((ulonglong)uVar2 >> 0x28) ^
-                                           (byte)((ulonglong)uVar9 >> 0x28)),
-                                          CONCAT14(~((byte)((ulonglong)uVar2 >> 0x20) ^
-                                                    (byte)((ulonglong)uVar9 >> 0x20)),
-                                                   CONCAT13(~((byte)((ulonglong)uVar2 >> 0x18) ^
-                                                             (byte)((ulonglong)uVar9 >> 0x18)),
-                                                            CONCAT12(~((byte)((ulonglong)uVar2 >>
-                                                                             0x10) ^
-                                                                      (byte)((ulonglong)uVar9 >>
-                                                                            0x10)),
-                                                                     CONCAT11(~((byte)((ulonglong)
-                                                                                       uVar2 >> 8) ^
-                                                                               (byte)((ulonglong)
-                                                                                      uVar9 >> 8)),
-                                                                              ~((byte)uVar2 ^
-                                                                               (byte)uVar9))))))));
-          if (0x3d6f < uVar4) goto joined_r0x00018016892c;
-        } while( true );
-      }
-      do {
-        *(uint *)((longlong)puVar1 + (ulonglong)uVar4 * 4) =
-             *(uint *)(param_3 + (ulonglong)uVar4 * 4) ^
-             *(uint *)((longlong)puVar1 + (ulonglong)uVar4 * 4) ^ 0xffffffff;
-        uVar4 = uVar4 + 1;
-joined_r0x00018016892c:
-      } while (uVar4 < 0x3d74);
-      *(undefined1 *)(param_3 + 0x1ebec) = 1;
-    }
+  if ((param_5 & 1) == 0) {
+    uVar4 = 0;
   }
+  else {
+    *(uint *)(param_2 + 0x69c0) = param_6 >> 0x10 & 0xff;
+    *(uint *)(param_2 + 0x69c4) = param_6 >> 8 & 0xff;
+    *(uint *)(param_2 + 0x69c8) = param_6 & 0xff;
+    *(uint *)(param_2 + 0x69cc) = param_6 >> 0x18;
+    uVar4 = 0xf;
+  }
+  *(undefined1 *)(param_2 + 0xe04) = uVar4;
+  bVar3 = (param_5 >> 1 & 1) == 0;
+  if (bVar3) {
+    param_1 = 0.0;
+  }
+  else {
+    *(undefined8 *)(param_2 + 3000) = 0x800000001;
+  }
+  *(uint *)(param_2 + 0xbb4) = (uint)!bVar3;
+  if ((param_5 >> 2 & 1) == 0) {
+    *(undefined4 *)(param_2 + 0xbc0) = 0;
+  }
+  else {
+    *(undefined4 *)(param_2 + 0xbc0) = 1;
+    *(undefined4 *)(param_2 + 0xbd0) = 3;
+    *(undefined8 *)(param_2 + 0xbc8) = 0x300000003;
+    *(undefined8 *)(param_2 + 0xbd8) = 0x300000003;
+    *(undefined8 *)(param_2 + 0xbe0) = 0x800000003;
+    *(undefined1 *)(param_2 + 0x75a1) = param_7;
+  }
+  *(undefined1 *)(param_2 + 0xf691) = 1;
+  *(undefined1 *)(param_2 + 0xf68d) = 1;
+  *(undefined2 *)(param_2 + 0xf68b) = 0x101;
+  uVar6 = 0;
+  if (param_3 != 0) {
+    do {
+      piVar1 = (int *)(param_4 + uVar6 * 0x10);
+      pfVar5 = *(float **)(param_2 + 0x68);
+      *pfVar5 = (float)*piVar1;
+      pfVar5[1] = (float)piVar1[1];
+      pfVar5[2] = param_1;
+      pfVar5[3] = ((float)*piVar1 - *(float *)(param_2 + 0xeb0)) / *(float *)(param_2 + 0xeb8);
+      pfVar5[4] = ((float)piVar1[1] - *(float *)(param_2 + 0xeb4)) / *(float *)(param_2 + 0xebc);
+      pfVar5[5] = (float)piVar1[2];
+      pfVar5[6] = (float)piVar1[1];
+      pfVar5[7] = param_1;
+      pfVar5[8] = ((float)piVar1[2] - *(float *)(param_2 + 0xeb0)) / *(float *)(param_2 + 0xeb8);
+      pfVar5[9] = ((float)piVar1[1] - *(float *)(param_2 + 0xeb4)) / *(float *)(param_2 + 0xebc);
+      pfVar5[10] = (float)*piVar1;
+      pfVar5[0xb] = (float)piVar1[3];
+      pfVar5[0xc] = param_1;
+      pfVar5[0xd] = ((float)*piVar1 - *(float *)(param_2 + 0xeb0)) / *(float *)(param_2 + 0xeb8);
+      pfVar5[0xe] = ((float)piVar1[3] - *(float *)(param_2 + 0xeb4)) / *(float *)(param_2 + 0xebc);
+      pfVar5[0xf] = (float)piVar1[2];
+      pfVar5[0x10] = (float)piVar1[1];
+      pfVar5[0x11] = param_1;
+      pfVar5[0x12] = ((float)piVar1[2] - *(float *)(param_2 + 0xeb0)) / *(float *)(param_2 + 0xeb8);
+      pfVar5[0x13] = ((float)piVar1[1] - *(float *)(param_2 + 0xeb4)) / *(float *)(param_2 + 0xebc);
+      uVar2 = (int)uVar6 + 1;
+      uVar6 = (ulonglong)uVar2;
+      pfVar5[0x14] = (float)*piVar1;
+      pfVar5[0x15] = (float)piVar1[3];
+      pfVar5[0x16] = param_1;
+      pfVar5[0x17] = ((float)*piVar1 - *(float *)(param_2 + 0xeb0)) / *(float *)(param_2 + 0xeb8);
+      pfVar5[0x18] = ((float)piVar1[3] - *(float *)(param_2 + 0xeb4)) / *(float *)(param_2 + 0xebc);
+      pfVar5[0x19] = (float)piVar1[2];
+      pfVar5[0x1a] = (float)piVar1[3];
+      pfVar5[0x1b] = param_1;
+      pfVar5[0x1c] = ((float)piVar1[2] - *(float *)(param_2 + 0xeb0)) / *(float *)(param_2 + 0xeb8);
+      pfVar5[0x1d] = ((float)piVar1[3] - *(float *)(param_2 + 0xeb4)) / *(float *)(param_2 + 0xebc);
+      *(longlong *)(param_2 + 0x68) = *(longlong *)(param_2 + 0x68) + 0x78;
+    } while (uVar2 < param_3);
+  }
+  *(uint *)(param_2 + 0x74) = *(int *)(param_2 + 0x74) + param_3 * 6;
   return;
 }
 

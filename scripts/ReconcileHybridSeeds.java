@@ -62,5 +62,27 @@ public class ReconcileHybridSeeds extends GhidraScript {
    }
   }
   println("HYBRID POINTER RECOVERY created "+recovered+" candidate functions from documented data pointers");
+  Path codeSeeds=Paths.get(getScriptArgs()[0]).getParent().resolve(currentProgram.getName().replace(".mapped.bin", "")+".code_reference_seeds.tsv");
+  int codeRecovered=0;
+  if(Files.exists(codeSeeds)) {
+   Path codeEvidence=Paths.get(getScriptArgs()[0]).getParent().resolve(currentProgram.getName()+".code-reference-recoveries.tsv");
+   boolean prior=Files.exists(codeEvidence)&&Files.size(codeEvidence)>0;
+   try(PrintWriter w=new PrintWriter(Files.newBufferedWriter(codeEvidence,StandardCharsets.UTF_8,StandardOpenOption.CREATE,StandardOpenOption.APPEND))) {
+    if(!prior)w.println("entry\tbody_bytes\tevidence\tnote");
+    for(String line:Files.readAllLines(codeSeeds)) {
+     if(line.isBlank()||line.startsWith("#")||line.startsWith("address"))continue;
+     String[] p=line.split("\t");Address a=toAddr(Long.parseUnsignedLong(p[0].replaceFirst("^0[xX]",""),16));
+     if(!currentProgram.getMemory().getExecuteSet().contains(a)||a.getOffset()%4!=0||getFunctionContaining(a)!=null)continue;
+     if(getInstructionAt(a)==null) {if(getDataContaining(a)!=null||getInstructionContaining(a)!=null)continue; disassemble(a);}
+     if(getInstructionAt(a)==null)continue;
+     Function f=createFunction(a,p.length>1?p[1]:null);
+     if(f!=null) {
+      f.setComment("Recovered candidate function: its address is materialised by adrp+add in already-decoded code of this view (an indirect call or a callback), and no direct call reaches it. Exact referencing instructions are in inventory/hybrid_code_reference_evidence.json. Disassembly started at this address only. Entry/body/types are static-analysis inferences; instruction bytes unchanged.");
+      w.println(a+"\t"+f.getBody().getNumAddresses()+"\t"+codeSeeds+"\tUndecoded executable bytes whose address is computed by decoded code."); codeRecovered++;
+     }
+    }
+   }
+  }
+  println("HYBRID CODE REFERENCE RECOVERY created "+codeRecovered+" candidate functions from documented adrp+add references");
  }
 }

@@ -1,7 +1,7 @@
 /*
  * _grLfbReadRegion@28 at 180002718
  * bool __fastcall _grLfbReadRegion@28(int param_1, uint param_2, uint param_3, int param_4, int param_5)
- * Address ranges: 180002718-1800027e8
+ * Address ranges: 180002718-1800027ea
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -14,7 +14,7 @@ bool _grLfbReadRegion_28(int param_1,uint param_2,uint param_3,int param_4,int p
   
                     /* 0x2718  55  _grLfbReadRegion@28
                        0x2718  212  grLfbReadRegion */
-  puVar3 = FUN_180015084();
+  puVar3 = FUN_180014a10();
   cVar2 = '\0';
   if (puVar3[100] != '\0') {
     LOCK();

@@ -1,65 +1,69 @@
 /*
  * FUN_18005712c at 18005712c
- * undefined8 __fastcall FUN_18005712c(longlong param_1)
- * Address ranges: 18005712c-180057286
+ * undefined __fastcall FUN_18005712c(longlong param_1, ulonglong * param_2)
+ * Address ranges: 18005712c-1800571dd
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_18005712c(longlong param_1)
+void FUN_18005712c(longlong param_1,ulonglong *param_2)
 
 {
-  uint uVar1;
-  longlong *plVar2;
-  uint uVar3;
-  HANDLE hThread;
+  undefined8 *puVar1;
+  undefined8 *puVar2;
+  ulonglong uVar3;
   ulonglong uVar4;
-  ulonglong uVar5;
-  ulonglong *puVar6;
+  longlong lVar5;
+  undefined8 uVar6;
+  uint uVar7;
+  longlong lVar8;
+  uint uVar9;
+  longlong lVar10;
+  uint uVar11;
+  uint uVar12;
   
-  hThread = GetCurrentThread();
-  SetThreadPriority(hThread,1);
-  plVar2 = *(longlong **)(*(longlong *)(*(longlong *)(param_1 + 8) + 0x1540) + 0x18);
-  if (*(char *)(param_1 + 0xb8) == '\0') {
+  uVar12 = *(uint *)(param_1 + 0x10);
+  uVar11 = 0;
+  if (uVar12 != 0) {
+    uVar3 = *param_2;
     do {
-      EnterCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x80));
-      uVar5 = 0;
-      if (*(int *)(param_1 + 0x60) != 0) {
-        uVar4 = (**(code **)(**(longlong **)
-                               (*(longlong *)(*(longlong *)(param_1 + 8) + 0x1540) + 0x18) + 0x40))
-                          ();
-        uVar3 = *(uint *)(param_1 + 0x50);
-        while (uVar5 = 0, uVar3 != 0xffffffff) {
-          puVar6 = (ulonglong *)(*(longlong *)(param_1 + 0x40) + (ulonglong)uVar3 * 0x40);
-          uVar5 = 0;
-          if ((*puVar6 == 0) || (uVar5 = puVar6[2], uVar4 < uVar5)) break;
-          if ((*(char *)((longlong)puVar6 + 0x3d) == '\0') &&
-             (FUN_180057288((ulonglong)uVar3 * 0x40,(longlong *)puVar6),
-             *(char *)((longlong)puVar6 + 0x3c) != '\0')) {
-            FUN_180057e28(param_1 + 0x68,puVar6);
-          }
-          uVar1 = (uint)puVar6[7];
-          *puVar6 = 0;
-          if ((uVar1 != 0xffffffff) &&
-             (*(longlong *)(*(longlong *)(param_1 + 0x40) + (ulonglong)uVar1 * 0x40) != 0)) {
-            *(uint *)(param_1 + 0x50) = uVar1;
-            *(undefined4 *)(puVar6 + 7) =
-                 *(undefined4 *)
-                  (*(longlong *)(param_1 + 0x40) + 0x38 +
-                  (ulonglong)*(uint *)(param_1 + 0x54) * 0x40);
-            *(uint *)(*(longlong *)(param_1 + 0x40) + 0x38 +
-                     (ulonglong)*(uint *)(param_1 + 0x54) * 0x40) = uVar3;
-          }
-          *(int *)(param_1 + 0x60) = *(int *)(param_1 + 0x60) + -1;
-          uVar3 = uVar1;
-        }
+      uVar9 = uVar12 + uVar11 >> 1;
+      uVar4 = *(ulonglong *)(*(longlong *)(param_1 + 8) + (ulonglong)uVar9 * 0x38);
+      uVar7 = uVar9;
+      if (uVar4 <= uVar3) {
+        if (uVar3 <= uVar4) break;
+        uVar11 = uVar9 + 1;
+        uVar7 = uVar12;
+        uVar9 = uVar11;
       }
-      LeaveCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x80));
-      if (uVar5 != 0) {
-        (**(code **)(*plVar2 + 0x48))(plVar2,uVar5,*(undefined8 *)(param_1 + 0xb0));
+      uVar12 = uVar7;
+    } while (uVar12 != uVar11);
+    if ((uVar9 != *(uint *)(param_1 + 0x10)) &&
+       (*(ulonglong *)((ulonglong)uVar9 * 0x38 + *(longlong *)(param_1 + 8)) == uVar3)) {
+      while( true ) {
+        uVar11 = uVar9 + 1;
+        if (*(uint *)(param_1 + 0x10) <= uVar11) break;
+        lVar5 = *(longlong *)(param_1 + 8);
+        lVar10 = (ulonglong)uVar9 * 0x38;
+        lVar8 = (ulonglong)uVar11 * 0x38;
+        uVar6 = ((undefined8 *)(lVar8 + lVar5))[1];
+        *(undefined8 *)(lVar10 + lVar5) = *(undefined8 *)(lVar8 + lVar5);
+        ((undefined8 *)(lVar10 + lVar5))[1] = uVar6;
+        puVar1 = (undefined8 *)(lVar8 + 0x10 + lVar5);
+        uVar6 = puVar1[1];
+        puVar2 = (undefined8 *)(lVar10 + 0x10 + lVar5);
+        *puVar2 = *puVar1;
+        puVar2[1] = uVar6;
+        puVar1 = (undefined8 *)(lVar8 + 0x20 + lVar5);
+        uVar6 = puVar1[1];
+        puVar2 = (undefined8 *)(lVar10 + 0x20 + lVar5);
+        *puVar2 = *puVar1;
+        puVar2[1] = uVar6;
+        *(undefined8 *)(lVar10 + 0x30 + lVar5) = *(undefined8 *)(lVar8 + 0x30 + lVar5);
+        uVar9 = uVar11;
       }
-      WaitForSingleObject(*(HANDLE *)(param_1 + 0xb0),0xffffffff);
-    } while (*(char *)(param_1 + 0xb8) == '\0');
+      *(int *)(param_1 + 0x10) = *(int *)(param_1 + 0x10) + -1;
+    }
   }
-  return 0;
+  return;
 }
 

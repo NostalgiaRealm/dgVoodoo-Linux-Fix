@@ -8,10 +8,10 @@
 void __fastcall FUN_100014c6(undefined4 *param_1)
 
 {
-  *param_1 = &PTR_FUN_100af4e8;
-  param_1[0x1634] = &PTR_LAB_100af4e0;
-  FUN_10013385(param_1 + 0x1635);
-  FUN_100064a2(param_1);
+  *param_1 = &PTR_FUN_100b04e8;
+  param_1[0x1634] = &PTR_LAB_100b04e0;
+  FUN_10013401(param_1 + 0x1635);
+  FUN_10006479(param_1);
   return;
 }
 

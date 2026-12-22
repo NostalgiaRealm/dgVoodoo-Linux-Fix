@@ -1,16 +1,23 @@
 /*
  * FUN_10001710 at 10001710
- * undefined __fastcall FUN_10001710(undefined4 * param_1)
- * Address ranges: 10001710-10001721
+ * undefined __thiscall FUN_10001710(void * this, undefined4 * param_1)
+ * Address ranges: 10001710-1000173f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __fastcall FUN_10001710(undefined4 *param_1)
+void __thiscall FUN_10001710(void *this,undefined4 *param_1)
 
 {
-  param_1[0x1c] = &PTR_LAB_100d2570;
-  *param_1 = &PTR_FUN_100d2578;
-  FUN_10013cdc(param_1);
+  ushort uVar1;
+  int iVar2;
+  
+  *param_1 = *(undefined4 *)((int)this + -0x24);
+  param_1[1] = *(undefined4 *)((int)this + -0x20);
+  uVar1 = *(ushort *)((int)this + -0x40);
+  iVar2 = *(int *)((int)this + -0x14);
+  param_1[2] = 1;
+  param_1[3] = (uint)uVar1;
+  param_1[4] = *(undefined4 *)(&DAT_100d25a0 + iVar2 * 4);
   return;
 }
 

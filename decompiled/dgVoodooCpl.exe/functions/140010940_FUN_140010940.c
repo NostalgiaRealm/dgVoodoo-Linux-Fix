@@ -1,44 +1,27 @@
 /*
  * FUN_140010940 at 140010940
- * undefined8 __fastcall FUN_140010940(longlong param_1, undefined4 param_2)
- * Address ranges: 140010940-140010a42
+ * undefined8 __fastcall FUN_140010940(longlong param_1)
+ * Address ranges: 140010940-14001097d
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_140010940(longlong param_1,undefined4 param_2)
+undefined8 FUN_140010940(longlong param_1)
 
 {
   undefined1 uVar1;
-  undefined4 uVar2;
-  undefined8 uVar3;
+  undefined8 uVar2;
   
   if (*(char *)(param_1 + 0x20) == '\0') {
     uVar1 = (**(code **)(**(longlong **)(param_1 + 0x10) + 8))();
     *(undefined1 *)(param_1 + 0x21) = uVar1;
     *(undefined1 *)(param_1 + 0x20) = 1;
   }
-  uVar3 = 0;
   if (*(char *)(param_1 + 0x22) != '\0') {
-    (**(code **)(**(longlong **)(param_1 + 0x10) + 0x58))();
-    uVar2 = (**(code **)(**(longlong **)(param_1 + 0x10) + 0x60))
-                      (*(longlong **)(param_1 + 0x10),param_2);
-    uVar2 = (**(code **)(**(longlong **)(param_1 + 0x10) + 0x40))
-                      (*(longlong **)(param_1 + 0x10),uVar2);
-    switch(uVar2) {
-    case 1:
-      return 1;
-    case 2:
-      return 2;
-    case 3:
-      return 3;
-    case 4:
-      return 4;
-    case 5:
-      return 5;
-    case 6:
-      uVar3 = 6;
-    }
+                    /* WARNING: Could not recover jumptable at 0x000140010972. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    uVar2 = (**(code **)(**(longlong **)(param_1 + 0x10) + 0x58))();
+    return uVar2;
   }
-  return uVar3;
+  return 0;
 }
 

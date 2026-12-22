@@ -1,17 +1,22 @@
 /*
  * FUN_180025910 at 180025910
  * undefined FUN_180025910(void)
- * Address ranges: 180025910-180025947
+ * Address ranges: 180025910-18002596b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_180025910(undefined8 param_1,ulonglong param_2)
+void FUN_180025910(undefined8 *param_1)
 
 {
-  FUN_180030608();
-  if ((param_2 & 1) != 0) {
-    FUN_1801033d0(param_1,0x28);
+  *param_1 = &PTR_FUN_18022d028;
+  DAT_180246e48 = param_1;
+  if (DAT_180246e50 != 0) {
+    (*__imp_USER32_dll_DestroyCursor)();
+    DAT_180246e50 = 0;
   }
-  return param_1;
+  if (param_1[7] != 0) {
+    FUN_1800ffb38(param_1[7],0x10);
+  }
+  return;
 }
 

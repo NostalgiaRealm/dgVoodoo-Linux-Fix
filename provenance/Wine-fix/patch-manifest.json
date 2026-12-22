@@ -1,517 +1,589 @@
 {
-  "dgvoodoo_version": "2.87.6",
-  "upx": "upx 5.3.0",
+  "dgvoodoo_version": "2.87.8",
+  "upx": "upx 5.3.1",
   "patched_files": 22,
   "predicates": 23,
   "files": [
     {
       "path": "3Dfx/arm64/Glide.dll",
-      "source_sha256": "292d847fc8aab4d6f6a33aed341e5e01e60084e742b18bfa51d8518a2f04d293",
+      "source_sha256": "d0c228514f6df59b1152fd74187271277e54116c41321b96b5d36b43d44af20d",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "f96b19e237a853f7a62febaf86552ac3538091d24d43e0d491e577a2a95a7ee8",
+      "fixed_sha256": "6308ab91cfdcbbd65099b49016bdc095524d9e4c9b0bc42d875fe80d71441edb",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x5d6f4",
-          "file_offset": "0x5caf4",
+          "rva": "0x5ce4c",
+          "file_offset": "0x5c24c",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x5d700"
+          "signature_rva": "0x5ce58"
         }
       ]
     },
     {
       "path": "3Dfx/arm64/Glide2x.dll",
-      "source_sha256": "26120f0a36d66b0f4b2478d79d950d0f5ad0af876fc7fbdf79340d2516d0c42d",
+      "source_sha256": "d6df9b0d1cd23134064fea708247a0ed3e7df515dd584308aee3b493a4911372",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "6823b186c643e6eece13430df5ca2ebfb536e88775d4e739d714a9d5bb217c37",
+      "fixed_sha256": "c4dc8180dcebe4b3ff19e93bcd80684c07687d27f428cd38f3782991e1ba1429",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x5c884",
-          "file_offset": "0x5bc84",
+          "rva": "0x5c5cc",
+          "file_offset": "0x5b9cc",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x5c890"
+          "signature_rva": "0x5c5d8"
         }
       ]
     },
     {
       "path": "3Dfx/arm64/Glide3x.dll",
-      "source_sha256": "06dd1af8f539e23fba811b5daf0474cd25ae877ca4468edbe1c894e0b552a6a3",
+      "source_sha256": "8a71f1286530bfdaa14dcd93a5060080b214db69c76d017990b48c0206b7765b",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "05685d42601167a6fc4c46075c639ffdced6cda4a891611e07b4728b8d49ce49",
+      "fixed_sha256": "dd55b3dc2d7f98dbbd40d7e5930f2208eb11ba70383010fd78b1cbe8cef982df",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x60174",
-          "file_offset": "0x5f574",
+          "rva": "0x5f8e4",
+          "file_offset": "0x5ece4",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x60180"
+          "signature_rva": "0x5f8f0"
         }
       ]
     },
     {
       "path": "3Dfx/arm64_chpe_x86/Glide.dll",
-      "source_sha256": "d83ce0fdead8e27d91898dceb46d5d3f08b3d43984723d135c9fe21bc519e9c2",
+      "source_sha256": "6b2af971ade04d078e3fd824839399979033bb20691415259cbd160baa067d3f",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "ba10cde3771fe11fc97fcfef4140e2b3070ac8792f5b7908f2d81d5d823269d6",
+      "fixed_sha256": "30299edb0b2a1e9b30a8efaacf07713da7d2b1cfeab6adfc0c98e99b212f5ca5",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x76484",
-          "file_offset": "0x75884",
+          "rva": "0x7f844",
+          "file_offset": "0x7ec44",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x76490"
+          "signature_rva": "0x7f850"
         }
       ]
     },
     {
       "path": "3Dfx/arm64_chpe_x86/Glide2x.dll",
-      "source_sha256": "030f1b6eb71fb67ca2604567a03fef8c2234e80100b6ca9d827251ac6aa7e838",
+      "source_sha256": "087e319368727c055a1e4920e5ea68049592f81e50a7e9ea787cfb2ca9c0ab13",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "dc9240a654d411fffcb0256b6e2e80a97b05fd04aec374c2db541df9648b85c0",
+      "fixed_sha256": "c2e8ab771854b644dac2feb695ab4faa4157a4e13aef8ff99cf69a0b4472f993",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x76014",
-          "file_offset": "0x75414",
+          "rva": "0x7e704",
+          "file_offset": "0x7db04",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x76020"
+          "signature_rva": "0x7e710"
         }
       ]
     },
     {
       "path": "3Dfx/arm64_chpe_x86/Glide3x.dll",
-      "source_sha256": "7aef58d6dc9f0d3322e924ec3a241558f972d451ce8379b25c5ba2367dde6ca7",
+      "source_sha256": "80973c64d8904792e2caa637eb7000f28ad00e1b834f5b2cd568d15244f7bee7",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "67fb1ce81fe344687853c7154ffcea505b80262945f9a107bacd9d138024f2e1",
+      "fixed_sha256": "15fa6bd1fd9212d9535d04c16ef7e425dc60af658fe9b05995604b087d71064e",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x79cb4",
-          "file_offset": "0x790b4",
+          "rva": "0x83244",
+          "file_offset": "0x82644",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x79cc0"
+          "signature_rva": "0x83250"
         }
       ]
     },
     {
       "path": "3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
-      "source_sha256": "26376d0b01c542d0bd5cc4238bba5176eaebdd48b4c5adab5b0b06a823ed9458",
+      "source_sha256": "f51dd022fc0267c1bcd24227e9b56fd8d59bb6af975a051a14953c7203f97c5d",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "5a22dcb1a7882932f9f45173fba69dff954b44b2b91f824f804ebb4babb92927",
+      "fixed_sha256": "2822aaa7b485d5d88a1d077820702311cd3418596bad27098f65da1c9c57b6b7",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x7f344",
-          "file_offset": "0x7e744",
+          "rva": "0x889e4",
+          "file_offset": "0x87de4",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x7f350"
+          "signature_rva": "0x889f0"
         }
       ]
     },
     {
       "path": "3Dfx/x64/Glide.dll",
-      "source_sha256": "5cbd1148a7d5a750e3e9113b9022564f3d1275fd4d1b2e768000d18485d018b6",
+      "source_sha256": "0a2e80c57925e85445b5da2b120529d80ce34a406546cf2287302b5308928c9e",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "1a15354efd8fdce18140b71a273c60bbba40ae610c8b5bd3d4988aa5",
+        "rebuilt_header": "0d24080a7cba3b04af991899921e0f0021610300000000004915006c",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0xdef33ae2",
-        "c_len": "0x36339",
-        "recovered_u_len": "0xf2e90",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xf1e92",
+        "c_len": "0x36121",
+        "u_adler": "043bba7c",
+        "c_adler": "991899af",
+        "filter": "0x49",
+        "filter_cto": "0x15"
       },
-      "unpacked_sha256": "3af521421964bfd5692834902889878e303c2e3a67129dff0c0c69976b306736",
+      "unpacked_sha256": "5a6925bcce57daccbb3c6d9f431d80e0ca6597b7f1258b7016801c44bfb1b5d2",
       "status": "patched",
-      "fixed_sha256": "17a358479c205d69580b7b6ea2a9d4218bc5acec8c601f21e2365a8899ef0a43",
+      "fixed_sha256": "773f55b6a6ac8874636cc8acf0bd01c78fd2417d64a40a7f458156859a6929b8",
       "patches": [
         {
           "form": "x64 je mov al,dl -> je xor dl,dl",
-          "rva": "0x5a2b7",
-          "file_offset": "0x596b7",
+          "rva": "0x58dd7",
+          "file_offset": "0x581d7",
           "before": "740a",
           "after": "7408",
-          "signature_rva": "0x5a2b3"
+          "signature_rva": "0x58dd3"
         }
       ]
     },
     {
       "path": "3Dfx/x64/Glide2x.dll",
-      "source_sha256": "ea3ccb7f31edbd4e3e8e2473c230cc8972ab749538f9b55b4fa500fa313f0795",
+      "source_sha256": "c1482deb644c0b46833d668304dd41ecb26be86849562bea8da12e2dd29912f1",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "0ed0f70fe81cdfe88ca60e3b8ad74b8ea7d92eb4b7456fc7a25d6f10",
+        "rebuilt_header": "0d24080a7c670c95b755c82d921e0f00235f03000000000049230091",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0xa924610",
-        "c_len": "0x3618f",
-        "recovered_u_len": "0xf2e90",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xf1e92",
+        "c_len": "0x35f23",
+        "u_adler": "950c677c",
+        "c_adler": "2dc855b7",
+        "filter": "0x49",
+        "filter_cto": "0x23"
       },
-      "unpacked_sha256": "821a8cdd4e928dc2d9c87b6ca435b76b0f922173b47a1b05bfc4d73d168c3a86",
+      "unpacked_sha256": "10dfcaf2a9a97318daa43dcb7070fd00e4ec3d5d1209d7dd8f8d917e7e562ada",
       "status": "patched",
-      "fixed_sha256": "e3bf8dfd23499c6c3a3b3cb0546bdad96c5bb1f592aff031a08fdb1ee586842a",
+      "fixed_sha256": "a71f4698b9b8038cdf74d35ca7cce000df38ccb24e061a0417b4a28057876cec",
       "patches": [
         {
           "form": "x64 je mov al,dl -> je xor dl,dl",
-          "rva": "0x59e0f",
-          "file_offset": "0x5920f",
+          "rva": "0x58923",
+          "file_offset": "0x57d23",
           "before": "740a",
           "after": "7408",
-          "signature_rva": "0x59e0b"
+          "signature_rva": "0x5891f"
         }
       ]
     },
     {
       "path": "3Dfx/x64/Glide3x.dll",
-      "source_sha256": "3799096f28309893d3bd5124fdec52f7d8c85ec08aaecc8bbed2a34bdb7e88fe",
+      "source_sha256": "d7a3e1092aeb8c377dca88041d5338ed02d72b3916f9a3da342757dcabb54500",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "c9112b3d386afd543442548a68a57720bb42faca454434453e96d4af",
+        "rebuilt_header": "0d24080ad8c47ca8e87cc22fb35e0f00537a030000000000492300d7",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0x24981974",
-        "c_len": "0x37d8f",
-        "recovered_u_len": "0xf6eb1",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xf5eb3",
+        "c_len": "0x37a53",
+        "u_adler": "a87cc4d8",
+        "c_adler": "2fc27ce8",
+        "filter": "0x49",
+        "filter_cto": "0x23"
       },
-      "unpacked_sha256": "abb9de93d63dacce881d32d0122963c0383d94ea9ea348523e4795567c5efb64",
+      "unpacked_sha256": "22957aedc6ca006d3cdd74e95983827ba455862040edd097adf9192c6d00df0e",
       "status": "patched",
-      "fixed_sha256": "7a06367a5174c90e372bbfd51d1480f7a59ad4b853011e9b6385185ef4aca658",
+      "fixed_sha256": "bd7e5ee9d169d0175af3e6e6266796e4aea03ae8ed9cfd6afa11cb7974dcc848",
       "patches": [
         {
           "form": "x64 je mov al,dl -> je xor dl,dl",
-          "rva": "0x5c41b",
-          "file_offset": "0x5b81b",
+          "rva": "0x5ace3",
+          "file_offset": "0x5a0e3",
           "before": "740a",
           "after": "7408",
-          "signature_rva": "0x5c417"
+          "signature_rva": "0x5acdf"
         }
       ]
     },
     {
       "path": "3Dfx/x86/Glide.dll",
-      "source_sha256": "fef4ec7e871636d5eef7c3def8b73aa2d42660620c5ef649507ffd7df267d7b0",
+      "source_sha256": "f8ecbda3c174d8d569544f3e58e8ff9a12f3f48e77fe21514f9175cab6261058",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "d8f4071850471f66fec4220a0a4ad784f85bdde3181dea263b6ec886",
+        "rebuilt_header": "0d09080afaf583e671ab3e83d2e80d00a5fe0200000000002611002d",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0x7aa321c6",
-        "c_len": "0x2f57a",
-        "recovered_u_len": "0xdd88f",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xde8d2",
+        "c_len": "0x2fea5",
+        "u_adler": "e683f5fa",
+        "c_adler": "833eab71",
+        "filter": "0x26",
+        "filter_cto": "0x11"
       },
-      "unpacked_sha256": "460b70ca50ec40cff3d5014751e66e9b54a919946881b9f6c5814bb724834e7d",
+      "unpacked_sha256": "5fad3c980433fab50b99b48e9fd2b528dc1a0e2067fe297475fa92e87320b32d",
       "status": "patched",
-      "fixed_sha256": "60c6312ca944b7dd626829ec432ac97f1a9737dc630a277a1ae805ff8ffeffb1",
+      "fixed_sha256": "f85b48471bfdae752663959b00181b10ad4c3d4ae9243c431e8173c81d807f6f",
       "patches": [
         {
           "form": "x86 mov al,1 -> mov al,0",
-          "rva": "0x4cd3a",
-          "file_offset": "0x4c13a",
+          "rva": "0x4d3e2",
+          "file_offset": "0x4c7e2",
           "before": "b001",
           "after": "b000",
-          "signature_rva": "0x4cd29"
+          "signature_rva": "0x4d3d1"
         }
       ]
     },
     {
       "path": "3Dfx/x86/Glide2x.dll",
-      "source_sha256": "e629a3a1c82d7fa72fb3c264805c2bc1eb193430ed9483e91ab1db902307c637",
+      "source_sha256": "d34ad00b7290cf6fec8ee81a0fedd0ee761a223b922d0dbf973dd8f472dde9a6",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "f2387d2049e888efa4bef909184e7111bfb7d1f41d102fff8bf4de81",
+        "rebuilt_header": "0d09080a218d4d2e6205e41e97d80d0049fd020000000000261300d0",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0x57af5852",
-        "c_len": "0x2f3ea",
-        "recovered_u_len": "0xdd854",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xdd897",
+        "c_len": "0x2fd49",
+        "u_adler": "2e4d8d21",
+        "c_adler": "1ee40562",
+        "filter": "0x26",
+        "filter_cto": "0x13"
       },
-      "unpacked_sha256": "91bec68ccb837f6dec3ec6225b806f10ce2116e95561c0b4492d0657d4a556b1",
+      "unpacked_sha256": "d616afb12bb9777a6a3300461ba9f668e3a67b5be7b54cd22fb7b23dfe56f212",
       "status": "patched",
-      "fixed_sha256": "9704f6fbe40ff2a3756d876f320945ecaaf4626fb0004451c68d91213d1cafa1",
+      "fixed_sha256": "5f023fa0028c296243827cb305bbc6adcf81430704123be19980bafeb87359d1",
       "patches": [
         {
           "form": "x86 mov al,1 -> mov al,0",
-          "rva": "0x4c9aa",
-          "file_offset": "0x4bdaa",
+          "rva": "0x4d058",
+          "file_offset": "0x4c458",
           "before": "b001",
           "after": "b000",
-          "signature_rva": "0x4c999"
+          "signature_rva": "0x4d047"
         }
       ]
     },
     {
       "path": "3Dfx/x86/Glide3x.dll",
-      "source_sha256": "a7038f011f1788ad3828192ee4833221927e8bf9ea90c2329de8ffd9d629d343",
+      "source_sha256": "0062101f92b954acacad976efa7d302fcc908cd879ebae6aacfff83fd26b2970",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "8c257a300d7c9324d1e781dcba902350a92344d4509514eedce5d5a8",
+        "rebuilt_header": "0d09080ab807a6a2db9d2e143b290e00821803000000000026110048",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0x50342c9",
-        "c_len": "0x30f92",
-        "recovered_u_len": "0xe28ed",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xe293b",
+        "c_len": "0x31882",
+        "u_adler": "a2a607b8",
+        "c_adler": "142e9ddb",
+        "filter": "0x26",
+        "filter_cto": "0x11"
       },
-      "unpacked_sha256": "c82babca659178b5ab102758996bb206644cfa4590f607d8ae65f689ac98e4d3",
+      "unpacked_sha256": "9af1bc723a414114024fc20e4072aa2eeff92f5de68abb6be8bff7ea36a3b3c3",
       "status": "patched",
-      "fixed_sha256": "a7ddf5c04790c756e0e52ffec37ea16e3e7bdc4f1fd6b1902054e875dd8e3f2b",
+      "fixed_sha256": "86979c8768c4c07e8ba7cd4f1e726bea5268a9c5e793509fadf4381377863fa1",
       "patches": [
         {
           "form": "x86 mov al,1 -> mov al,0",
-          "rva": "0x4f4a2",
-          "file_offset": "0x4e8a2",
+          "rva": "0x4fc19",
+          "file_offset": "0x4f019",
           "before": "b001",
           "after": "b000",
-          "signature_rva": "0x4f491"
+          "signature_rva": "0x4fc08"
         }
       ]
     },
     {
       "path": "3Dfx/x86/Napalm/Glide3x.dll",
-      "source_sha256": "3e0373b4c36f6e33a656e55b945ad3f09257e4f2fbcec0b9847628fceadf7a7f",
+      "source_sha256": "3de4a41c9b058df1dc4d18692a19961e1e80546df3209ee5199db2c788878f01",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "32def87ad31b2f3c819fa1294833d731040979333895e79bdbea91eb",
+        "rebuilt_header": "0d09080a5110506e9484271ad2290f00e03703000000000026110014",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0xfda213d3",
-        "c_len": "0x32e31",
-        "recovered_u_len": "0xf2976",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xf29d2",
+        "c_len": "0x337e0",
+        "u_adler": "6e501051",
+        "c_adler": "1a278494",
+        "filter": "0x26",
+        "filter_cto": "0x11"
       },
-      "unpacked_sha256": "b7d5ef2c00bdb9b84aa5d7aafef15d2f4f41de4d7b4ca23d3179c57565ceac85",
+      "unpacked_sha256": "6f8c4d6ef584a5c1f35c10d76244f57e23cd64a3902ed652af054c22d588956d",
       "status": "patched",
-      "fixed_sha256": "239e79baf5bfc7d35be9da27a54a8c94c1a993d4f77182f64818754d8e82a216",
+      "fixed_sha256": "5f6b2582b2f1fccfd9d28578fd419ae4290a3142f5d11dcbe3f133e3859137ed",
       "patches": [
         {
           "form": "x86 mov al,1 -> mov al,0",
-          "rva": "0x528bb",
-          "file_offset": "0x51cbb",
+          "rva": "0x52f67",
+          "file_offset": "0x52367",
           "before": "b001",
           "after": "b000",
-          "signature_rva": "0x528aa"
+          "signature_rva": "0x52f56"
         }
       ]
     },
     {
       "path": "Cpl/arm64/dgVoodooCpl.exe",
-      "source_sha256": "caf4e77a78aa07b699d22863d590be87511adea70b20aa66bab2415e6bd6b17c",
+      "source_sha256": "5f834dcce40898aa02bf8848ae5db3900ccee5af3ecc1a802c82cff5033e1467",
       "packed": false,
       "status": "unchanged: no Wine-export predicate",
-      "fixed_sha256": "caf4e77a78aa07b699d22863d590be87511adea70b20aa66bab2415e6bd6b17c",
+      "fixed_sha256": "5f834dcce40898aa02bf8848ae5db3900ccee5af3ecc1a802c82cff5033e1467",
       "patches": []
     },
     {
       "path": "MS/arm64_chpe_x86/D3D8.dll",
-      "source_sha256": "853d53b7b74b06cbacd49d10c2e3c9c37df1beca512ca7248faaf0b6b1a66cac",
+      "source_sha256": "a99860a806666bd2bdfe50ae9ead684c32c1b3adc718ae3c502e22f331b87b46",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "f612148e33534d96fd0c66ab3abb31f00cdb5edd1a3531b12b8388888f340c96",
+      "fixed_sha256": "34f9d2974df6ef1a40804365a8fc5da507495fd2aa7065cd5ffcfc2effb4db48",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0xf0124",
-          "file_offset": "0xef524",
+          "rva": "0x10c5b4",
+          "file_offset": "0x10b9b4",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0xf0130"
+          "signature_rva": "0x10c5c0"
         }
       ]
     },
     {
       "path": "MS/arm64_chpe_x86/D3D9.dll",
-      "source_sha256": "91958dff76d52fa675b9be91e77d87cc05c199ae3cd9799ea0c044d96de4d6e7",
+      "source_sha256": "357cecb9589c3ced4af648025495cc7a86afd06b30bf782a69cc8ae0598a1452",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "beb65f54553d0df8277197496e0cbc561532125901460caf1cee7fdd20154dbd",
+      "fixed_sha256": "940fd61a5ca37fbb56c5ae3ee64be8e2f6f0c849dedf082b6bd2ec1ef0e73b68",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x123b64",
-          "file_offset": "0x122f64",
+          "rva": "0x144544",
+          "file_offset": "0x143944",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x123b70"
+          "signature_rva": "0x144550"
         }
       ]
     },
     {
       "path": "MS/arm64_chpe_x86/D3DImm.dll",
-      "source_sha256": "82d3cb473a4c54a5ead825294e03d75efbb62e9fa242163440bbb695f0dd7098",
+      "source_sha256": "fd4cf8cc0788c042d91ad01a64d3fba4b30de633a7566b29b577e45083d65d63",
       "packed": false,
       "status": "unchanged: no Wine-export predicate",
-      "fixed_sha256": "82d3cb473a4c54a5ead825294e03d75efbb62e9fa242163440bbb695f0dd7098",
+      "fixed_sha256": "fd4cf8cc0788c042d91ad01a64d3fba4b30de633a7566b29b577e45083d65d63",
       "patches": []
     },
     {
       "path": "MS/arm64_chpe_x86/DDraw.dll",
-      "source_sha256": "3a9c33911da835e551e3c2e56e0b0875adba60b2a24bd82375bf3e63512cf48c",
+      "source_sha256": "37e4d37e9e48dd4ac3c91e39517ee86a83a0cdcd5a9004c2b138ca0c46341b70",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "a6ff78de7ae83d94a5ce27eed4e911560ec764a3032fd4e98cab7641fc1ab571",
+      "fixed_sha256": "eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x719e4",
-          "file_offset": "0x70de4",
+          "rva": "0x7bf24",
+          "file_offset": "0x7b324",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x719f0"
+          "signature_rva": "0x7bf30"
         }
       ]
     },
     {
       "path": "MS/arm64x/D3D9.dll",
-      "source_sha256": "c0b25843a58cc0ca0b7cc5240c39dd0e6062fa77ee47719794a1c92b8247c671",
+      "source_sha256": "7965772ff63e3be145ccd7dab98e2b11f75ee75e89f795744590a75427521d23",
       "packed": false,
       "status": "patched",
-      "fixed_sha256": "c7b0543299758a326d6ab0a7ac60b7e8c2669bdc03e5a033ca6bace12d5ca48a",
+      "fixed_sha256": "3036c4e9a6008539052386920a09030f25b7fff879588046f3f20decc18e096e",
       "patches": [
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0xf6394",
-          "file_offset": "0xf5794",
+          "rva": "0xf1d5c",
+          "file_offset": "0xf115c",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0xf63a0"
+          "signature_rva": "0xf1d68"
         },
         {
           "form": "arm64 mov w0,#1 -> mov w0,#0",
-          "rva": "0x2152ec",
-          "file_offset": "0x2146ec",
+          "rva": "0x20d994",
+          "file_offset": "0x20cd94",
           "before": "20008052",
           "after": "00008052",
-          "signature_rva": "0x2152f8"
+          "signature_rva": "0x20d9a0"
         }
       ]
     },
     {
       "path": "MS/x64/D3D9.dll",
-      "source_sha256": "4eea9c105fb43aab91a381dec88a42fa9dc62c283a76e222c74e5ccf4e4c956a",
+      "source_sha256": "6ad141222a4c372e2a7e9add677253bbd5a1da276c1674af2056f9ad70b5cabc",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "71392439ca91163d41ee5ecaf74238ab5cbee73c860c3ce93f33b7a6",
+        "rebuilt_header": "0d24080a8edf2a137b451f3f37151d00bc6a08000000000049230027",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0xe3efca97",
-        "c_len": "0x87147",
-        "recovered_u_len": "0x1d4528",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0x1d1537",
+        "c_len": "0x86abc",
+        "u_adler": "132adf8e",
+        "c_adler": "3f1f457b",
+        "filter": "0x49",
+        "filter_cto": "0x23"
       },
-      "unpacked_sha256": "44eeec0bd2f22037b1cbdfcfd2ebd04b11f680e3ccc6094b24831f4f5b1256f3",
+      "unpacked_sha256": "80771323b1d3d5dd03b27df6921ac1b27b788cb403b2f34299c1ecf080e9b160",
       "status": "patched",
-      "fixed_sha256": "22d7c73829270abbf04cfd222a63f536eb15be3867766963bca02cdb3ff233e6",
+      "fixed_sha256": "eef688e909f1d2457ec7207ed005a7868f24153f0e7accf1a491011036467e8e",
       "patches": [
         {
           "form": "x64 je mov al,dl -> je xor dl,dl",
-          "rva": "0xeeb97",
-          "file_offset": "0xedf97",
+          "rva": "0xec7a3",
+          "file_offset": "0xebba3",
           "before": "740a",
           "after": "7408",
-          "signature_rva": "0xeeb93"
+          "signature_rva": "0xec79f"
         }
       ]
     },
     {
       "path": "MS/x86/D3D8.dll",
-      "source_sha256": "25a0ceeb85fcc4675c6f964442eecc14fedd504effd39c931a627249ad4685e2",
+      "source_sha256": "b146e52ab045ce870174ca888a14c3e40b43cf3c7f3c4321737066b63db5ff93",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "c7888cbd387dc74eb2be1e0fa02548b4784bb0709a78f8d19402a61b",
+        "rebuilt_header": "0d09080ac8d45912e878437bfb8a1700be30060000000000260c0032",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0x7acd2778",
-        "c_len": "0x62350",
-        "recovered_u_len": "0x176ac8",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0x178afb",
+        "c_len": "0x630be",
+        "u_adler": "1259d4c8",
+        "c_adler": "7b4378e8",
+        "filter": "0x26",
+        "filter_cto": "0xc"
       },
-      "unpacked_sha256": "f864c0914e9987936e3f059a0fe5ac8511b2de26d9ebd91e328ada2bf70a16b5",
+      "unpacked_sha256": "d4682947ef9ea28f95aed33b76b127ce791850778179730a719896fe9eed529a",
       "status": "patched",
-      "fixed_sha256": "2192b07edd5ad11e7e63a9139e4b11223b59b4cb9d77dd4eb803ac6f114357a8",
+      "fixed_sha256": "831cb34d5a1d2ea651c86f0070eb72b855cb880e7aa15fccfc480fa7dfeab96e",
       "patches": [
         {
           "form": "x86 mov al,1 -> mov al,0",
-          "rva": "0xa205f",
-          "file_offset": "0xa145f",
+          "rva": "0xa2bae",
+          "file_offset": "0xa1fae",
           "before": "b001",
           "after": "b000",
-          "signature_rva": "0xa204e"
+          "signature_rva": "0xa2b9d"
         }
       ]
     },
     {
       "path": "MS/x86/D3D9.dll",
-      "source_sha256": "060cb161eb7a0c608a520185f0b334db325ad71d69016bc26060c9d5b9651f7d",
+      "source_sha256": "3e536f76b998388d5bdfc977b7fb7182bd8b8fa788baf52931986e18ea8402a8",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "8def4af252a2f555754f65a55395e0b96bb4d41d08730e9e201e0f21",
+        "rebuilt_header": "0d09080ae31a0c2fcc03d91aa7e01900f2380700000000002626005d",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0xc14f41d1",
-        "c_len": "0x72c50",
-        "recovered_u_len": "0x19d06e",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0x19e0a7",
+        "c_len": "0x738f2",
+        "u_adler": "2f0c1ae3",
+        "c_adler": "1ad903cc",
+        "filter": "0x26",
+        "filter_cto": "0x26"
       },
-      "unpacked_sha256": "3d4c30c307729074dd97a9a253b4d9bcbe3ecec43f7f5b499f3a4e76a9127166",
+      "unpacked_sha256": "146379f3a71ed47e1a405792afc09cf67198d64da3615b12bef8dd126763377b",
       "status": "patched",
-      "fixed_sha256": "6982fac2c77e9b7d19f1b2e1e65821ea954a2730adf4f7075735669ecd1128f5",
+      "fixed_sha256": "6e24800b7834e05e729e781a551147fd9d1aca66155f786dc6c9f540d4403e35",
       "patches": [
         {
           "form": "x86 mov al,1 -> mov al,0",
-          "rva": "0xc4a18",
-          "file_offset": "0xc3e18",
+          "rva": "0xc52e1",
+          "file_offset": "0xc46e1",
           "before": "b001",
           "after": "b000",
-          "signature_rva": "0xc4a07"
+          "signature_rva": "0xc52d0"
         }
       ]
     },
     {
       "path": "MS/x86/D3DImm.dll",
-      "source_sha256": "85aa1d15d6880dbe927458f6a045a631264ba128528010b7296ec5c3a640e0ac",
+      "source_sha256": "930e9061f3a476b9a7b33ed80df44ae8a9a9a712d05a3e3e2f07a4b22e9c8b74",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "a30003db68475c0d35c95ba27da4cb650cbb2b1687278d66e1588465",
+        "rebuilt_header": "0d09080a04d17d8be98f95c8406c0c00671c03000000000026150071",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0x8f50dc23",
-        "c_len": "0x31917",
-        "recovered_u_len": "0xc6c20",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xc6c40",
+        "c_len": "0x31c67",
+        "u_adler": "8b7dd104",
+        "c_adler": "c8958fe9",
+        "filter": "0x26",
+        "filter_cto": "0x15"
       },
-      "unpacked_sha256": "08747c477392965a38a96e0a16bdd86b081b505278307c9f1da673a103fd72d3",
+      "unpacked_sha256": "707b9d9f57ab0afaad5166fcdaf78449e2e6981f628fd8659400602a4a942c44",
       "status": "unchanged: no Wine-export predicate",
-      "fixed_sha256": "85aa1d15d6880dbe927458f6a045a631264ba128528010b7296ec5c3a640e0ac",
+      "fixed_sha256": "930e9061f3a476b9a7b33ed80df44ae8a9a9a712d05a3e3e2f07a4b22e9c8b74",
       "patches": []
     },
     {
       "path": "MS/x86/DDraw.dll",
-      "source_sha256": "f68cd82bfb585c9b6676c6282b0fac713c9567eae624bc991c5bcfe5881c7bef",
+      "source_sha256": "3ca5e2ea7cbcb9565d9d6a4bb4030c83c06170052a9b4f3552274c5360024ab7",
       "packed": true,
       "upx": {
+        "header": "rebuilt",
+        "stored_header": "464ae360684aa42f30645c5daba09475baf26d080dc4132f50c3f9a8",
+        "rebuilt_header": "0d09080abcfc29814071712b5f550e00cebc030000000000260d0077",
+        "header_file_offset": "0x3e4",
         "method": 8,
-        "stored_u_len": "0xa31fdeac",
-        "c_len": "0x3b4c8",
-        "recovered_u_len": "0xe54f3",
-        "u_len_file_offset": "0x3f0"
+        "u_len": "0xe555f",
+        "c_len": "0x3bcce",
+        "u_adler": "8129fcbc",
+        "c_adler": "2b717140",
+        "filter": "0x26",
+        "filter_cto": "0xd"
       },
-      "unpacked_sha256": "02db76441d53bc23fd81a5d56c5f44695c8b144df0b7716db60ca54df05d6b91",
+      "unpacked_sha256": "41a2bdde3ec0e9c3f1347f1a0844f62225c175d9e35c8a6cdd4a0c99e6b8a2b6",
       "status": "patched",
-      "fixed_sha256": "7e7c4a8ece3f5e5067fc60f078c40bd0ad46839150f352e4741028d69e25f7d0",
+      "fixed_sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
       "patches": [
         {
           "form": "x86 mov al,1 -> mov al,0",
-          "rva": "0x4ac2b",
-          "file_offset": "0x4a02b",
+          "rva": "0x4ada6",
+          "file_offset": "0x4a1a6",
           "before": "b001",
           "after": "b000",
-          "signature_rva": "0x4ac1a"
+          "signature_rva": "0x4ad95"
         }
       ]
     },
     {
       "path": "dgVoodooCpl.exe",
-      "source_sha256": "db43fd68878de5a088897cc2dbabc4b2254cfc32bb29a3d2c2dc60e5512eb9a1",
+      "source_sha256": "43073aa81f42631ed876cd0d6be21e64e2af186aa3980b634240ad535cccfdd3",
       "packed": false,
       "status": "unchanged: no Wine-export predicate",
-      "fixed_sha256": "db43fd68878de5a088897cc2dbabc4b2254cfc32bb29a3d2c2dc60e5512eb9a1",
+      "fixed_sha256": "43073aa81f42631ed876cd0d6be21e64e2af186aa3980b634240ad535cccfdd3",
       "patches": []
     }
   ]

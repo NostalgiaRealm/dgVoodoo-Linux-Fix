@@ -17,8 +17,8 @@ void _grBufferSwap_4(int param_1)
   if (param_1 < 5) {
     iVar2 = param_1;
   }
-  puVar1 = FUN_180015084();
-  FUN_18001636c((longlong)puVar1,iVar2);
+  puVar1 = FUN_180014a10();
+  FUN_180015c14((longlong)puVar1,iVar2);
   return;
 }
 

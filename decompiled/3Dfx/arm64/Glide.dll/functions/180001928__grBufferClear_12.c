@@ -14,12 +14,12 @@ void _grBufferClear_12(uint param_1,undefined4 param_2,undefined4 param_3)
   
                     /* 0x1928  15  _grBufferClear@12
                        0x1928  176  grBufferClear */
-  lVar2 = FUN_180017858();
+  lVar2 = FUN_1800171a8();
   if (*(char *)(lVar2 + 100) != '\0') {
-    FUN_180061830((uint *)(lVar2 + 0x60));
-    uVar1 = FUN_1800201c0(*(longlong *)(lVar2 + 0x18),param_1);
+    FUN_1800611f0((uint *)(lVar2 + 0x60));
+    uVar1 = FUN_18001fbe0(*(longlong *)(lVar2 + 0x18),param_1);
     (**(code **)(*extraout_x10 + 0xb8))(extraout_x10,uVar1,param_2,param_3);
-    FUN_180061820((uint *)(lVar2 + 0x60));
+    FUN_1800611e0((uint *)(lVar2 + 0x60));
   }
   return;
 }

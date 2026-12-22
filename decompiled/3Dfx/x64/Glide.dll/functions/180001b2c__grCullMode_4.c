@@ -10,23 +10,21 @@ void _grCullMode_4(uint param_1)
 {
   longlong *plVar1;
   undefined *puVar2;
-  uint uVar3;
   
                     /* 0x1b2c  26  _grCullMode@4
                        0x1b2c  187  grCullMode */
-  puVar2 = FUN_1800153c4();
+  puVar2 = FUN_180014d60();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;
     UNLOCK();
     plVar1 = *(longlong **)(puVar2 + 0x18);
     if (param_1 != *(byte *)((longlong)plVar1 + 0x112)) {
-      uVar3 = 0;
-      if ((param_1 != 0) && (uVar3 = param_1, *(char *)((longlong)plVar1 + 0x12a) == '\x01')) {
-        uVar3 = (param_1 == 1) + 1;
+      if ((param_1 != 0) && (*(char *)((longlong)plVar1 + 0x12a) == '\x01')) {
+        param_1 = (param_1 == 1) + 1;
       }
-      (**(code **)(*plVar1 + 0x188))(plVar1,uVar3);
-      *(char *)(*(longlong *)(puVar2 + 0x18) + 0x112) = (char)uVar3;
+      (**(code **)(*plVar1 + 0x188))(plVar1,param_1);
+      *(char *)(*(longlong *)(puVar2 + 0x18) + 0x112) = (char)param_1;
     }
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + -1;

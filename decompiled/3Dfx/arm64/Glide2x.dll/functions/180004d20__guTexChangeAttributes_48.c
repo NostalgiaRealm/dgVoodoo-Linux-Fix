@@ -27,10 +27,10 @@ _guTexChangeAttributes_48
   
                     /* 0x4d20  128  _guTexChangeAttributes@48
                        0x4d20  285  guTexChangeAttributes */
-  lVar4 = FUN_180016928();
+  lVar4 = FUN_180016848();
   uVar6 = 0;
   if (*(char *)(lVar4 + 100) != '\0') {
-    FUN_1800609c0((uint *)(lVar4 + 0x60));
+    FUN_180060970((uint *)(lVar4 + 0x60));
     if (((*(longlong *)(lVar4 + 0xa0) != 0 && param_1 != 0xffffffff) &&
         (param_1 < *(uint *)(lVar4 + 0xa8))) &&
        (puVar5 = (undefined8 *)(*(longlong *)(lVar4 + 0xa0) + (ulonglong)param_1 * 0xd0),
@@ -86,8 +86,8 @@ _guTexChangeAttributes_48
         param_12 = (int)uStack_f8;
       }
       uStack_f8 = CONCAT44(param_11,param_12);
-      uVar2 = *(uint *)(&DAT_180063bd0 + (longlong)param_7 * 4);
-      uVar3 = uVar2 >> (ulonglong)((byte)(&DAT_180063bc4)[param_8] & 0x1f);
+      uVar2 = *(uint *)(&DAT_180063b28 + (longlong)param_7 * 4);
+      uVar3 = uVar2 >> (ulonglong)((byte)(&DAT_180063b1c)[param_8] & 0x1f);
       if (uVar3 == 0) {
         uVar3 = 1;
       }
@@ -126,7 +126,7 @@ _guTexChangeAttributes_48
         puVar5[0x18] = puVar5[0x18];
       }
     }
-    FUN_1800609b0((uint *)(lVar4 + 0x60));
+    FUN_180060960((uint *)(lVar4 + 0x60));
   }
   return uVar6;
 }

@@ -1,16 +1,25 @@
 /*
  * FUN_1800018b0 at 1800018b0
- * undefined __fastcall FUN_1800018b0(undefined8 * param_1)
- * Address ranges: 1800018b0-1800018d0
+ * undefined __fastcall FUN_1800018b0(longlong * param_1, int param_2)
+ * Address ranges: 1800018b0-18000190a
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1800018b0(undefined8 *param_1)
+void FUN_1800018b0(longlong *param_1,int param_2)
 
 {
-  param_1[0x22] = &PTR_LAB_180101b80;
-  *param_1 = &PTR_D3DPERF_GetStatus_1801020d8;
-  FUN_1800149ec(param_1 + 1);
+  longlong lVar1;
+  longlong lVar2;
+  undefined8 *puVar3;
+  
+  puVar3 = (undefined8 *)thunk_FUN_1800f9ccc((ulonglong)(uint)(param_2 + (int)param_1[2] * 2));
+  lVar1 = param_1[1];
+  lVar2 = *param_1;
+  FUN_1800fa6b0(puVar3,(undefined8 *)*param_1,(ulonglong)*(uint *)(param_1 + 2));
+  FUN_1800f9cf0((LPVOID)*param_1);
+  param_1[1] = (lVar1 - lVar2) + (longlong)puVar3;
+  *param_1 = (longlong)puVar3;
+  *(int *)(param_1 + 2) = param_2 + (int)param_1[2] * 2;
   return;
 }
 

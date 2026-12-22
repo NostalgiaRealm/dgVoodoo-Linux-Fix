@@ -1,0 +1,23 @@
+/*
+ * FUN_1000349d at 1000349d
+ * undefined __fastcall FUN_1000349d(int param_1)
+ * Address ranges: 1000349d-100034fa
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __fastcall FUN_1000349d(int param_1)
+
+{
+  if (DAT_1005a760 != (HANDLE)0x0) {
+    if (*(char *)(param_1 + 0x758) != '\0') {
+      PostThreadMessageW(*(DWORD *)(param_1 + 0x30c),0x12,0,0);
+      WaitForSingleObject(DAT_1005a760,0xffffffff);
+    }
+    CloseHandle(DAT_1005a760);
+    DAT_1005a760 = (HANDLE)0x0;
+    *(undefined4 *)(param_1 + 0x310) = 0;
+    DeleteCriticalSection((LPCRITICAL_SECTION)(param_1 + 0x318));
+  }
+  return;
+}
+

@@ -1,7 +1,7 @@
 {
   "path": "3Dfx/x86/Napalm/Glide3x.dll",
-  "source_sha256": "239e79baf5bfc7d35be9da27a54a8c94c1a993d4f77182f64818754d8e82a216",
-  "prepared_sha256": "239e79baf5bfc7d35be9da27a54a8c94c1a993d4f77182f64818754d8e82a216",
+  "source_sha256": "5f6b2582b2f1fccfd9d28578fd419ae4290a3142f5d11dcbe3f133e3859137ed",
+  "prepared_sha256": "5f6b2582b2f1fccfd9d28578fd419ae4290a3142f5d11dcbe3f133e3859137ed",
   "format": "PE32",
   "architecture": "x86",
   "machine": 332,
@@ -9,12 +9,12 @@
   "is_dll": true,
   "managed_cli": false,
   "image_base": 268435456,
-  "entry_point_rva": 350477,
-  "entry_point_va": 268785933,
+  "entry_point_rva": 352397,
+  "entry_point_va": 268787853,
   "size_of_image": 991232,
-  "pe_timestamp": 1793042374,
+  "pe_timestamp": 1797613350,
   "checksum_header": 0,
-  "checksum_calculated": 991930,
+  "checksum_calculated": 992530,
   "subsystem": 2,
   "characteristics": 8450,
   "dll_characteristics": 320,
@@ -24,30 +24,30 @@
       "name_hex": "2e74657874000000",
       "rva": 4096,
       "va": 268439552,
-      "virtual_size": 350304,
+      "virtual_size": 352178,
       "raw_offset": 1024,
-      "raw_size": 350720,
+      "raw_size": 352256,
       "characteristics": 1610612768,
       "readable": true,
       "writable": false,
       "executable": true,
-      "entropy": 6.476576,
-      "raw_sha256": "7a83fc2180970965cc3746c669a0e70f2c290c9d5ca357cbc9e29b0dc3a67be6"
+      "entropy": 6.498359,
+      "raw_sha256": "2ef21dd1068e312216fa9b8586263d5f43e58ae82966a7e184bcd51a07735b49"
     },
     {
       "name": ".rdata",
       "name_hex": "2e72646174610000",
       "rva": 356352,
       "va": 268791808,
-      "virtual_size": 26072,
-      "raw_offset": 351744,
+      "virtual_size": 26024,
+      "raw_offset": 353280,
       "raw_size": 26112,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 5.143485,
-      "raw_sha256": "4b930bf650cef2ec967635331fbd1709c75cc117b519abdd17edc1353555e965"
+      "entropy": 5.157539,
+      "raw_sha256": "a79ec6ac613a532a39968fdb7935120d788971f2f0ceb8a6dd7c36fd45dc2d40"
     },
     {
       "name": ".data",
@@ -55,44 +55,44 @@
       "rva": 385024,
       "va": 268820480,
       "virtual_size": 7132,
-      "raw_offset": 377856,
+      "raw_offset": 379392,
       "raw_size": 6656,
       "characteristics": 3221225536,
       "readable": true,
       "writable": true,
       "executable": false,
-      "entropy": 2.409976,
-      "raw_sha256": "ac73965268b8d5916eff2f11fd794bea63e1ce7fa3f7638f300882b201d68c74"
+      "entropy": 2.407572,
+      "raw_sha256": "95a4bf1e62c87bc5284ae5cbee84d73d482809d7bf14593fa6eb64b3871ab207"
     },
     {
       "name": ".rsrc",
       "name_hex": "2e72737263000000",
       "rva": 393216,
       "va": 268828672,
-      "virtual_size": 587648,
-      "raw_offset": 384512,
+      "virtual_size": 587728,
+      "raw_offset": 386048,
       "raw_size": 587776,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 3.210459,
-      "raw_sha256": "3e4b69bf1e6877dd7a10ee45be51de32483cd89cfda021e0537affa58e894895"
+      "entropy": 3.210844,
+      "raw_sha256": "f3e1c00afe54bd4fae5131f15741441b1606f09b721eda3a12a75f12aca6b452"
     },
     {
       "name": ".reloc",
       "name_hex": "2e72656c6f630000",
       "rva": 983040,
       "va": 269418496,
-      "virtual_size": 7232,
-      "raw_offset": 972288,
+      "virtual_size": 7396,
+      "raw_offset": 973824,
       "raw_size": 7680,
       "characteristics": 1107296320,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 6.410167,
-      "raw_sha256": "195675231b2291a0ec551a84f2b8c0100d9be5683d12ac035dd58ff78f2a7a48"
+      "entropy": 6.500079,
+      "raw_sha256": "f7bf34c632ab51a2edadb45102d2ee24d7899821d99c1622129ecebdbe0cc708"
     }
   ],
   "imports": [
@@ -1764,18 +1764,18 @@
   "data_directories": [
     {
       "name": "IMAGE_DIRECTORY_ENTRY_EXPORT",
-      "rva": 375072,
+      "rva": 375024,
       "size": 3844
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_IMPORT",
-      "rva": 379368,
+      "rva": 379320,
       "size": 120
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_RESOURCE",
       "rva": 393216,
-      "size": 587648
+      "size": 587728
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_EXCEPTION",
@@ -1790,11 +1790,11 @@
     {
       "name": "IMAGE_DIRECTORY_ENTRY_BASERELOC",
       "rva": 983040,
-      "size": 7232
+      "size": 7396
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_DEBUG",
-      "rva": 374960,
+      "rva": 374912,
       "size": 112
     },
     {

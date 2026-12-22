@@ -1,35 +1,52 @@
 /*
  * FUN_1000f5b1 at 1000f5b1
- * undefined4 __fastcall FUN_1000f5b1(int param_1)
- * Address ranges: 1000f5b1-1000f62f
+ * undefined __thiscall FUN_1000f5b1(void * this, uint * param_1)
+ * Address ranges: 1000f5b1-1000f654
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 __fastcall FUN_1000f5b1(int param_1)
+void __thiscall FUN_1000f5b1(void *this,uint *param_1)
 
 {
-  undefined8 *puVar1;
-  int iVar2;
-  undefined4 *puVar3;
-  undefined8 local_1c [3];
+  uint uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  undefined4 *puVar6;
+  undefined4 *puVar7;
+  uint local_8;
   
-  iVar2 = *(int *)(param_1 + 4);
-  puVar1 = FUN_100473fc(*(void **)(iVar2 + 0x29d8),local_1c,*(int *)(param_1 + 8),
-                        *(int *)(iVar2 + 0x29dc),iVar2,*(uint *)(iVar2 + 0xb4),
-                        *(uint *)(iVar2 + 0xb8));
-  puVar3 = (undefined4 *)(param_1 + 0x10);
-  for (iVar2 = 6; iVar2 != 0; iVar2 = iVar2 + -1) {
-    *puVar3 = *(undefined4 *)puVar1;
-    puVar1 = (undefined8 *)((int)puVar1 + 4);
-    puVar3 = puVar3 + 1;
-  }
-  *(undefined4 *)(param_1 + 0x30) = *(undefined4 *)(param_1 + 0x18);
-  *(undefined4 *)(param_1 + 0x34) = *(undefined4 *)(param_1 + 0x1c);
-  FUN_100530c1((int *)(param_1 + 0x48),0,0x68);
-  FUN_100530c1((int *)(param_1 + 0xb0),0,0x70);
-  *(undefined4 *)(param_1 + 0x38) = 0;
-  *(undefined4 *)(param_1 + 0x40) = *(undefined4 *)(param_1 + 0x18);
-  *(undefined4 *)(param_1 + 0x44) = *(undefined4 *)(param_1 + 0x1c);
-  return CONCAT31((int3)((uint)*(undefined4 *)(param_1 + 0x18) >> 8),1);
+  local_8 = 0;
+  do {
+    uVar5 = (*(int *)((int)this + 0x38) + 1 + local_8) % 7;
+    uVar1 = *(uint *)((int)this + uVar5 * 0x10 + 0x40);
+    iVar4 = *(int *)((int)this + uVar5 * 0x10 + 0x44);
+    if (uVar1 != 0 || iVar4 != 0) {
+      if (((iVar4 <= (int)param_1[1]) &&
+          (((iVar4 < (int)param_1[1] || (uVar1 <= *param_1)) &&
+           (*(int *)((int)this + 0xb4) <= iVar4)))) &&
+         ((*(int *)((int)this + 0xb4) < iVar4 || (*(uint *)((int)this + 0xb0) < uVar1)))) {
+        iVar4 = 6;
+        iVar3 = 0x60;
+        do {
+          puVar6 = (undefined4 *)((int)this + iVar3 + 0xa0);
+          puVar7 = (undefined4 *)((int)this + iVar3 + 0xb0);
+          iVar3 = iVar3 + -0x10;
+          *puVar7 = *puVar6;
+          puVar7[1] = puVar6[1];
+          puVar7[2] = puVar6[2];
+          puVar7[3] = puVar6[3];
+          iVar4 = iVar4 + -1;
+        } while (iVar4 != 0);
+        uVar2 = *(undefined4 *)((int)this + uVar5 * 0x10 + 0x40);
+        *(undefined4 *)((int)this + 0xb4) = *(undefined4 *)((int)this + uVar5 * 0x10 + 0x44);
+        *(undefined4 *)((int)this + 0xb0) = uVar2;
+        *(undefined4 *)((int)this + 0xb8) = *(undefined4 *)((int)this + uVar5 * 0x10 + 0x48);
+      }
+    }
+    local_8 = local_8 + 1;
+  } while (local_8 < 7);
+  return;
 }
 

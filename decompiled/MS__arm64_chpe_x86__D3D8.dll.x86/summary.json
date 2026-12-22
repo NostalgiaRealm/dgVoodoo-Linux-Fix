@@ -12,9 +12,9 @@
   "decompiled": 7,
   "assembly_fallback": 0,
   "retried": 0,
-  "strings": 998,
+  "strings": 1000,
   "instructions": 44,
-  "executable_bytes": 947,
-  "executable_bytes_without_instructions": 853,
+  "executable_bytes": 979,
+  "executable_bytes_without_instructions": 885,
   "instruction_bytes_outside_functions": 0
 }

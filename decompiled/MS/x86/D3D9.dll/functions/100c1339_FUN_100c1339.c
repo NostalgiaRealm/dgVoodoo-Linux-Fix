@@ -1,31 +1,20 @@
 /*
  * FUN_100c1339 at 100c1339
- * undefined4 __fastcall FUN_100c1339(uint param_1, uint param_2, byte param_3)
- * Address ranges: 100c1339-100c1369
+ * undefined __thiscall FUN_100c1339(void * this, int * param_1, int * param_2, int param_3)
+ * Address ranges: 100c1339-100c137d
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 __fastcall FUN_100c1339(uint param_1,uint param_2,byte param_3)
+void __thiscall FUN_100c1339(void *this,int *param_1,int *param_2,int param_3)
 
 {
-  uint in_EAX;
-  uint uVar1;
+  longlong lVar1;
   
-  if (param_1 != param_2) {
-    if (param_1 == 0) {
-      uVar1 = 0x3fcf;
-      if ((param_3 & 5) == 0) {
-        uVar1 = 0xcc0;
-      }
-      in_EAX = uVar1 & param_2;
-      if (in_EAX == param_2) {
-        param_2 = 0;
-      }
-      if (param_2 == 0) goto LAB_100c1366;
-    }
-    return CONCAT31((int3)(in_EAX >> 8),1);
-  }
-LAB_100c1366:
-  return in_EAX & 0xffffff00;
+  *param_1 = *(int *)((int)this + 0x28) * param_3 + param_2[1];
+  param_1[1] = *param_2;
+  lVar1 = (**(code **)(*(int *)*param_2 + 0x2c))((int *)*param_2);
+  *(longlong *)(param_1 + 4) = lVar1;
+  *(ulonglong *)(param_1 + 2) = lVar1 + (ulonglong)(uint)(*(int *)((int)this + 0x28) * param_3);
+  return;
 }
 

@@ -1,19 +1,25 @@
 /*
  * FUN_10021c80 at 10021c80
- * undefined __thiscall FUN_10021c80(void * this, int param_1, undefined4 param_2)
- * Address ranges: 10021c80-10021c98
+ * uint __thiscall FUN_10021c80(void * this, uint param_1, byte param_2)
+ * Address ranges: 10021c80-10021cb4
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_10021c80(void *this,int param_1,undefined4 param_2)
+uint __thiscall FUN_10021c80(void *this,uint param_1,byte param_2)
 
 {
-  undefined4 *puVar1;
+  uint uVar1;
+  uint uVar2;
   
-  puVar1 = FUN_100210d1(this,param_1);
-  if (puVar1 != (undefined4 *)0x0) {
-    puVar1[6] = param_2;
+  uVar1 = param_1 >> (param_2 & 0x1f);
+  uVar2 = 1;
+  if (uVar1 != 0) {
+    uVar2 = uVar1;
   }
-  return;
+  if ((&DAT_10062900)[*(int *)((int)this + 0x1c)] != '\0') {
+    uVar2 = (uVar2 - 1) + (uint)(byte)(&DAT_10062990)[*(int *)((int)this + 0x1c)] &
+            -(uint)(byte)(&DAT_10062990)[*(int *)((int)this + 0x1c)];
+  }
+  return uVar2;
 }
 

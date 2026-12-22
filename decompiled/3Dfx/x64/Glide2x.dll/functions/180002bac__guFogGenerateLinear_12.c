@@ -1,7 +1,7 @@
 /*
  * _guFogGenerateLinear@12 at 180002bac
  * undefined __fastcall _guFogGenerateLinear@12(longlong param_1, float param_2, float param_3)
- * Address ranges: 180002bac-180002c4f
+ * Address ranges: 180002bac-180002c51
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -21,16 +21,16 @@ void _guFogGenerateLinear_12(longlong param_1,float param_2,float param_3)
   uVar5 = 0;
   uVar6 = 0xff;
   do {
-    dVar7 = FUN_1800064e0(2.0,(double)((float)((int)uVar5 >> 2) + 3.0));
+    dVar7 = FUN_1800062c0(2.0,(double)((float)(int)(uVar5 >> 2) + 3.0));
+    uVar2 = (undefined1)uVar6;
     iVar1 = (int)((((float)(dVar7 / (double)(int)(8 - ((uint)uVar5 & 3))) - param_2) * 255.0) /
                  (param_3 - param_2));
     iVar3 = 0;
     if (-1 < iVar1) {
       iVar3 = iVar1;
     }
-    uVar2 = (undefined1)iVar3;
-    if ((int)uVar6 < iVar3) {
-      uVar2 = (undefined1)uVar6;
+    if (iVar3 <= (int)uVar6) {
+      uVar2 = (undefined1)iVar3;
     }
     *(undefined1 *)(param_1 + uVar5) = uVar2;
     uVar4 = (uint)uVar5 + 1;

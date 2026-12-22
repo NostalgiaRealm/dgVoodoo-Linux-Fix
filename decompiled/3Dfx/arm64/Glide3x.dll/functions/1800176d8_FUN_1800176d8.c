@@ -1,36 +1,33 @@
 /*
  * FUN_1800176d8 at 1800176d8
- * undefined8 __cdecl FUN_1800176d8(longlong param_1, uint param_2, int param_3, undefined4 param_4, LONG param_5, LONG param_6, LONG param_7, LONG param_8, byte param_9)
- * Address ranges: 1800176d8-1800177ab
+ * int __cdecl FUN_1800176d8(longlong param_1)
+ * Address ranges: 1800176d8-18001773f
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8
-FUN_1800176d8(longlong param_1,uint param_2,int param_3,undefined4 param_4,LONG param_5,LONG param_6
-             ,LONG param_7,LONG param_8,byte param_9)
+int FUN_1800176d8(longlong param_1)
 
 {
-  longlong lVar1;
+  uint uVar1;
   int iVar2;
-  longlong lVar3;
-  undefined8 uVar4;
+  uint uVar3;
+  int iVar4;
+  longlong lVar5;
+  LARGE_INTEGER local_20 [2];
   
-  lVar3 = (**(code **)(**(longlong **)(param_1 + 0x3300) + 0x58))
-                    (*(longlong **)(param_1 + 0x3300),param_3);
-  lVar1 = lVar3 + (ulonglong)param_2 * 4;
-  iVar2 = *(int *)(lVar1 + 0x74);
-  if (iVar2 == 0) {
-    uVar4 = 0;
-  }
-  else {
-    *(int *)(lVar1 + 0x74) = iVar2 + -1;
-    if ((*(int *)(lVar3 + 0x74) == 0) && (*(int *)(lVar3 + 0x78) == 0)) {
-      uVar4 = FUN_180016eb8(*(longlong **)(param_1 + 0x3300),param_3,param_4,param_5,param_6,param_7
-                            ,param_8,(uint)param_9);
-      *(byte *)(lVar3 + 0x9a) = *(byte *)(lVar3 + 0x9a) & 0xfc | (byte)uVar4;
+  lVar5 = *(longlong *)(param_1 + 0x3300);
+  QueryPerformanceCounter(local_20);
+  uVar3 = *(uint *)(lVar5 + 0x40);
+  iVar2 = 0;
+  iVar4 = 7;
+  do {
+    iVar4 = iVar4 + -1;
+    uVar1 = uVar3 % 7;
+    uVar3 = uVar3 + 1;
+    if (local_20[0].QuadPart <= *(longlong *)(lVar5 + 0x48 + (ulonglong)uVar1 * 0x10)) {
+      iVar2 = iVar2 + 1;
     }
-    uVar4 = 1;
-  }
-  return uVar4;
+  } while (iVar4 != 0);
+  return iVar2;
 }
 

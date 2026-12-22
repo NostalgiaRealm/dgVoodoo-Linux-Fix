@@ -1,21 +1,20 @@
 /*
  * FUN_1002ede0 at 1002ede0
- * int __fastcall FUN_1002ede0(int param_1)
- * Address ranges: 1002ede0-1002edf1
+ * undefined4 * __thiscall FUN_1002ede0(void * this, byte param_1)
+ * Address ranges: 1002ede0-1002ee17
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int __fastcall FUN_1002ede0(int param_1)
+undefined4 * __thiscall FUN_1002ede0(void *this,byte param_1)
 
 {
-  int iVar1;
-  uint3 uVar2;
-  
-  iVar1 = *(int *)(param_1 + 4);
-  uVar2 = (uint3)((uint)iVar1 >> 8);
-  if ((iVar1 != 0) && (iVar1 != -1)) {
-    return CONCAT31(uVar2,1);
+  *(undefined ***)this = &PTR_FUN_1005976c;
+  if ((*(HANDLE *)((int)this + 4) != (HANDLE)0x0) && (*(char *)((int)this + 8) != '\0')) {
+    CloseHandle(*(HANDLE *)((int)this + 4));
   }
-  return (uint)uVar2 << 8;
+  if ((param_1 & 1) != 0) {
+    FUN_100560e6(this);
+  }
+  return this;
 }
 

@@ -1,65 +1,45 @@
 /*
  * FUN_1000eda0 at 1000eda0
  * undefined FUN_1000eda0(void)
- * Address ranges: 1000eda0-1000ef13
+ * Address ranges: 1000eda0-1000eeb7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1000eda0(int *param_1,uint param_2,undefined8 param_3,undefined4 *param_4,
-                 undefined4 *param_5)
+undefined8 FUN_1000eda0(int param_1,int param_2)
 
 {
-  uint *puVar1;
-  uint *puVar2;
-  undefined8 *puVar3;
-  undefined8 *puVar4;
-  uint uVar5;
-  uint uVar6;
-  int iVar7;
-  uint uVar8;
-  undefined8 uVar9;
+  bool bVar1;
+  int iVar2;
   
-  puVar1 = (uint *)(param_1 + 3);
-  puVar2 = (uint *)(param_1 + 2);
-  uVar8 = *puVar1;
-  if (uVar8 == *puVar2) {
-    uVar6 = 0x10;
-    if (uVar8 != 0) {
-      uVar6 = uVar8 << 1;
-    }
-    iVar7 = FUN_100fece0(uVar6 * 0x10 + 3);
-    if (iVar7 != 0) {
-      uVar5 = iVar7 + 3U & 0xfffffffc;
-      uVar8 = 0;
-      if (*puVar2 != 0) {
-        do {
-          puVar3 = (undefined8 *)(param_1[1] + uVar8 * 0x10);
-          puVar4 = (undefined8 *)(uVar5 + uVar8 * 0x10);
-          uVar8 = uVar8 + 1;
-          uVar9 = *puVar3;
-          puVar4[1] = puVar3[1];
-          *puVar4 = uVar9;
-        } while (uVar8 < *puVar2);
-      }
-      FUN_100fed00(*param_1);
-      *param_1 = iVar7;
-      param_1[1] = uVar5;
-      *puVar1 = uVar6;
+  if (((*(uint *)(param_1 + 0xb0c) >> 2 & 1) == 0) && (*(int *)(DAT_1015d114 + 0x20) == 0)) {
+    bVar1 = false;
+    *(undefined4 *)(DAT_1015d114 + 0x1c) = 1;
+  }
+  else {
+    bVar1 = true;
+    iVar2 = (*(code *)PTR_FUN_10154124)(DAT_1015d114);
+    if (iVar2 == 0) {
+      FUN_10006d80(0);
+      bVar1 = true;
     }
   }
-  uVar8 = *puVar2;
-  if (*puVar1 != uVar8) {
-    param_1 = param_1 + 1;
-    for (; param_2 < uVar8; uVar8 = uVar8 - 1) {
-      puVar3 = (undefined8 *)(*param_1 + uVar8 * 0x10);
-      puVar3[1] = puVar3[-1];
-      *puVar3 = puVar3[-2];
+  if (*(char *)(param_1 + 0x220) == '\0') {
+    if (param_2 != *(int *)(param_1 + 0x58a0)) {
+      *(int *)(param_1 + 0x58a0) = param_2;
+      *(undefined4 *)(param_1 + 0x58a8) = 0xff;
     }
-    *puVar2 = *puVar2 + 1;
-    *(undefined4 *)(*param_1 + param_2 * 0x10 + 8) = *param_4;
-    *(undefined4 *)(*param_1 + param_2 * 0x10 + 0xc) = *param_5;
-    *(undefined8 *)(*param_1 + param_2 * 0x10) = param_3;
   }
-  return;
+  else {
+    iVar2 = *(int *)(*(int *)(param_1 + 0x210) + *(int *)(param_1 + 0x21c) * 4);
+    *(int *)(iVar2 + 0x9330) = param_2;
+    *(undefined1 *)(iVar2 + 0x93a3) = 1;
+  }
+  if (bVar1) {
+    (*(code *)PTR_FUN_101540c0)(DAT_1015d114);
+  }
+  else {
+    *(undefined4 *)(DAT_1015d114 + 0x1c) = 0;
+  }
+  return 0;
 }
 

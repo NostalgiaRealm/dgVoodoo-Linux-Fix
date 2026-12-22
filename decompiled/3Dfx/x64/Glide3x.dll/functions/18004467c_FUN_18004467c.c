@@ -1,0 +1,38 @@
+/*
+ * FUN_18004467c at 18004467c
+ * undefined4 __fastcall FUN_18004467c(longlong * param_1, ulonglong param_2, undefined8 param_3, uint param_4)
+ * Address ranges: 18004467c-18004470c
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+undefined4 FUN_18004467c(longlong *param_1,ulonglong param_2,undefined8 param_3,uint param_4)
+
+{
+  longlong lVar1;
+  longlong lVar2;
+  undefined4 uVar3;
+  ulonglong local_res10;
+  uint local_res20 [2];
+  uint local_18 [4];
+  
+  local_18[0] = 0;
+  local_res10 = param_2;
+  local_res20[0] = param_4;
+  EnterCriticalSection((LPCRITICAL_SECTION)(param_1 + 5));
+  lVar1 = FUN_180044918(param_1,&local_res10);
+  uVar3 = 0;
+  if (lVar1 != 0) {
+    lVar2 = FUN_1800449a4(lVar1 + 8,local_18);
+    if (lVar2 == 0) {
+      local_res20[0] = 0xffffffff;
+      lVar2 = FUN_1800449a4(lVar1 + 8,local_res20);
+      uVar3 = 0;
+      if (lVar2 == 0) goto LAB_1800446f2;
+    }
+    uVar3 = *(undefined4 *)(lVar2 + 0x14);
+  }
+LAB_1800446f2:
+  LeaveCriticalSection((LPCRITICAL_SECTION)(param_1 + 5));
+  return uVar3;
+}
+

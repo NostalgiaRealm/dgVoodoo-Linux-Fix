@@ -18,9 +18,9 @@ void grTexDownloadMipMapLevel
   int extraout_EDX;
   
                     /* 0x1e6d  76  _grTexDownloadMipMapLevel@32 */
-  this = FUN_1000508f();
-  uVar1 = FUN_1000419e(param_3,param_5);
-  FUN_10006c57(this,param_1,param_2,param_3,param_4,extraout_EDX,param_6,param_7,param_8,0,
+  this = FUN_100050b6();
+  uVar1 = FUN_100041c9(param_3,param_5);
+  FUN_10006c35(this,param_1,param_2,param_3,param_4,extraout_EDX,param_6,param_7,param_8,0,
                (uVar1 & 0xffff) - 1);
   return;
 }

@@ -1,6 +1,6 @@
 name	start	end	length	read	write	execute	initialized
 mapped_data_0	10000000	10000fff	4096	true	true	false	true
-arch_code_1	10001000	1008edef	581104	true	false	true	true
-mapped_data_2	1008edf0	1008ffff	4624	true	true	false	true
-arch_code_3	10090000	10090093	148	true	false	true	true
-mapped_data_4	10090094	10125fff	614252	true	true	false	true
+arch_code_1	10001000	1009882f	620592	true	false	true	true
+mapped_data_2	10098830	10099fff	6096	true	true	false	true
+arch_code_3	1009a000	1009a093	148	true	false	true	true
+mapped_data_4	1009a094	1012ffff	614252	true	true	false	true

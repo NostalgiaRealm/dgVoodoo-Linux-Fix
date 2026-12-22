@@ -14,8 +14,8 @@ void grSstWinClose(void)
   undefined *puVar1;
   
                     /* 0x1608  79  _grSstWinClose@0 */
-  puVar1 = FUN_100127a0();
-  FUN_1001331d(puVar1);
+  puVar1 = FUN_10012dc2();
+  FUN_10013904(puVar1);
   return;
 }
 

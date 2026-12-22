@@ -1,61 +1,41 @@
 /*
  * FUN_10071180 at 10071180
  * undefined FUN_10071180(void)
- * Address ranges: 10071180-1007127b
+ * Address ranges: 10071180-10071233
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 * FUN_10071180(int param_1,undefined8 *param_2,int param_3,undefined4 param_4)
+bool FUN_10071180(undefined8 param_1,int param_2)
 
 {
-  uint *puVar1;
-  uint *puVar2;
+  code *pcVar1;
+  undefined4 uVar2;
   int iVar3;
-  uint uVar4;
-  undefined8 uVar5;
-  int iVar6;
-  ulonglong uVar7;
+  int iVar4;
   code *extraout_w11;
-  undefined1 auVar8 [16];
-  undefined4 local_60 [2];
-  undefined4 local_58;
-  undefined4 uStack_54;
-  uint local_50;
-  uint uStack_4c;
+  code *extraout_w11_00;
+  int local_20;
+  int local_1c [3];
   
-  local_60[0] = 0;
-  iVar3 = *(int *)(param_1 + 8);
-  puVar1 = (uint *)(param_2 + 1);
-  *param_2 = 0;
-  puVar2 = (uint *)(param_2 + 2);
-  puVar1[0] = 0;
-  puVar1[1] = 0;
-  puVar2[0] = 0;
-  puVar2[1] = 0;
-  auVar8 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)
-                     (*(undefined4 *)(iVar3 + param_3 * 0x28 + 0x18),param_4);
-  iVar6 = (*extraout_w11)(auVar8._0_8_ & 0xffffffff,auVar8._8_8_,local_60);
-  if (iVar6 < 0) {
-    local_60[0] = 0;
-  }
-  uVar7 = FUN_10069e98(iVar3,local_60[0],&local_58);
-  if ((uVar7 & 1) != 0) {
-    *(undefined4 *)param_2 = local_58;
-    *(undefined4 *)((int)param_2 + 4) = uStack_54;
-    *puVar1 = local_50;
-    *(uint *)((int)param_2 + 0xc) = uStack_4c;
-    if (uStack_4c == 0) {
-                    /* WARNING: Does not return */
-      uVar5 = SoftwareBreakpoint(0xf004,0x10071250);
-      (*(code *)uVar5)();
+  pcVar1 = __hybrid_WowA64DispatchIndirectCallCfgFunctionPointer;
+  local_20 = 0;
+  iVar4 = 0;
+  if (*(int *)(param_2 + 4) != 0) {
+    if (*(int *)(param_2 + 0x34) == 3) {
+      iVar4 = 1;
     }
-    uVar4 = 0;
-    if (uStack_4c != 0) {
-      uVar4 = local_50 / uStack_4c;
+    else {
+      local_1c[0] = 0;
+      uVar2 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+      iVar3 = (*extraout_w11)(uVar2,&local_20,local_1c);
+      iVar4 = local_20;
+      if ((-1 < iVar3) && (local_1c[0] != 0)) {
+        uVar2 = (*pcVar1)();
+        (*extraout_w11_00)(uVar2);
+        iVar4 = local_20;
+      }
     }
-    *puVar2 = uVar4;
-    *(undefined4 *)((int)param_2 + 0x14) = 0x20;
   }
-  return param_2;
+  return iVar4 == 1;
 }
 

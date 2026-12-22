@@ -1,6 +1,6 @@
-10122000	range_start_10122000
-10122370	FUN_10122370
-10125000	DebugSetMute
-10125010	Direct3DCreate8
-10125020	ValidatePixelShader
-10125030	ValidateVertexShader
+10141000	range_start_10141000
+10141390	FUN_10141390
+10144000	DebugSetMute
+10144010	Direct3DCreate8
+10144020	ValidatePixelShader
+10144030	ValidateVertexShader

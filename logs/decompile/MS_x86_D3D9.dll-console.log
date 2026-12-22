@@ -2,15 +2,15 @@ openjdk version "25.0.5.1" 2026-11-17
 OpenJDK Runtime Environment (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2)
 OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2, mixed mode)
 INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
-INFO  Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/logs/decompile/MS_x86_D3D9.dll-ghidra.log (LoggingInitialization)  
+INFO  Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS_x86_D3D9.dll-ghidra.log (LoggingInitialization)  
 INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
 INFO  Searching for classes... (ClassSearcher)  
-INFO  Class search complete (1839 ms) (ClassSearcher)  
+INFO  Class search complete (834 ms) (ClassSearcher)  
 INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
 INFO  Initializing Random Number Generator... (SecureRandomFactory)  
 INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
 INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
-INFO  Headless startup complete (4275 ms) (AnalyzeHeadless)  
+INFO  Headless startup complete (1784 ms) (AnalyzeHeadless)  
 INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
@@ -24,6 +24,7 @@ INFO  HEADLESS Script Paths:
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
@@ -37,20 +38,19 @@ INFO  HEADLESS Script Paths:
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
-    /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS_x86_D3D9.dll/analysis (HeadlessAnalyzer)  
-INFO  Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS_x86_D3D9.dll/analysis (HeadlessProject)  
+INFO  Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D9.dll/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D9.dll/analysis (DefaultProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
-INFO       project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/analysis-projects/MS_x86_D3D9.dll/analysis (HeadlessAnalyzer)  
-INFO  IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D9.dll/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
 INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
 INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
 INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/MS/x86/D3D9.dll?MD5=ee11563317eb619c5b47eb32d915b1ce...
+Loading file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D9.dll?MD5=7fa6ccf313b941225b94912f5cc97b86...
 ------------------------------------------------
 
 Searching 7 paths for library GDI32.DLL...
@@ -88,62 +88,59 @@ Linking the External Programs of 'D3D9.dll' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
-INFO  /D3D9.dll: file deleted (rick) (LocalFileSystem)  
-INFO  Deleted local file D3D9.dll (GhidraFileData)  
-WARN  REPORT: Removed conflicting program file from project: /D3D9.dll (HeadlessAnalyzer)  
-INFO  ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
 WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
 WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
 INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
 INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
 INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
-    ASCII Strings                              0.296 secs
-    Apply Data Archives                        0.417 secs
+    ASCII Strings                              0.345 secs
+    Apply Data Archives                        0.434 secs
     Call Convention ID                         0.012 secs
-    Call-Fixup Installer                       0.077 secs
-    Create Address Tables                      0.104 secs
-    Create Address Tables - One Time           0.092 secs
-    Create Function                            1.590 secs
-    Data Reference                             0.197 secs
-    Decompiler Parameter ID                   10.111 secs
-    Decompiler Switch Analysis                12.880 secs
-    Demangler Microsoft                        0.030 secs
-    Disassemble                                6.997 secs
-    Disassemble Entry Points                   1.498 secs
-    Disassemble Entry Points - One Time        0.008 secs
-    Embedded Media                             0.023 secs
+    Call-Fixup Installer                       0.072 secs
+    Create Address Tables                      0.232 secs
+    Create Address Tables - One Time           0.095 secs
+    Create Function                            0.692 secs
+    Data Reference                             0.123 secs
+    Decompiler Parameter ID                    9.022 secs
+    Decompiler Switch Analysis                 7.475 secs
+    Demangler Microsoft                        0.042 secs
+    Disassemble                                2.602 secs
+    Disassemble Entry Points                   0.550 secs
+    Disassemble Entry Points - One Time        0.002 secs
+    Embedded Media                             0.027 secs
     External Entry References                  0.000 secs
-    Function ID                                2.663 secs
-    Function Start Pre Search                  0.073 secs
-    Function Start Search                      0.190 secs
-    Function Start Search After Code           0.036 secs
-    Function Start Search After Data           0.050 secs
-    Non-Returning Functions - Discovered       0.649 secs
-    Non-Returning Functions - Known            0.004 secs
-    PDB Universal                              0.003 secs
-    Reference                                  0.614 secs
-    Scalar Operand References                  2.997 secs
-    Shared Return Calls                        0.546 secs
-    Stack                                      5.498 secs
-    Subroutine References                      0.360 secs
-    Subroutine References - One Time           0.017 secs
-    Windows x86 PE Exception Handling          0.008 secs
-    Windows x86 PE RTTI Analyzer               0.026 secs
-    Windows x86 Thread Environment Block (TEB) Analyzer     0.036 secs
-    WindowsResourceReference                   0.538 secs
-    X86 Function Callee Purge                  1.165 secs
-    x86 Constant Reference Analyzer            7.106 secs
+    Function ID                                1.240 secs
+    Function Start Pre Search                  0.021 secs
+    Function Start Search                      0.096 secs
+    Function Start Search After Code           0.067 secs
+    Function Start Search After Data           0.088 secs
+    Non-Returning Functions - Discovered       0.291 secs
+    Non-Returning Functions - Known            0.002 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.225 secs
+    Scalar Operand References                  1.462 secs
+    Shared Return Calls                        0.242 secs
+    Stack                                      6.460 secs
+    Subroutine References                      0.151 secs
+    Subroutine References - One Time           0.009 secs
+    Windows x86 PE Exception Handling          0.006 secs
+    Windows x86 PE RTTI Analyzer               0.008 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.013 secs
+    WindowsResourceReference                   0.465 secs
+    X86 Function Callee Purge                  0.382 secs
+    x86 Constant Reference Analyzer            3.899 secs
 -----------------------------------------------------
-     Total Time   56 secs
+     Total Time   36 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
-INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: RecoverFunctions.java  (HeadlessAnalyzer)  
-INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/RecoverFunctions.java (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RecoverFunctions.java (HeadlessAnalyzer)  
 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions (GhidraScript)  
-INFO  REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS/x86/D3D9.dll'  (HeadlessAnalyzer)  
-INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/scripts/ExportAll.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ExportAll.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS/x86/D3D9.dll'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ExportAll.java (HeadlessAnalyzer)  
 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0 (GhidraScript)  
 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0 (GhidraScript)  
 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0 (GhidraScript)  
@@ -174,9 +171,9 @@ INFO  ExportAll.java> Exported 2700 functions; decompiled=2700, fallback=0 (Ghid
 INFO  ExportAll.java> Exported 2800 functions; decompiled=2800, fallback=0 (GhidraScript)  
 INFO  ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0 (GhidraScript)  
 INFO  ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0 (GhidraScript)  
-INFO  ExportAll.java> EXPORT COMPLETE: functions=3061 decompiled=3061 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/decompiled/MS/x86/D3D9.dll (GhidraScript)  
-INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
-INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_6_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
+INFO  ExportAll.java> EXPORT COMPLETE: functions=3064 decompiled=3064 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS/x86/D3D9.dll (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D9.dll (HeadlessAnalyzer)  
 INFO  /D3D9.dll: file created (rick) (LocalFileSystem)  
 INFO  REPORT: Save succeeded for: /D3D9.dll (analysis:/D3D9.dll) (HeadlessAnalyzer)  
 INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

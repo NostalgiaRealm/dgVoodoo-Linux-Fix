@@ -1,7 +1,7 @@
 /*
  * FUN_10007865 at 10007865
  * undefined __thiscall FUN_10007865(void * this, int * param_1, int param_2)
- * Address ranges: 10007865-1000794f
+ * Address ranges: 10007865-10007951
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 

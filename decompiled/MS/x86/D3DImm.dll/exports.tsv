@@ -1,4 +1,4 @@
 address	name
-1003c74a	GetD3DInterface
-1003c744	GetD3DVersion
-1005c96e	entry
+1003c86a	GetD3DInterface
+1003c864	GetD3DVersion
+1005cbde	entry

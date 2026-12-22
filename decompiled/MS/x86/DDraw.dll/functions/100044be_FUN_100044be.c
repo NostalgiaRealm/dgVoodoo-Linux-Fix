@@ -1,33 +1,27 @@
 /*
  * FUN_100044be at 100044be
- * undefined __stdcall FUN_100044be(void)
- * Address ranges: 100044be-10004510
+ * undefined __thiscall FUN_100044be(void * this, char param_1)
+ * Address ranges: 100044be-100044f9
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_100044be(void)
+void __thiscall FUN_100044be(void *this,char param_1)
 
 {
-  int iVar1;
-  WNDCLASSA local_2c;
+  char cVar1;
+  HWND hWnd;
   
-  iVar1 = DAT_1006c228 + 1;
-  if (DAT_1006c228 == 0) {
-    local_2c.hInstance = DAT_1006c250;
-    local_2c.style = 0x20;
-    local_2c.lpfnWndProc = FUN_1000406a;
-    local_2c.cbClsExtra = DAT_1006c228;
-    local_2c.cbWndExtra = DAT_1006c228;
-    local_2c.hIcon = (HICON)0x0;
-    local_2c.hCursor = (HCURSOR)0x0;
-    local_2c.hbrBackground = (HBRUSH)0x0;
-    local_2c.lpszMenuName = (LPCSTR)0x0;
-    local_2c.lpszClassName = "DGDEVICEWINDOW";
-    DAT_1006c228 = DAT_1006c228 + 1;
-    DAT_1006c220 = RegisterClassA(&local_2c);
-    iVar1 = DAT_1006c228;
+  if (param_1 == '\0') {
+    cVar1 = FUN_10004150(this);
   }
-  DAT_1006c228 = iVar1;
+  else {
+    cVar1 = '\0';
+  }
+  FUN_100042d7(this,'\x01',cVar1);
+  hWnd = (HWND)(**(code **)(*(int *)this + 0x14))();
+  if (hWnd != (HWND)0x0) {
+    PostMessageW(hWnd,0x20,0,0);
+  }
   return;
 }
 

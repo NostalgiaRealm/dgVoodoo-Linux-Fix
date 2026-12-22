@@ -1,13 +1,13 @@
 /* Ghidra-generated C-like pseudocode for inspection. Not original source and not a buildable reconstruction. */
 /*
- * range_start_10122000 at 10122000
- * undefined range_start_10122000(void)
- * Address ranges: 10122000-1012201b
+ * range_start_10141000 at 10141000
+ * undefined range_start_10141000(void)
+ * Address ranges: 10141000-1014101b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-undefined4 * __fastcall range_start_10122000(undefined4 *param_1)
+undefined4 * __fastcall range_start_10141000(undefined4 *param_1)
 
 {
   *param_1 = MXCSR;
@@ -17,14 +17,14 @@ undefined4 * __fastcall range_start_10122000(undefined4 *param_1)
 
 
 /*
- * FUN_1012201c at 1012201c
- * undefined FUN_1012201c(void)
- * Address ranges: 1012201c-1012202a
+ * FUN_1014101c at 1014101c
+ * undefined FUN_1014101c(void)
+ * Address ranges: 1014101c-1014102a
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void __fastcall FUN_1012201c(undefined4 *param_1)
+void __fastcall FUN_1014101c(undefined4 *param_1)
 
 {
   MXCSR = *param_1;
@@ -33,14 +33,14 @@ void __fastcall FUN_1012201c(undefined4 *param_1)
 
 
 /*
- * FUN_10122370 at 10122370
- * undefined FUN_10122370(void)
- * Address ranges: 10122370-10122372
+ * FUN_10141390 at 10141390
+ * undefined FUN_10141390(void)
+ * Address ranges: 10141390-10141392
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
 
-void FUN_10122370(void)
+void FUN_10141390(void)
 
 {
   return;
@@ -48,9 +48,9 @@ void FUN_10122370(void)
 
 
 /*
- * DebugSetMute at 10125000
+ * DebugSetMute at 10144000
  * undefined DebugSetMute(void)
- * Address ranges: 10125000-1012500b
+ * Address ranges: 10144000-1014400b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -58,15 +58,15 @@ void FUN_10122370(void)
 void DebugSetMute(void)
 
 {
-  func_0x100b03f0();
+  func_0x100c2890();
   return;
 }
 
 
 /*
- * Direct3DCreate8 at 10125010
+ * Direct3DCreate8 at 10144010
  * undefined Direct3DCreate8(void)
- * Address ranges: 10125010-1012501b
+ * Address ranges: 10144010-1014401b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -74,15 +74,15 @@ void DebugSetMute(void)
 void Direct3DCreate8(void)
 
 {
-  func_0x100afc30();
+  func_0x100c20f0();
   return;
 }
 
 
 /*
- * ValidatePixelShader at 10125020
+ * ValidatePixelShader at 10144020
  * undefined ValidatePixelShader(void)
- * Address ranges: 10125020-1012502b
+ * Address ranges: 10144020-1014402b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -90,15 +90,15 @@ void Direct3DCreate8(void)
 void ValidatePixelShader(void)
 
 {
-  func_0x100b0460();
+  func_0x100c2900();
   return;
 }
 
 
 /*
- * ValidateVertexShader at 10125030
+ * ValidateVertexShader at 10144030
  * undefined ValidateVertexShader(void)
- * Address ranges: 10125030-1012503b
+ * Address ranges: 10144030-1014403b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -106,7 +106,7 @@ void ValidatePixelShader(void)
 void ValidateVertexShader(void)
 
 {
-  func_0x100b0570();
+  func_0x100c2a10();
   return;
 }
 

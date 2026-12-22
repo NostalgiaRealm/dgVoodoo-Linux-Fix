@@ -131,9 +131,12 @@ def audit(root):
                 expected_bytes = bytes.fromhex(switch['table_bytes_hex'])
                 if image[table - base:table - base + len(expected_bytes)] != expected_bytes or switch['source_sha256'] != detail['source_sha256']:
                     problems.append(f'compact_switch_table_evidence_mismatch:{table:x}')
-                for entry, value in zip(switch['entries'], expected_bytes):
-                    signed_value = value if value < 128 else value - 256
-                    target = table + 4 * signed_value
+                width = switch.get('entry_bytes', 1); origin = int(switch.get('base_va', switch['table_va']), 16)
+                if len(expected_bytes) != width * len(switch['entries']):
+                    problems.append(f'compact_switch_table_length_mismatch:{table:x}')
+                for index, entry in enumerate(switch['entries']):
+                    signed_value = int.from_bytes(expected_bytes[width*index:width*index+width], 'little', signed=True)
+                    target = origin + 4 * signed_value
                     if target != int(entry['target_va'], 16) or target not in instructions:
                         problems.append(f'compact_switch_target_mismatch:{target:x}')
         boundary_path = metadata_path.parent / (input_path.name + '.boundary-overrides.tsv')

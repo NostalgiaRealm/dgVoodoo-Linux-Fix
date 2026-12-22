@@ -1,67 +1,149 @@
 /*
  * FUN_1003fa67 at 1003fa67
- * undefined __fastcall FUN_1003fa67(undefined4 * param_1)
- * Address ranges: 1003fa67-1003fbc4
+ * undefined4 __thiscall FUN_1003fa67(void * this, int param_1, int param_2, undefined4 param_3, int param_4, undefined4 * param_5)
+ * Address ranges: 1003fa67-1003fdad
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __fastcall FUN_1003fa67(undefined4 *param_1)
+uint __thiscall
+FUN_1003fa67(void *this,int param_1,int param_2,undefined4 param_3,int param_4,undefined4 *param_5)
 
 {
-  int iVar1;
-  undefined4 *puVar2;
+  int *piVar1;
+  bool bVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 extraout_ECX;
+  undefined4 extraout_ECX_00;
+  undefined4 extraout_ECX_01;
+  undefined4 extraout_ECX_02;
+  undefined4 uVar5;
+  undefined4 extraout_ECX_03;
+  undefined4 extraout_ECX_04;
+  int iVar6;
+  undefined4 *puVar7;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
   
-  *param_1 = 0;
-  param_1[1] = 0;
-  param_1[4] = 0x9100;
-  param_1[8] = 0;
-  param_1[9] = 0;
-  param_1[10] = 0;
-  param_1[0xb] = 0;
-  param_1[0xc] = 0;
-  param_1[0xd] = 0;
-  param_1[0xe] = 0;
-  param_1[0xf] = 0;
-  param_1[0x10] = 0;
-  param_1[0xad] = 0;
-  param_1[0xae] = 0;
-  param_1[0xaf] = 0;
-  param_1[0xb6] = 0;
-  param_1[0xb7] = 0;
-  param_1[0xb8] = 0;
-  param_1[0xb9] = 0;
-  param_1[0xba] = 0;
-  param_1[0xbf] = 0;
-  param_1[0x120] = 0;
-  param_1[0x122] = 0;
-  SetRectEmpty((LPRECT)(param_1 + 0xc0));
-  param_1[0xbb] = 0;
-  param_1[0xbc] = 0;
-  param_1[0xbd] = 0;
-  param_1[0xbe] = 0;
-  FUN_100504a1(param_1 + 0x11,0,0x40);
-  FUN_100504a1(param_1 + 0x21,0,0x40);
-  FUN_100504a1(param_1 + 0x31,0,0x30);
-  FUN_100504a1(param_1 + 0x3d,0,0x100);
-  FUN_100504a1(param_1 + 0x7d,0,0x40);
-  FUN_100504a1(param_1 + 0x8d,0,0x40);
-  FUN_100504a1(param_1 + 0x9d,0,0x40);
-  puVar2 = param_1 + 0xb0;
-  for (iVar1 = 6; iVar1 != 0; iVar1 = iVar1 + -1) {
-    *puVar2 = 0;
-    puVar2 = puVar2 + 1;
+  iVar3 = FUN_1003f8c2(this,param_1,param_2,param_3,param_4,(char)param_5);
+  uVar4 = 0;
+  if (iVar3 != 0) {
+    if (iVar3 != 1) {
+LAB_1003fd37:
+      return CONCAT31((int3)((uint)iVar3 >> 8),1);
+    }
+    iVar6 = param_1 * 0x1510;
+    piVar1 = *(int **)(iVar6 + 0x510 + (int)this);
+    (**(code **)(*piVar1 + 4))(piVar1);
+    piVar1 = *(int **)(iVar6 + 0x510 + (int)this);
+    (**(code **)(*piVar1 + 8))(piVar1);
+    piVar1 = *(int **)(iVar6 + 0x510 + (int)this);
+    local_20 = 0x1050;
+    local_c = 0x1050;
+    local_1c = 2;
+    local_18 = 4;
+    local_14 = 0x10000;
+    local_10 = 0;
+    iVar3 = (**(code **)(*piVar1 + 0xc))(piVar1,&local_20,0,iVar6 + 0x998 + (int)this);
+    if (-1 < iVar3) {
+      piVar1 = *(int **)(iVar6 + 0x510 + (int)this);
+      (**(code **)(*piVar1 + 0x84))(piVar1,4,&param_4,4);
+      *(bool *)((int)this + 0x4e4) = param_4 != 0;
+      param_5 = (undefined4 *)((int)this + 0x298);
+      if ((param_4 == 0) ||
+         (bVar2 = FUN_10041a96(this,param_1,(HMODULE)*param_5,param_5,param_5,
+                               (undefined4 *)((int)this + iVar6 + 0x8c0)), bVar2)) {
+        bVar2 = FUN_1004183a(this,param_1,*(HMODULE *)((int)this + 0x298),0x2b,0x10059338,
+                             (int *)((int)this + iVar6 + 0x8d0));
+        uVar5 = extraout_ECX;
+        if (bVar2) {
+          bVar2 = FUN_10041940(this,param_1,(HMODULE)*param_5,2,0x100593a0,0x10059390,
+                               (int *)((int)this + iVar6 + 0x97c),(int)this + iVar6 + 0x984);
+          uVar5 = extraout_ECX_00;
+          if (bVar2) {
+            piVar1 = *(int **)(iVar6 + 0x510 + (int)this);
+            local_38 = 0x4000;
+            local_34 = 2;
+            local_30 = 1;
+            local_2c = 0x10000;
+            local_28 = 0;
+            local_24 = 0x10;
+            iVar3 = (**(code **)(*piVar1 + 0xc))(piVar1,&local_38,0,(int)this + iVar6 + 0x990);
+            uVar5 = extraout_ECX_01;
+            if (-1 < iVar3) {
+              piVar1 = *(int **)(iVar6 + 0x510 + (int)this);
+              iVar3 = (**(code **)(*piVar1 + 0x5c))(piVar1,&DAT_100529c4,(int)this + iVar6 + 0x98c);
+              if (-1 < iVar3) {
+                *(undefined4 *)(iVar6 + 0x538 + (int)this) = 0xffffffff;
+                *(undefined4 *)(iVar6 + 0x530 + (int)this) = 0;
+                *(undefined4 *)(iVar6 + 0x534 + (int)this) = 0;
+                puVar7 = (undefined4 *)((int)this + iVar6 + 0x7fc);
+                *(undefined4 *)(iVar6 + 0x53c + (int)this) = 0;
+                *(undefined4 *)(iVar6 + 0x550 + (int)this) = 0;
+                *puVar7 = 0;
+                puVar7[1] = 0;
+                puVar7[2] = 0;
+                puVar7[3] = 0;
+                FUN_10050acf((int *)((int)this + iVar6 + 0x594),0,0x40);
+                FUN_10050acf((int *)((int)this + iVar6 + 0x604),0,0x100);
+                puVar7 = (undefined4 *)((int)this + iVar6 + 2000);
+                for (iVar3 = 6; iVar3 != 0; iVar3 = iVar3 + -1) {
+                  *puVar7 = 0;
+                  puVar7 = puVar7 + 1;
+                }
+                *(undefined4 *)(iVar6 + 0x7e8 + (int)this) = 0;
+                *(undefined4 *)(iVar6 + 0x7ec + (int)this) = 0;
+                *(undefined4 *)(iVar6 + 0x7f0 + (int)this) = 0;
+                *(undefined4 *)(iVar6 + 0x7f4 + (int)this) = 0;
+                *(undefined4 *)(iVar6 + 0x7f8 + (int)this) = 0;
+                *(undefined4 *)(iVar6 + 0x80c + (int)this) = 0;
+                *(undefined4 *)(iVar6 + 0x994 + (int)this) = 0;
+                *(void **)(iVar6 + 0x82c + (int)this) = this;
+                *(int *)(iVar6 + 0x830 + (int)this) = param_1;
+                *(void **)(iVar6 + 0x840 + (int)this) = this;
+                *(int *)(iVar6 + 0x844 + (int)this) = param_1;
+                *(void **)(iVar6 + 0x854 + (int)this) = this;
+                *(int *)(iVar6 + 0x858 + (int)this) = param_1;
+                *(void **)(iVar6 + 0x868 + (int)this) = this;
+                *(int *)(iVar6 + 0x86c + (int)this) = param_1;
+                *(void **)(iVar6 + 0x87c + (int)this) = this;
+                *(int *)(iVar6 + 0x880 + (int)this) = param_1;
+                *(void **)(iVar6 + 0x890 + (int)this) = this;
+                *(int *)(iVar6 + 0x894 + (int)this) = param_1;
+                *(void **)(iVar6 + 0x8a4 + (int)this) = this;
+                *(int *)(iVar6 + 0x8a8 + (int)this) = param_1;
+                *(void **)(iVar6 + 0x8b8 + (int)this) = this;
+                *(int *)(iVar6 + 0x8bc + (int)this) = param_1;
+                iVar3 = param_1;
+                goto LAB_1003fd37;
+              }
+              FUN_10041cbf(this,param_1,*(int **)(iVar6 + 0x990 + (int)this));
+              *(undefined4 *)(iVar6 + 0x990 + (int)this) = 0;
+              uVar5 = extraout_ECX_02;
+            }
+            FUN_10041a51(uVar5,2,(int)this + iVar6 + 0x97c,(int)this + iVar6 + 0x984);
+            uVar5 = extraout_ECX_03;
+          }
+          FUN_10041914(uVar5,0x2b,(int)this + iVar6 + 0x8d0);
+          uVar5 = extraout_ECX_04;
+        }
+        FUN_10041b3c(uVar5,uVar5,(int)this + iVar6 + 0x8c0);
+      }
+      piVar1 = *(int **)(iVar6 + 0x998 + (int)this);
+      (**(code **)(*piVar1 + 8))(piVar1);
+    }
+    uVar4 = FUN_1003f9e7(this,param_1);
   }
-  param_1[0xec] = 0;
-  param_1[0xed] = 0;
-  param_1[0xee] = 0;
-  param_1[0xef] = 0;
-  FUN_100504a1(param_1 + 0xf0,0,0xac);
-  param_1[0x11b] = 0;
-  param_1[0x11c] = 0;
-  param_1[0x11d] = 0;
-  param_1[0x11e] = 0;
-  FUN_100504a1(param_1 + 0x124,0,0x1040);
-  FUN_100504a1(param_1 + 0x534,0,0x3c);
-  return;
+  return uVar4 & 0xffffff00;
 }
 

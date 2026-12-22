@@ -1,20 +1,20 @@
 [
   {
-    "va": "0x1008f000",
-    "name": "range_start_1008f000",
+    "va": "0x10098000",
+    "name": "range_start_10098000",
     "sources": [
       "code_map_range_start"
     ]
   },
   {
-    "va": "0x1008f0e0",
-    "name": "FUN_1008f0e0",
+    "va": "0x100980e0",
+    "name": "FUN_100980e0",
     "sources": [
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x10091000",
+    "va": "0x1009a000",
     "name": "_ConvertAndDownLoadRLE@64",
     "sources": [
       "export_ordinal_1",
@@ -23,7 +23,7 @@
     ]
   },
   {
-    "va": "0x10091010",
+    "va": "0x1009a010",
     "name": "_ConvertAndDownloadRle@64",
     "sources": [
       "export_ordinal_2",
@@ -31,7 +31,7 @@
     ]
   },
   {
-    "va": "0x10091020",
+    "va": "0x1009a020",
     "name": "_grAADrawLine@8",
     "sources": [
       "export_ordinal_3",
@@ -39,7 +39,7 @@
     ]
   },
   {
-    "va": "0x10091030",
+    "va": "0x1009a030",
     "name": "_grAADrawPoint@4",
     "sources": [
       "export_ordinal_4",
@@ -47,7 +47,7 @@
     ]
   },
   {
-    "va": "0x10091040",
+    "va": "0x1009a040",
     "name": "_grAADrawPolygon@12",
     "sources": [
       "export_ordinal_5",
@@ -55,7 +55,7 @@
     ]
   },
   {
-    "va": "0x10091050",
+    "va": "0x1009a050",
     "name": "_grAADrawPolygonVertexList@8",
     "sources": [
       "export_ordinal_6",
@@ -63,7 +63,7 @@
     ]
   },
   {
-    "va": "0x10091060",
+    "va": "0x1009a060",
     "name": "_grAADrawTriangle@24",
     "sources": [
       "export_ordinal_7",
@@ -71,7 +71,7 @@
     ]
   },
   {
-    "va": "0x10091070",
+    "va": "0x1009a070",
     "name": "_grAlphaBlendFunction@16",
     "sources": [
       "export_ordinal_8",
@@ -79,7 +79,7 @@
     ]
   },
   {
-    "va": "0x10091080",
+    "va": "0x1009a080",
     "name": "_grAlphaCombine@20",
     "sources": [
       "export_ordinal_9",
@@ -87,7 +87,7 @@
     ]
   },
   {
-    "va": "0x10091090",
+    "va": "0x1009a090",
     "name": "_grAlphaControlsITRGBLighting@4",
     "sources": [
       "export_ordinal_10",
@@ -95,7 +95,7 @@
     ]
   },
   {
-    "va": "0x100910a0",
+    "va": "0x1009a0a0",
     "name": "_grAlphaTestFunction@4",
     "sources": [
       "export_ordinal_11",
@@ -103,7 +103,7 @@
     ]
   },
   {
-    "va": "0x100910b0",
+    "va": "0x1009a0b0",
     "name": "_grAlphaTestReferenceValue@4",
     "sources": [
       "export_ordinal_12",
@@ -111,7 +111,7 @@
     ]
   },
   {
-    "va": "0x100910c0",
+    "va": "0x1009a0c0",
     "name": "_grBufferClear@12",
     "sources": [
       "export_ordinal_13",
@@ -119,7 +119,7 @@
     ]
   },
   {
-    "va": "0x100910d0",
+    "va": "0x1009a0d0",
     "name": "_grBufferNumPending@0",
     "sources": [
       "export_ordinal_14",
@@ -127,7 +127,7 @@
     ]
   },
   {
-    "va": "0x100910e0",
+    "va": "0x1009a0e0",
     "name": "_grBufferSwap@4",
     "sources": [
       "export_ordinal_15",
@@ -135,7 +135,7 @@
     ]
   },
   {
-    "va": "0x100910f0",
+    "va": "0x1009a0f0",
     "name": "_grCheckForRoom@4",
     "sources": [
       "export_ordinal_16",
@@ -143,7 +143,7 @@
     ]
   },
   {
-    "va": "0x10091100",
+    "va": "0x1009a100",
     "name": "_grChromakeyMode@4",
     "sources": [
       "export_ordinal_17",
@@ -151,7 +151,7 @@
     ]
   },
   {
-    "va": "0x10091110",
+    "va": "0x1009a110",
     "name": "_grChromakeyValue@4",
     "sources": [
       "export_ordinal_18",
@@ -159,7 +159,7 @@
     ]
   },
   {
-    "va": "0x10091120",
+    "va": "0x1009a120",
     "name": "_grClipWindow@16",
     "sources": [
       "export_ordinal_19",
@@ -167,7 +167,7 @@
     ]
   },
   {
-    "va": "0x10091130",
+    "va": "0x1009a130",
     "name": "_grColorCombine@20",
     "sources": [
       "export_ordinal_20",
@@ -175,7 +175,7 @@
     ]
   },
   {
-    "va": "0x10091140",
+    "va": "0x1009a140",
     "name": "_grColorMask@8",
     "sources": [
       "export_ordinal_21",
@@ -183,7 +183,7 @@
     ]
   },
   {
-    "va": "0x10091150",
+    "va": "0x1009a150",
     "name": "_grConstantColorValue4@16",
     "sources": [
       "export_ordinal_22",
@@ -191,7 +191,7 @@
     ]
   },
   {
-    "va": "0x10091160",
+    "va": "0x1009a160",
     "name": "_grConstantColorValue@4",
     "sources": [
       "export_ordinal_23",
@@ -199,7 +199,7 @@
     ]
   },
   {
-    "va": "0x10091170",
+    "va": "0x1009a170",
     "name": "_grCullMode@4",
     "sources": [
       "export_ordinal_24",
@@ -207,7 +207,7 @@
     ]
   },
   {
-    "va": "0x10091180",
+    "va": "0x1009a180",
     "name": "_grDepthBiasLevel@4",
     "sources": [
       "export_ordinal_25",
@@ -215,7 +215,7 @@
     ]
   },
   {
-    "va": "0x10091190",
+    "va": "0x1009a190",
     "name": "_grDepthBufferFunction@4",
     "sources": [
       "export_ordinal_26",
@@ -223,7 +223,7 @@
     ]
   },
   {
-    "va": "0x100911a0",
+    "va": "0x1009a1a0",
     "name": "_grDepthBufferMode@4",
     "sources": [
       "export_ordinal_27",
@@ -231,7 +231,7 @@
     ]
   },
   {
-    "va": "0x100911b0",
+    "va": "0x1009a1b0",
     "name": "_grDepthMask@4",
     "sources": [
       "export_ordinal_28",
@@ -239,7 +239,7 @@
     ]
   },
   {
-    "va": "0x100911c0",
+    "va": "0x1009a1c0",
     "name": "_grDisableAllEffects@0",
     "sources": [
       "export_ordinal_29",
@@ -247,7 +247,7 @@
     ]
   },
   {
-    "va": "0x100911d0",
+    "va": "0x1009a1d0",
     "name": "_grDitherMode@4",
     "sources": [
       "export_ordinal_30",
@@ -255,7 +255,7 @@
     ]
   },
   {
-    "va": "0x100911e0",
+    "va": "0x1009a1e0",
     "name": "_grDrawLine@8",
     "sources": [
       "export_ordinal_31",
@@ -263,7 +263,7 @@
     ]
   },
   {
-    "va": "0x100911f0",
+    "va": "0x1009a1f0",
     "name": "_grDrawPlanarPolygon@12",
     "sources": [
       "export_ordinal_32",
@@ -271,7 +271,7 @@
     ]
   },
   {
-    "va": "0x10091200",
+    "va": "0x1009a200",
     "name": "_grDrawPlanarPolygonVertexList@8",
     "sources": [
       "export_ordinal_33",
@@ -279,7 +279,7 @@
     ]
   },
   {
-    "va": "0x10091210",
+    "va": "0x1009a210",
     "name": "_grDrawPoint@4",
     "sources": [
       "export_ordinal_34",
@@ -287,7 +287,7 @@
     ]
   },
   {
-    "va": "0x10091220",
+    "va": "0x1009a220",
     "name": "_grDrawPolygon@12",
     "sources": [
       "export_ordinal_35",
@@ -295,7 +295,7 @@
     ]
   },
   {
-    "va": "0x10091230",
+    "va": "0x1009a230",
     "name": "_grDrawPolygonVertexList@8",
     "sources": [
       "export_ordinal_36",
@@ -303,7 +303,7 @@
     ]
   },
   {
-    "va": "0x10091240",
+    "va": "0x1009a240",
     "name": "_grDrawTriangle@12",
     "sources": [
       "export_ordinal_37",
@@ -311,7 +311,7 @@
     ]
   },
   {
-    "va": "0x10091250",
+    "va": "0x1009a250",
     "name": "_grErrorSetCallback@4",
     "sources": [
       "export_ordinal_38",
@@ -319,7 +319,7 @@
     ]
   },
   {
-    "va": "0x10091260",
+    "va": "0x1009a260",
     "name": "_grFogColorValue@4",
     "sources": [
       "export_ordinal_39",
@@ -327,7 +327,7 @@
     ]
   },
   {
-    "va": "0x10091270",
+    "va": "0x1009a270",
     "name": "_grFogMode@4",
     "sources": [
       "export_ordinal_40",
@@ -335,7 +335,7 @@
     ]
   },
   {
-    "va": "0x10091280",
+    "va": "0x1009a280",
     "name": "_grFogTable@4",
     "sources": [
       "export_ordinal_41",
@@ -343,7 +343,7 @@
     ]
   },
   {
-    "va": "0x10091290",
+    "va": "0x1009a290",
     "name": "_grGammaCorrectionValue@4",
     "sources": [
       "export_ordinal_42",
@@ -351,7 +351,7 @@
     ]
   },
   {
-    "va": "0x100912a0",
+    "va": "0x1009a2a0",
     "name": "_grGlideGetState@4",
     "sources": [
       "export_ordinal_43",
@@ -359,7 +359,7 @@
     ]
   },
   {
-    "va": "0x100912b0",
+    "va": "0x1009a2b0",
     "name": "_grGlideGetVersion@4",
     "sources": [
       "export_ordinal_44",
@@ -367,7 +367,7 @@
     ]
   },
   {
-    "va": "0x100912c0",
+    "va": "0x1009a2c0",
     "name": "_grGlideInit@0",
     "sources": [
       "export_ordinal_45",
@@ -375,7 +375,7 @@
     ]
   },
   {
-    "va": "0x100912d0",
+    "va": "0x1009a2d0",
     "name": "_grGlideSetState@4",
     "sources": [
       "export_ordinal_46",
@@ -383,7 +383,7 @@
     ]
   },
   {
-    "va": "0x100912e0",
+    "va": "0x1009a2e0",
     "name": "_grGlideShamelessPlug@4",
     "sources": [
       "export_ordinal_47",
@@ -391,7 +391,7 @@
     ]
   },
   {
-    "va": "0x100912f0",
+    "va": "0x1009a2f0",
     "name": "_grGlideShutdown@0",
     "sources": [
       "export_ordinal_48",
@@ -399,7 +399,7 @@
     ]
   },
   {
-    "va": "0x10091300",
+    "va": "0x1009a300",
     "name": "_grHints@8",
     "sources": [
       "export_ordinal_49",
@@ -407,7 +407,7 @@
     ]
   },
   {
-    "va": "0x10091310",
+    "va": "0x1009a310",
     "name": "_grLfbConstantAlpha@4",
     "sources": [
       "export_ordinal_50",
@@ -415,7 +415,7 @@
     ]
   },
   {
-    "va": "0x10091320",
+    "va": "0x1009a320",
     "name": "_grLfbConstantDepth@4",
     "sources": [
       "export_ordinal_51",
@@ -423,7 +423,7 @@
     ]
   },
   {
-    "va": "0x10091330",
+    "va": "0x1009a330",
     "name": "_grLfbLock@24",
     "sources": [
       "export_ordinal_52",
@@ -431,7 +431,7 @@
     ]
   },
   {
-    "va": "0x10091340",
+    "va": "0x1009a340",
     "name": "_grLfbReadRegion@28",
     "sources": [
       "export_ordinal_53",
@@ -439,7 +439,7 @@
     ]
   },
   {
-    "va": "0x10091350",
+    "va": "0x1009a350",
     "name": "_grLfbUnlock@8",
     "sources": [
       "export_ordinal_54",
@@ -447,7 +447,7 @@
     ]
   },
   {
-    "va": "0x10091360",
+    "va": "0x1009a360",
     "name": "_grLfbWriteColorFormat@4",
     "sources": [
       "export_ordinal_55",
@@ -455,7 +455,7 @@
     ]
   },
   {
-    "va": "0x10091370",
+    "va": "0x1009a370",
     "name": "_grLfbWriteColorSwizzle@8",
     "sources": [
       "export_ordinal_56",
@@ -463,7 +463,7 @@
     ]
   },
   {
-    "va": "0x10091380",
+    "va": "0x1009a380",
     "name": "_grLfbWriteRegion@32",
     "sources": [
       "export_ordinal_57",
@@ -471,7 +471,7 @@
     ]
   },
   {
-    "va": "0x10091390",
+    "va": "0x1009a390",
     "name": "_grRenderBuffer@4",
     "sources": [
       "export_ordinal_58",
@@ -479,7 +479,7 @@
     ]
   },
   {
-    "va": "0x100913a0",
+    "va": "0x1009a3a0",
     "name": "_grResetTriStats@0",
     "sources": [
       "export_ordinal_59",
@@ -487,7 +487,7 @@
     ]
   },
   {
-    "va": "0x100913b0",
+    "va": "0x1009a3b0",
     "name": "_grSplash@20",
     "sources": [
       "export_ordinal_60",
@@ -495,7 +495,7 @@
     ]
   },
   {
-    "va": "0x100913c0",
+    "va": "0x1009a3c0",
     "name": "_grSstConfigPipeLine@12",
     "sources": [
       "export_ordinal_61",
@@ -503,7 +503,7 @@
     ]
   },
   {
-    "va": "0x100913d0",
+    "va": "0x1009a3d0",
     "name": "_grSstConfigPipeline@12",
     "sources": [
       "export_ordinal_62",
@@ -511,7 +511,7 @@
     ]
   },
   {
-    "va": "0x100913e0",
+    "va": "0x1009a3e0",
     "name": "_grSstControl@4",
     "sources": [
       "export_ordinal_63",
@@ -519,7 +519,7 @@
     ]
   },
   {
-    "va": "0x100913f0",
+    "va": "0x1009a3f0",
     "name": "_grSstDetectResources@0",
     "sources": [
       "export_ordinal_64",
@@ -527,7 +527,7 @@
     ]
   },
   {
-    "va": "0x10091400",
+    "va": "0x1009a400",
     "name": "_grSstIdle@0",
     "sources": [
       "export_ordinal_65",
@@ -535,7 +535,7 @@
     ]
   },
   {
-    "va": "0x10091410",
+    "va": "0x1009a410",
     "name": "_grSstIsBusy@0",
     "sources": [
       "export_ordinal_66",
@@ -543,7 +543,7 @@
     ]
   },
   {
-    "va": "0x10091420",
+    "va": "0x1009a420",
     "name": "_grSstOrigin@4",
     "sources": [
       "export_ordinal_67",
@@ -551,7 +551,7 @@
     ]
   },
   {
-    "va": "0x10091430",
+    "va": "0x1009a430",
     "name": "_grSstPerfStats@4",
     "sources": [
       "export_ordinal_68",
@@ -559,7 +559,7 @@
     ]
   },
   {
-    "va": "0x10091440",
+    "va": "0x1009a440",
     "name": "_grSstQueryBoards@4",
     "sources": [
       "export_ordinal_69",
@@ -567,7 +567,7 @@
     ]
   },
   {
-    "va": "0x10091450",
+    "va": "0x1009a450",
     "name": "_grSstQueryHardware@4",
     "sources": [
       "export_ordinal_70",
@@ -575,7 +575,7 @@
     ]
   },
   {
-    "va": "0x10091460",
+    "va": "0x1009a460",
     "name": "_grSstResetPerfStats@0",
     "sources": [
       "export_ordinal_71",
@@ -583,7 +583,7 @@
     ]
   },
   {
-    "va": "0x10091470",
+    "va": "0x1009a470",
     "name": "_grSstScreenHeight@0",
     "sources": [
       "export_ordinal_72",
@@ -591,7 +591,7 @@
     ]
   },
   {
-    "va": "0x10091480",
+    "va": "0x1009a480",
     "name": "_grSstScreenWidth@0",
     "sources": [
       "export_ordinal_73",
@@ -599,7 +599,7 @@
     ]
   },
   {
-    "va": "0x10091490",
+    "va": "0x1009a490",
     "name": "_grSstSelect@4",
     "sources": [
       "export_ordinal_74",
@@ -607,7 +607,7 @@
     ]
   },
   {
-    "va": "0x100914a0",
+    "va": "0x1009a4a0",
     "name": "_grSstStatus@0",
     "sources": [
       "export_ordinal_75",
@@ -615,7 +615,7 @@
     ]
   },
   {
-    "va": "0x100914b0",
+    "va": "0x1009a4b0",
     "name": "_grSstVRetraceOn@0",
     "sources": [
       "export_ordinal_76",
@@ -623,7 +623,7 @@
     ]
   },
   {
-    "va": "0x100914c0",
+    "va": "0x1009a4c0",
     "name": "_grSstVidMode@8",
     "sources": [
       "export_ordinal_77",
@@ -631,7 +631,7 @@
     ]
   },
   {
-    "va": "0x100914d0",
+    "va": "0x1009a4d0",
     "name": "_grSstVideoLine@0",
     "sources": [
       "export_ordinal_78",
@@ -639,7 +639,7 @@
     ]
   },
   {
-    "va": "0x100914e0",
+    "va": "0x1009a4e0",
     "name": "_grSstWinClose@0",
     "sources": [
       "export_ordinal_79",
@@ -647,7 +647,7 @@
     ]
   },
   {
-    "va": "0x100914f0",
+    "va": "0x1009a4f0",
     "name": "_grSstWinOpen@28",
     "sources": [
       "export_ordinal_80",
@@ -655,7 +655,7 @@
     ]
   },
   {
-    "va": "0x10091500",
+    "va": "0x1009a500",
     "name": "_grTexCalcMemRequired@16",
     "sources": [
       "export_ordinal_81",
@@ -663,7 +663,7 @@
     ]
   },
   {
-    "va": "0x10091510",
+    "va": "0x1009a510",
     "name": "_grTexClampMode@12",
     "sources": [
       "export_ordinal_82",
@@ -671,7 +671,7 @@
     ]
   },
   {
-    "va": "0x10091520",
+    "va": "0x1009a520",
     "name": "_grTexCombine@28",
     "sources": [
       "export_ordinal_83",
@@ -679,7 +679,7 @@
     ]
   },
   {
-    "va": "0x10091530",
+    "va": "0x1009a530",
     "name": "_grTexCombineFunction@8",
     "sources": [
       "export_ordinal_84",
@@ -687,7 +687,7 @@
     ]
   },
   {
-    "va": "0x10091540",
+    "va": "0x1009a540",
     "name": "_grTexDetailControl@16",
     "sources": [
       "export_ordinal_85",
@@ -695,7 +695,7 @@
     ]
   },
   {
-    "va": "0x10091550",
+    "va": "0x1009a550",
     "name": "_grTexDownloadMipMap@16",
     "sources": [
       "export_ordinal_86",
@@ -703,7 +703,7 @@
     ]
   },
   {
-    "va": "0x10091560",
+    "va": "0x1009a560",
     "name": "_grTexDownloadMipMapLevel@32",
     "sources": [
       "export_ordinal_87",
@@ -711,7 +711,7 @@
     ]
   },
   {
-    "va": "0x10091570",
+    "va": "0x1009a570",
     "name": "_grTexDownloadMipMapLevelPartial@40",
     "sources": [
       "export_ordinal_88",
@@ -719,7 +719,7 @@
     ]
   },
   {
-    "va": "0x10091580",
+    "va": "0x1009a580",
     "name": "_grTexDownloadTable@12",
     "sources": [
       "export_ordinal_89",
@@ -727,7 +727,7 @@
     ]
   },
   {
-    "va": "0x10091590",
+    "va": "0x1009a590",
     "name": "_grTexDownloadTablePartial@20",
     "sources": [
       "export_ordinal_90",
@@ -735,7 +735,7 @@
     ]
   },
   {
-    "va": "0x100915a0",
+    "va": "0x1009a5a0",
     "name": "_grTexFilterMode@12",
     "sources": [
       "export_ordinal_91",
@@ -743,7 +743,7 @@
     ]
   },
   {
-    "va": "0x100915b0",
+    "va": "0x1009a5b0",
     "name": "_grTexLodBiasValue@8",
     "sources": [
       "export_ordinal_92",
@@ -751,7 +751,7 @@
     ]
   },
   {
-    "va": "0x100915c0",
+    "va": "0x1009a5c0",
     "name": "_grTexMaxAddress@4",
     "sources": [
       "export_ordinal_93",
@@ -759,7 +759,7 @@
     ]
   },
   {
-    "va": "0x100915d0",
+    "va": "0x1009a5d0",
     "name": "_grTexMinAddress@4",
     "sources": [
       "export_ordinal_94",
@@ -767,7 +767,7 @@
     ]
   },
   {
-    "va": "0x100915e0",
+    "va": "0x1009a5e0",
     "name": "_grTexMipMapMode@12",
     "sources": [
       "export_ordinal_95",
@@ -775,7 +775,7 @@
     ]
   },
   {
-    "va": "0x100915f0",
+    "va": "0x1009a5f0",
     "name": "_grTexMultibase@8",
     "sources": [
       "export_ordinal_96",
@@ -783,7 +783,7 @@
     ]
   },
   {
-    "va": "0x10091600",
+    "va": "0x1009a600",
     "name": "_grTexMultibaseAddress@20",
     "sources": [
       "export_ordinal_97",
@@ -791,7 +791,7 @@
     ]
   },
   {
-    "va": "0x10091610",
+    "va": "0x1009a610",
     "name": "_grTexNCCTable@8",
     "sources": [
       "export_ordinal_98",
@@ -799,7 +799,7 @@
     ]
   },
   {
-    "va": "0x10091620",
+    "va": "0x1009a620",
     "name": "_grTexSource@16",
     "sources": [
       "export_ordinal_99",
@@ -807,7 +807,7 @@
     ]
   },
   {
-    "va": "0x10091630",
+    "va": "0x1009a630",
     "name": "_grTexTextureMemRequired@8",
     "sources": [
       "export_ordinal_100",
@@ -815,7 +815,7 @@
     ]
   },
   {
-    "va": "0x10091640",
+    "va": "0x1009a640",
     "name": "_grTriStats@8",
     "sources": [
       "export_ordinal_101",
@@ -823,7 +823,7 @@
     ]
   },
   {
-    "va": "0x10091650",
+    "va": "0x1009a650",
     "name": "_gu3dfGetInfo@8",
     "sources": [
       "export_ordinal_102",
@@ -831,7 +831,7 @@
     ]
   },
   {
-    "va": "0x10091660",
+    "va": "0x1009a660",
     "name": "_gu3dfLoad@8",
     "sources": [
       "export_ordinal_103",
@@ -839,7 +839,7 @@
     ]
   },
   {
-    "va": "0x10091670",
+    "va": "0x1009a670",
     "name": "_guAADrawTriangleWithClip@12",
     "sources": [
       "export_ordinal_104",
@@ -847,7 +847,7 @@
     ]
   },
   {
-    "va": "0x10091680",
+    "va": "0x1009a680",
     "name": "_guAlphaSource@4",
     "sources": [
       "export_ordinal_105",
@@ -855,7 +855,7 @@
     ]
   },
   {
-    "va": "0x10091690",
+    "va": "0x1009a690",
     "name": "_guColorCombineFunction@4",
     "sources": [
       "export_ordinal_106",
@@ -863,7 +863,7 @@
     ]
   },
   {
-    "va": "0x100916a0",
+    "va": "0x1009a6a0",
     "name": "_guDrawPolygonVertexListWithClip@8",
     "sources": [
       "export_ordinal_107",
@@ -871,7 +871,7 @@
     ]
   },
   {
-    "va": "0x100916b0",
+    "va": "0x1009a6b0",
     "name": "_guDrawTriangleWithClip@12",
     "sources": [
       "export_ordinal_108",
@@ -879,7 +879,7 @@
     ]
   },
   {
-    "va": "0x100916c0",
+    "va": "0x1009a6c0",
     "name": "_guEncodeRLE16@16",
     "sources": [
       "export_ordinal_109",
@@ -887,7 +887,7 @@
     ]
   },
   {
-    "va": "0x100916d0",
+    "va": "0x1009a6d0",
     "name": "_guEndianSwapBytes@4",
     "sources": [
       "export_ordinal_110",
@@ -895,7 +895,7 @@
     ]
   },
   {
-    "va": "0x100916e0",
+    "va": "0x1009a6e0",
     "name": "_guEndianSwapWords@4",
     "sources": [
       "export_ordinal_111",
@@ -903,7 +903,7 @@
     ]
   },
   {
-    "va": "0x100916f0",
+    "va": "0x1009a6f0",
     "name": "_guFbReadRegion@24",
     "sources": [
       "export_ordinal_112",
@@ -911,7 +911,7 @@
     ]
   },
   {
-    "va": "0x10091700",
+    "va": "0x1009a700",
     "name": "_guFbWriteRegion@24",
     "sources": [
       "export_ordinal_113",
@@ -919,7 +919,7 @@
     ]
   },
   {
-    "va": "0x10091710",
+    "va": "0x1009a710",
     "name": "_guFogGenerateExp2@8",
     "sources": [
       "export_ordinal_114",
@@ -927,7 +927,7 @@
     ]
   },
   {
-    "va": "0x10091720",
+    "va": "0x1009a720",
     "name": "_guFogGenerateExp@8",
     "sources": [
       "export_ordinal_115",
@@ -935,7 +935,7 @@
     ]
   },
   {
-    "va": "0x10091730",
+    "va": "0x1009a730",
     "name": "_guFogGenerateLinear@12",
     "sources": [
       "export_ordinal_116",
@@ -943,7 +943,7 @@
     ]
   },
   {
-    "va": "0x10091740",
+    "va": "0x1009a740",
     "name": "_guFogTableIndexToW@4",
     "sources": [
       "export_ordinal_117",
@@ -951,7 +951,7 @@
     ]
   },
   {
-    "va": "0x10091750",
+    "va": "0x1009a750",
     "name": "_guMPDrawTriangle@12",
     "sources": [
       "export_ordinal_118",
@@ -959,7 +959,7 @@
     ]
   },
   {
-    "va": "0x10091760",
+    "va": "0x1009a760",
     "name": "_guMPInit@0",
     "sources": [
       "export_ordinal_119",
@@ -967,7 +967,7 @@
     ]
   },
   {
-    "va": "0x10091770",
+    "va": "0x1009a770",
     "name": "_guMPTexCombineFunction@4",
     "sources": [
       "export_ordinal_120",
@@ -975,7 +975,7 @@
     ]
   },
   {
-    "va": "0x10091780",
+    "va": "0x1009a780",
     "name": "_guMPTexSource@8",
     "sources": [
       "export_ordinal_121",
@@ -983,7 +983,7 @@
     ]
   },
   {
-    "va": "0x10091790",
+    "va": "0x1009a790",
     "name": "_guMovieSetName@4",
     "sources": [
       "export_ordinal_122",
@@ -991,7 +991,7 @@
     ]
   },
   {
-    "va": "0x100917a0",
+    "va": "0x1009a7a0",
     "name": "_guMovieStart@0",
     "sources": [
       "export_ordinal_123",
@@ -999,7 +999,7 @@
     ]
   },
   {
-    "va": "0x100917b0",
+    "va": "0x1009a7b0",
     "name": "_guMovieStop@0",
     "sources": [
       "export_ordinal_124",
@@ -1007,7 +1007,7 @@
     ]
   },
   {
-    "va": "0x100917c0",
+    "va": "0x1009a7c0",
     "name": "_guTexAllocateMemory@60",
     "sources": [
       "export_ordinal_125",
@@ -1015,7 +1015,7 @@
     ]
   },
   {
-    "va": "0x100917d0",
+    "va": "0x1009a7d0",
     "name": "_guTexChangeAttributes@48",
     "sources": [
       "export_ordinal_126",
@@ -1023,7 +1023,7 @@
     ]
   },
   {
-    "va": "0x100917e0",
+    "va": "0x1009a7e0",
     "name": "_guTexCombineFunction@8",
     "sources": [
       "export_ordinal_127",
@@ -1031,7 +1031,7 @@
     ]
   },
   {
-    "va": "0x100917f0",
+    "va": "0x1009a7f0",
     "name": "_guTexCreateColorMipMap@0",
     "sources": [
       "export_ordinal_128",
@@ -1039,7 +1039,7 @@
     ]
   },
   {
-    "va": "0x10091800",
+    "va": "0x1009a800",
     "name": "_guTexDownloadMipMap@12",
     "sources": [
       "export_ordinal_129",
@@ -1047,7 +1047,7 @@
     ]
   },
   {
-    "va": "0x10091810",
+    "va": "0x1009a810",
     "name": "_guTexDownloadMipMapLevel@12",
     "sources": [
       "export_ordinal_130",
@@ -1055,7 +1055,7 @@
     ]
   },
   {
-    "va": "0x10091820",
+    "va": "0x1009a820",
     "name": "_guTexGetCurrentMipMap@4",
     "sources": [
       "export_ordinal_131",
@@ -1063,7 +1063,7 @@
     ]
   },
   {
-    "va": "0x10091830",
+    "va": "0x1009a830",
     "name": "_guTexGetMipMapInfo@4",
     "sources": [
       "export_ordinal_132",
@@ -1071,7 +1071,7 @@
     ]
   },
   {
-    "va": "0x10091840",
+    "va": "0x1009a840",
     "name": "_guTexMemQueryAvail@4",
     "sources": [
       "export_ordinal_133",
@@ -1079,7 +1079,7 @@
     ]
   },
   {
-    "va": "0x10091850",
+    "va": "0x1009a850",
     "name": "_guTexMemReset@0",
     "sources": [
       "export_ordinal_134",
@@ -1087,7 +1087,7 @@
     ]
   },
   {
-    "va": "0x10091860",
+    "va": "0x1009a860",
     "name": "_guTexSource@4",
     "sources": [
       "export_ordinal_135",
@@ -1095,7 +1095,7 @@
     ]
   },
   {
-    "va": "0x10091870",
+    "va": "0x1009a870",
     "name": "_pciClose@0",
     "sources": [
       "export_ordinal_136",
@@ -1103,7 +1103,7 @@
     ]
   },
   {
-    "va": "0x10091880",
+    "va": "0x1009a880",
     "name": "_pciDeviceExists@4",
     "sources": [
       "export_ordinal_137",
@@ -1111,7 +1111,7 @@
     ]
   },
   {
-    "va": "0x10091890",
+    "va": "0x1009a890",
     "name": "_pciFindCard@12",
     "sources": [
       "export_ordinal_138",
@@ -1119,7 +1119,7 @@
     ]
   },
   {
-    "va": "0x100918a0",
+    "va": "0x1009a8a0",
     "name": "_pciFindCardMulti@16",
     "sources": [
       "export_ordinal_139",
@@ -1127,7 +1127,7 @@
     ]
   },
   {
-    "va": "0x100918b0",
+    "va": "0x1009a8b0",
     "name": "_pciFindFreeMTRR@4",
     "sources": [
       "export_ordinal_140",
@@ -1135,7 +1135,7 @@
     ]
   },
   {
-    "va": "0x100918c0",
+    "va": "0x1009a8c0",
     "name": "_pciFindFreeMTRRMatch@16",
     "sources": [
       "export_ordinal_141",
@@ -1143,7 +1143,7 @@
     ]
   },
   {
-    "va": "0x100918d0",
+    "va": "0x1009a8d0",
     "name": "_pciFindMTRRMatch@16",
     "sources": [
       "export_ordinal_142",
@@ -1151,7 +1151,7 @@
     ]
   },
   {
-    "va": "0x100918e0",
+    "va": "0x1009a8e0",
     "name": "_pciGetConfigData@20",
     "sources": [
       "export_ordinal_143",
@@ -1159,7 +1159,7 @@
     ]
   },
   {
-    "va": "0x100918f0",
+    "va": "0x1009a8f0",
     "name": "_pciGetErrorCode@0",
     "sources": [
       "export_ordinal_144",
@@ -1167,7 +1167,7 @@
     ]
   },
   {
-    "va": "0x10091900",
+    "va": "0x1009a900",
     "name": "_pciGetErrorString@0",
     "sources": [
       "export_ordinal_145",
@@ -1175,7 +1175,7 @@
     ]
   },
   {
-    "va": "0x10091910",
+    "va": "0x1009a910",
     "name": "_pciMapCard@20",
     "sources": [
       "export_ordinal_146",
@@ -1183,7 +1183,7 @@
     ]
   },
   {
-    "va": "0x10091920",
+    "va": "0x1009a920",
     "name": "_pciMapCardMulti@24",
     "sources": [
       "export_ordinal_147",
@@ -1191,7 +1191,7 @@
     ]
   },
   {
-    "va": "0x10091930",
+    "va": "0x1009a930",
     "name": "_pciMapPhysicalToLinear@12",
     "sources": [
       "export_ordinal_148",
@@ -1199,7 +1199,7 @@
     ]
   },
   {
-    "va": "0x10091940",
+    "va": "0x1009a940",
     "name": "_pciOpen@0",
     "sources": [
       "export_ordinal_149",
@@ -1207,7 +1207,7 @@
     ]
   },
   {
-    "va": "0x10091950",
+    "va": "0x1009a950",
     "name": "_pciOpenEx@0",
     "sources": [
       "export_ordinal_150",
@@ -1215,7 +1215,7 @@
     ]
   },
   {
-    "va": "0x10091960",
+    "va": "0x1009a960",
     "name": "_pciSetConfigData@20",
     "sources": [
       "export_ordinal_151",
@@ -1223,7 +1223,7 @@
     ]
   },
   {
-    "va": "0x10091970",
+    "va": "0x1009a970",
     "name": "_pciSetMTRR@16",
     "sources": [
       "export_ordinal_152",
@@ -1231,7 +1231,7 @@
     ]
   },
   {
-    "va": "0x10091980",
+    "va": "0x1009a980",
     "name": "_pciUnmapPhysical@8",
     "sources": [
       "export_ordinal_153",
@@ -1239,7 +1239,7 @@
     ]
   },
   {
-    "va": "0x10091990",
+    "va": "0x1009a990",
     "name": "_pioInByte@4",
     "sources": [
       "export_ordinal_154",
@@ -1247,7 +1247,7 @@
     ]
   },
   {
-    "va": "0x100919a0",
+    "va": "0x1009a9a0",
     "name": "_pioInLong@4",
     "sources": [
       "export_ordinal_155",
@@ -1255,7 +1255,7 @@
     ]
   },
   {
-    "va": "0x100919b0",
+    "va": "0x1009a9b0",
     "name": "_pioInWord@4",
     "sources": [
       "export_ordinal_156",
@@ -1263,7 +1263,7 @@
     ]
   },
   {
-    "va": "0x100919c0",
+    "va": "0x1009a9c0",
     "name": "_pioOutByte@8",
     "sources": [
       "export_ordinal_157",
@@ -1271,7 +1271,7 @@
     ]
   },
   {
-    "va": "0x100919d0",
+    "va": "0x1009a9d0",
     "name": "_pioOutLong@8",
     "sources": [
       "export_ordinal_158",
@@ -1279,7 +1279,7 @@
     ]
   },
   {
-    "va": "0x100919e0",
+    "va": "0x1009a9e0",
     "name": "_pioOutWord@8",
     "sources": [
       "export_ordinal_159",

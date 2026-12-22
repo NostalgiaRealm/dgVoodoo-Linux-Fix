@@ -1,42 +1,40 @@
 /*
  * FUN_10072a40 at 10072a40
  * undefined FUN_10072a40(void)
- * Address ranges: 10072a40-10072a7f
+ * Address ranges: 10072a40-10072adb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined8 FUN_10072a40(undefined4 param_1)
+void FUN_10072a40(undefined4 *param_1)
 
 {
-  undefined8 uVar1;
+  undefined4 *puVar1;
+  int iVar2;
   
-  switch(param_1) {
-  case 0x44:
-  case 0x45:
-    uVar1 = 4;
-    break;
-  case 0x46:
-  case 0x47:
-  case 0x48:
-  case 0x4f:
-  case 0x50:
-  case 0x51:
-    uVar1 = 8;
-    break;
-  case 0x49:
-  case 0x4a:
-  case 0x4b:
-  case 0x4c:
-  case 0x4d:
-  case 0x4e:
-  case 0x52:
-  case 0x53:
-  case 0x54:
-    uVar1 = 0x10;
-    break;
-  default:
-    uVar1 = 0;
-  }
-  return uVar1;
+  puVar1 = param_1 + 0x94;
+  *param_1 = &PTR_FUN_100c0e00;
+  FUN_1009ed30(*puVar1);
+  iVar2 = 0x10;
+  do {
+    puVar1 = puVar1 + -3;
+    iVar2 = iVar2 + -1;
+    FUN_1009ed30(*puVar1);
+  } while (iVar2 != 0);
+  puVar1 = param_1 + 100;
+  iVar2 = 0x10;
+  do {
+    puVar1 = puVar1 + -3;
+    iVar2 = iVar2 + -1;
+    FUN_1009ed30(*puVar1);
+  } while (iVar2 != 0);
+  puVar1 = param_1 + 0x34;
+  iVar2 = 0x10;
+  do {
+    puVar1 = puVar1 + -3;
+    iVar2 = iVar2 + -1;
+    FUN_1009ed30(*puVar1);
+  } while (iVar2 != 0);
+  *param_1 = &PTR_FUN_100c0da8;
+  return;
 }
 

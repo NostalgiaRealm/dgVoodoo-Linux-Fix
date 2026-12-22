@@ -1,22 +1,19 @@
 /*
  * FUN_100033ed at 100033ed
- * undefined __stdcall FUN_100033ed(HWND param_1)
- * Address ranges: 100033ed-10003413
+ * undefined4 * __fastcall FUN_100033ed(int param_1, int param_2, undefined4 param_3, undefined4 param_4)
+ * Address ranges: 100033ed-10003429
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_100033ed(HWND param_1)
+undefined4 * __fastcall FUN_100033ed(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  BOOL BVar1;
+  undefined4 *puVar1;
   
-  BVar1 = IsWindowUnicode(param_1);
-  if (BVar1 == 0) {
-    GetWindowLongA(param_1,-4);
-  }
-  else {
-    GetWindowLongW(param_1,-4);
-  }
-  return;
+  puVar1 = (undefined4 *)(param_2 * DAT_1005a034 + param_1);
+  FUN_100537e0(puVar1,(undefined4 *)PTR_LAB_1005a030,DAT_1005a034);
+  *(undefined4 *)(DAT_1005a038 + (int)puVar1) = param_4;
+  *(undefined4 *)(DAT_1005a03c + (int)puVar1) = param_3;
+  return puVar1;
 }
 

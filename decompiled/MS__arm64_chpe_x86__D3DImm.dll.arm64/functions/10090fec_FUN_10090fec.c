@@ -1,29 +1,27 @@
 /*
  * FUN_10090fec at 10090fec
  * undefined FUN_10090fec(void)
- * Address ranges: 10090fec-10091043
+ * Address ranges: 10090fec-10091037
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10090fec(void)
+void FUN_10090fec(undefined4 param_1)
 
 {
-  int iVar1;
-  int unaff_w28;
+  int in_w5;
+  uint *unaff_w28;
+  undefined4 unaff_000040e4;
+  ulonglong unaff_x29;
   
-  if (*(int *)(unaff_w28 + 8) == 0) {
-    iVar1 = 0;
+  *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 0x10) = unaff_x29 | (ulonglong)*unaff_w28 << 0x20;
+  *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 8) = CONCAT44(unaff_000040e4,unaff_w28);
+  if (-1 < in_w5) {
+    param_1 = (*DAT_100a3028)();
   }
-  else {
-    iVar1 = *(int *)(*(int *)(unaff_w28 + 8) + 4);
-  }
-  if ((*(undefined4 **)(unaff_w28 + 0xc) != (undefined4 *)0x0) && (iVar1 != 0)) {
-    **(undefined4 **)(unaff_w28 + 0xc) =
-         *(undefined4 *)(*(int *)(*(int *)(unaff_w28 + 4) + 4) + 0xd0);
-  }
-                    /* WARNING: Could not recover jumptable at 0x10091040. Too many branches */
+  FUN_10057600(param_1,unaff_w28[1],unaff_w28[2]);
+                    /* WARNING: Could not recover jumptable at 0x10091024. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetLeafFunctionPointer)(0x10);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(0xc);
   return;
 }
 

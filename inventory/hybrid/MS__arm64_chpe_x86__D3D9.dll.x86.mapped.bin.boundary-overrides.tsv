@@ -1,12 +1,12 @@
 instruction	target	target_name	analysis_override	note
-1015b007	100d1e10	D3DPERF_BeginEvent_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b017	100d1e30	D3DPERF_EndEvent_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b027	100226c0	D3DPERF_GetStatus_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b037	100226c0	D3DPERF_GetStatus_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b047	100687f0	D3DPERF_SetMarker_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b057	1001eec0	D3DPERF_SetOptions_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b067	100687f0	D3DPERF_SetMarker_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b077	100d1cd0	DebugSetMute_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b087	100d19e0	Direct3DCreate9_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b097	100d1b60	Direct3DCreate9Ex_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
-1015b0a7	100d1d30	Direct3DShaderValidatorCreate9_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f007	100e7100	D3DPERF_BeginEvent_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f017	100e7120	D3DPERF_EndEvent_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f027	10025250	D3DPERF_GetStatus_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f037	10025250	D3DPERF_GetStatus_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f047	100709b0	D3DPERF_SetMarker_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f057	100215e0	D3DPERF_SetOptions_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f067	100709b0	D3DPERF_SetMarker_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f077	100e6f90	DebugSetMute_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f087	100e6030	Direct3DCreate9_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f097	100e67e0	Direct3DCreate9Ex_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.
+1017f0a7	100e6ff0	Direct3DShaderValidatorCreate9_native	CALL_RETURN	Stops the decompiler decoding a different architecture at the branch target; original bytes unchanged.

@@ -11,8 +11,8 @@ undefined4 FUN_1000237f(undefined4 param_1,int param_2)
   undefined *puVar1;
   
   if (param_2 == 0) {
-    puVar1 = FUN_1000508f();
-    FUN_10005d41(puVar1);
+    puVar1 = FUN_100050b6();
+    FUN_10005d2c(puVar1);
   }
   else if (param_2 == 1) {
     DAT_1005b820 = param_1;

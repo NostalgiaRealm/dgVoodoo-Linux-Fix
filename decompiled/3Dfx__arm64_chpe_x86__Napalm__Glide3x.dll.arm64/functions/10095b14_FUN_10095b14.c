@@ -16,9 +16,9 @@ void FUN_10095b14(void)
   *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 0x10) = unaff_x29 | (ulonglong)*unaff_w28 << 0x20;
   *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 8) = CONCAT44(unaff_000040e4,unaff_w28);
   if (-1 < in_w5) {
-    (*DAT_1009d020)();
+    (*DAT_100a7020)();
   }
-  FUN_10083490(unaff_w28[1],unaff_w28[2]);
+  FUN_1002cc80(unaff_w28[1]);
                     /* WARNING: Could not recover jumptable at 0x10095b44. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*__hybrid_WowA64DispatchRetFunctionPointer)(4);

@@ -1,17 +1,19 @@
 /*
  * FUN_1004d011 at 1004d011
- * undefined __stdcall FUN_1004d011(int * param_1, byte * param_2, int * param_3, int * param_4)
- * Address ranges: 1004d011-1004d046
+ * undefined __stdcall FUN_1004d011(int param_1, undefined4 param_2, undefined4 param_3)
+ * Address ranges: 1004d011-1004d03e
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1004d011(int *param_1,byte *param_2,int *param_3,int *param_4)
+void FUN_1004d011(int param_1,undefined4 param_2,undefined4 param_3)
 
 {
-  int *piVar1;
+  int iVar1;
+  int iVar2;
   
-  piVar1 = (int *)(**(code **)**(undefined4 **)(param_1[1] + 0x90))(param_3);
-  FUN_1004a339((byte *)&DAT_1005e1b0,param_2,param_1,piVar1,param_3,param_4,(uint *)0x0);
+  iVar1 = *(int *)(param_1 + 4);
+  iVar2 = FUN_10042c56((void *)(iVar1 + 4),0x1005e110);
+  (**(code **)(**(int **)(iVar1 + 0x90) + 0x20))(param_2,param_3,iVar2);
   return;
 }
 

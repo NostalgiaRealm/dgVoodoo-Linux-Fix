@@ -1,51 +1,31 @@
 /*
  * FUN_1000ce4e at 1000ce4e
- * uint __fastcall FUN_1000ce4e(int param_1)
- * Address ranges: 1000ce4e-1000ced2
+ * undefined __fastcall FUN_1000ce4e(int param_1)
+ * Address ranges: 1000ce4e-1000cee9
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-uint __fastcall FUN_1000ce4e(int param_1)
+void __fastcall FUN_1000ce4e(int param_1)
 
 {
-  uint uVar1;
-  int iVar2;
-  uint uVar3;
-  undefined4 *puVar4;
-  undefined4 *puVar5;
-  undefined4 local_108 [65];
+  int *piVar1;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined4 local_8;
   
-  uVar3 = 1;
-  uVar1 = *(uint *)(param_1 + 0xcc);
-  puVar4 = (undefined4 *)(param_1 + 0x38f4);
-  puVar5 = local_108;
-  for (iVar2 = 0x41; iVar2 != 0; iVar2 = iVar2 + -1) {
-    *puVar5 = *puVar4;
-    puVar4 = puVar4 + 1;
-    puVar5 = puVar5 + 1;
-  }
-  if (1 < uVar1) {
-    do {
-      puVar4 = (undefined4 *)(param_1 + 0x38f4 + uVar3 * 0x104);
-      puVar5 = (undefined4 *)(param_1 + 0x37f0 + uVar3 * 0x104);
-      for (iVar2 = 0x41; iVar2 != 0; iVar2 = iVar2 + -1) {
-        *puVar5 = *puVar4;
-        puVar4 = puVar4 + 1;
-        puVar5 = puVar5 + 1;
-      }
-      uVar1 = *(uint *)(param_1 + 0xcc);
-      uVar3 = uVar3 + 1;
-    } while (uVar3 < uVar1);
-  }
-  puVar4 = local_108;
-  puVar5 = (undefined4 *)(uVar1 * 0x104 + 0x37f0 + param_1);
-  for (iVar2 = 0x41; iVar2 != 0; iVar2 = iVar2 + -1) {
-    *puVar5 = *puVar4;
-    puVar4 = puVar4 + 1;
-    puVar5 = puVar5 + 1;
-  }
-  uVar1 = *(int *)(param_1 + 0x38d8) + 1;
-  *(uint *)(param_1 + 0x38d8) = uVar1 % *(uint *)(param_1 + 0xcc);
-  return uVar1 / *(uint *)(param_1 + 0xcc);
+  local_c = *(undefined4 *)(param_1 + 0x368c);
+  local_8 = *(undefined4 *)(param_1 + 0x3690);
+  piVar1 = *(int **)(*(int *)(param_1 + 0x3688) + 4);
+  (**(code **)(*piVar1 + 0x1c))(piVar1,0,2,&local_c);
+  piVar1 = *(int **)(*(int *)(param_1 + 0x3688) + 4);
+  (**(code **)(*piVar1 + 0x40))(piVar1,0,2,&local_c);
+  local_18 = *(undefined4 *)(param_1 + 0x36a0);
+  local_14 = *(undefined4 *)(param_1 + 0x36a4);
+  local_10 = *(undefined4 *)(param_1 + 0x36a8);
+  FUN_10047f07(*(void **)(param_1 + 0x3680),*(int *)(param_1 + 0x3684),8,3,(int)&local_18);
+  FUN_10047f07(*(void **)(param_1 + 0x3680),*(int *)(param_1 + 0x3684),0xc,1,param_1 + 14000);
+  return;
 }
 

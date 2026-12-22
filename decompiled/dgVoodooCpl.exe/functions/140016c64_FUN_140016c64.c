@@ -1,0 +1,341 @@
+/*
+ * FUN_140016c64 at 140016c64
+ * undefined1 __fastcall FUN_140016c64(ulonglong param_1, undefined4 * param_2, longlong * param_3, undefined4 param_4, uint param_5)
+ * Address ranges: 140016c64-1400172d6
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+char FUN_140016c64(ulonglong param_1,undefined4 *param_2,longlong *param_3,undefined4 param_4,
+                  uint param_5)
+
+{
+  char cVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  byte *pbVar5;
+  undefined8 uVar6;
+  undefined4 *puVar7;
+  byte *pbVar8;
+  uint uVar9;
+  ulonglong local_res8 [4];
+  
+  cVar1 = '\x01';
+  uVar9 = 0;
+  local_res8[0] = param_1;
+  do {
+    uVar2 = (**(code **)(*param_3 + 0x38))(param_3,param_4);
+    if (uVar2 <= uVar9) {
+      return cVar1;
+    }
+    pbVar5 = (byte *)(**(code **)(*param_3 + 0x40))(param_3,param_4,uVar9);
+    uVar2 = (**(code **)(*param_3 + 0x48))(param_3,param_4,uVar9);
+    iVar3 = (**(code **)(*param_3 + 0x60))(param_3,param_4,uVar9);
+    iVar4 = FUN_140025688(pbVar5,(byte *)"outputapi");
+    if (iVar4 == 0) {
+      if (iVar3 == 0) {
+        if (uVar2 == 1) {
+          pbVar5 = (byte *)(**(code **)(*param_3 + 0x50))(param_3,param_4,uVar9,0);
+          iVar3 = FUN_140025688(pbVar5,(byte *)"d3d11warp");
+          if (iVar3 == 0) {
+            *param_2 = 3;
+          }
+          else {
+            iVar3 = FUN_140025688(pbVar5,(byte *)"d3d11_fl10_0");
+            if (iVar3 == 0) {
+              *param_2 = 1;
+            }
+            else {
+              iVar3 = FUN_140025688(pbVar5,(byte *)"d3d11_fl10_1");
+              if (iVar3 == 0) {
+                *param_2 = 2;
+              }
+              else {
+                iVar3 = FUN_140025688(pbVar5,(byte *)"d3d11_fl11_0");
+                if (iVar3 == 0) {
+                  *param_2 = 4;
+                }
+                else {
+                  iVar3 = FUN_140025688(pbVar5,(byte *)"d3d12_fl11_0");
+                  if ((iVar3 == 0) && (0x263 < param_5)) {
+                    *param_2 = 5;
+                  }
+                  else {
+                    iVar3 = FUN_140025688(pbVar5,(byte *)"d3d12_fl12_0");
+                    if (iVar3 == 0) {
+                      *param_2 = 6;
+                    }
+                    else {
+                      iVar3 = FUN_140025688(pbVar5,(byte *)"bestavailable");
+                      if (iVar3 != 0) {
+                        return 0;
+                      }
+                      *param_2 = 0;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+        else {
+LAB_140016df1:
+          if (1 < uVar2) {
+            return 0;
+          }
+        }
+      }
+    }
+    else {
+      iVar4 = FUN_140025688(pbVar5,(byte *)"adapters");
+      if (iVar4 == 0) {
+        if (iVar3 == 0) {
+          if (uVar2 != 1) goto LAB_140016df1;
+          pbVar5 = (byte *)(**(code **)(*param_3 + 0x50))(param_3,param_4,uVar9,0);
+          iVar3 = FUN_140025688(pbVar5,&DAT_140029344);
+          if (iVar3 == 0) {
+            param_2[1] = 0;
+          }
+          else {
+            puVar7 = param_2 + 1;
+LAB_140016e5e:
+            cVar1 = (**(code **)(*param_3 + 0x58))(param_3,param_4,uVar9,0,puVar7);
+          }
+        }
+      }
+      else {
+        iVar4 = FUN_140025688(pbVar5,(byte *)"fullscreenoutput");
+        if (iVar4 == 0) {
+          if (iVar3 == 0) {
+            if (uVar2 != 1) goto LAB_140016df1;
+            pbVar5 = (byte *)(**(code **)(*param_3 + 0x50))(param_3,param_4,uVar9,0);
+            iVar3 = FUN_140025688(pbVar5,(byte *)"default");
+            if (iVar3 != 0) {
+              puVar7 = param_2 + 2;
+              goto LAB_140016e5e;
+            }
+            param_2[2] = 0;
+          }
+        }
+        else {
+          pbVar8 = pbVar5;
+          iVar4 = FUN_140025688(pbVar5,(byte *)"fullscreenmode");
+          if (iVar4 == 0) {
+            if ((iVar3 == 0) && (uVar2 != 0)) {
+              local_res8[0] = local_res8[0] & 0xffffffffffffff00;
+              uVar6 = FUN_140016658(pbVar8,param_3,param_4,uVar9,(undefined1 *)local_res8,uVar2);
+              cVar1 = (char)uVar6;
+              *(bool *)(param_2 + 8) = (char)local_res8[0] == '\0';
+            }
+          }
+          else {
+            iVar4 = FUN_140025688(pbVar5,(byte *)"scalingmode");
+            if (iVar4 == 0) {
+              if (iVar3 == 0) {
+                if (uVar2 != 1) goto LAB_140016df1;
+                pbVar5 = (byte *)(**(code **)(*param_3 + 0x50))(param_3,param_4,uVar9,0);
+                iVar3 = FUN_140025688(pbVar5,(byte *)"unspecified");
+                if (iVar3 == 0) {
+                  param_2[7] = 0;
+                }
+                else {
+                  iVar3 = FUN_140025688(pbVar5,(byte *)"centered");
+                  if (iVar3 == 0) {
+                    param_2[7] = 1;
+                  }
+                  else {
+                    iVar3 = FUN_140025688(pbVar5,(byte *)"stretched");
+                    if (iVar3 == 0) {
+                      param_2[7] = 2;
+                    }
+                    else {
+                      iVar3 = FUN_140025688(pbVar5,(byte *)"stretched_ar");
+                      if (iVar3 == 0) {
+                        param_2[7] = 3;
+                      }
+                      else {
+                        iVar3 = FUN_140025688(pbVar5,(byte *)"stretched_4_3");
+                        if (iVar3 == 0) {
+                          param_2[7] = 4;
+                        }
+                        else {
+                          iVar3 = FUN_140025688(pbVar5,(byte *)"stretched_4_3_crt");
+                          if (iVar3 == 0) {
+                            param_2[7] = 5;
+                          }
+                          else {
+                            iVar3 = FUN_140025688(pbVar5,(byte *)"stretched_4_3_c64");
+                            if (iVar3 == 0) {
+                              param_2[7] = 6;
+                            }
+                            else {
+                              iVar3 = FUN_140025688(pbVar5,(byte *)"centered_ar");
+                              if (iVar3 == 0) {
+                                param_2[7] = 7;
+                              }
+                              else {
+                                iVar3 = FUN_140025688(pbVar5,(byte *)"stretched_ar_crt");
+                                if (iVar3 != 0) {
+                                  return 0;
+                                }
+                                if (param_5 < 0x276) {
+                                  return 0;
+                                }
+                                param_2[7] = 8;
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+            else {
+              pbVar8 = pbVar5;
+              iVar4 = FUN_140025688(pbVar5,(byte *)"progressivescanlineorder");
+              if (iVar4 == 0) {
+                if ((iVar3 == 0) && (uVar2 != 0)) {
+                  local_res8[0] = local_res8[0] & 0xffffffffffffff00;
+                  uVar6 = FUN_140016658(pbVar8,param_3,param_4,uVar9,(undefined1 *)local_res8,uVar2)
+                  ;
+                  cVar1 = (char)uVar6;
+                  param_2[6] = (uint)((char)local_res8[0] != '\0');
+                }
+              }
+              else {
+                pbVar8 = pbVar5;
+                iVar4 = FUN_140025688(pbVar5,(byte *)"enumeraterefreshrates");
+                if (iVar4 == 0) {
+                  if (iVar3 == 0) {
+                    cVar1 = '\x01';
+                    if (uVar2 != 0) {
+                      puVar7 = (undefined4 *)((longlong)param_2 + 0x22);
+                      pbVar5 = pbVar8;
+                      goto LAB_1400172ae;
+                    }
+                  }
+                  else {
+LAB_14001711a:
+                    cVar1 = '\0';
+                  }
+                }
+                else {
+                  pbVar8 = pbVar5;
+                  iVar4 = FUN_140025688(pbVar5,(byte *)"brightness");
+                  if (iVar4 == 0) {
+                    if (iVar3 != 0) goto LAB_14001711a;
+                    cVar1 = '\x01';
+                    if (uVar2 != 0) {
+                      puVar7 = param_2 + 3;
+LAB_1400171af:
+                      cVar1 = FUN_140016724(pbVar8,param_3,param_4,uVar9,puVar7,uVar2);
+                    }
+                  }
+                  else {
+                    pbVar8 = pbVar5;
+                    iVar4 = FUN_140025688(pbVar5,(byte *)"color");
+                    if (iVar4 == 0) {
+                      if (iVar3 != 0) goto LAB_14001711a;
+                      cVar1 = '\x01';
+                      if (uVar2 != 0) {
+                        puVar7 = param_2 + 4;
+                        goto LAB_1400171af;
+                      }
+                    }
+                    else {
+                      pbVar8 = pbVar5;
+                      iVar4 = FUN_140025688(pbVar5,(byte *)"contrast");
+                      if (iVar4 == 0) {
+                        if (iVar3 != 0) goto LAB_14001711a;
+                        cVar1 = '\x01';
+                        if (uVar2 != 0) {
+                          puVar7 = param_2 + 5;
+                          goto LAB_1400171af;
+                        }
+                      }
+                      else {
+                        pbVar8 = pbVar5;
+                        iVar4 = FUN_140025688(pbVar5,(byte *)"inheritcolorprofileinfullscreenmode");
+                        if (iVar4 == 0) {
+                          if (iVar3 != 0) goto LAB_14001711a;
+                          cVar1 = '\x01';
+                          if (uVar2 != 0) {
+                            puVar7 = (undefined4 *)((longlong)param_2 + 0x26);
+                            pbVar5 = pbVar8;
+                            goto LAB_1400172ae;
+                          }
+                        }
+                        else {
+                          pbVar8 = pbVar5;
+                          iVar4 = FUN_140025688(pbVar5,(byte *)"keepwindowaspectratio");
+                          if (iVar4 == 0) {
+                            if (iVar3 != 0) goto LAB_14001711a;
+                            cVar1 = '\x01';
+                            if (uVar2 != 0) {
+                              puVar7 = (undefined4 *)((longlong)param_2 + 0x21);
+                              pbVar5 = pbVar8;
+                              goto LAB_1400172ae;
+                            }
+                          }
+                          else {
+                            pbVar8 = pbVar5;
+                            iVar4 = FUN_140025688(pbVar5,(byte *)"capturemouse");
+                            if (iVar4 == 0) {
+                              if (iVar3 != 0) goto LAB_14001711a;
+                              cVar1 = '\x01';
+                              if (uVar2 != 0) {
+                                puVar7 = (undefined4 *)((longlong)param_2 + 0x23);
+                                pbVar5 = pbVar8;
+                                goto LAB_1400172ae;
+                              }
+                            }
+                            else {
+                              pbVar8 = pbVar5;
+                              iVar4 = FUN_140025688(pbVar5,(byte *)"centerappwindow");
+                              if (iVar4 == 0) {
+                                if (iVar3 != 0) goto LAB_14001711a;
+                                cVar1 = '\x01';
+                                if (uVar2 != 0) {
+                                  puVar7 = param_2 + 9;
+                                  pbVar5 = pbVar8;
+                                  goto LAB_1400172ae;
+                                }
+                              }
+                              else {
+                                if (param_5 < 0x285) {
+                                  return 0;
+                                }
+                                iVar4 = FUN_140025688(pbVar5,(byte *)"disablescreensaver");
+                                if (iVar4 != 0) {
+                                  return 0;
+                                }
+                                if ((iVar3 == 0) && (uVar2 != 0)) {
+                                  puVar7 = (undefined4 *)((longlong)param_2 + 0x25);
+LAB_1400172ae:
+                                  uVar6 = FUN_140016658(pbVar5,param_3,param_4,uVar9,
+                                                        (undefined1 *)puVar7,uVar2);
+                                  cVar1 = (char)uVar6;
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    if (cVar1 == '\0') {
+      return 0;
+    }
+    uVar9 = uVar9 + 1;
+  } while( true );
+}
+

@@ -14,7 +14,7 @@ bool _grSstVRetraceOn_0(void)
   
                     /* 0x1404  78  _grSstVRetraceOn@0
                        0x1404  235  grSstVRetraceOn */
-  puVar2 = FUN_180015084();
+  puVar2 = FUN_180014a10();
   bVar3 = false;
   if (puVar2[100] != '\0') {
     LOCK();

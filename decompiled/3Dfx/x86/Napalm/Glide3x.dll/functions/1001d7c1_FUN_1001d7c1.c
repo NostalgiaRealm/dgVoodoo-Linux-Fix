@@ -1,0 +1,24 @@
+/*
+ * FUN_1001d7c1 at 1001d7c1
+ * undefined __fastcall FUN_1001d7c1(int param_1)
+ * Address ranges: 1001d7c1-1001d83a
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __fastcall FUN_1001d7c1(int param_1)
+
+{
+  FUN_1001ce8f(param_1);
+  FUN_10041e55(*(void **)(param_1 + 0xa4),*(int **)(param_1 + 0xcc));
+  *(undefined4 *)(param_1 + 0xcc) = 0;
+  FUN_10042b64(*(void **)(*(int *)(param_1 + 0xa8) + 0x1620),*(uint *)(param_1 + 0xd4),1,(int *)0x0,
+               0,0);
+  *(undefined4 *)(param_1 + 0xd4) = 0xffffffff;
+  if (*(uint *)(param_1 + 0xd0) != 0xffffffff) {
+    FUN_10042b64(*(void **)(*(int *)(param_1 + 0xa8) + 0x1618),*(uint *)(param_1 + 0xd0),1,
+                 (int *)0x0,0,0);
+    *(undefined4 *)(param_1 + 0xd0) = 0xffffffff;
+  }
+  return;
+}
+

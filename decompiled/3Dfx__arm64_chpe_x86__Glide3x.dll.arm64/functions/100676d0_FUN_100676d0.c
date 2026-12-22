@@ -1,28 +1,17 @@
 /*
  * FUN_100676d0 at 100676d0
  * undefined FUN_100676d0(void)
- * Address ranges: 100676d0-100677b7
+ * Address ranges: 100676d0-1006770b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-char FUN_100676d0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
-                 undefined4 param_5,undefined4 param_6,undefined1 param_7,char param_8)
+undefined4 FUN_100676d0(undefined4 param_1,ulonglong param_2)
 
 {
-  char cVar1;
-  int iVar2;
-  code *extraout_w11;
-  undefined1 auStack_5c [4];
-  int local_58 [6];
-  
-  cVar1 = '\0';
-  (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
-  iVar2 = (*extraout_w11)(param_2,local_58,auStack_5c);
-  if ((-1 < iVar2) &&
-     ((local_58[0] != 4 || param_8 != '\0' ||
-      (cVar1 = FUN_10067398(param_1,param_2,param_4,param_5,param_6,param_7), cVar1 == '\0')))) {
-    cVar1 = FUN_10067658(param_1,param_2,param_3,param_4,param_5,param_6);
+  FUN_100678c0(param_1);
+  if ((param_2 & 1) != 0) {
+    FUN_10087a50(param_1,96000);
   }
-  return cVar1;
+  return param_1;
 }
 

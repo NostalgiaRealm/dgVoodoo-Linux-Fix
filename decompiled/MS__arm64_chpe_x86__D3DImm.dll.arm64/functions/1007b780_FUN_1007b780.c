@@ -1,35 +1,41 @@
 /*
  * FUN_1007b780 at 1007b780
  * undefined FUN_1007b780(void)
- * Address ranges: 1007b780-1007b817
+ * Address ranges: 1007b780-1007b873
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_1007b780(int param_1,int param_2,int param_3)
+undefined4 *
+FUN_1007b780(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+            undefined4 param_5)
 
 {
-  uint uVar1;
-  undefined8 uVar2;
-  int iVar3;
-  uint uVar4;
+  undefined4 *puVar1;
   
-  uVar1 = *(uint *)(param_1 + 0x28);
-  if (uVar1 == 0) {
-                    /* WARNING: Does not return */
-    uVar2 = SoftwareBreakpoint(0xf004,0x1007b7b8);
-    (*(code *)uVar2)();
+  puVar1 = (undefined4 *)FUN_100894d0(0x78);
+  if (puVar1 == (undefined4 *)0x0) {
+    puVar1 = (undefined4 *)0x0;
   }
-  uVar4 = 0;
-  if (uVar1 != 0) {
-    uVar4 = ((uVar1 + param_3) - 1 & -uVar1) / uVar1;
+  else {
+    puVar1[2] = param_1;
+    puVar1[3] = param_2;
+    puVar1[4] = 0;
+    *(undefined8 *)(puVar1 + 6) = 0;
+    *(undefined8 *)(puVar1 + 8) = 0;
+    puVar1[10] = param_4;
+    *(undefined8 *)(puVar1 + 0xb) = 0;
+    *(undefined1 *)(puVar1 + 0xd) = 0;
+    puVar1[0x10] = param_3;
+    puVar1[0x11] = param_5;
+    *(undefined8 *)(puVar1 + 0x12) = 0;
+    *(undefined8 *)(puVar1 + 0x14) = 0;
+    puVar1[0x16] = 0xffffffff;
+    *(undefined8 *)(puVar1 + 0x1a) = 0;
+    *(undefined8 *)(puVar1 + 0x18) = 0;
+    *(undefined8 *)(puVar1 + 0x1c) = 0;
+    *puVar1 = &PTR_FUN_100a50b0;
+    puVar1[0xe] = &PTR_FUN_100a50d8;
   }
-  iVar3 = switchD_1007b210::caseD_1007b370
-                    (param_1,*(undefined4 *)(param_2 + 0x10),*(undefined4 *)(param_2 + 0x14),
-                     *(undefined4 *)(param_2 + 0x1c));
-  if (iVar3 != -1) {
-    *(int *)(param_2 + 0x20) = *(int *)(param_2 + 0x20) + uVar4;
-    *(int *)(param_1 + 0x38) = *(int *)(param_1 + 0x38) + uVar4 * *(uint *)(param_1 + 0x28);
-  }
-  return iVar3;
+  return puVar1;
 }
 

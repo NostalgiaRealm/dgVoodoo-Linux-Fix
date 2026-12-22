@@ -1,32 +1,55 @@
 /*
  * FUN_1002bb30 at 1002bb30
  * undefined FUN_1002bb30(void)
- * Address ranges: 1002bb30-1002bc4f
+ * Address ranges: 1002bb30-1002bbff
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1002bb30(int *param_1)
+void FUN_1002bb30(int param_1,int *param_2)
 
 {
-  int iVar1;
-  int iVar2;
+  uint *puVar1;
+  uint uVar2;
   int iVar3;
-  int iVar4;
-  int iVar5;
-  int iVar6;
-  int iVar7;
+  undefined8 *puVar4;
+  uint uVar5;
+  ulonglong uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
   
-  iVar1 = *param_1;
-  iVar2 = param_1[1];
-  iVar3 = param_1[2];
-  iVar4 = param_1[3];
-  iVar5 = param_1[4];
-  iVar6 = param_1[5];
-  iVar7 = param_1[6];
-  FUN_100249c0(iVar1);
-  FUN_10038d10(iVar1,iVar2,iVar3,1,0,iVar4,iVar5,iVar6,iVar7);
-  if (param_1[0xb] != 0) {
-    FUN_10079320(*(int *)(iVar1 + 0x1d54) + 0x1530,param_1[0xd],param_1[0xb],param_1[0xc]);
+  puVar1 = (uint *)(param_1 + 8);
+  uVar2 = *puVar1;
+  if (uVar2 != 0) {
+    iVar3 = *param_2;
+    uVar8 = 0;
+    uVar9 = uVar2;
+    do {
+      uVar7 = uVar9 + uVar8 >> 1;
+      uVar6 = *(ulonglong *)(*(int *)(param_1 + 4) + uVar7 * 0x18);
+      uVar5 = uVar7;
+      if (uVar6 <= (ulonglong)(longlong)iVar3) {
+        if ((ulonglong)(longlong)iVar3 <= uVar6) break;
+        uVar8 = uVar7 + 1;
+        uVar7 = uVar8;
+        uVar5 = uVar9;
+      }
+      uVar9 = uVar5;
+    } while (uVar9 != uVar8);
+    if ((uVar7 != uVar2) && (*(longlong *)(*(int *)(param_1 + 4) + uVar7 * 0x18) == (longlong)iVar3)
+       ) {
+      uVar7 = uVar7 + 1;
+      if (uVar7 < uVar2) {
+        do {
+          puVar4 = (undefined8 *)(*(int *)(param_1 + 4) + uVar7 * 0x18);
+          uVar7 = uVar7 + 1;
+          puVar4[-2] = puVar4[1];
+          puVar4[-3] = *puVar4;
+          puVar4[-1] = puVar4[2];
+        } while (uVar7 < *puVar1);
+      }
+      *puVar1 = *puVar1 - 1;
+    }
   }
   return;
 }

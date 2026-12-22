@@ -13,7 +13,7 @@ void _grAlphaControlsITRGBLighting_4(int param_1)
   
                     /* 0x19c4  12  _grAlphaControlsITRGBLighting@4
                        0x19c4  173  grAlphaControlsITRGBLighting */
-  puVar2 = FUN_1800153c4();
+  puVar2 = FUN_180014d60();
   if (puVar2[100] != '\0') {
     LOCK();
     *(int *)(puVar2 + 0x60) = *(int *)(puVar2 + 0x60) + 1;

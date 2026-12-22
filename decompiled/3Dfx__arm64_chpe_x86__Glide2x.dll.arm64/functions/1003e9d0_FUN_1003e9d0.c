@@ -1,20 +1,19 @@
 /*
  * FUN_1003e9d0 at 1003e9d0
  * undefined FUN_1003e9d0(void)
- * Address ranges: 1003e9d0-1003ea27
+ * Address ranges: 1003e9d0-1003ea07
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_1003e9d0(undefined4 param_1,undefined1 param_2,undefined1 param_3)
+void FUN_1003e9d0(undefined4 *param_1)
 
 {
-  ulonglong uVar1;
+  undefined4 uVar1;
+  int iVar2;
   
-  uVar1 = FUN_1003eb50(param_1,param_2,param_3);
-  if ((uVar1 & 1) == 0) {
-    FUN_1003eb18(param_1);
-    FUN_1003ea58(param_1,param_2,param_3);
-  }
+  uVar1 = param_1[1];
+  iVar2 = FUN_10030240(*param_1);
+  *(bool *)uVar1 = iVar2 != 0;
   return;
 }
 

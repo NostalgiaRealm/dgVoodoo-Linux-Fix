@@ -1,41 +1,26 @@
 /*
  * FUN_1004cdef at 1004cdef
- * undefined __fastcall FUN_1004cdef(int param_1)
- * Address ranges: 1004cdef-1004ce78
+ * undefined4 * __thiscall FUN_1004cdef(void * this, int param_1, int param_2, undefined1 param_3)
+ * Address ranges: 1004cdef-1004ce46
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __fastcall FUN_1004cdef(int param_1)
+undefined4 * __thiscall FUN_1004cdef(void *this,int param_1,int param_2,undefined1 param_3)
 
 {
-  int iVar1;
-  char cVar2;
-  int *piVar3;
-  uint uVar4;
-  
-  uVar4 = 0;
-  *(undefined1 *)(param_1 + 0x81) = 0;
-  if (*(int *)(param_1 + 0x1c) != 0) {
-    if (*(int *)(param_1 + 0x1c) == 0) {
-      piVar3 = (int *)0x0;
-      goto LAB_1004ce1e;
-    }
-    do {
-      piVar3 = (int *)(*(int *)(param_1 + 0x18) + 8 + uVar4 * 0x28);
-LAB_1004ce1e:
-      if (*(int *)(*piVar3 + 8) == 9) {
-        iVar1 = *(int *)(*(int *)(param_1 + 4) + 0x1344);
-        cVar2 = FUN_100c2c43(*(void **)(param_1 + 0xc),
-                             *(undefined4 *)(*(int *)(*(int *)(param_1 + 4) + 0x1340) + 0xc),
-                             *(undefined4 *)(iVar1 + 0x938),*(undefined4 *)(iVar1 + 0x93c),
-                             piVar3 + 4);
-        if (cVar2 != '\0') {
-          FUN_100bc552(*(int *)(*(int *)(param_1 + 4) + 0x1344),piVar3[4],0,piVar3[6]);
-        }
-      }
-      uVar4 = uVar4 + 1;
-    } while (uVar4 < *(uint *)(param_1 + 0x1c));
-  }
-  return;
+  *(undefined4 *)((int)this + 8) = 0;
+  *(int *)((int)this + 0x20) = param_2 * 0x1700 + 0x1d40 + param_1;
+  *(undefined1 *)((int)this + 0x38) = param_3;
+  *(undefined4 *)((int)this + 0xc) = 0;
+  *(undefined4 *)((int)this + 0x10) = 0;
+  *(undefined4 *)((int)this + 0x14) = 0;
+  *(undefined4 *)((int)this + 0x18) = 0;
+  *(undefined4 *)((int)this + 0x1c) = 0;
+  *(undefined4 *)((int)this + 0x30) = 0;
+  *(undefined ***)this = &PTR_D3DPERF_GetStatus_100d6e5c;
+  *(int *)((int)this + 0x24) = param_1;
+  *(int *)((int)this + 0x28) = param_2;
+  *(undefined4 *)((int)this + 0x34) = *(undefined4 *)(param_2 * 0x28 + 0x38 + param_1);
+  return this;
 }
 

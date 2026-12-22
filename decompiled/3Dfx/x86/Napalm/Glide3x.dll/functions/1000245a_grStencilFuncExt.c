@@ -14,8 +14,8 @@ void grStencilFuncExt(int param_1,undefined4 param_2,undefined4 param_3)
   undefined *this;
   
                     /* 0x245a  79  _grStencilFuncExt@12 */
-  this = FUN_10005454();
-  FUN_1000e759(this,param_1,param_2,param_3);
+  this = FUN_10005471();
+  FUN_1000e6ab(this,param_1,param_2,param_3);
   return;
 }
 

@@ -1,19 +1,51 @@
 /*
  * FUN_10093930 at 10093930
  * undefined FUN_10093930(void)
- * Address ranges: 10093930-10093957
+ * Address ranges: 10093930-10093aaf
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10093930(void)
+void FUN_10093930(int param_1,int param_2,int param_3)
 
 {
-  code *UNRECOVERED_JUMPTABLE;
+  int iVar1;
+  int iVar2;
+  int *piVar3;
+  int iVar4;
+  int iVar5;
+  int extraout_w1;
+  int iVar6;
   
-  (*__hybrid_WowA64DispatchIndirectCallFunctionPointer)();
-                    /* WARNING: Could not recover jumptable at 0x10093954. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*UNRECOVERED_JUMPTABLE)();
+  iVar4 = *(int *)(param_1 + 4) + param_2 * 0x1700;
+  iVar2 = *(int *)(iVar4 + 0x1d54);
+  if (iVar2 != 0) {
+    do {
+      iVar2 = iVar2 + -1;
+      iVar1 = *(int *)(iVar4 + 0x1d4c) + iVar2 * 0x18;
+      piVar3 = *(int **)(iVar1 + 0x10);
+      iVar6 = piVar3[1];
+      if (iVar6 != 0) {
+        do {
+          iVar5 = *piVar3 + iVar6 * 0x74;
+          if ((((*(int *)(iVar5 + -0x70) == param_3) || (*(int *)(iVar5 + -0x6c) == param_3)) ||
+              (*(int *)(iVar5 + -0x68) == param_3)) ||
+             ((*(int *)(iVar5 + -100) == param_3 || (*(int *)(iVar5 + -0x60) == param_3)))) {
+            FUN_100831e8(*(undefined4 *)(iVar4 + 0x1d40),*(undefined4 *)(iVar5 + -4),FUN_10081cd0,1)
+            ;
+            FUN_10081fc0(piVar3,iVar6 + -1);
+            *(int *)(iVar4 + 0x1d58) = *(int *)(iVar4 + 0x1d58) + -1;
+            iVar6 = extraout_w1;
+          }
+          else {
+            iVar6 = iVar6 + -1;
+          }
+        } while (iVar6 != 0);
+      }
+      if (piVar3[1] == 0) {
+        FUN_10081dd8((int *)(iVar4 + 0x1d4c),iVar1 + 8);
+      }
+    } while (iVar2 != 0);
+  }
   return;
 }
 

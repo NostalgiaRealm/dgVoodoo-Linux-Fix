@@ -1,0 +1,22 @@
+/*
+ * FUN_1800e8240 at 1800e8240
+ * bool __fastcall FUN_1800e8240(uint param_1, uint param_2, byte param_3)
+ * Address ranges: 1800e8240-1800e8271
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+bool FUN_1800e8240(uint param_1,uint param_2,byte param_3)
+
+{
+  if (param_1 == param_2) {
+    return false;
+  }
+  if (param_1 == 0) {
+    if (((-(uint)((param_3 & 5) != 0) & 0x330f) + 0xcc0 & param_2) == param_2) {
+      param_2 = 0;
+    }
+    return param_2 != 0;
+  }
+  return true;
+}
+

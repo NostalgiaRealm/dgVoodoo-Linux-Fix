@@ -4,362 +4,370 @@ address	name	signature	status	body_ranges	body_bytes	file	error	pcode_origin_cou
 1400012d0	FUN_1400012d0	undefined8 __cdecl FUN_1400012d0(longlong param_1)	decompiled	1400012d0-140001397	200	functions/1400012d0_FUN_1400012d0.c		19	0
 1400013a0	FUN_1400013a0	bool __cdecl FUN_1400013a0(longlong param_1, int param_2)	decompiled	1400013a0-1400013a3	4	functions/1400013a0_FUN_1400013a0.c		11	0
 1400013a4	FUN_1400013a4	bool __cdecl FUN_1400013a4(longlong param_1, int param_2)	decompiled	1400013a4-1400013f3	80	functions/1400013a4_FUN_1400013a4.c		11	0
-1400013f8	FUN_1400013f8	undefined8 __cdecl FUN_1400013f8(longlong param_1, uint param_2, int * param_3)	decompiled	1400013f8-140001413	28	functions/1400013f8_FUN_1400013f8.c		4	0
-140001418	FUN_140001418	bool __cdecl FUN_140001418(longlong param_1, int param_2, HDC param_3)	decompiled	140001418-140001553	316	functions/140001418_FUN_140001418.c		31	0
+1400013f8	FUN_1400013f8	undefined8 __cdecl FUN_1400013f8(longlong param_1, int param_2, int * param_3)	decompiled	1400013f8-140001413	28	functions/1400013f8_FUN_1400013f8.c		4	0
+140001418	FUN_140001418	bool __cdecl FUN_140001418(longlong param_1, int param_2, HDC param_3)	decompiled	140001418-140001557	320	functions/140001418_FUN_140001418.c		31	0
 140001580	FUN_140001580	undefined __cdecl FUN_140001580(undefined8 * param_1)	decompiled	140001580-1400015d7	88	functions/140001580_FUN_140001580.c		8	0
 1400015d8	FUN_1400015d8	undefined8 * __cdecl FUN_1400015d8(undefined8 * param_1, undefined8 param_2, undefined4 param_3, undefined8 param_4, undefined8 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400015d8-140001637	96	functions/1400015d8_FUN_1400015d8.c		13	0
-140001638	FUN_140001638	ulonglong __cdecl FUN_140001638(longlong * param_1, undefined4 param_2, uint param_3, uint param_4, byte param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140001638-140001b4f	1304	functions/140001638_FUN_140001638.c		200	0
-140001b50	FUN_140001b50	undefined8 * __cdecl FUN_140001b50(longlong param_1, undefined8 * param_2, uint param_3)	decompiled	140001b50-140001c23	212	functions/140001b50_FUN_140001b50.c		43	0
-140001c30	FUN_140001c30	bool __cdecl FUN_140001c30(longlong param_1, uint * param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140001c30-14000204b	1052	functions/140001c30_FUN_140001c30.c		176	0
-140002050	FUN_140002050	undefined8 * __cdecl FUN_140002050(longlong param_1, uint param_2, ulonglong param_3, ulonglong param_4, ulonglong param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140002050-1400022d3	644	functions/140002050_FUN_140002050.c		89	0
-1400022d8	FUN_1400022d8	ulonglong __cdecl FUN_1400022d8(longlong * param_1)	decompiled	1400022d8-1400023df	264	functions/1400022d8_FUN_1400022d8.c		44	0
-1400023e0	FUN_1400023e0	undefined __cdecl FUN_1400023e0(longlong param_1, int param_2)	decompiled	1400023e0-140002457	120	functions/1400023e0_FUN_1400023e0.c		17	0
-140002458	FUN_140002458	undefined8 __cdecl FUN_140002458(longlong param_1, int param_2)	decompiled	140002458-14000250b	180	functions/140002458_FUN_140002458.c		16	0
-140002588	FUN_140002588	undefined8 __cdecl FUN_140002588(longlong param_1, int param_2, int param_3)	decompiled	140002588-1400025ef	104	functions/140002588_FUN_140002588.c		10	0
-1400025f8	FUN_1400025f8	undefined8 __cdecl FUN_1400025f8(longlong param_1, int param_2)	decompiled	1400025f8-1400026c7	208	functions/1400025f8_FUN_1400025f8.c		20	0
-1400026d8	FUN_1400026d8	undefined8 __cdecl FUN_1400026d8(longlong param_1, int param_2)	decompiled	1400026d8-1400027a7	208	functions/1400026d8_FUN_1400026d8.c		20	0
-1400027e8	FUN_1400027e8	bool __cdecl FUN_1400027e8(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	1400027e8-140002817	48	functions/1400027e8_FUN_1400027e8.c		4	0
-140002818	FUN_140002818	undefined8 __cdecl FUN_140002818(longlong param_1)	decompiled	140002818-140002823	12	functions/140002818_FUN_140002818.c		43	0
-140002824	FUN_140002824	undefined8 __cdecl FUN_140002824(longlong param_1)	decompiled	140002824-14000298f	364	functions/140002824_FUN_140002824.c		43	0
-140002998	FUN_140002998	undefined8 __cdecl FUN_140002998(longlong param_1, int param_2)	decompiled	140002998-14000299b	4	functions/140002998_FUN_140002998.c		46	0
-14000299c	FUN_14000299c	undefined8 __cdecl FUN_14000299c(longlong param_1, int param_2)	decompiled	14000299c-140002a87	236	functions/14000299c_FUN_14000299c.c		46	0
-140002a88	FUN_140002a88	undefined8 __cdecl FUN_140002a88(longlong param_1, int param_2)	decompiled	140002a88-140002ac7	64	functions/140002a88_FUN_140002a88.c		12	0
-140002af8	FUN_140002af8	bool __cdecl FUN_140002af8(longlong param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140002af8-140002cef	504	functions/140002af8_FUN_140002af8.c		92	0
-140002d10	FUN_140002d10	undefined8 __cdecl FUN_140002d10(undefined8 param_1, byte * param_2, undefined8 * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140002d10-140002ef3	484	functions/140002d10_FUN_140002d10.c		76	0
-140002f08	FUN_140002f08	undefined8 __cdecl FUN_140002f08(longlong param_1)	decompiled	140002f08-140002f13	12	functions/140002f08_FUN_140002f08.c		122	0
-140002f14	FUN_140002f14	undefined8 __cdecl FUN_140002f14(longlong param_1)	decompiled	140002f14-14000332f	1052	functions/140002f14_FUN_140002f14.c		122	0
-140003338	FUN_140003338	undefined8 __cdecl FUN_140003338(longlong param_1, int param_2)	decompiled	140003338-14000333b	4	functions/140003338_FUN_140003338.c		116	0
-14000333c	FUN_14000333c	undefined8 __cdecl FUN_14000333c(longlong param_1, int param_2, undefined8 param_3, ulonglong param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14000333c-140003577	572	functions/14000333c_FUN_14000333c.c		116	0
-140003578	FUN_140003578	undefined8 __cdecl FUN_140003578(longlong param_1, int param_2)	decompiled	140003578-1400035a7	48	functions/140003578_FUN_140003578.c		8	0
-1400035a8	FUN_1400035a8	undefined8 __cdecl FUN_1400035a8(longlong param_1, int param_2)	decompiled	1400035a8-140003843	668	functions/1400035a8_FUN_1400035a8.c		154	0
-1400038c8	FUN_1400038c8	undefined8 __cdecl FUN_1400038c8(longlong param_1, int param_2)	decompiled	1400038c8-1400038fb	52	functions/1400038c8_FUN_1400038c8.c		8	0
-140003900	FUN_140003900	undefined __cdecl FUN_140003900(longlong param_1, undefined8 param_2, undefined8 param_3, ulonglong param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140003900-14000454b	3148	functions/140003900_FUN_140003900.c		576	0
-140004550	FUN_140004550	undefined __cdecl FUN_140004550(longlong param_1)	decompiled	140004550-140004927	984	functions/140004550_FUN_140004550.c		182	0
-140004950	FUN_140004950	bool __cdecl FUN_140004950(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140004950-14000497b	44	functions/140004950_FUN_140004950.c		4	0
-140004980	FUN_140004980	undefined8 __cdecl FUN_140004980(longlong param_1)	decompiled	140004980-140004987	8	functions/140004980_FUN_140004980.c		46	0
-140004988	FUN_140004988	undefined8 __cdecl FUN_140004988(longlong param_1)	decompiled	140004988-140004b5f	472	functions/140004988_FUN_140004988.c		46	0
-140004b60	FUN_140004b60	undefined8 __cdecl FUN_140004b60(longlong param_1, int param_2)	decompiled	140004b60-140004b63	4	functions/140004b60_FUN_140004b60.c		81	0
-140004b64	FUN_140004b64	undefined8 __cdecl FUN_140004b64(longlong param_1, int param_2)	decompiled	140004b64-140004cbf	348	functions/140004b64_FUN_140004b64.c		81	0
-140004cc0	FUN_140004cc0	undefined8 __cdecl FUN_140004cc0(longlong param_1, int param_2)	decompiled	140004cc0-140004f1b	604	functions/140004cc0_FUN_140004cc0.c		125	0
-140004f20	FUN_140004f20	undefined8 __cdecl FUN_140004f20(longlong param_1, int param_2)	decompiled	140004f20-140004f5f	64	functions/140004f20_FUN_140004f20.c		13	0
-140004f60	FUN_140004f60	undefined __cdecl FUN_140004f60(longlong param_1)	decompiled	140004f60-14000532f	976	functions/140004f60_FUN_140004f60.c		135	0
-140005330	FUN_140005330	undefined __cdecl FUN_140005330(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140005330-1400053af	128	functions/140005330_FUN_140005330.c		24	0
-1400053b0	FUN_1400053b0	bool __cdecl FUN_1400053b0(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	1400053b0-1400053db	44	functions/1400053b0_FUN_1400053b0.c		4	0
-1400053e0	FUN_1400053e0	undefined8 __cdecl FUN_1400053e0(longlong param_1)	decompiled	1400053e0-14000579b	956	functions/1400053e0_FUN_1400053e0.c		111	0
-1400057a0	FUN_1400057a0	undefined8 __cdecl FUN_1400057a0(longlong param_1, int param_2)	decompiled	1400057a0-140005aa7	776	functions/1400057a0_FUN_1400057a0.c		157	0
-140005aa8	FUN_140005aa8	undefined8 __cdecl FUN_140005aa8(longlong param_1, int param_2)	decompiled	140005aa8-140005aab	4	functions/140005aa8_FUN_140005aa8.c		20	0
-140005aac	FUN_140005aac	undefined8 __cdecl FUN_140005aac(longlong param_1, int param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140005aac-140005b1b	112	functions/140005aac_FUN_140005aac.c		20	0
-140005b28	FUN_140005b28	undefined8 __cdecl FUN_140005b28(longlong param_1, int param_2)	decompiled	140005b28-140005b2b	4	functions/140005b28_FUN_140005b28.c		55	0
-140005b2c	FUN_140005b2c	undefined8 __cdecl FUN_140005b2c(longlong param_1, int param_2)	decompiled	140005b2c-140005c1f	244	functions/140005b2c_FUN_140005b2c.c		55	0
-140005c20	FUN_140005c20	undefined __cdecl FUN_140005c20(longlong param_1)	decompiled	140005c20-140006787	2920	functions/140005c20_FUN_140005c20.c		504	0
-140006788	FUN_140006788	undefined __cdecl FUN_140006788(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140006788-140006d1f	1432	functions/140006788_FUN_140006788.c		264	0
-140006d38	FUN_140006d38	bool __cdecl FUN_140006d38(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140006d38-140006d63	44	functions/140006d38_FUN_140006d38.c		4	0
-140006d68	FUN_140006d68	undefined __cdecl FUN_140006d68(longlong param_1)	decompiled	140006d68-140006dcb	100	functions/140006d68_FUN_140006d68.c		6	0
-140006dd0	FUN_140006dd0	undefined8 __cdecl FUN_140006dd0(longlong param_1)	decompiled	140006dd0-140006dd7	8	functions/140006dd0_FUN_140006dd0.c		59	0
-140006dd8	FUN_140006dd8	undefined8 __cdecl FUN_140006dd8(longlong param_1)	decompiled	140006dd8-140006fe7	528	functions/140006dd8_FUN_140006dd8.c		59	0
-140006fe8	FUN_140006fe8	undefined8 __cdecl FUN_140006fe8(longlong param_1, int param_2)	decompiled	140006fe8-140007037	80	functions/140006fe8_FUN_140006fe8.c		15	0
-140007038	FUN_140007038	undefined8 __cdecl FUN_140007038(longlong param_1, int param_2)	decompiled	140007038-14000703b	4	functions/140007038_FUN_140007038.c		62	0
-14000703c	FUN_14000703c	undefined8 __cdecl FUN_14000703c(longlong param_1, int param_2)	decompiled	14000703c-140007173	312	functions/14000703c_FUN_14000703c.c		62	0
-140007178	FUN_140007178	undefined8 __cdecl FUN_140007178(longlong param_1, int param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140007178-1400072ff	392	functions/140007178_FUN_140007178.c		62	0
-140007300	FUN_140007300	undefined8 __cdecl FUN_140007300(longlong param_1, int param_2)	decompiled	140007300-140007303	4	functions/140007300_FUN_140007300.c		58	0
-140007304	FUN_140007304	undefined8 __cdecl FUN_140007304(longlong param_1, int param_2)	decompiled	140007304-14000740b	264	functions/140007304_FUN_140007304.c		58	0
-140007410	FUN_140007410	BOOL __cdecl FUN_140007410(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140007410-14000748f	128	functions/140007410_FUN_140007410.c		19	0
-140007490	FUN_140007490	undefined __cdecl FUN_140007490(longlong param_1)	decompiled	140007490-140007e77	2536	functions/140007490_FUN_140007490.c		383	0
-140007e78	FUN_140007e78	bool __cdecl FUN_140007e78(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140007e78-140007ea7	48	functions/140007e78_FUN_140007e78.c		4	0
-140007ea8	FUN_140007ea8	undefined8 __cdecl FUN_140007ea8(longlong param_1)	decompiled	140007ea8-140007eb3	12	functions/140007ea8_FUN_140007ea8.c		32	0
-140007eb4	FUN_140007eb4	undefined8 __cdecl FUN_140007eb4(longlong param_1)	decompiled	140007eb4-140007fdb	296	functions/140007eb4_FUN_140007eb4.c		32	0
-140007fe8	FUN_140007fe8	undefined8 __cdecl FUN_140007fe8(longlong param_1, int param_2)	decompiled	140007fe8-140007feb	4	functions/140007fe8_FUN_140007fe8.c		43	0
-140007fec	FUN_140007fec	undefined8 __cdecl FUN_140007fec(longlong param_1, int param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140007fec-1400080cb	224	functions/140007fec_FUN_140007fec.c		43	0
-1400080d0	FUN_1400080d0	undefined __cdecl FUN_1400080d0(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400080d0-1400082ff	560	functions/1400080d0_FUN_1400080d0.c		93	0
-140008300	FUN_140008300	undefined __cdecl FUN_140008300(longlong param_1)	decompiled	140008300-140008383	132	functions/140008300_FUN_140008300.c		19	0
-140008388	FUN_140008388	bool __cdecl FUN_140008388(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140008388-1400083b3	44	functions/140008388_FUN_140008388.c		4	0
-1400083b8	FUN_1400083b8	undefined8 __cdecl FUN_1400083b8(longlong param_1)	decompiled	1400083b8-1400083bb	4	functions/1400083b8_FUN_1400083b8.c		30	0
-1400083bc	FUN_1400083bc	undefined8 __cdecl FUN_1400083bc(longlong param_1)	decompiled	1400083bc-14000858b	464	functions/1400083bc_FUN_1400083bc.c		30	0
-140008590	FUN_140008590	undefined8 __cdecl FUN_140008590(longlong param_1, int param_2, undefined8 param_3, ulonglong param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140008590-14000876f	480	functions/140008590_FUN_140008590.c		98	0
-140008770	FUN_140008770	undefined8 __cdecl FUN_140008770(longlong param_1, int param_2)	decompiled	140008770-1400087af	64	functions/140008770_FUN_140008770.c		13	0
-1400087b0	FUN_1400087b0	undefined8 __cdecl FUN_1400087b0(longlong param_1, int param_2)	decompiled	1400087b0-1400088cf	288	functions/1400087b0_FUN_1400087b0.c		68	0
-1400088d0	FUN_1400088d0	undefined __cdecl FUN_1400088d0(longlong param_1, undefined8 param_2, undefined8 param_3, ulonglong param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400088d0-14000902f	1888	functions/1400088d0_FUN_1400088d0.c		332	0
-140009030	FUN_140009030	undefined __cdecl FUN_140009030(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140009030-1400090af	128	functions/140009030_FUN_140009030.c		24	0
-1400090b0	FUN_1400090b0	undefined __cdecl FUN_1400090b0(undefined8 * param_1)	decompiled	1400090b0-1400091d3	292	functions/1400090b0_FUN_1400090b0.c		55	0
-140009210	FUN_140009210	ulonglong __cdecl FUN_140009210(undefined8 param_1, byte * param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140009210-14000932f	288	functions/140009210_FUN_140009210.c		42	0
-140009330	FUN_140009330	undefined8 * __cdecl FUN_140009330(void)	decompiled	140009330-14000948f	352	functions/140009330_FUN_140009330.c		36	0
-140009490	FUN_140009490	undefined __cdecl FUN_140009490(longlong param_1, undefined8 param_2, undefined8 param_3, ulonglong param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140009490-140009bdf	1872	functions/140009490_FUN_140009490.c		393	0
-140009be0	FUN_140009be0	undefined __cdecl FUN_140009be0(longlong param_1)	decompiled	140009be0-140009bf3	20	functions/140009be0_FUN_140009be0.c		381	0
-140009bf4	FUN_140009bf4	undefined __cdecl FUN_140009bf4(longlong param_1)	decompiled	140009bf4-14000a7a7	2996	functions/140009bf4_FUN_140009bf4.c		381	0
-14000a7a8	FUN_14000a7a8	undefined __cdecl FUN_14000a7a8(longlong param_1, ulonglong param_2)	decompiled	14000a7a8-14000a88b	228	functions/14000a7a8_FUN_14000a7a8.c		27	0
-14000a8a0	FUN_14000a8a0	ulonglong __cdecl FUN_14000a8a0(ulonglong param_1, undefined8 param_2, undefined8 param_3, LPARAM param_4, undefined8 param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	14000a8a0-14000add7	1336	functions/14000a8a0_FUN_14000a8a0.c		196	0
-14000add8	FUN_14000add8	undefined8 __cdecl FUN_14000add8(undefined8 param_1, undefined2 * param_2, undefined2 * param_3)	decompiled	14000add8-14000ae8b	180	functions/14000add8_FUN_14000add8.c		25	0
-14000ae90	FUN_14000ae90	undefined __cdecl FUN_14000ae90(longlong param_1, undefined8 * param_2, longlong param_3, char param_4)	decompiled	14000ae90-14000b0bb	556	functions/14000ae90_FUN_14000ae90.c		85	0
-14000b0c0	FUN_14000b0c0	undefined __cdecl FUN_14000b0c0(ulonglong param_1, undefined8 * param_2, ulonglong param_3, ulonglong param_4, undefined8 param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	14000b0c0-14000b213	340	functions/14000b0c0_FUN_14000b0c0.c		49	0
-14000b218	FUN_14000b218	undefined __cdecl FUN_14000b218(longlong param_1, uint param_2, int * param_3)	decompiled	14000b218-14000b36b	340	functions/14000b218_FUN_14000b218.c		41	0
-14000b370	FUN_14000b370	BOOL __cdecl FUN_14000b370(ulonglong param_1)	decompiled	14000b370-14000b9f7	1672	functions/14000b370_FUN_14000b370.c		226	0
-14000ba00	FUN_14000ba00	undefined8 __cdecl FUN_14000ba00(longlong param_1, undefined8 param_2, int param_3, undefined8 param_4, undefined8 * param_5)	decompiled	14000ba00-14000ba07	8	functions/14000ba00_FUN_14000ba00.c		45	0
-14000ba08	FUN_14000ba08	undefined8 __cdecl FUN_14000ba08(longlong param_1, undefined8 param_2, int param_3, undefined8 param_4, undefined8 * param_5)	decompiled	14000ba08-14000bb23	284	functions/14000ba08_FUN_14000ba08.c		45	0
-14000bb28	FUN_14000bb28	undefined8 __cdecl FUN_14000bb28(ulonglong param_1)	decompiled	14000bb28-14000cd93	4716	functions/14000bb28_FUN_14000bb28.c		766	0
-14000cd98	FUN_14000cd98	undefined __cdecl FUN_14000cd98(longlong param_1)	decompiled	14000cd98-14000cd9b	4	functions/14000cd98_FUN_14000cd98.c		42	0
-14000cd9c	FUN_14000cd9c	undefined __cdecl FUN_14000cd9c(longlong param_1)	decompiled	14000cd9c-14000ce7f	228	functions/14000cd9c_FUN_14000cd9c.c		42	0
-14000ce80	FUN_14000ce80	undefined8 __cdecl FUN_14000ce80(longlong param_1, uint param_2, int * param_3)	decompiled	14000ce80-14000d12f	688	functions/14000ce80_FUN_14000ce80.c		114	0
-14000d130	FUN_14000d130	ulonglong __cdecl FUN_14000d130(tagPOINT param_1, undefined8 param_2, int param_3, int param_4)	decompiled	14000d130-14000d98b	2140	functions/14000d130_FUN_14000d130.c		347	0
-14000d9a0	FUN_14000d9a0	undefined __cdecl FUN_14000d9a0(longlong * param_1, undefined8 param_2)	decompiled	14000d9a0-14000dac3	292	functions/14000d9a0_FUN_14000d9a0.c		58	0
-14000dad0	FUN_14000dad0	undefined8 __cdecl FUN_14000dad0(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined2 * param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	14000dad0-14000e61f	2896	functions/14000dad0_FUN_14000dad0.c		479	0
-14000e628	FUN_14000e628	bool __cdecl FUN_14000e628(longlong param_1, undefined8 param_2, undefined8 param_3, LPARAM param_4, undefined8 param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	14000e628-14000e653	44	functions/14000e628_FUN_14000e628.c		7	0
-14000e658	FUN_14000e658	undefined8 __cdecl FUN_14000e658(longlong param_1, int param_2, undefined8 param_3, LPARAM param_4, undefined1 * param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	14000e658-14000e84f	504	functions/14000e658_FUN_14000e658.c		88	0
-14000e850	FUN_14000e850	bool __cdecl FUN_14000e850(undefined8 param_1, UINT param_2, LPWSTR param_3, int param_4)	decompiled	14000e850-14000e877	40	functions/14000e850_FUN_14000e850.c		3	0
-14000e878	FUN_14000e878	undefined8 * __cdecl FUN_14000e878(undefined8 * param_1)	decompiled	14000e878-14000ee57	1504	functions/14000e878_FUN_14000e878.c		182	0
-14000ee60	FUN_14000ee60	BOOL __cdecl FUN_14000ee60(undefined8 * param_1)	decompiled	14000ee60-14000efef	400	functions/14000ee60_FUN_14000ee60.c		60	0
-14000eff0	FUN_14000eff0	undefined8 __cdecl FUN_14000eff0(WCHAR * param_1)	decompiled	14000eff0-14000f1bf	464	functions/14000eff0_FUN_14000eff0.c		69	0
-14000f1c0	FUN_14000f1c0	undefined8 __cdecl FUN_14000f1c0(undefined8 param_1, undefined8 param_2, WCHAR * param_3)	decompiled	14000f1c0-14000f263	164	functions/14000f1c0_FUN_14000f1c0.c		21	0
-14000f268	FUN_14000f268	undefined __cdecl FUN_14000f268(void)	decompiled	14000f268-14000f3d7	368	functions/14000f268_FUN_14000f268.c		42	0
-14000f3e0	entry	undefined __cdecl entry(void)	decompiled	14000f3e0-14000f49f	192	functions/14000f3e0_entry.c		26	0
-14000f4b0	FUN_14000f4b0	undefined8 * __cdecl FUN_14000f4b0(undefined8 * param_1, LPCWSTR param_2, ulonglong param_3)	decompiled	14000f4b0-14000f51f	112	functions/14000f4b0_FUN_14000f4b0.c		13	0
-14000f520	FUN_14000f520	undefined8 * __cdecl FUN_14000f520(undefined8 * param_1, ulonglong param_2)	decompiled	14000f520-14000f523	4	functions/14000f520_FUN_14000f520.c		10	0
-14000f524	FUN_14000f524	undefined8 * __cdecl FUN_14000f524(undefined8 * param_1, ulonglong param_2)	decompiled	14000f524-14000f57b	88	functions/14000f524_FUN_14000f524.c		10	0
-14000f580	FUN_14000f580	undefined __cdecl FUN_14000f580(undefined8 * param_1)	decompiled	14000f580-14000f5b3	52	functions/14000f580_FUN_14000f580.c		7	0
-14000f5c0	FUN_14000f5c0	undefined8 __cdecl FUN_14000f5c0(longlong param_1, LONG param_2, int param_3, DWORD * param_4)	decompiled	14000f5c0-14000f633	116	functions/14000f5c0_FUN_14000f5c0.c		20	0
-14000f640	FUN_14000f640	undefined8 __cdecl FUN_14000f640(longlong param_1, DWORD param_2, LPVOID param_3, DWORD * param_4)	decompiled	14000f640-14000f6df	160	functions/14000f640_FUN_14000f640.c		18	0
-14000f6e0	FUN_14000f6e0	undefined8 __cdecl FUN_14000f6e0(longlong param_1, DWORD param_2, LPCVOID param_3, DWORD * param_4)	decompiled	14000f6e0-14000f77f	160	functions/14000f6e0_FUN_14000f6e0.c		18	0
-14000f780	FUN_14000f780	DWORD __cdecl FUN_14000f780(longlong param_1)	decompiled	14000f780-14000f7bf	64	functions/14000f780_FUN_14000f780.c		7	0
-14000f7c0	FUN_14000f7c0	ATOM __cdecl FUN_14000f7c0(void)	decompiled	14000f7c0-14000f8ef	304	functions/14000f7c0_FUN_14000f7c0.c		25	0
-14000f8f8	FUN_14000f8f8	undefined __cdecl FUN_14000f8f8(HWND param_1, UINT param_2, WPARAM param_3, LPARAM param_4)	decompiled	14000f8f8-14000f8ff	8	functions/14000f8f8_FUN_14000f8f8.c		10	0
-14000f900	FUN_14000f900	undefined __cdecl FUN_14000f900(HWND param_1, UINT param_2, WPARAM param_3, LPARAM param_4)	decompiled	14000f900-14000f97f	128	functions/14000f900_FUN_14000f900.c		10	0
-14000f980	FUN_14000f980	ulonglong __cdecl FUN_14000f980(HWND param_1)	decompiled	14000f980-14000f9ef	112	functions/14000f980_FUN_14000f980.c		15	0
-14000f9f0	FUN_14000f9f0	ulonglong __cdecl FUN_14000f9f0(HWND param_1, int param_2, ulonglong param_3, HWND param_4)	decompiled	14000f9f0-14000ff37	1352	functions/14000f9f0_FUN_14000f9f0.c		211	0
-14000ff40	FUN_14000ff40	undefined8 __cdecl FUN_14000ff40(longlong * param_1, longlong param_2, int param_3, undefined8 param_4, uint param_5)	decompiled	14000ff40-14000ff43	4	functions/14000ff40_FUN_14000ff40.c		25	0
-14000ff44	FUN_14000ff44	undefined8 __cdecl FUN_14000ff44(longlong * param_1, longlong param_2, int param_3, undefined8 param_4, uint param_5)	decompiled	14000ff44-14000ffe7	164	functions/14000ff44_FUN_14000ff44.c		25	0
-14000ffe8	FUN_14000ffe8	undefined8 __cdecl FUN_14000ffe8(longlong * param_1, longlong param_2, undefined8 param_3, undefined8 param_4, uint param_5)	decompiled	14000ffe8-14001003f	88	functions/14000ffe8_FUN_14000ffe8.c		21	0
-140010050	FUN_140010050	BOOL __cdecl FUN_140010050(longlong param_1, int param_2, LPCSTR param_3)	decompiled	140010050-14001009b	76	functions/140010050_FUN_140010050.c		6	0
-1400100a0	FUN_1400100a0	undefined __cdecl FUN_1400100a0(longlong param_1, int param_2, LPARAM param_3, ulonglong param_4)	decompiled	1400100a0-1400100e7	72	functions/1400100a0_FUN_1400100a0.c		5	0
-1400100e8	FUN_1400100e8	undefined __cdecl FUN_1400100e8(longlong param_1, int param_2, ulonglong param_3)	decompiled	1400100e8-14001012b	68	functions/1400100e8_FUN_1400100e8.c		5	0
-140010130	FUN_140010130	LRESULT __cdecl FUN_140010130(longlong param_1, int param_2)	decompiled	140010130-14001016f	64	functions/140010130_FUN_140010130.c		6	0
-140010170	FUN_140010170	undefined __cdecl FUN_140010170(longlong param_1, int param_2, ulonglong param_3)	decompiled	140010170-1400101b3	68	functions/140010170_FUN_140010170.c		5	0
-1400101b8	FUN_1400101b8	int __cdecl FUN_1400101b8(longlong param_1, undefined8 param_2, undefined8 param_3, LPARAM param_4, LPARAM param_5)	decompiled	1400101b8-14001025b	164	functions/1400101b8_FUN_1400101b8.c		14	0
-140010260	FUN_140010260	int __cdecl FUN_140010260(longlong param_1, int param_2, LPARAM param_3, LPARAM param_4)	decompiled	140010260-140010303	164	functions/140010260_FUN_140010260.c		14	0
-140010308	FUN_140010308	int __cdecl FUN_140010308(longlong param_1, int param_2, LPARAM param_3, LPARAM param_4)	decompiled	140010308-1400103ab	164	functions/140010308_FUN_140010308.c		14	0
-1400103b0	FUN_1400103b0	undefined __cdecl FUN_1400103b0(longlong param_1, int param_2)	decompiled	1400103b0-1400103e7	56	functions/1400103b0_FUN_1400103b0.c		4	0
-1400103e8	FUN_1400103e8	undefined __cdecl FUN_1400103e8(longlong param_1, int param_2, int param_3)	decompiled	1400103e8-14001042b	68	functions/1400103e8_FUN_1400103e8.c		5	0
-140010430	FUN_140010430	undefined __cdecl FUN_140010430(longlong param_1, int param_2)	decompiled	140010430-140010467	56	functions/140010430_FUN_140010430.c		4	0
-140010468	FUN_140010468	undefined __cdecl FUN_140010468(longlong param_1, int param_2)	decompiled	140010468-140010613	428	functions/140010468_FUN_140010468.c		40	0
-140010618	FUN_140010618	undefined __cdecl FUN_140010618(longlong param_1, undefined8 param_2, tagPOINT * param_3, uint param_4)	decompiled	140010618-140010acf	1208	functions/140010618_FUN_140010618.c		163	0
-140010ad0	FUN_140010ad0	undefined8 * __cdecl FUN_140010ad0(undefined8 * param_1, undefined4 param_2)	decompiled	140010ad0-140010b1f	80	functions/140010ad0_FUN_140010ad0.c		9	0
-140010b20	FUN_140010b20	undefined __cdecl FUN_140010b20(longlong param_1, int param_2, int param_3)	decompiled	140010b20-140010bdf	192	functions/140010b20_FUN_140010b20.c		16	0
-140010be0	FUN_140010be0	undefined __cdecl FUN_140010be0(longlong param_1, int param_2)	decompiled	140010be0-140010c5b	124	functions/140010be0_FUN_140010be0.c		11	0
-140010c68	FUN_140010c68	undefined8 * __cdecl FUN_140010c68(undefined8 * param_1, undefined8 param_2, undefined4 param_3, undefined8 param_4)	decompiled	140010c68-140010cbf	88	functions/140010c68_FUN_140010c68.c		8	0
-140010cc0	FUN_140010cc0	undefined8 __cdecl FUN_140010cc0(longlong param_1)	decompiled	140010cc0-140010d37	120	functions/140010cc0_FUN_140010cc0.c		16	0
-140010d38	FUN_140010d38	undefined __cdecl FUN_140010d38(longlong * param_1)	decompiled	140010d38-140010e4b	276	functions/140010d38_FUN_140010d38.c		36	0
-140010e58	FUN_140010e58	undefined __cdecl FUN_140010e58(longlong * param_1, int param_2)	decompiled	140010e58-140010f1f	200	functions/140010e58_FUN_140010e58.c		21	0
-140010f20	FUN_140010f20	bool __cdecl FUN_140010f20(longlong * param_1, int param_2, short param_3, undefined8 param_4, undefined1 * param_5)	decompiled	140010f20-140010f23	4	functions/140010f20_FUN_140010f20.c		12	0
-140010f24	FUN_140010f24	bool __cdecl FUN_140010f24(longlong * param_1, int param_2, short param_3, undefined8 param_4, undefined1 * param_5)	decompiled	140010f24-140010f83	96	functions/140010f24_FUN_140010f24.c		12	0
-140010f88	FUN_140010f88	undefined __cdecl FUN_140010f88(longlong param_1)	decompiled	140010f88-140010fdb	84	functions/140010f88_FUN_140010f88.c		11	0
-140010fe0	FUN_140010fe0	undefined4 __cdecl FUN_140010fe0(longlong * param_1, LPCWSTR param_2, uint param_3)	decompiled	140010fe0-140011067	136	functions/140010fe0_FUN_140010fe0.c		15	0
-140011068	FUN_140011068	undefined8 * __cdecl FUN_140011068(undefined8 * param_1, undefined8 param_2)	decompiled	140011068-140011123	188	functions/140011068_FUN_140011068.c		22	0
-140011128	FUN_140011128	undefined __cdecl FUN_140011128(undefined8 * param_1)	decompiled	140011128-140011213	236	functions/140011128_FUN_140011128.c		41	0
-140011218	FUN_140011218	undefined4 __cdecl FUN_140011218(undefined8 * param_1)	decompiled	140011218-14001150f	760	functions/140011218_FUN_140011218.c		108	0
-140011510	FUN_140011510	ulonglong __cdecl FUN_140011510(ulonglong param_1, uint param_2, int * param_3)	decompiled	140011510-140011dcb	2236	functions/140011510_FUN_140011510.c		357	0
-140011dd0	FUN_140011dd0	undefined8 __cdecl FUN_140011dd0(longlong param_1, uint param_2, ulonglong param_3, uint param_4)	decompiled	140011dd0-140011f47	376	functions/140011dd0_FUN_140011dd0.c		76	0
-140011f48	FUN_140011f48	undefined __cdecl FUN_140011f48(longlong * param_1, ulonglong param_2, undefined8 param_3, undefined8 * param_4)	decompiled	140011f48-140012057	272	functions/140011f48_FUN_140011f48.c		26	0
-140012058	FUN_140012058	undefined8 * __cdecl FUN_140012058(undefined4 param_1, undefined8 param_2)	decompiled	140012058-1400123a7	848	functions/140012058_FUN_140012058.c		106	0
-1400123b0	FUN_1400123b0	undefined __cdecl FUN_1400123b0(longlong param_1)	decompiled	1400123b0-1400123ef	64	functions/1400123b0_FUN_1400123b0.c		9	0
-1400123f0	FUN_1400123f0	undefined1 __cdecl FUN_1400123f0(longlong param_1)	decompiled	1400123f0-140012453	100	functions/1400123f0_FUN_1400123f0.c		17	0
-140012458	FUN_140012458	undefined * __cdecl FUN_140012458(longlong param_1)	decompiled	140012458-14001245b	4	functions/140012458_FUN_140012458.c		11	0
-14001245c	FUN_14001245c	undefined * __cdecl FUN_14001245c(longlong param_1)	decompiled	14001245c-14001249b	64	functions/14001245c_FUN_14001245c.c		11	0
-1400124a0	FUN_1400124a0	undefined8 __cdecl FUN_1400124a0(longlong param_1)	decompiled	1400124a0-1400124a3	4	functions/1400124a0_FUN_1400124a0.c		11	0
-1400124a4	FUN_1400124a4	undefined8 __cdecl FUN_1400124a4(longlong param_1)	decompiled	1400124a4-1400124df	60	functions/1400124a4_FUN_1400124a4.c		11	0
-1400124e0	FUN_1400124e0	undefined8 __cdecl FUN_1400124e0(longlong param_1)	decompiled	1400124e0-1400124e3	4	functions/1400124e0_FUN_1400124e0.c		11	0
-1400124e4	FUN_1400124e4	undefined8 __cdecl FUN_1400124e4(longlong param_1)	decompiled	1400124e4-14001251f	60	functions/1400124e4_FUN_1400124e4.c		11	0
-140012520	FUN_140012520	undefined1 __cdecl FUN_140012520(longlong param_1)	decompiled	140012520-140012523	4	functions/140012520_FUN_140012520.c		18	0
-140012524	FUN_140012524	undefined1 __cdecl FUN_140012524(longlong param_1)	decompiled	140012524-140012597	116	functions/140012524_FUN_140012524.c		18	0
-140012598	FUN_140012598	undefined __cdecl FUN_140012598(longlong param_1)	decompiled	140012598-14001259b	4	functions/140012598_FUN_140012598.c		10	0
-14001259c	FUN_14001259c	undefined __cdecl FUN_14001259c(longlong param_1)	decompiled	14001259c-1400125d7	60	functions/14001259c_FUN_14001259c.c		10	0
-1400125d8	FUN_1400125d8	undefined8 __cdecl FUN_1400125d8(longlong param_1)	decompiled	1400125d8-1400125db	4	functions/1400125d8_FUN_1400125d8.c		11	0
-1400125dc	FUN_1400125dc	undefined8 __cdecl FUN_1400125dc(longlong param_1)	decompiled	1400125dc-140012617	60	functions/1400125dc_FUN_1400125dc.c		11	0
-140012618	FUN_140012618	undefined8 __cdecl FUN_140012618(longlong param_1, uint param_2, undefined2 * param_3)	decompiled	140012618-14001261f	8	functions/140012618_FUN_140012618.c		24	0
-140012620	FUN_140012620	undefined8 __cdecl FUN_140012620(longlong param_1, uint param_2, undefined2 * param_3)	decompiled	140012620-1400126b3	148	functions/140012620_FUN_140012620.c		24	0
-1400126b8	FUN_1400126b8	undefined8 __cdecl FUN_1400126b8(longlong param_1, undefined4 param_2)	decompiled	1400126b8-1400126bb	4	functions/1400126b8_FUN_1400126b8.c		11	0
-1400126bc	FUN_1400126bc	undefined8 __cdecl FUN_1400126bc(longlong param_1, undefined4 param_2)	decompiled	1400126bc-1400126ff	68	functions/1400126bc_FUN_1400126bc.c		11	0
-140012700	FUN_140012700	undefined8 __cdecl FUN_140012700(longlong param_1, undefined4 param_2)	decompiled	140012700-140012707	8	functions/140012700_FUN_140012700.c		41	0
-140012708	FUN_140012708	undefined8 __cdecl FUN_140012708(longlong param_1, undefined4 param_2)	decompiled	140012708-1400127cf	200	functions/140012708_FUN_140012708.c		41	0
-1400127d0	FUN_1400127d0	undefined8 __cdecl FUN_1400127d0(longlong param_1, undefined4 param_2)	decompiled	1400127d0-1400127d3	4	functions/1400127d0_FUN_1400127d0.c		11	0
-1400127d4	FUN_1400127d4	undefined8 __cdecl FUN_1400127d4(longlong param_1, undefined4 param_2)	decompiled	1400127d4-140012817	68	functions/1400127d4_FUN_1400127d4.c		11	0
-140012818	FUN_140012818	undefined8 __cdecl FUN_140012818(longlong param_1, uint param_2, uint param_3, undefined8 * param_4)	decompiled	140012818-1400128fb	228	functions/140012818_FUN_140012818.c		36	0
-140012900	FUN_140012900	undefined8 __cdecl FUN_140012900(longlong param_1, undefined4 param_2)	decompiled	140012900-140012903	4	functions/140012900_FUN_140012900.c		15	0
-140012904	FUN_140012904	undefined8 __cdecl FUN_140012904(longlong param_1, undefined4 param_2)	decompiled	140012904-14001295b	88	functions/140012904_FUN_140012904.c		15	0
-140012960	FUN_140012960	undefined8 __cdecl FUN_140012960(longlong param_1, undefined4 param_2, undefined4 param_3)	decompiled	140012960-140012967	8	functions/140012960_FUN_140012960.c		15	0
-140012968	FUN_140012968	undefined8 __cdecl FUN_140012968(longlong param_1, undefined4 param_2, undefined4 param_3)	decompiled	140012968-1400129cb	100	functions/140012968_FUN_140012968.c		15	0
-1400129d0	FUN_1400129d0	undefined8 __cdecl FUN_1400129d0(longlong param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4)	decompiled	1400129d0-1400129d7	8	functions/1400129d0_FUN_1400129d0.c		15	0
-1400129d8	FUN_1400129d8	undefined8 __cdecl FUN_1400129d8(longlong param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4)	decompiled	1400129d8-140012a43	108	functions/1400129d8_FUN_1400129d8.c		15	0
-140012a48	FUN_140012a48	undefined8 __cdecl FUN_140012a48(longlong param_1, uint param_2, uint param_3, undefined4 param_4, undefined4 param_5, undefined4 * param_6)	decompiled	140012a48-140012b47	256	functions/140012a48_FUN_140012a48.c		37	0
-140012b60	FUN_140012b60	undefined8 __cdecl FUN_140012b60(longlong param_1)	decompiled	140012b60-140012b67	8	functions/140012b60_FUN_140012b60.c		85	0
-140012b68	FUN_140012b68	undefined8 __cdecl FUN_140012b68(longlong param_1)	decompiled	140012b68-140012d53	492	functions/140012b68_FUN_140012b68.c		85	0
-140012d58	FUN_140012d58	undefined __cdecl FUN_140012d58(longlong * param_1)	decompiled	140012d58-140012d97	64	functions/140012d58_FUN_140012d58.c		10	0
-140012d98	FUN_140012d98	undefined4 __cdecl FUN_140012d98(longlong param_1)	decompiled	140012d98-140012faf	536	functions/140012d98_FUN_140012d98.c		85	0
-140012fb0	FUN_140012fb0	undefined __cdecl FUN_140012fb0(longlong param_1)	decompiled	140012fb0-140012fb7	8	functions/140012fb0_FUN_140012fb0.c		61	0
-140012fb8	FUN_140012fb8	undefined __cdecl FUN_140012fb8(longlong param_1)	decompiled	140012fb8-1400130c7	272	functions/140012fb8_FUN_140012fb8.c		61	0
-140013130	FUN_140013130	undefined8 * __cdecl FUN_140013130(undefined8 * param_1, undefined8 param_2, undefined8 * param_3)	decompiled	140013130-14001321f	240	functions/140013130_FUN_140013130.c		42	0
-140013220	FUN_140013220	undefined8 * __cdecl FUN_140013220(undefined8 * param_1, ulonglong param_2)	decompiled	140013220-140013223	4	functions/140013220_FUN_140013220.c		7	0
-140013224	FUN_140013224	longlong * __cdecl FUN_140013224(longlong * param_1, ulonglong param_2)	decompiled	140013224-14001326b	72	functions/140013224_FUN_140013224.c		7	0
-140013338	FUN_140013338	ulonglong __cdecl FUN_140013338(longlong param_1, int param_2)	decompiled	140013338-1400135df	680	functions/140013338_FUN_140013338.c		119	0
-1400135e0	FUN_1400135e0	undefined8 * __cdecl FUN_1400135e0(int param_1, ulonglong param_2)	decompiled	1400135e0-14001373f	352	functions/1400135e0_FUN_1400135e0.c		46	0
-140013748	FUN_140013748	undefined8 * __cdecl FUN_140013748(undefined8 * param_1, ulonglong param_2)	decompiled	140013748-14001374b	4	functions/140013748_FUN_140013748.c		5	0
-14001374c	FUN_14001374c	undefined8 * __cdecl FUN_14001374c(undefined8 * param_1, ulonglong param_2)	decompiled	14001374c-14001377f	52	functions/14001374c_FUN_14001374c.c		5	0
-140013780	FUN_140013780	ulonglong __cdecl FUN_140013780(longlong param_1, int param_2)	decompiled	140013780-1400137b7	56	functions/140013780_FUN_140013780.c		11	0
-1400137b8	FUN_1400137b8	undefined __cdecl FUN_1400137b8(longlong param_1)	decompiled	1400137b8-14001386b	180	functions/1400137b8_FUN_1400137b8.c		33	0
-140013870	FUN_140013870	undefined8 __cdecl FUN_140013870(longlong param_1)	decompiled	140013870-140013bab	828	functions/140013870_FUN_140013870.c		167	0
-140013bb8	FUN_140013bb8	bool __cdecl FUN_140013bb8(longlong param_1, uint param_2, ulonglong param_3, undefined4 param_4)	decompiled	140013bb8-140013e3b	644	functions/140013bb8_FUN_140013bb8.c		117	0
-140013e40	FUN_140013e40	undefined __cdecl FUN_140013e40(longlong param_1, ulonglong param_2, short * param_3)	decompiled	140013e40-140013e9f	96	functions/140013e40_FUN_140013e40.c		16	0
-140013ea0	FUN_140013ea0	undefined8 * __cdecl FUN_140013ea0(undefined8 * param_1)	decompiled	140013ea0-140013f43	164	functions/140013ea0_FUN_140013ea0.c		30	0
-140013f48	FUN_140013f48	LPVOID __cdecl FUN_140013f48(LPVOID param_1, ulonglong param_2)	decompiled	140013f48-140013f4b	4	functions/140013f48_FUN_140013f48.c		5	0
-140013f4c	FUN_140013f4c	undefined8 * __cdecl FUN_140013f4c(undefined8 * param_1, ulonglong param_2)	decompiled	140013f4c-140013f7f	52	functions/140013f4c_FUN_140013f4c.c		5	0
-140013f80	FUN_140013f80	undefined __cdecl FUN_140013f80(longlong param_1, longlong param_2, longlong param_3, undefined * param_4)	decompiled	140013f80-140013fc7	72	functions/140013f80_FUN_140013f80.c		6	0
-140013fc8	FUN_140013fc8	undefined __cdecl FUN_140013fc8(undefined8 * param_1)	decompiled	140013fc8-140014053	140	functions/140013fc8_FUN_140013fc8.c		23	0
-1400140a8	FUN_1400140a8	undefined8 * __cdecl FUN_1400140a8(longlong param_1, undefined8 * param_2, ulonglong param_3, uint param_4)	decompiled	1400140a8-1400140ab	4	functions/1400140a8_FUN_1400140a8.c		8	0
-1400140ac	FUN_1400140ac	undefined8 * __cdecl FUN_1400140ac(longlong param_1, undefined8 * param_2, ulonglong param_3, uint param_4)	decompiled	1400140ac-1400140eb	64	functions/1400140ac_FUN_1400140ac.c		8	0
-1400140f0	FUN_1400140f0	ulonglong __cdecl FUN_1400140f0(longlong param_1, int param_2, uint param_3)	decompiled	1400140f0-140014143	84	functions/1400140f0_FUN_1400140f0.c		15	0
-140014148	FUN_140014148	undefined4 __cdecl FUN_140014148(longlong param_1, undefined8 param_2, uint param_3, int param_4)	decompiled	140014148-14001414f	8	functions/140014148_FUN_140014148.c		28	0
-140014150	FUN_140014150	undefined4 __cdecl FUN_140014150(longlong param_1, int param_2, undefined8 param_3, int param_4)	decompiled	140014150-1400141d7	136	functions/140014150_FUN_140014150.c		27	0
-1400141d8	FUN_1400141d8	undefined8 * __cdecl FUN_1400141d8(longlong param_1, undefined8 * param_2, int param_3, ulonglong param_4, undefined8 param_5, uint param_6)	decompiled	1400141d8-1400141e3	12	functions/1400141d8_FUN_1400141d8.c		43	0
-1400141e4	FUN_1400141e4	undefined8 * __cdecl FUN_1400141e4(longlong param_1, undefined8 * param_2, int param_3, ulonglong param_4, int param_5, uint param_6)	decompiled	1400141e4-1400142c3	224	functions/1400141e4_FUN_1400141e4.c		43	0
-1400142c8	FUN_1400142c8	undefined8 __cdecl FUN_1400142c8(longlong * param_1, undefined4 * param_2)	decompiled	1400142c8-140014373	172	functions/1400142c8_FUN_1400142c8.c		29	0
-140014378	FUN_140014378	undefined8 __cdecl FUN_140014378(longlong param_1)	decompiled	140014378-14001437f	8	functions/140014378_FUN_140014378.c		97	0
-140014380	FUN_140014380	undefined8 __cdecl FUN_140014380(longlong param_1)	decompiled	140014380-1400145ab	556	functions/140014380_FUN_140014380.c		97	0
-1400145b0	FUN_1400145b0	undefined __cdecl FUN_1400145b0(longlong * param_1)	decompiled	1400145b0-1400145f3	68	functions/1400145b0_FUN_1400145b0.c		11	0
-1400145f8	FUN_1400145f8	int __cdecl FUN_1400145f8(longlong * param_1)	decompiled	1400145f8-1400145ff	8	functions/1400145f8_FUN_1400145f8.c		40	0
-140014600	FUN_140014600	int __cdecl FUN_140014600(longlong * param_1)	decompiled	140014600-1400146cf	208	functions/140014600_FUN_140014600.c		40	0
-1400146d0	FUN_1400146d0	undefined __cdecl FUN_1400146d0(longlong param_1)	decompiled	1400146d0-1400146d7	8	functions/1400146d0_FUN_1400146d0.c		56	0
-1400146d8	FUN_1400146d8	undefined __cdecl FUN_1400146d8(longlong param_1)	decompiled	1400146d8-1400147d3	252	functions/1400146d8_FUN_1400146d8.c		56	0
-1400147f8	FUN_1400147f8	undefined8 * __cdecl FUN_1400147f8(undefined8 * param_1, ulonglong param_2)	decompiled	1400147f8-1400147fb	4	functions/1400147f8_FUN_1400147f8.c		7	0
-1400147fc	FUN_1400147fc	longlong * __cdecl FUN_1400147fc(longlong * param_1, ulonglong param_2)	decompiled	1400147fc-140014843	72	functions/1400147fc_FUN_1400147fc.c		7	0
-1400148e8	FUN_1400148e8	ulonglong __cdecl FUN_1400148e8(longlong param_1, uint param_2)	decompiled	1400148e8-140014a4f	360	functions/1400148e8_FUN_1400148e8.c		67	0
-140014a50	FUN_140014a50	undefined8 * __cdecl FUN_140014a50(void)	decompiled	140014a50-140014a57	8	functions/140014a50_FUN_140014a50.c		80	0
-140014a58	FUN_140014a58	undefined8 * __cdecl FUN_140014a58(void)	decompiled	140014a58-140014c27	464	functions/140014a58_FUN_140014a58.c		80	0
-140014c28	FUN_140014c28	undefined8 * __cdecl FUN_140014c28(undefined8 * param_1, ulonglong param_2)	decompiled	140014c28-140014c5f	56	functions/140014c28_FUN_140014c28.c		5	0
-140014c60	FUN_140014c60	undefined __cdecl FUN_140014c60(undefined8 * param_1)	decompiled	140014c60-140014ca7	72	functions/140014c60_FUN_140014c60.c		7	0
-140014ca8	FUN_140014ca8	undefined __cdecl FUN_140014ca8(undefined8 * param_1)	decompiled	140014ca8-140014cab	4	functions/140014ca8_FUN_140014ca8.c		6	0
-140014cac	FUN_140014cac	undefined __cdecl FUN_140014cac(undefined8 * param_1)	decompiled	140014cac-140014cdb	48	functions/140014cac_FUN_140014cac.c		6	0
-140014ce0	FUN_140014ce0	undefined8 * __cdecl FUN_140014ce0(undefined8 * param_1)	decompiled	140014ce0-140014d27	72	functions/140014ce0_FUN_140014ce0.c		10	0
-140014d28	FUN_140014d28	undefined8 * __cdecl FUN_140014d28(undefined8 * param_1, ulonglong param_2)	decompiled	140014d28-140014d2b	4	functions/140014d28_FUN_140014d28.c		8	0
-140014d2c	FUN_140014d2c	undefined8 * __cdecl FUN_140014d2c(undefined8 * param_1, ulonglong param_2)	decompiled	140014d2c-140014d73	72	functions/140014d2c_FUN_140014d2c.c		8	0
-140014d78	FUN_140014d78	ulonglong __cdecl FUN_140014d78(ulonglong param_1)	decompiled	140014d78-140014de3	108	functions/140014d78_FUN_140014d78.c		18	0
-140014de8	FUN_140014de8	undefined8 __cdecl FUN_140014de8(longlong param_1)	decompiled	140014de8-14001502b	580	functions/140014de8_FUN_140014de8.c		117	0
-140015030	FUN_140015030	undefined8 __cdecl FUN_140015030(longlong param_1, ulonglong param_2, int param_3)	decompiled	140015030-140015317	744	functions/140015030_FUN_140015030.c		128	0
-140015318	FUN_140015318	undefined8 * __cdecl FUN_140015318(undefined8 * param_1, ulonglong param_2)	decompiled	140015318-14001534f	56	functions/140015318_FUN_140015318.c		5	0
-140015350	FUN_140015350	undefined __cdecl FUN_140015350(undefined8 * param_1)	decompiled	140015350-14001539b	76	functions/140015350_FUN_140015350.c		8	0
-1400153a0	FUN_1400153a0	undefined8 * __cdecl FUN_1400153a0(void)	decompiled	1400153a0-1400153a7	8	functions/1400153a0_FUN_1400153a0.c		91	0
-1400153a8	FUN_1400153a8	undefined8 * __cdecl FUN_1400153a8(void)	decompiled	1400153a8-1400155b7	528	functions/1400153a8_FUN_1400153a8.c		91	0
-1400155b8	FUN_1400155b8	undefined8 __cdecl FUN_1400155b8(byte * param_1, byte * param_2, byte * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400155b8-140015633	124	functions/1400155b8_FUN_1400155b8.c		14	0
-140015638	FUN_140015638	undefined8 __cdecl FUN_140015638(undefined8 * param_1, undefined4 param_2)	decompiled	140015638-140015737	256	functions/140015638_FUN_140015638.c		39	0
-140015738	FUN_140015738	undefined8 __cdecl FUN_140015738(byte * param_1, int * param_2, int * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140015738-140015923	492	functions/140015738_FUN_140015738.c		60	0
-140015928	FUN_140015928	undefined8 __cdecl FUN_140015928(byte * param_1, uint * param_2, int * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140015928-140015b7b	596	functions/140015928_FUN_140015928.c		97	0
-140015b88	FUN_140015b88	undefined __cdecl FUN_140015b88(uint param_1, uint param_2, LPSTR param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140015b88-140015c23	156	functions/140015b88_FUN_140015b88.c		25	0
-140015c68	FUN_140015c68	ulonglong __cdecl FUN_140015c68(undefined8 param_1, undefined8 param_2, undefined4 * param_3)	decompiled	140015c68-140015e2f	456	functions/140015c68_FUN_140015c68.c		70	0
-140015e30	FUN_140015e30	uint __cdecl FUN_140015e30(undefined8 param_1, undefined8 param_2, char * param_3)	decompiled	140015e30-140015ee7	184	functions/140015e30_FUN_140015e30.c		17	0
-140015ee8	FUN_140015ee8	undefined8 * __cdecl FUN_140015ee8(undefined8 * param_1, ulonglong param_2)	decompiled	140015ee8-140015eeb	4	functions/140015ee8_FUN_140015ee8.c		5	0
-140015eec	FUN_140015eec	undefined8 * __cdecl FUN_140015eec(undefined8 * param_1, ulonglong param_2)	decompiled	140015eec-140015f1f	52	functions/140015eec_FUN_140015eec.c		5	0
-140015f20	FUN_140015f20	LPVOID __cdecl FUN_140015f20(LPVOID param_1, ulonglong param_2)	decompiled	140015f20-140015f23	4	functions/140015f20_FUN_140015f20.c		5	0
-140015f24	FUN_140015f24	undefined8 * __cdecl FUN_140015f24(undefined8 * param_1, ulonglong param_2)	decompiled	140015f24-140015f57	52	functions/140015f24_FUN_140015f24.c		5	0
-140015f58	FUN_140015f58	undefined __cdecl FUN_140015f58(undefined8 * param_1)	decompiled	140015f58-140015f9f	72	functions/140015f58_FUN_140015f58.c		8	0
-140015fa0	FUN_140015fa0	longlong __cdecl FUN_140015fa0(longlong param_1)	decompiled	140015fa0-140016023	132	functions/140015fa0_FUN_140015fa0.c		23	0
-140016028	FUN_140016028	uint __cdecl FUN_140016028(longlong param_1, undefined8 * param_2, undefined4 param_3)	decompiled	140016028-1400165bb	1428	functions/140016028_FUN_140016028.c		261	0
-1400165c0	FUN_1400165c0	undefined1 __cdecl FUN_1400165c0(longlong param_1)	decompiled	1400165c0-14001660f	80	functions/1400165c0_FUN_1400165c0.c		10	0
-140016610	FUN_140016610	int __cdecl FUN_140016610(longlong param_1)	decompiled	140016610-1400166ef	224	functions/140016610_FUN_140016610.c		39	0
-140016700	FUN_140016700	char __cdecl FUN_140016700(longlong param_1)	decompiled	140016700-140016a6f	880	functions/140016700_FUN_140016700.c		171	0
-140016a88	FUN_140016a88	byte __cdecl FUN_140016a88(longlong param_1)	decompiled	140016a88-140016d03	636	functions/140016a88_FUN_140016a88.c		111	0
-140016d08	FUN_140016d08	ulonglong __cdecl FUN_140016d08(longlong param_1)	decompiled	140016d08-140016e43	316	functions/140016d08_FUN_140016d08.c		55	0
-140016e48	FUN_140016e48	bool __cdecl FUN_140016e48(longlong param_1)	decompiled	140016e48-14001709f	600	functions/140016e48_FUN_140016e48.c		110	0
-1400170a0	FUN_1400170a0	undefined __cdecl FUN_1400170a0(longlong param_1)	decompiled	1400170a0-1400170a3	4	functions/1400170a0_FUN_1400170a0.c		5	0
-1400170a4	FUN_1400170a4	undefined __cdecl FUN_1400170a4(longlong param_1)	decompiled	1400170a4-1400170cb	40	functions/1400170a4_FUN_1400170a4.c		5	0
-1400170d0	FUN_1400170d0	bool __cdecl FUN_1400170d0(longlong param_1, ulonglong param_2, uint param_3)	decompiled	1400170d0-140017217	328	functions/1400170d0_FUN_1400170d0.c		61	0
-140017218	FUN_140017218	bool __cdecl FUN_140017218(longlong param_1, undefined8 param_2, uint param_3)	decompiled	140017218-140017373	348	functions/140017218_FUN_140017218.c		65	0
-140017378	FUN_140017378	int __cdecl FUN_140017378(longlong param_1, undefined8 * param_2, uint param_3)	decompiled	140017378-140017437	192	functions/140017378_FUN_140017378.c		32	0
-140017438	FUN_140017438	uint __cdecl FUN_140017438(longlong param_1, LPCSTR param_2, undefined4 param_3)	decompiled	140017438-1400174b7	128	functions/140017438_FUN_140017438.c		8	0
-1400174b8	FUN_1400174b8	uint __cdecl FUN_1400174b8(longlong param_1, LPCWSTR param_2, undefined4 param_3)	decompiled	1400174b8-140017537	128	functions/1400174b8_FUN_1400174b8.c		8	0
-140017538	FUN_140017538	uint __cdecl FUN_140017538(longlong param_1, undefined8 param_2, undefined4 param_3)	decompiled	140017538-14001755b	36	functions/140017538_FUN_140017538.c		4	0
-140017568	FUN_140017568	undefined4 __cdecl FUN_140017568(longlong param_1)	decompiled	140017568-14001756f	8	functions/140017568_FUN_140017568.c		2	0
-140017570	FUN_140017570	longlong __cdecl FUN_140017570(longlong param_1, ulonglong param_2)	decompiled	140017570-14001759f	48	functions/140017570_FUN_140017570.c		11	0
-1400175e8	FUN_1400175e8	undefined4 __cdecl FUN_1400175e8(longlong param_1, ulonglong param_2, ulonglong param_3)	decompiled	1400175e8-14001760f	40	functions/1400175e8_FUN_1400175e8.c		8	0
-140017610	FUN_140017610	longlong __cdecl FUN_140017610(longlong param_1, ulonglong param_2, ulonglong param_3, uint param_4)	decompiled	140017610-140017643	52	functions/140017610_FUN_140017610.c		11	0
-140017648	FUN_140017648	undefined8 __cdecl FUN_140017648(longlong param_1, ulonglong param_2, ulonglong param_3, uint param_4, uint * param_5)	decompiled	140017648-1400176cf	136	functions/140017648_FUN_140017648.c		25	0
-140017768	FUN_140017768	undefined8 __cdecl FUN_140017768(longlong param_1, ulonglong param_2, ulonglong param_3, uint param_4, uint * param_5)	decompiled	140017768-1400177f3	140	functions/140017768_FUN_140017768.c		26	0
-1400177f8	FUN_1400177f8	undefined8 __cdecl FUN_1400177f8(longlong * param_1, undefined4 * param_2)	decompiled	1400177f8-140017907	272	functions/1400177f8_FUN_1400177f8.c		49	0
-140017908	FUN_140017908	undefined __cdecl FUN_140017908(longlong * param_1)	decompiled	140017908-1400179a7	160	functions/140017908_FUN_140017908.c		16	0
-1400179a8	FUN_1400179a8	undefined4 * __cdecl FUN_1400179a8(undefined4 * param_1, undefined4 * param_2)	decompiled	1400179a8-140017adb	308	functions/1400179a8_FUN_1400179a8.c		57	0
-140017ae0	FUN_140017ae0	longlong __cdecl FUN_140017ae0(longlong param_1)	decompiled	140017ae0-140017b7f	160	functions/140017ae0_FUN_140017ae0.c		15	0
-140017b80	FUN_140017b80	undefined4 * __cdecl FUN_140017b80(undefined4 * param_1, undefined4 * param_2)	decompiled	140017b80-140017c5b	220	functions/140017b80_FUN_140017b80.c		46	0
-140017c60	FUN_140017c60	undefined8 __cdecl FUN_140017c60(undefined8 param_1, longlong * param_2, undefined4 param_3, undefined4 param_4, undefined1 * param_5, int param_6)	decompiled	140017c60-140017d43	228	functions/140017c60_FUN_140017c60.c		23	0
-140017d48	FUN_140017d48	bool __cdecl FUN_140017d48(byte * param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined4 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140017d48-140017ddf	152	functions/140017d48_FUN_140017d48.c		13	0
-140017de0	FUN_140017de0	char __cdecl FUN_140017de0(undefined8 param_1, longlong * param_2, undefined4 param_3, undefined4 param_4, int * param_5, int * param_6, undefined8 param_7, undefined4 * param_8, uint param_9, undefined8 param_10, uint param_11)	decompiled	140017de0-140017feb	524	functions/140017de0_FUN_140017de0.c		58	0
-140017ff0	FUN_140017ff0	undefined8 __cdecl FUN_140017ff0(undefined8 param_1, longlong * param_2, undefined4 param_3, undefined4 param_4, undefined4 * param_5, int param_6)	decompiled	140017ff0-1400180f7	264	functions/140017ff0_FUN_140017ff0.c		33	0
-1400180f8	FUN_1400180f8	uint __cdecl FUN_1400180f8(undefined8 param_1, undefined4 * param_2, longlong * param_3, undefined4 param_4, uint param_5)	decompiled	1400180f8-14001875f	1640	functions/1400180f8_FUN_1400180f8.c		237	0
-140018760	FUN_140018760	uint __cdecl FUN_140018760(undefined8 param_1, longlong param_2, longlong * param_3, undefined4 param_4, uint param_5)	decompiled	140018760-140018d1f	1472	functions/140018760_FUN_140018760.c		212	0
-140018d20	FUN_140018d20	uint __cdecl FUN_140018d20(undefined8 param_1, longlong param_2, longlong * param_3, undefined4 param_4, int * param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	140018d20-1400194d3	1972	functions/140018d20_FUN_140018d20.c		296	0
-1400194d8	FUN_1400194d8	uint __cdecl FUN_1400194d8(undefined8 param_1, longlong param_2, longlong * param_3, undefined4 param_4, uint * param_5, ulonglong param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400194d8-14001a1fb	3364	functions/1400194d8_FUN_1400194d8.c		524	0
-14001a200	FUN_14001a200	uint __cdecl FUN_14001a200(undefined8 param_1, longlong param_2, longlong * param_3, undefined4 param_4, char * param_5, ulonglong param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001a200-14001acef	2800	functions/14001a200_FUN_14001a200.c		431	0
-14001acf0	FUN_14001acf0	undefined8 __cdecl FUN_14001acf0(undefined8 param_1, longlong * param_2, undefined4 param_3, undefined4 param_4, undefined4 * param_5, int param_6)	decompiled	14001acf0-14001ad8f	160	functions/14001acf0_FUN_14001acf0.c		22	0
-14001ad90	FUN_14001ad90	uint __cdecl FUN_14001ad90(undefined4 * param_1, longlong * param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	14001ad90-14001b487	1784	functions/14001ad90_FUN_14001ad90.c		251	0
-14001b488	FUN_14001b488	undefined1 * __cdecl FUN_14001b488(undefined8 * param_1, char * param_2)	decompiled	14001b488-14001b4d7	80	functions/14001b488_FUN_14001b488.c		7	0
-14001b4d8	FUN_14001b4d8	undefined __cdecl FUN_14001b4d8(undefined8 * param_1, uint param_2, uint param_3, undefined8 param_4, undefined8 param_5, ulonglong param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001b4d8-14001b6a3	460	functions/14001b4d8_FUN_14001b4d8.c		79	0
-14001b6a8	FUN_14001b6a8	undefined __cdecl FUN_14001b6a8(undefined8 * param_1, int param_2)	decompiled	14001b6a8-14001b727	128	functions/14001b6a8_FUN_14001b6a8.c		25	0
-14001b728	FUN_14001b728	undefined __cdecl FUN_14001b728(undefined8 * param_1, int param_2)	decompiled	14001b728-14001b76b	68	functions/14001b728_FUN_14001b728.c		13	0
-14001b770	FUN_14001b770	undefined __cdecl FUN_14001b770(undefined8 * param_1, longlong param_2, uint param_3, uint param_4)	decompiled	14001b770-14001b847	216	functions/14001b770_FUN_14001b770.c		32	0
-14001b848	FUN_14001b848	uint __cdecl FUN_14001b848(uint * param_1, longlong * param_2, char * param_3, ulonglong param_4, ulonglong param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001b848-14001cfdb	6036	functions/14001b848_FUN_14001b848.c		1038	0
-14001cfe0	FUN_14001cfe0	undefined8 __cdecl FUN_14001cfe0(longlong * param_1, undefined8 * param_2)	decompiled	14001cfe0-14001d08b	172	functions/14001cfe0_FUN_14001cfe0.c		29	0
-14001d090	FUN_14001d090	undefined8 __cdecl FUN_14001d090(int * param_1, longlong * param_2)	decompiled	14001d090-14001f24f	8640	functions/14001d090_FUN_14001d090.c		1376	0
-14001f2c0	FUN_14001f2c0	bool __cdecl FUN_14001f2c0(undefined8 param_1, longlong * param_2)	decompiled	14001f2c0-14001f33f	128	functions/14001f2c0_FUN_14001f2c0.c		15	0
-14001f348	FUN_14001f348	undefined8 __cdecl FUN_14001f348(uint param_1, uint param_2)	decompiled	14001f348-14001f393	76	functions/14001f348_FUN_14001f348.c		10	0
-14001f398	FUN_14001f398	uint __cdecl FUN_14001f398(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001f398-14001fa63	1740	functions/14001f398_FUN_14001f398.c		171	0
-14001fa88	FUN_14001fa88	undefined __cdecl FUN_14001fa88(undefined4 * param_1, undefined4 * param_2)	decompiled	14001fa88-14001fed7	1104	functions/14001fa88_FUN_14001fa88.c		259	0
-14001fed8	FUN_14001fed8	undefined __cdecl FUN_14001fed8(undefined4 * param_1, undefined4 * param_2)	decompiled	14001fed8-14002031f	1096	functions/14001fed8_FUN_14001fed8.c		257	0
-140020320	FUN_140020320	undefined __cdecl FUN_140020320(undefined4 * param_1, undefined4 * param_2)	decompiled	140020320-140020757	1080	functions/140020320_FUN_140020320.c		253	0
-140020758	FUN_140020758	undefined __cdecl FUN_140020758(undefined4 * param_1, undefined4 * param_2)	decompiled	140020758-140020b9b	1092	functions/140020758_FUN_140020758.c		256	0
-140020ba0	FUN_140020ba0	undefined __cdecl FUN_140020ba0(undefined4 * param_1, undefined4 * param_2)	decompiled	140020ba0-140020fd7	1080	functions/140020ba0_FUN_140020ba0.c		252	0
-140020fd8	FUN_140020fd8	undefined __cdecl FUN_140020fd8(undefined4 * param_1, undefined4 * param_2)	decompiled	140020fd8-140021417	1088	functions/140020fd8_FUN_140020fd8.c		253	0
-140021418	FUN_140021418	undefined __cdecl FUN_140021418(undefined4 * param_1, undefined4 * param_2)	decompiled	140021418-14002184b	1076	functions/140021418_FUN_140021418.c		249	0
-140021850	FUN_140021850	undefined __cdecl FUN_140021850(undefined4 * param_1, undefined4 * param_2)	decompiled	140021850-140021c8b	1084	functions/140021850_FUN_140021850.c		250	0
-140021c90	FUN_140021c90	undefined __cdecl FUN_140021c90(undefined4 * param_1, undefined4 * param_2)	decompiled	140021c90-1400220ab	1052	functions/140021c90_FUN_140021c90.c		242	0
-1400220b0	FUN_1400220b0	undefined __cdecl FUN_1400220b0(undefined4 * param_1, undefined4 * param_2)	decompiled	1400220b0-1400224cb	1052	functions/1400220b0_FUN_1400220b0.c		241	0
-1400224d0	FUN_1400224d0	undefined __cdecl FUN_1400224d0(undefined4 * param_1, undefined4 * param_2)	decompiled	1400224d0-1400228db	1036	functions/1400224d0_FUN_1400224d0.c		238	0
-1400228e0	FUN_1400228e0	undefined __cdecl FUN_1400228e0(undefined4 * param_1, undefined4 * param_2)	decompiled	1400228e0-140022ce3	1028	functions/1400228e0_FUN_1400228e0.c		236	0
-140022ce8	FUN_140022ce8	undefined __cdecl FUN_140022ce8(int * param_1, int * param_2)	decompiled	140022ce8-1400230f7	1040	functions/140022ce8_FUN_140022ce8.c		238	0
-1400230f8	FUN_1400230f8	undefined __cdecl FUN_1400230f8(undefined4 * param_1, undefined4 * param_2)	decompiled	1400230f8-1400234f3	1020	functions/1400230f8_FUN_1400230f8.c		231	0
-1400234f8	FUN_1400234f8	undefined __cdecl FUN_1400234f8(undefined4 * param_1, undefined4 * param_2)	decompiled	1400234f8-1400238db	996	functions/1400234f8_FUN_1400234f8.c		225	0
-1400238e0	FUN_1400238e0	undefined __cdecl FUN_1400238e0(undefined4 * param_1, undefined4 * param_2)	decompiled	1400238e0-140023cb3	980	functions/1400238e0_FUN_1400238e0.c		220	0
-140023cb8	FUN_140023cb8	undefined __cdecl FUN_140023cb8(undefined4 * param_1, undefined4 * param_2)	decompiled	140023cb8-14002408f	984	functions/140023cb8_FUN_140023cb8.c		223	0
-140024090	FUN_140024090	undefined __cdecl FUN_140024090(undefined4 * param_1, undefined4 * param_2)	decompiled	140024090-140024467	984	functions/140024090_FUN_140024090.c		223	0
-140024468	FUN_140024468	undefined __cdecl FUN_140024468(undefined4 * param_1, undefined4 * param_2)	decompiled	140024468-14002482f	968	functions/140024468_FUN_140024468.c		218	0
-140024830	FUN_140024830	undefined __cdecl FUN_140024830(undefined4 * param_1, undefined4 * param_2)	decompiled	140024830-140024be7	952	functions/140024830_FUN_140024830.c		212	0
-140024be8	FUN_140024be8	undefined __cdecl FUN_140024be8(SIZE_T param_1)	decompiled	140024be8-140024c23	60	functions/140024be8_FUN_140024be8.c		3	0
-140024c28	FUN_140024c28	undefined __cdecl FUN_140024c28(LPVOID param_1)	decompiled	140024c28-140024c67	64	functions/140024c28_FUN_140024c28.c		5	0
-140024c68	thunk_FUN_140024be8	undefined __cdecl thunk_FUN_140024be8(SIZE_T param_1)	decompiled	140024c68-140024c6b	4	functions/140024c68_thunk_FUN_140024be8.c		3	0
-140024c70	thunk_FUN_140024c28	undefined __cdecl thunk_FUN_140024c28(LPVOID param_1)	decompiled	140024c70-140024c73	4	functions/140024c70_thunk_FUN_140024c28.c		5	0
-140024c78	FUN_140024c78	undefined __cdecl FUN_140024c78(LPSTR param_1, LPCSTR param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140024c78-140024ca7	48	functions/140024c78_FUN_140024c78.c		3	0
-140024ca8	FUN_140024ca8	int __cdecl FUN_140024ca8(byte * param_1, byte * param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140024ca8-14002504f	936	functions/140024ca8_FUN_140024ca8.c		165	0
-140025060	FUN_140025060	int __cdecl FUN_140025060(int param_1)	decompiled	140025060-140025073	20	functions/140025060_FUN_140025060.c		4	0
-140025078	FUN_140025078	undefined8 __cdecl FUN_140025078(int param_1)	decompiled	140025078-14002509b	36	functions/140025078_FUN_140025078.c		7	0
-1400250a0	FUN_1400250a0	undefined __cdecl FUN_1400250a0(byte * param_1, undefined8 * param_2, uint param_3)	decompiled	1400250a0-1400250a7	8	functions/1400250a0_FUN_1400250a0.c		1	0
-1400250a8	FUN_1400250a8	undefined __cdecl FUN_1400250a8(byte * param_1, undefined8 * param_2, uint param_3)	decompiled	1400250a8-1400250af	8	functions/1400250a8_FUN_1400250a8.c		1	0
-1400250b0	FUN_1400250b0	undefined __cdecl FUN_1400250b0(char * param_1, char * param_2)	decompiled	1400250b0-1400250d3	36	functions/1400250b0_FUN_1400250b0.c		7	0
-1400250d8	FUN_1400250d8	uint __cdecl FUN_1400250d8(byte * param_1, byte * param_2)	decompiled	1400250d8-140025113	60	functions/1400250d8_FUN_1400250d8.c		15	0
-140025118	FUN_140025118	longlong __cdecl FUN_140025118(char * param_1)	decompiled	140025118-140025133	28	functions/140025118_FUN_140025118.c		7	0
-140025138	FUN_140025138	uint __cdecl FUN_140025138(byte * param_1, undefined8 * param_2, uint param_3)	decompiled	140025138-14002513f	8	functions/140025138_FUN_140025138.c		1	0
-140025140	FUN_140025140	uint __cdecl FUN_140025140(byte * param_1, undefined8 * param_2, uint param_3)	decompiled	140025140-140025147	8	functions/140025140_FUN_140025140.c		1	0
-140025148	FUN_140025148	uint __cdecl FUN_140025148(byte * param_1, undefined8 * param_2, uint param_3, uint param_4)	decompiled	140025148-140025363	540	functions/140025148_FUN_140025148.c		98	0
-140025368	FUN_140025368	ulonglong __cdecl FUN_140025368(byte * param_1, undefined8 * param_2, uint param_3, uint param_4)	decompiled	140025368-14002559b	564	functions/140025368_FUN_140025368.c		104	0
-1400255a0	FUN_1400255a0	uint __cdecl FUN_1400255a0(ushort * param_1, ushort * param_2)	decompiled	1400255a0-1400255db	60	functions/1400255a0_FUN_1400255a0.c		15	0
-1400255e0	FUN_1400255e0	undefined __cdecl FUN_1400255e0(short * param_1, short * param_2)	decompiled	1400255e0-1400255f3	20	functions/1400255e0_FUN_1400255e0.c		5	0
-1400255f8	FUN_1400255f8	int __cdecl FUN_1400255f8(byte * param_1, byte * param_2, longlong param_3)	decompiled	1400255f8-14002563b	68	functions/1400255f8_FUN_1400255f8.c		15	0
-140025640	thunk_FUN_140001000	undefined __cdecl thunk_FUN_140001000(undefined8 * param_1, undefined8 * param_2, ulonglong param_3)	decompiled	140025640-140025643	4	functions/140025640_thunk_FUN_140001000.c		154	0
-140025648	FUN_140025648	undefined1 * __cdecl FUN_140025648(undefined1 * param_1, undefined1 param_2, longlong param_3)	decompiled	140025648-140025663	28	functions/140025648_FUN_140025648.c		6	0
-140025668	FUN_140025668	undefined8 __cdecl FUN_140025668(undefined8 param_1)	decompiled	140025668-1400256a3	60	functions/140025668_FUN_140025668.c		8	0
-1400256a8	FUN_1400256a8	undefined __cdecl FUN_1400256a8(LPVOID param_1)	decompiled	1400256a8-1400256e3	60	functions/1400256a8_FUN_1400256a8.c		3	0
-1400256e8	FUN_1400256e8	int __cdecl FUN_1400256e8(int param_1)	decompiled	1400256e8-1400256fb	20	functions/1400256e8_FUN_1400256e8.c		4	0
-140025700	FUN_140025700	undefined __cdecl FUN_140025700(void)	decompiled	140025700-140025703	4	functions/140025700_FUN_140025700.c		4	0
-140025704	FUN_140025704	undefined __cdecl FUN_140025704(void)	decompiled	140025704-140025737	52	functions/140025704_FUN_140025704.c		4	0
-140025738	FUN_140025738	undefined __cdecl FUN_140025738(void)	decompiled	140025738-14002573b	4	functions/140025738_FUN_140025738.c		4	0
-14002573c	FUN_14002573c	undefined __cdecl FUN_14002573c(void)	decompiled	14002573c-14002576f	52	functions/14002573c_FUN_14002573c.c		4	0
-140025770	FUN_140025770	undefined __cdecl FUN_140025770(void)	decompiled	140025770-140025773	4	functions/140025770_FUN_140025770.c		4	0
-140025774	FUN_140025774	undefined __cdecl FUN_140025774(void)	decompiled	140025774-1400257a7	52	functions/140025774_FUN_140025774.c		4	0
-1400257a8	FUN_1400257a8	undefined __cdecl FUN_1400257a8(void)	decompiled	1400257a8-1400257ab	4	functions/1400257a8_FUN_1400257a8.c		4	0
-1400257ac	FUN_1400257ac	undefined __cdecl FUN_1400257ac(void)	decompiled	1400257ac-1400257df	52	functions/1400257ac_FUN_1400257ac.c		4	0
-1400257e0	FUN_1400257e0	undefined __cdecl FUN_1400257e0(void)	decompiled	1400257e0-1400257e3	4	functions/1400257e0_FUN_1400257e0.c		4	0
-1400257e4	FUN_1400257e4	undefined __cdecl FUN_1400257e4(void)	decompiled	1400257e4-140025817	52	functions/1400257e4_FUN_1400257e4.c		4	0
-140025818	FUN_140025818	undefined __cdecl FUN_140025818(void)	decompiled	140025818-14002581b	4	functions/140025818_FUN_140025818.c		4	0
-14002581c	FUN_14002581c	undefined __cdecl FUN_14002581c(void)	decompiled	14002581c-14002584f	52	functions/14002581c_FUN_14002581c.c		4	0
+140001638	FUN_140001638	ulonglong __cdecl FUN_140001638(longlong * param_1, undefined4 param_2, uint param_3, uint param_4, byte param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140001638-140001b77	1344	functions/140001638_FUN_140001638.c		202	0
+140001b78	FUN_140001b78	undefined8 * __cdecl FUN_140001b78(longlong param_1, undefined8 * param_2, uint param_3)	decompiled	140001b78-140001c63	236	functions/140001b78_FUN_140001b78.c		49	0
+140001c70	FUN_140001c70	bool __cdecl FUN_140001c70(longlong param_1, uint * param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140001c70-1400020b3	1092	functions/140001c70_FUN_140001c70.c		175	0
+1400020b8	FUN_1400020b8	undefined8 * __cdecl FUN_1400020b8(longlong param_1, uint param_2, ulonglong param_3, ulonglong param_4, ulonglong param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400020b8-14000233b	644	functions/1400020b8_FUN_1400020b8.c		89	0
+140002340	FUN_140002340	ulonglong __cdecl FUN_140002340(longlong * param_1)	decompiled	140002340-14000246b	300	functions/140002340_FUN_140002340.c		46	0
+140002470	FUN_140002470	undefined __cdecl FUN_140002470(longlong param_1, int param_2)	decompiled	140002470-1400024e7	120	functions/140002470_FUN_140002470.c		17	0
+1400024e8	FUN_1400024e8	undefined8 __cdecl FUN_1400024e8(longlong param_1, int param_2)	decompiled	1400024e8-14000259b	180	functions/1400024e8_FUN_1400024e8.c		16	0
+140002618	FUN_140002618	undefined8 __cdecl FUN_140002618(longlong param_1, int param_2, int param_3)	decompiled	140002618-14000267f	104	functions/140002618_FUN_140002618.c		10	0
+140002688	FUN_140002688	undefined8 __cdecl FUN_140002688(longlong param_1, int param_2)	decompiled	140002688-140002757	208	functions/140002688_FUN_140002688.c		20	0
+140002768	FUN_140002768	undefined8 __cdecl FUN_140002768(longlong param_1, int param_2)	decompiled	140002768-140002837	208	functions/140002768_FUN_140002768.c		20	0
+140002878	FUN_140002878	bool __cdecl FUN_140002878(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140002878-1400028a7	48	functions/140002878_FUN_140002878.c		4	0
+1400028a8	FUN_1400028a8	undefined8 __cdecl FUN_1400028a8(longlong param_1)	decompiled	1400028a8-1400028af	8	functions/1400028a8_FUN_1400028a8.c		51	0
+1400028b0	FUN_1400028b0	undefined8 __cdecl FUN_1400028b0(longlong param_1)	decompiled	1400028b0-140002a9b	492	functions/1400028b0_FUN_1400028b0.c		51	0
+140002aa8	FUN_140002aa8	undefined8 __cdecl FUN_140002aa8(longlong param_1, int param_2)	decompiled	140002aa8-140002aab	4	functions/140002aa8_FUN_140002aa8.c		46	0
+140002aac	FUN_140002aac	undefined8 __cdecl FUN_140002aac(longlong param_1, int param_2)	decompiled	140002aac-140002c17	364	functions/140002aac_FUN_140002aac.c		46	0
+140002c18	FUN_140002c18	undefined8 __cdecl FUN_140002c18(longlong param_1, int param_2)	decompiled	140002c18-140002c57	64	functions/140002c18_FUN_140002c18.c		12	0
+140002c88	FUN_140002c88	bool __cdecl FUN_140002c88(longlong param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140002c88-140002e83	508	functions/140002c88_FUN_140002c88.c		93	0
+140002ea8	FUN_140002ea8	undefined8 __cdecl FUN_140002ea8(undefined8 param_1, byte * param_2, undefined8 * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140002ea8-14000308b	484	functions/140002ea8_FUN_140002ea8.c		76	0
+1400030a0	FUN_1400030a0	undefined8 __cdecl FUN_1400030a0(longlong param_1)	decompiled	1400030a0-1400030ab	12	functions/1400030a0_FUN_1400030a0.c		142	0
+1400030ac	FUN_1400030ac	undefined8 __cdecl FUN_1400030ac(longlong param_1)	decompiled	1400030ac-14000360b	1376	functions/1400030ac_FUN_1400030ac.c		142	0
+140003618	FUN_140003618	undefined8 __cdecl FUN_140003618(longlong param_1, int param_2)	decompiled	140003618-14000361b	4	functions/140003618_FUN_140003618.c		118	0
+14000361c	FUN_14000361c	undefined8 __cdecl FUN_14000361c(longlong param_1, int param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14000361c-140003997	892	functions/14000361c_FUN_14000361c.c		118	0
+140003998	FUN_140003998	undefined8 __cdecl FUN_140003998(longlong param_1, int param_2)	decompiled	140003998-1400039c7	48	functions/140003998_FUN_140003998.c		8	0
+1400039c8	FUN_1400039c8	undefined8 __cdecl FUN_1400039c8(longlong param_1, int param_2)	decompiled	1400039c8-140003c63	668	functions/1400039c8_FUN_1400039c8.c		154	0
+140003ce8	FUN_140003ce8	undefined8 __cdecl FUN_140003ce8(longlong param_1, int param_2)	decompiled	140003ce8-140003d1b	52	functions/140003ce8_FUN_140003ce8.c		8	0
+140003d20	FUN_140003d20	undefined __cdecl FUN_140003d20(longlong param_1, undefined8 param_2, undefined8 param_3, ulonglong param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140003d20-140004963	3140	functions/140003d20_FUN_140003d20.c		573	0
+140004968	FUN_140004968	undefined __cdecl FUN_140004968(longlong param_1)	decompiled	140004968-140004f53	1516	functions/140004968_FUN_140004968.c		207	0
+140004f58	FUN_140004f58	undefined __cdecl FUN_140004f58(longlong param_1)	decompiled	140004f58-140005373	1052	functions/140004f58_FUN_140004f58.c		187	0
+1400053a0	FUN_1400053a0	bool __cdecl FUN_1400053a0(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	1400053a0-1400053cb	44	functions/1400053a0_FUN_1400053a0.c		4	0
+1400053d0	FUN_1400053d0	undefined8 __cdecl FUN_1400053d0(longlong param_1)	decompiled	1400053d0-1400053d7	8	functions/1400053d0_FUN_1400053d0.c		46	0
+1400053d8	FUN_1400053d8	undefined8 __cdecl FUN_1400053d8(longlong param_1)	decompiled	1400053d8-1400055af	472	functions/1400053d8_FUN_1400053d8.c		46	0
+1400055b0	FUN_1400055b0	undefined __cdecl FUN_1400055b0(longlong param_1, undefined8 param_2, undefined8 param_3, ulonglong param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400055b0-140005acb	1308	functions/1400055b0_FUN_1400055b0.c		246	0
+140005ad0	FUN_140005ad0	undefined8 __cdecl FUN_140005ad0(longlong param_1, int param_2)	decompiled	140005ad0-140005ad3	4	functions/140005ad0_FUN_140005ad0.c		81	0
+140005ad4	FUN_140005ad4	undefined8 __cdecl FUN_140005ad4(longlong param_1, int param_2)	decompiled	140005ad4-140005c2f	348	functions/140005ad4_FUN_140005ad4.c		81	0
+140005c30	FUN_140005c30	undefined8 __cdecl FUN_140005c30(longlong param_1, int param_2)	decompiled	140005c30-140005f5f	816	functions/140005c30_FUN_140005c30.c		126	0
+140005f60	FUN_140005f60	undefined8 __cdecl FUN_140005f60(longlong param_1, int param_2)	decompiled	140005f60-140005f9f	64	functions/140005f60_FUN_140005f60.c		13	0
+140005fa0	FUN_140005fa0	undefined __cdecl FUN_140005fa0(longlong param_1)	decompiled	140005fa0-14000636f	976	functions/140005fa0_FUN_140005fa0.c		135	0
+140006370	FUN_140006370	undefined __cdecl FUN_140006370(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140006370-1400063ef	128	functions/140006370_FUN_140006370.c		24	0
+1400063f0	FUN_1400063f0	bool __cdecl FUN_1400063f0(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	1400063f0-14000641b	44	functions/1400063f0_FUN_1400063f0.c		4	0
+140006420	FUN_140006420	undefined8 __cdecl FUN_140006420(longlong param_1)	decompiled	140006420-14000691f	1280	functions/140006420_FUN_140006420.c		132	0
+140006920	FUN_140006920	undefined8 __cdecl FUN_140006920(longlong param_1, int param_2)	decompiled	140006920-140006da7	1160	functions/140006920_FUN_140006920.c		157	0
+140006da8	FUN_140006da8	undefined8 __cdecl FUN_140006da8(longlong param_1, int param_2)	decompiled	140006da8-140006dab	4	functions/140006da8_FUN_140006da8.c		20	0
+140006dac	FUN_140006dac	undefined8 __cdecl FUN_140006dac(longlong param_1, int param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140006dac-140006e1b	112	functions/140006dac_FUN_140006dac.c		20	0
+140006e28	FUN_140006e28	undefined8 __cdecl FUN_140006e28(longlong param_1, int param_2)	decompiled	140006e28-140006e2b	4	functions/140006e28_FUN_140006e28.c		55	0
+140006e2c	FUN_140006e2c	undefined8 __cdecl FUN_140006e2c(longlong param_1, int param_2)	decompiled	140006e2c-140006f1f	244	functions/140006e2c_FUN_140006e2c.c		55	0
+140006f20	FUN_140006f20	undefined __cdecl FUN_140006f20(longlong param_1)	decompiled	140006f20-140007aa3	2948	functions/140006f20_FUN_140006f20.c		511	0
+140007aa8	FUN_140007aa8	undefined __cdecl FUN_140007aa8(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140007aa8-1400080f7	1616	functions/140007aa8_FUN_140007aa8.c		275	0
+140008110	FUN_140008110	bool __cdecl FUN_140008110(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140008110-14000813b	44	functions/140008110_FUN_140008110.c		4	0
+140008140	FUN_140008140	undefined __cdecl FUN_140008140(longlong param_1)	decompiled	140008140-1400081a3	100	functions/140008140_FUN_140008140.c		6	0
+1400081a8	FUN_1400081a8	undefined8 __cdecl FUN_1400081a8(longlong param_1)	decompiled	1400081a8-1400081af	8	functions/1400081a8_FUN_1400081a8.c		59	0
+1400081b0	FUN_1400081b0	undefined8 __cdecl FUN_1400081b0(longlong param_1)	decompiled	1400081b0-1400083bb	524	functions/1400081b0_FUN_1400081b0.c		59	0
+1400083c0	FUN_1400083c0	undefined8 __cdecl FUN_1400083c0(longlong param_1, int param_2)	decompiled	1400083c0-14000840f	80	functions/1400083c0_FUN_1400083c0.c		15	0
+140008410	FUN_140008410	undefined8 __cdecl FUN_140008410(longlong param_1, int param_2)	decompiled	140008410-140008413	4	functions/140008410_FUN_140008410.c		66	0
+140008414	FUN_140008414	undefined8 __cdecl FUN_140008414(longlong param_1, int param_2)	decompiled	140008414-1400085cb	440	functions/140008414_FUN_140008414.c		66	0
+1400085d0	FUN_1400085d0	undefined8 __cdecl FUN_1400085d0(longlong param_1, int param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400085d0-140008757	392	functions/1400085d0_FUN_1400085d0.c		62	0
+140008758	FUN_140008758	undefined8 __cdecl FUN_140008758(longlong param_1, int param_2)	decompiled	140008758-14000875b	4	functions/140008758_FUN_140008758.c		58	0
+14000875c	FUN_14000875c	undefined8 __cdecl FUN_14000875c(longlong param_1, int param_2)	decompiled	14000875c-140008863	264	functions/14000875c_FUN_14000875c.c		58	0
+140008868	FUN_140008868	BOOL __cdecl FUN_140008868(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140008868-1400088e7	128	functions/140008868_FUN_140008868.c		19	0
+1400088e8	FUN_1400088e8	undefined __cdecl FUN_1400088e8(longlong param_1)	decompiled	1400088e8-140009373	2700	functions/1400088e8_FUN_1400088e8.c		394	0
+140009378	FUN_140009378	bool __cdecl FUN_140009378(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140009378-1400093a7	48	functions/140009378_FUN_140009378.c		4	0
+1400093a8	FUN_1400093a8	undefined8 __cdecl FUN_1400093a8(longlong param_1)	decompiled	1400093a8-1400093b3	12	functions/1400093a8_FUN_1400093a8.c		38	0
+1400093b4	FUN_1400093b4	undefined8 __cdecl FUN_1400093b4(longlong param_1)	decompiled	1400093b4-14000953f	396	functions/1400093b4_FUN_1400093b4.c		38	0
+140009548	FUN_140009548	undefined8 __cdecl FUN_140009548(longlong param_1, int param_2)	decompiled	140009548-14000954b	4	functions/140009548_FUN_140009548.c		45	0
+14000954c	FUN_14000954c	undefined8 __cdecl FUN_14000954c(longlong param_1, int param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14000954c-14000968b	320	functions/14000954c_FUN_14000954c.c		45	0
+140009690	FUN_140009690	undefined __cdecl FUN_140009690(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140009690-1400098bf	560	functions/140009690_FUN_140009690.c		94	0
+1400098c0	FUN_1400098c0	undefined __cdecl FUN_1400098c0(longlong param_1)	decompiled	1400098c0-140009967	168	functions/1400098c0_FUN_1400098c0.c		22	0
+140009968	FUN_140009968	bool __cdecl FUN_140009968(undefined8 param_1, int param_2, LPWSTR param_3, int param_4)	decompiled	140009968-140009993	44	functions/140009968_FUN_140009968.c		4	0
+140009998	FUN_140009998	undefined8 __cdecl FUN_140009998(longlong param_1)	decompiled	140009998-14000999b	4	functions/140009998_FUN_140009998.c		30	0
+14000999c	FUN_14000999c	undefined8 __cdecl FUN_14000999c(longlong param_1)	decompiled	14000999c-140009b6b	464	functions/14000999c_FUN_14000999c.c		30	0
+140009b70	FUN_140009b70	undefined8 __cdecl FUN_140009b70(longlong param_1, int param_2)	decompiled	140009b70-140009e33	708	functions/140009b70_FUN_140009b70.c		99	0
+140009e38	FUN_140009e38	undefined8 __cdecl FUN_140009e38(longlong param_1, int param_2)	decompiled	140009e38-140009e77	64	functions/140009e38_FUN_140009e38.c		13	0
+140009e78	FUN_140009e78	undefined8 __cdecl FUN_140009e78(longlong param_1, int param_2)	decompiled	140009e78-140009f97	288	functions/140009e78_FUN_140009e78.c		68	0
+140009f98	FUN_140009f98	ulonglong __cdecl FUN_140009f98(longlong param_1)	decompiled	140009f98-14000a75b	1988	functions/140009f98_FUN_140009f98.c		342	0
+14000a760	FUN_14000a760	undefined __cdecl FUN_14000a760(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14000a760-14000a7df	128	functions/14000a760_FUN_14000a760.c		24	0
+14000a7e0	FUN_14000a7e0	undefined __cdecl FUN_14000a7e0(undefined8 * param_1)	decompiled	14000a7e0-14000a903	292	functions/14000a7e0_FUN_14000a7e0.c		55	0
+14000a948	FUN_14000a948	ulonglong __cdecl FUN_14000a948(undefined8 param_1, byte * param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14000a948-14000aa67	288	functions/14000a948_FUN_14000a948.c		42	0
+14000aa68	FUN_14000aa68	undefined8 * __cdecl FUN_14000aa68(void)	decompiled	14000aa68-14000abc7	352	functions/14000aa68_FUN_14000aa68.c		36	0
+14000abc8	FUN_14000abc8	undefined __cdecl FUN_14000abc8(longlong param_1)	decompiled	14000abc8-14000abcf	8	functions/14000abc8_FUN_14000abc8.c		128	0
+14000abd0	FUN_14000abd0	undefined __cdecl FUN_14000abd0(longlong param_1, undefined8 param_2, undefined8 param_3, ulonglong param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14000abd0-14000ae43	628	functions/14000abd0_FUN_14000abd0.c		128	0
+14000ae48	FUN_14000ae48	undefined __cdecl FUN_14000ae48(longlong param_1)	decompiled	14000ae48-14000ae4f	8	functions/14000ae48_FUN_14000ae48.c		177	0
+14000ae50	FUN_14000ae50	undefined __cdecl FUN_14000ae50(longlong param_1)	decompiled	14000ae50-14000b44f	1536	functions/14000ae50_FUN_14000ae50.c		177	0
+14000b450	FUN_14000b450	undefined __cdecl FUN_14000b450(longlong param_1, ulonglong param_2)	decompiled	14000b450-14000b533	228	functions/14000b450_FUN_14000b450.c		27	0
+14000b548	FUN_14000b548	longlong __cdecl FUN_14000b548(longlong param_1)	decompiled	14000b548-14000b5db	148	functions/14000b548_FUN_14000b548.c		13	0
+14000b5e0	FUN_14000b5e0	ulonglong __cdecl FUN_14000b5e0(ulonglong param_1)	decompiled	14000b5e0-14000bb4f	1392	functions/14000b5e0_FUN_14000b5e0.c		199	0
+14000bb50	FUN_14000bb50	undefined8 __cdecl FUN_14000bb50(undefined8 param_1, undefined2 * param_2, undefined2 * param_3)	decompiled	14000bb50-14000bc03	180	functions/14000bb50_FUN_14000bb50.c		25	0
+14000bc08	FUN_14000bc08	undefined __cdecl FUN_14000bc08(longlong param_1, undefined8 * param_2, longlong param_3, char param_4)	decompiled	14000bc08-14000be33	556	functions/14000bc08_FUN_14000bc08.c		85	0
+14000be38	FUN_14000be38	undefined __cdecl FUN_14000be38(ulonglong param_1, undefined8 * param_2, longlong param_3, byte param_4)	decompiled	14000be38-14000bf93	348	functions/14000be38_FUN_14000be38.c		47	0
+14000bf98	FUN_14000bf98	undefined __cdecl FUN_14000bf98(longlong param_1, uint param_2, int * param_3)	decompiled	14000bf98-14000c0e3	332	functions/14000bf98_FUN_14000bf98.c		40	0
+14000c0e8	FUN_14000c0e8	BOOL __cdecl FUN_14000c0e8(ulonglong param_1)	decompiled	14000c0e8-14000c7d7	1776	functions/14000c0e8_FUN_14000c0e8.c		230	0
+14000c7e0	FUN_14000c7e0	undefined8 __cdecl FUN_14000c7e0(longlong param_1, undefined8 param_2, int param_3, undefined8 param_4, undefined8 * param_5)	decompiled	14000c7e0-14000c7e7	8	functions/14000c7e0_FUN_14000c7e0.c		45	0
+14000c7e8	FUN_14000c7e8	undefined8 __cdecl FUN_14000c7e8(longlong param_1, undefined8 param_2, int param_3, undefined8 param_4, undefined8 * param_5)	decompiled	14000c7e8-14000c903	284	functions/14000c7e8_FUN_14000c7e8.c		45	0
+14000c908	FUN_14000c908	undefined8 __cdecl FUN_14000c908(ulonglong param_1)	decompiled	14000c908-14000d6db	3540	functions/14000c908_FUN_14000c908.c		576	0
+14000d6e0	FUN_14000d6e0	undefined __cdecl FUN_14000d6e0(longlong param_1)	decompiled	14000d6e0-14000d6e3	4	functions/14000d6e0_FUN_14000d6e0.c		42	0
+14000d6e4	FUN_14000d6e4	undefined __cdecl FUN_14000d6e4(longlong param_1)	decompiled	14000d6e4-14000d7c7	228	functions/14000d6e4_FUN_14000d6e4.c		42	0
+14000d7c8	FUN_14000d7c8	undefined8 __cdecl FUN_14000d7c8(longlong param_1, uint param_2, int * param_3)	decompiled	14000d7c8-14000db9f	984	functions/14000d7c8_FUN_14000d7c8.c		150	0
+14000dba8	FUN_14000dba8	ulonglong __cdecl FUN_14000dba8(short * param_1, undefined8 param_2, int param_3, int param_4)	decompiled	14000dba8-14000df8f	1000	functions/14000dba8_FUN_14000dba8.c		174	0
+14000dfa0	FUN_14000dfa0	undefined __cdecl FUN_14000dfa0(longlong * param_1, undefined8 param_2)	decompiled	14000dfa0-14000e0c3	292	functions/14000dfa0_FUN_14000dfa0.c		58	0
+14000e0d0	FUN_14000e0d0	undefined8 __cdecl FUN_14000e0d0(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14000e0d0-14000ec3b	2924	functions/14000e0d0_FUN_14000e0d0.c		475	0
+14000ec48	FUN_14000ec48	bool __cdecl FUN_14000ec48(longlong param_1, int param_2)	decompiled	14000ec48-14000ec73	44	functions/14000ec48_FUN_14000ec48.c		6	0
+14000ec78	FUN_14000ec78	undefined8 __cdecl FUN_14000ec78(longlong param_1, int param_2, undefined8 param_3, undefined8 param_4, undefined1 * param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	14000ec78-14000ee63	492	functions/14000ec78_FUN_14000ec78.c		85	0
+14000ee68	FUN_14000ee68	bool __cdecl FUN_14000ee68(undefined8 param_1, UINT param_2, LPWSTR param_3, int param_4)	decompiled	14000ee68-14000ee8f	40	functions/14000ee68_FUN_14000ee68.c		3	0
+14000ee90	FUN_14000ee90	undefined8 * __cdecl FUN_14000ee90(undefined8 * param_1)	decompiled	14000ee90-14000f46f	1504	functions/14000ee90_FUN_14000ee90.c		182	0
+14000f478	FUN_14000f478	BOOL __cdecl FUN_14000f478(undefined8 * param_1)	decompiled	14000f478-14000f607	400	functions/14000f478_FUN_14000f478.c		60	0
+14000f608	FUN_14000f608	undefined8 __cdecl FUN_14000f608(WCHAR * param_1)	decompiled	14000f608-14000f7ef	488	functions/14000f608_FUN_14000f608.c		69	0
+14000f7f0	FUN_14000f7f0	undefined8 __cdecl FUN_14000f7f0(undefined8 param_1, undefined8 param_2, WCHAR * param_3)	decompiled	14000f7f0-14000f893	164	functions/14000f7f0_FUN_14000f7f0.c		21	0
+14000f898	FUN_14000f898	undefined __cdecl FUN_14000f898(void)	decompiled	14000f898-14000fa07	368	functions/14000f898_FUN_14000f898.c		42	0
+14000fa10	entry	undefined __cdecl entry(void)	decompiled	14000fa10-14000facf	192	functions/14000fa10_entry.c		26	0
+14000fae0	FUN_14000fae0	undefined8 * __cdecl FUN_14000fae0(undefined8 * param_1, LPCWSTR param_2, ulonglong param_3)	decompiled	14000fae0-14000fb4f	112	functions/14000fae0_FUN_14000fae0.c		13	0
+14000fb50	FUN_14000fb50	undefined8 * __cdecl FUN_14000fb50(undefined8 * param_1, ulonglong param_2)	decompiled	14000fb50-14000fb53	4	functions/14000fb50_FUN_14000fb50.c		10	0
+14000fb54	FUN_14000fb54	undefined8 * __cdecl FUN_14000fb54(undefined8 * param_1, ulonglong param_2)	decompiled	14000fb54-14000fbab	88	functions/14000fb54_FUN_14000fb54.c		10	0
+14000fbb0	FUN_14000fbb0	undefined __cdecl FUN_14000fbb0(undefined8 * param_1)	decompiled	14000fbb0-14000fbe3	52	functions/14000fbb0_FUN_14000fbb0.c		7	0
+14000fbf0	FUN_14000fbf0	undefined8 __cdecl FUN_14000fbf0(longlong param_1, LONG param_2, int param_3, DWORD * param_4)	decompiled	14000fbf0-14000fc63	116	functions/14000fbf0_FUN_14000fbf0.c		20	0
+14000fc70	FUN_14000fc70	bool __cdecl FUN_14000fc70(longlong param_1, DWORD param_2, LPVOID param_3, DWORD * param_4)	decompiled	14000fc70-14000fd0b	156	functions/14000fc70_FUN_14000fc70.c		15	0
+14000fd10	FUN_14000fd10	bool __cdecl FUN_14000fd10(longlong param_1, DWORD param_2, LPCVOID param_3, DWORD * param_4)	decompiled	14000fd10-14000fdab	156	functions/14000fd10_FUN_14000fd10.c		15	0
+14000fdb0	FUN_14000fdb0	DWORD __cdecl FUN_14000fdb0(longlong param_1)	decompiled	14000fdb0-14000fdef	64	functions/14000fdb0_FUN_14000fdb0.c		7	0
+14000fdf0	FUN_14000fdf0	ATOM __cdecl FUN_14000fdf0(void)	decompiled	14000fdf0-14000ff1f	304	functions/14000fdf0_FUN_14000fdf0.c		25	0
+14000ff28	FUN_14000ff28	undefined __cdecl FUN_14000ff28(HWND param_1, UINT param_2, WPARAM param_3, LPARAM param_4)	decompiled	14000ff28-14000ff2f	8	functions/14000ff28_FUN_14000ff28.c		10	0
+14000ff30	FUN_14000ff30	undefined __cdecl FUN_14000ff30(HWND param_1, UINT param_2, WPARAM param_3, LPARAM param_4)	decompiled	14000ff30-14000ffaf	128	functions/14000ff30_FUN_14000ff30.c		10	0
+14000ffb0	FUN_14000ffb0	ulonglong __cdecl FUN_14000ffb0(HWND param_1)	decompiled	14000ffb0-140010017	104	functions/14000ffb0_FUN_14000ffb0.c		15	0
+140010018	FUN_140010018	ulonglong __cdecl FUN_140010018(HWND param_1, int param_2, ulonglong param_3, HWND param_4)	decompiled	140010018-14001055f	1352	functions/140010018_FUN_140010018.c		211	0
+140010568	FUN_140010568	undefined8 __cdecl FUN_140010568(longlong * param_1, longlong param_2, int param_3, undefined8 param_4, uint param_5)	decompiled	140010568-14001056b	4	functions/140010568_FUN_140010568.c		25	0
+14001056c	FUN_14001056c	undefined8 __cdecl FUN_14001056c(longlong * param_1, longlong param_2, int param_3, undefined8 param_4, uint param_5)	decompiled	14001056c-14001060f	164	functions/14001056c_FUN_14001056c.c		25	0
+140010610	FUN_140010610	undefined8 __cdecl FUN_140010610(longlong * param_1, longlong param_2, undefined8 param_3, undefined8 param_4, uint param_5)	decompiled	140010610-140010667	88	functions/140010610_FUN_140010610.c		21	0
+140010678	FUN_140010678	BOOL __cdecl FUN_140010678(longlong param_1, int param_2, LPCSTR param_3)	decompiled	140010678-1400106c3	76	functions/140010678_FUN_140010678.c		6	0
+1400106c8	FUN_1400106c8	undefined __cdecl FUN_1400106c8(longlong param_1, int param_2, LPARAM param_3, ulonglong param_4)	decompiled	1400106c8-14001070f	72	functions/1400106c8_FUN_1400106c8.c		5	0
+140010710	FUN_140010710	undefined __cdecl FUN_140010710(longlong param_1, int param_2, ulonglong param_3)	decompiled	140010710-140010753	68	functions/140010710_FUN_140010710.c		5	0
+140010758	FUN_140010758	LRESULT __cdecl FUN_140010758(longlong param_1, int param_2)	decompiled	140010758-140010797	64	functions/140010758_FUN_140010758.c		6	0
+140010798	FUN_140010798	undefined __cdecl FUN_140010798(longlong param_1, int param_2, ulonglong param_3)	decompiled	140010798-1400107db	68	functions/140010798_FUN_140010798.c		5	0
+1400107e0	FUN_1400107e0	int __cdecl FUN_1400107e0(longlong param_1, undefined8 param_2, undefined8 param_3, LPARAM param_4, LPARAM param_5)	decompiled	1400107e0-140010883	164	functions/1400107e0_FUN_1400107e0.c		14	0
+140010888	FUN_140010888	int __cdecl FUN_140010888(longlong param_1, int param_2, LPARAM param_3, LPARAM param_4)	decompiled	140010888-14001092b	164	functions/140010888_FUN_140010888.c		14	0
+140010930	FUN_140010930	int __cdecl FUN_140010930(longlong param_1, int param_2, LPARAM param_3, LPARAM param_4)	decompiled	140010930-1400109d3	164	functions/140010930_FUN_140010930.c		14	0
+1400109d8	FUN_1400109d8	undefined __cdecl FUN_1400109d8(longlong param_1, int param_2, int param_3)	decompiled	1400109d8-140010a1b	68	functions/1400109d8_FUN_1400109d8.c		5	0
+140010a20	FUN_140010a20	undefined __cdecl FUN_140010a20(longlong param_1, int param_2)	decompiled	140010a20-140010bcb	428	functions/140010a20_FUN_140010a20.c		40	0
+140010bd0	FUN_140010bd0	undefined __cdecl FUN_140010bd0(longlong param_1, undefined8 param_2, tagPOINT * param_3, uint param_4)	decompiled	140010bd0-140011087	1208	functions/140010bd0_FUN_140010bd0.c		163	0
+140011088	FUN_140011088	undefined8 * __cdecl FUN_140011088(undefined8 * param_1, undefined4 param_2)	decompiled	140011088-1400110d7	80	functions/140011088_FUN_140011088.c		9	0
+1400110d8	FUN_1400110d8	undefined __cdecl FUN_1400110d8(longlong param_1, int param_2, int param_3)	decompiled	1400110d8-140011197	192	functions/1400110d8_FUN_1400110d8.c		16	0
+140011198	FUN_140011198	undefined __cdecl FUN_140011198(longlong param_1, int param_2)	decompiled	140011198-140011213	124	functions/140011198_FUN_140011198.c		11	0
+140011220	FUN_140011220	undefined8 * __cdecl FUN_140011220(undefined8 * param_1, undefined8 param_2, undefined4 param_3, undefined8 param_4)	decompiled	140011220-140011277	88	functions/140011220_FUN_140011220.c		8	0
+140011278	FUN_140011278	undefined8 __cdecl FUN_140011278(longlong param_1)	decompiled	140011278-1400112ef	120	functions/140011278_FUN_140011278.c		16	0
+1400112f0	FUN_1400112f0	undefined __cdecl FUN_1400112f0(longlong * param_1)	decompiled	1400112f0-140011403	276	functions/1400112f0_FUN_1400112f0.c		36	0
+140011410	FUN_140011410	undefined __cdecl FUN_140011410(longlong * param_1, int param_2)	decompiled	140011410-1400114d7	200	functions/140011410_FUN_140011410.c		21	0
+1400114d8	FUN_1400114d8	bool __cdecl FUN_1400114d8(longlong * param_1, int param_2, short param_3, undefined8 param_4, undefined1 * param_5)	decompiled	1400114d8-1400114db	4	functions/1400114d8_FUN_1400114d8.c		12	0
+1400114dc	FUN_1400114dc	bool __cdecl FUN_1400114dc(longlong * param_1, int param_2, short param_3, undefined8 param_4, undefined1 * param_5)	decompiled	1400114dc-14001153b	96	functions/1400114dc_FUN_1400114dc.c		12	0
+140011540	FUN_140011540	undefined __cdecl FUN_140011540(longlong param_1)	decompiled	140011540-140011593	84	functions/140011540_FUN_140011540.c		11	0
+140011598	FUN_140011598	undefined4 __cdecl FUN_140011598(longlong * param_1, LPCWSTR param_2, uint param_3)	decompiled	140011598-14001161f	136	functions/140011598_FUN_140011598.c		15	0
+140011620	FUN_140011620	undefined8 * __cdecl FUN_140011620(undefined8 * param_1, undefined8 param_2)	decompiled	140011620-1400116df	192	functions/140011620_FUN_140011620.c		21	0
+1400116e0	FUN_1400116e0	undefined __cdecl FUN_1400116e0(undefined8 * param_1)	decompiled	1400116e0-1400117cb	236	functions/1400116e0_FUN_1400116e0.c		41	0
+1400117d0	FUN_1400117d0	undefined4 __cdecl FUN_1400117d0(undefined8 * param_1)	decompiled	1400117d0-140011ac7	760	functions/1400117d0_FUN_1400117d0.c		108	0
+140011ac8	FUN_140011ac8	ulonglong __cdecl FUN_140011ac8(ulonglong param_1, int param_2, int * param_3)	decompiled	140011ac8-140011e33	876	functions/140011ac8_FUN_140011ac8.c		115	0
+140011e38	FUN_140011e38	undefined8 __cdecl FUN_140011e38(longlong param_1, uint param_2, ulonglong param_3, uint param_4)	decompiled	140011e38-140011faf	376	functions/140011e38_FUN_140011e38.c		76	0
+140011fb0	FUN_140011fb0	undefined8 __cdecl FUN_140011fb0(longlong * param_1, ulonglong * param_2)	decompiled	140011fb0-140012183	468	functions/140011fb0_FUN_140011fb0.c		87	0
+140012188	FUN_140012188	undefined __cdecl FUN_140012188(longlong * param_1, ulonglong param_2, undefined8 param_3, undefined8 * param_4)	decompiled	140012188-14001229f	280	functions/140012188_FUN_140012188.c		24	0
+1400122a0	FUN_1400122a0	undefined __cdecl FUN_1400122a0(longlong * param_1, ulonglong param_2, undefined8 param_3, undefined8 * param_4)	decompiled	1400122a0-140012357	184	functions/1400122a0_FUN_1400122a0.c		24	0
+140012358	FUN_140012358	undefined8 * __cdecl FUN_140012358(undefined4 param_1, undefined8 param_2)	decompiled	140012358-1400126a7	848	functions/140012358_FUN_140012358.c		106	0
+1400126b0	FUN_1400126b0	undefined __cdecl FUN_1400126b0(longlong param_1)	decompiled	1400126b0-1400126ef	64	functions/1400126b0_FUN_1400126b0.c		9	0
+1400126f0	FUN_1400126f0	undefined1 __cdecl FUN_1400126f0(longlong param_1)	decompiled	1400126f0-140012753	100	functions/1400126f0_FUN_1400126f0.c		17	0
+140012758	FUN_140012758	undefined * __cdecl FUN_140012758(longlong param_1)	decompiled	140012758-14001275b	4	functions/140012758_FUN_140012758.c		11	0
+14001275c	FUN_14001275c	undefined * __cdecl FUN_14001275c(longlong param_1)	decompiled	14001275c-14001279b	64	functions/14001275c_FUN_14001275c.c		11	0
+1400127a0	FUN_1400127a0	undefined8 __cdecl FUN_1400127a0(longlong param_1)	decompiled	1400127a0-1400127a3	4	functions/1400127a0_FUN_1400127a0.c		11	0
+1400127a4	FUN_1400127a4	undefined8 __cdecl FUN_1400127a4(longlong param_1)	decompiled	1400127a4-1400127df	60	functions/1400127a4_FUN_1400127a4.c		11	0
+1400127e0	FUN_1400127e0	undefined8 __cdecl FUN_1400127e0(longlong param_1)	decompiled	1400127e0-1400127e3	4	functions/1400127e0_FUN_1400127e0.c		11	0
+1400127e4	FUN_1400127e4	undefined8 __cdecl FUN_1400127e4(longlong param_1)	decompiled	1400127e4-14001281f	60	functions/1400127e4_FUN_1400127e4.c		11	0
+140012820	FUN_140012820	undefined1 __cdecl FUN_140012820(longlong param_1)	decompiled	140012820-140012823	4	functions/140012820_FUN_140012820.c		17	0
+140012824	FUN_140012824	undefined1 __cdecl FUN_140012824(longlong param_1)	decompiled	140012824-140012893	112	functions/140012824_FUN_140012824.c		17	0
+140012898	FUN_140012898	undefined __cdecl FUN_140012898(longlong param_1)	decompiled	140012898-14001289b	4	functions/140012898_FUN_140012898.c		10	0
+14001289c	FUN_14001289c	undefined __cdecl FUN_14001289c(longlong param_1)	decompiled	14001289c-1400128d7	60	functions/14001289c_FUN_14001289c.c		10	0
+1400128d8	FUN_1400128d8	undefined8 __cdecl FUN_1400128d8(longlong param_1)	decompiled	1400128d8-1400128db	4	functions/1400128d8_FUN_1400128d8.c		11	0
+1400128dc	FUN_1400128dc	undefined8 __cdecl FUN_1400128dc(longlong param_1)	decompiled	1400128dc-140012917	60	functions/1400128dc_FUN_1400128dc.c		11	0
+140012918	FUN_140012918	undefined8 __cdecl FUN_140012918(longlong param_1, uint param_2, undefined2 * param_3)	decompiled	140012918-14001291f	8	functions/140012918_FUN_140012918.c		24	0
+140012920	FUN_140012920	undefined8 __cdecl FUN_140012920(longlong param_1, uint param_2, undefined2 * param_3)	decompiled	140012920-1400129b3	148	functions/140012920_FUN_140012920.c		24	0
+1400129b8	FUN_1400129b8	undefined8 __cdecl FUN_1400129b8(longlong param_1, undefined4 param_2)	decompiled	1400129b8-1400129bb	4	functions/1400129b8_FUN_1400129b8.c		11	0
+1400129bc	FUN_1400129bc	undefined8 __cdecl FUN_1400129bc(longlong param_1, undefined4 param_2)	decompiled	1400129bc-1400129ff	68	functions/1400129bc_FUN_1400129bc.c		11	0
+140012a00	FUN_140012a00	undefined8 __cdecl FUN_140012a00(longlong param_1, undefined4 param_2)	decompiled	140012a00-140012a07	8	functions/140012a00_FUN_140012a00.c		41	0
+140012a08	FUN_140012a08	undefined8 __cdecl FUN_140012a08(longlong param_1, undefined4 param_2)	decompiled	140012a08-140012acf	200	functions/140012a08_FUN_140012a08.c		41	0
+140012ad0	FUN_140012ad0	undefined8 __cdecl FUN_140012ad0(longlong param_1, undefined4 param_2)	decompiled	140012ad0-140012ad3	4	functions/140012ad0_FUN_140012ad0.c		11	0
+140012ad4	FUN_140012ad4	undefined8 __cdecl FUN_140012ad4(longlong param_1, undefined4 param_2)	decompiled	140012ad4-140012b17	68	functions/140012ad4_FUN_140012ad4.c		11	0
+140012b18	FUN_140012b18	undefined8 __cdecl FUN_140012b18(longlong param_1, uint param_2, uint param_3, undefined8 * param_4)	decompiled	140012b18-140012c2b	276	functions/140012b18_FUN_140012b18.c		41	0
+140012c30	FUN_140012c30	undefined8 __cdecl FUN_140012c30(longlong param_1, undefined4 param_2)	decompiled	140012c30-140012c33	4	functions/140012c30_FUN_140012c30.c		15	0
+140012c34	FUN_140012c34	undefined8 __cdecl FUN_140012c34(longlong param_1, undefined4 param_2)	decompiled	140012c34-140012c8b	88	functions/140012c34_FUN_140012c34.c		15	0
+140012c90	FUN_140012c90	undefined8 __cdecl FUN_140012c90(longlong param_1, undefined4 param_2, undefined4 param_3)	decompiled	140012c90-140012c97	8	functions/140012c90_FUN_140012c90.c		15	0
+140012c98	FUN_140012c98	undefined8 __cdecl FUN_140012c98(longlong param_1, undefined4 param_2, undefined4 param_3)	decompiled	140012c98-140012cfb	100	functions/140012c98_FUN_140012c98.c		15	0
+140012d00	FUN_140012d00	undefined8 __cdecl FUN_140012d00(longlong param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4)	decompiled	140012d00-140012d07	8	functions/140012d00_FUN_140012d00.c		15	0
+140012d08	FUN_140012d08	undefined8 __cdecl FUN_140012d08(longlong param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4)	decompiled	140012d08-140012d73	108	functions/140012d08_FUN_140012d08.c		15	0
+140012d78	FUN_140012d78	undefined8 __cdecl FUN_140012d78(longlong param_1, uint param_2, uint param_3, undefined4 param_4, undefined4 param_5, undefined4 * param_6)	decompiled	140012d78-140012e77	256	functions/140012d78_FUN_140012d78.c		37	0
+140012e90	FUN_140012e90	undefined8 __cdecl FUN_140012e90(longlong param_1)	decompiled	140012e90-140012e97	8	functions/140012e90_FUN_140012e90.c		85	0
+140012e98	FUN_140012e98	undefined8 __cdecl FUN_140012e98(longlong param_1)	decompiled	140012e98-140013083	492	functions/140012e98_FUN_140012e98.c		85	0
+140013088	FUN_140013088	undefined __cdecl FUN_140013088(longlong * param_1)	decompiled	140013088-1400130c7	64	functions/140013088_FUN_140013088.c		10	0
+1400130c8	FUN_1400130c8	undefined4 __cdecl FUN_1400130c8(longlong param_1)	decompiled	1400130c8-1400132df	536	functions/1400130c8_FUN_1400130c8.c		85	0
+1400132e0	FUN_1400132e0	undefined __cdecl FUN_1400132e0(longlong param_1)	decompiled	1400132e0-1400132e7	8	functions/1400132e0_FUN_1400132e0.c		61	0
+1400132e8	FUN_1400132e8	undefined __cdecl FUN_1400132e8(longlong param_1)	decompiled	1400132e8-1400133f7	272	functions/1400132e8_FUN_1400132e8.c		61	0
+140013460	FUN_140013460	undefined __cdecl FUN_140013460(undefined8 * param_1, undefined8 param_2, undefined8 * param_3)	decompiled	140013460-140013523	196	functions/140013460_FUN_140013460.c		44	0
+140013528	FUN_140013528	undefined8 * __cdecl FUN_140013528(undefined8 * param_1, ulonglong param_2)	decompiled	140013528-14001352b	4	functions/140013528_FUN_140013528.c		7	0
+14001352c	FUN_14001352c	longlong * __cdecl FUN_14001352c(longlong * param_1, ulonglong param_2)	decompiled	14001352c-140013573	72	functions/14001352c_FUN_14001352c.c		7	0
+140013640	FUN_140013640	ulonglong __cdecl FUN_140013640(longlong param_1, int param_2)	decompiled	140013640-1400138f3	692	functions/140013640_FUN_140013640.c		119	0
+1400138f8	FUN_1400138f8	undefined8 * __cdecl FUN_1400138f8(int param_1, ulonglong param_2)	decompiled	1400138f8-140013a57	352	functions/1400138f8_FUN_1400138f8.c		46	0
+140013a60	FUN_140013a60	undefined8 * __cdecl FUN_140013a60(undefined8 * param_1, ulonglong param_2)	decompiled	140013a60-140013a63	4	functions/140013a60_FUN_140013a60.c		5	0
+140013a64	FUN_140013a64	undefined8 * __cdecl FUN_140013a64(undefined8 * param_1, ulonglong param_2)	decompiled	140013a64-140013a97	52	functions/140013a64_FUN_140013a64.c		5	0
+140013a98	FUN_140013a98	ulonglong __cdecl FUN_140013a98(longlong param_1, int param_2)	decompiled	140013a98-140013acf	56	functions/140013a98_FUN_140013a98.c		11	0
+140013ad0	FUN_140013ad0	undefined __cdecl FUN_140013ad0(longlong param_1)	decompiled	140013ad0-140013b7b	172	functions/140013ad0_FUN_140013ad0.c		33	0
+140013b80	FUN_140013b80	undefined8 __cdecl FUN_140013b80(longlong param_1)	decompiled	140013b80-140013ec7	840	functions/140013b80_FUN_140013b80.c		168	0
+140013ed0	FUN_140013ed0	bool __cdecl FUN_140013ed0(longlong param_1, uint param_2, ulonglong param_3, undefined4 param_4)	decompiled	140013ed0-14001414b	636	functions/140013ed0_FUN_140013ed0.c		118	0
+140014150	FUN_140014150	undefined __cdecl FUN_140014150(longlong param_1, ulonglong param_2, short * param_3)	decompiled	140014150-1400141cf	128	functions/140014150_FUN_140014150.c		18	0
+1400141d0	FUN_1400141d0	undefined __cdecl FUN_1400141d0(undefined8 * param_1)	decompiled	1400141d0-14001426f	160	functions/1400141d0_FUN_1400141d0.c		36	0
+140014270	FUN_140014270	undefined8 __cdecl FUN_140014270(undefined8 param_1, ulonglong param_2)	decompiled	140014270-140014273	4	functions/140014270_FUN_140014270.c		5	0
+140014274	FUN_140014274	undefined8 * __cdecl FUN_140014274(undefined8 * param_1, ulonglong param_2)	decompiled	140014274-1400142a7	52	functions/140014274_FUN_140014274.c		5	0
+1400142a8	FUN_1400142a8	undefined __cdecl FUN_1400142a8(longlong param_1, longlong param_2, longlong param_3, undefined * param_4)	decompiled	1400142a8-1400142ef	72	functions/1400142a8_FUN_1400142a8.c		6	0
+1400142f0	FUN_1400142f0	undefined __cdecl FUN_1400142f0(undefined8 * param_1)	decompiled	1400142f0-14001437b	140	functions/1400142f0_FUN_1400142f0.c		23	0
+1400143d0	FUN_1400143d0	undefined8 * __cdecl FUN_1400143d0(longlong param_1, undefined8 * param_2, ulonglong param_3, uint param_4)	decompiled	1400143d0-1400143d3	4	functions/1400143d0_FUN_1400143d0.c		8	0
+1400143d4	FUN_1400143d4	undefined8 * __cdecl FUN_1400143d4(longlong param_1, undefined8 * param_2, ulonglong param_3, uint param_4)	decompiled	1400143d4-140014413	64	functions/1400143d4_FUN_1400143d4.c		8	0
+140014418	FUN_140014418	ulonglong __cdecl FUN_140014418(longlong param_1, int param_2, uint param_3)	decompiled	140014418-140014467	80	functions/140014418_FUN_140014418.c		14	0
+140014468	FUN_140014468	undefined4 __cdecl FUN_140014468(longlong param_1, undefined8 param_2, uint param_3, int param_4)	decompiled	140014468-14001446f	8	functions/140014468_FUN_140014468.c		28	0
+140014470	FUN_140014470	undefined4 __cdecl FUN_140014470(longlong param_1, int param_2, undefined8 param_3, int param_4)	decompiled	140014470-1400144f7	136	functions/140014470_FUN_140014470.c		27	0
+1400144f8	FUN_1400144f8	undefined8 * __cdecl FUN_1400144f8(longlong param_1, undefined8 * param_2, int param_3, ulonglong param_4, undefined8 param_5, uint param_6)	decompiled	1400144f8-140014503	12	functions/1400144f8_FUN_1400144f8.c		47	0
+140014504	FUN_140014504	undefined8 * __cdecl FUN_140014504(longlong param_1, undefined8 * param_2, int param_3, ulonglong param_4, int param_5, uint param_6)	decompiled	140014504-1400145f3	240	functions/140014504_FUN_140014504.c		47	0
+1400145f8	FUN_1400145f8	undefined8 __cdecl FUN_1400145f8(longlong * param_1, undefined4 * param_2)	decompiled	1400145f8-1400146a3	172	functions/1400145f8_FUN_1400145f8.c		29	0
+1400146a8	FUN_1400146a8	undefined8 __cdecl FUN_1400146a8(longlong param_1)	decompiled	1400146a8-1400146af	8	functions/1400146a8_FUN_1400146a8.c		97	0
+1400146b0	FUN_1400146b0	undefined8 __cdecl FUN_1400146b0(longlong param_1)	decompiled	1400146b0-1400148db	556	functions/1400146b0_FUN_1400146b0.c		97	0
+1400148e0	FUN_1400148e0	undefined __cdecl FUN_1400148e0(longlong * param_1)	decompiled	1400148e0-140014923	68	functions/1400148e0_FUN_1400148e0.c		11	0
+140014928	FUN_140014928	int __cdecl FUN_140014928(longlong * param_1)	decompiled	140014928-14001492f	8	functions/140014928_FUN_140014928.c		40	0
+140014930	FUN_140014930	int __cdecl FUN_140014930(longlong * param_1)	decompiled	140014930-1400149ff	208	functions/140014930_FUN_140014930.c		40	0
+140014a00	FUN_140014a00	undefined __cdecl FUN_140014a00(longlong param_1)	decompiled	140014a00-140014a07	8	functions/140014a00_FUN_140014a00.c		56	0
+140014a08	FUN_140014a08	undefined __cdecl FUN_140014a08(longlong param_1)	decompiled	140014a08-140014b03	252	functions/140014a08_FUN_140014a08.c		56	0
+140014b28	FUN_140014b28	undefined8 * __cdecl FUN_140014b28(undefined8 * param_1, ulonglong param_2)	decompiled	140014b28-140014b2b	4	functions/140014b28_FUN_140014b28.c		7	0
+140014b2c	FUN_140014b2c	longlong * __cdecl FUN_140014b2c(longlong * param_1, ulonglong param_2)	decompiled	140014b2c-140014b73	72	functions/140014b2c_FUN_140014b2c.c		7	0
+140014c18	FUN_140014c18	ulonglong __cdecl FUN_140014c18(longlong param_1, uint param_2)	decompiled	140014c18-140014d8b	372	functions/140014c18_FUN_140014c18.c		68	0
+140014d90	FUN_140014d90	undefined8 * __cdecl FUN_140014d90(void)	decompiled	140014d90-140014d97	8	functions/140014d90_FUN_140014d90.c		80	0
+140014d98	FUN_140014d98	undefined8 * __cdecl FUN_140014d98(void)	decompiled	140014d98-140014f67	464	functions/140014d98_FUN_140014d98.c		80	0
+140014f68	FUN_140014f68	undefined8 * __cdecl FUN_140014f68(undefined8 * param_1, ulonglong param_2)	decompiled	140014f68-140014f9f	56	functions/140014f68_FUN_140014f68.c		5	0
+140014fa0	FUN_140014fa0	undefined __cdecl FUN_140014fa0(undefined8 * param_1)	decompiled	140014fa0-140014fe7	72	functions/140014fa0_FUN_140014fa0.c		7	0
+140014fe8	FUN_140014fe8	undefined __cdecl FUN_140014fe8(undefined8 * param_1)	decompiled	140014fe8-140014feb	4	functions/140014fe8_FUN_140014fe8.c		6	0
+140014fec	FUN_140014fec	undefined __cdecl FUN_140014fec(undefined8 * param_1)	decompiled	140014fec-14001501b	48	functions/140014fec_FUN_140014fec.c		6	0
+140015020	FUN_140015020	undefined8 * __cdecl FUN_140015020(undefined8 * param_1)	decompiled	140015020-140015067	72	functions/140015020_FUN_140015020.c		10	0
+140015068	FUN_140015068	undefined8 * __cdecl FUN_140015068(undefined8 * param_1, ulonglong param_2)	decompiled	140015068-14001506b	4	functions/140015068_FUN_140015068.c		8	0
+14001506c	FUN_14001506c	undefined8 * __cdecl FUN_14001506c(undefined8 * param_1, ulonglong param_2)	decompiled	14001506c-1400150b3	72	functions/14001506c_FUN_14001506c.c		8	0
+1400150b8	FUN_1400150b8	ulonglong __cdecl FUN_1400150b8(ulonglong param_1)	decompiled	1400150b8-140015123	108	functions/1400150b8_FUN_1400150b8.c		18	0
+140015128	FUN_140015128	undefined8 __cdecl FUN_140015128(longlong param_1)	decompiled	140015128-140015357	560	functions/140015128_FUN_140015128.c		114	0
+140015358	FUN_140015358	undefined8 __cdecl FUN_140015358(longlong param_1, ulonglong param_2, int param_3)	decompiled	140015358-14001563b	740	functions/140015358_FUN_140015358.c		134	0
+140015640	FUN_140015640	undefined8 * __cdecl FUN_140015640(undefined8 * param_1, ulonglong param_2)	decompiled	140015640-140015677	56	functions/140015640_FUN_140015640.c		5	0
+140015678	FUN_140015678	undefined __cdecl FUN_140015678(undefined8 * param_1)	decompiled	140015678-1400156c3	76	functions/140015678_FUN_140015678.c		8	0
+1400156c8	FUN_1400156c8	undefined8 * __cdecl FUN_1400156c8(void)	decompiled	1400156c8-1400156cf	8	functions/1400156c8_FUN_1400156c8.c		91	0
+1400156d0	FUN_1400156d0	undefined8 * __cdecl FUN_1400156d0(void)	decompiled	1400156d0-1400158df	528	functions/1400156d0_FUN_1400156d0.c		91	0
+1400158e0	FUN_1400158e0	undefined8 __cdecl FUN_1400158e0(byte * param_1, byte * param_2, byte * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400158e0-14001595b	124	functions/1400158e0_FUN_1400158e0.c		14	0
+140015960	FUN_140015960	undefined8 __cdecl FUN_140015960(undefined8 * param_1, undefined4 param_2)	decompiled	140015960-140015a5f	256	functions/140015960_FUN_140015960.c		39	0
+140015a60	FUN_140015a60	undefined8 __cdecl FUN_140015a60(byte * param_1, int * param_2, int * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140015a60-140015c47	488	functions/140015a60_FUN_140015a60.c		60	0
+140015c48	FUN_140015c48	undefined8 __cdecl FUN_140015c48(byte * param_1, uint * param_2, int * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140015c48-140015e97	592	functions/140015c48_FUN_140015c48.c		97	0
+140015ea0	FUN_140015ea0	undefined __cdecl FUN_140015ea0(uint param_1, uint param_2, LPSTR param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140015ea0-140015f3b	156	functions/140015ea0_FUN_140015ea0.c		25	0
+140015f80	FUN_140015f80	ulonglong __cdecl FUN_140015f80(undefined8 param_1, undefined8 param_2, undefined4 * param_3)	decompiled	140015f80-140016147	456	functions/140015f80_FUN_140015f80.c		71	0
+140016148	FUN_140016148	bool __cdecl FUN_140016148(undefined8 param_1, undefined8 param_2, char * param_3)	decompiled	140016148-1400161ff	184	functions/140016148_FUN_140016148.c		17	0
+140016200	FUN_140016200	undefined8 * __cdecl FUN_140016200(undefined8 * param_1, ulonglong param_2)	decompiled	140016200-140016203	4	functions/140016200_FUN_140016200.c		5	0
+140016204	FUN_140016204	undefined8 * __cdecl FUN_140016204(undefined8 * param_1, ulonglong param_2)	decompiled	140016204-140016237	52	functions/140016204_FUN_140016204.c		5	0
+140016238	FUN_140016238	undefined8 __cdecl FUN_140016238(undefined8 param_1, ulonglong param_2)	decompiled	140016238-14001623b	4	functions/140016238_FUN_140016238.c		5	0
+14001623c	FUN_14001623c	undefined8 * __cdecl FUN_14001623c(undefined8 * param_1, ulonglong param_2)	decompiled	14001623c-14001626f	52	functions/14001623c_FUN_14001623c.c		5	0
+140016270	FUN_140016270	undefined __cdecl FUN_140016270(undefined8 * param_1)	decompiled	140016270-1400162b7	72	functions/140016270_FUN_140016270.c		8	0
+1400162b8	FUN_1400162b8	longlong __cdecl FUN_1400162b8(longlong param_1)	decompiled	1400162b8-14001633b	132	functions/1400162b8_FUN_1400162b8.c		25	0
+140016340	FUN_140016340	uint __cdecl FUN_140016340(longlong param_1, undefined8 * param_2, undefined4 param_3)	decompiled	140016340-1400168c3	1412	functions/140016340_FUN_140016340.c		255	0
+1400168c8	FUN_1400168c8	undefined1 __cdecl FUN_1400168c8(longlong param_1)	decompiled	1400168c8-140016917	80	functions/1400168c8_FUN_1400168c8.c		10	0
+140016918	FUN_140016918	int __cdecl FUN_140016918(longlong param_1)	decompiled	140016918-1400169f3	220	functions/140016918_FUN_140016918.c		39	0
+140016a08	FUN_140016a08	char __cdecl FUN_140016a08(longlong param_1)	decompiled	140016a08-140016d73	876	functions/140016a08_FUN_140016a08.c		174	0
+140016d90	FUN_140016d90	byte __cdecl FUN_140016d90(longlong param_1)	decompiled	140016d90-140017017	648	functions/140016d90_FUN_140016d90.c		115	0
+140017018	FUN_140017018	ulonglong __cdecl FUN_140017018(longlong param_1)	decompiled	140017018-14001714b	308	functions/140017018_FUN_140017018.c		54	0
+140017150	FUN_140017150	bool __cdecl FUN_140017150(longlong param_1)	decompiled	140017150-140017377	552	functions/140017150_FUN_140017150.c		103	0
+140017378	FUN_140017378	undefined __cdecl FUN_140017378(longlong param_1)	decompiled	140017378-14001737b	4	functions/140017378_FUN_140017378.c		5	0
+14001737c	FUN_14001737c	undefined __cdecl FUN_14001737c(longlong param_1)	decompiled	14001737c-1400173a3	40	functions/14001737c_FUN_14001737c.c		5	0
+1400173a8	FUN_1400173a8	bool __cdecl FUN_1400173a8(longlong param_1, ulonglong param_2, uint param_3)	decompiled	1400173a8-1400174fb	340	functions/1400173a8_FUN_1400173a8.c		60	0
+140017500	FUN_140017500	bool __cdecl FUN_140017500(longlong param_1, undefined8 param_2, uint param_3)	decompiled	140017500-140017663	356	functions/140017500_FUN_140017500.c		65	0
+140017668	FUN_140017668	int __cdecl FUN_140017668(longlong param_1, undefined8 * param_2, uint param_3)	decompiled	140017668-140017727	192	functions/140017668_FUN_140017668.c		32	0
+140017728	FUN_140017728	uint __cdecl FUN_140017728(longlong param_1, LPCSTR param_2, undefined4 param_3)	decompiled	140017728-1400177a7	128	functions/140017728_FUN_140017728.c		8	0
+1400177a8	FUN_1400177a8	uint __cdecl FUN_1400177a8(longlong param_1, LPCWSTR param_2, undefined4 param_3)	decompiled	1400177a8-140017827	128	functions/1400177a8_FUN_1400177a8.c		8	0
+140017828	FUN_140017828	uint __cdecl FUN_140017828(longlong param_1, undefined8 param_2, undefined4 param_3)	decompiled	140017828-14001784b	36	functions/140017828_FUN_140017828.c		4	0
+140017858	FUN_140017858	undefined4 __cdecl FUN_140017858(longlong param_1)	decompiled	140017858-14001785f	8	functions/140017858_FUN_140017858.c		2	0
+140017860	FUN_140017860	longlong __cdecl FUN_140017860(longlong param_1, ulonglong param_2)	decompiled	140017860-14001788f	48	functions/140017860_FUN_140017860.c		11	0
+1400178d8	FUN_1400178d8	undefined4 __cdecl FUN_1400178d8(longlong param_1, ulonglong param_2, ulonglong param_3)	decompiled	1400178d8-1400178ff	40	functions/1400178d8_FUN_1400178d8.c		8	0
+140017900	FUN_140017900	longlong __cdecl FUN_140017900(longlong param_1, ulonglong param_2, ulonglong param_3, uint param_4)	decompiled	140017900-140017933	52	functions/140017900_FUN_140017900.c		11	0
+140017938	FUN_140017938	undefined8 __cdecl FUN_140017938(longlong param_1, ulonglong param_2, ulonglong param_3, uint param_4, uint * param_5)	decompiled	140017938-1400179bf	136	functions/140017938_FUN_140017938.c		25	0
+140017a58	FUN_140017a58	undefined8 __cdecl FUN_140017a58(longlong param_1, ulonglong param_2, ulonglong param_3, uint param_4, uint * param_5)	decompiled	140017a58-140017ae3	140	functions/140017a58_FUN_140017a58.c		26	0
+140017ae8	FUN_140017ae8	undefined8 __cdecl FUN_140017ae8(longlong * param_1, undefined4 * param_2)	decompiled	140017ae8-140017bf3	268	functions/140017ae8_FUN_140017ae8.c		45	0
+140017bf8	FUN_140017bf8	undefined __cdecl FUN_140017bf8(longlong * param_1)	decompiled	140017bf8-140017c97	160	functions/140017bf8_FUN_140017bf8.c		16	0
+140017c98	FUN_140017c98	undefined4 * __cdecl FUN_140017c98(undefined4 * param_1, undefined4 * param_2)	decompiled	140017c98-140017dcb	308	functions/140017c98_FUN_140017c98.c		56	0
+140017dd0	FUN_140017dd0	longlong __cdecl FUN_140017dd0(longlong param_1)	decompiled	140017dd0-140017e6f	160	functions/140017dd0_FUN_140017dd0.c		15	0
+140017e70	FUN_140017e70	undefined4 * __cdecl FUN_140017e70(undefined4 * param_1, undefined4 * param_2)	decompiled	140017e70-140017f4b	220	functions/140017e70_FUN_140017e70.c		46	0
+140017f50	FUN_140017f50	undefined8 __cdecl FUN_140017f50(undefined8 param_1, longlong * param_2, undefined4 param_3, undefined4 param_4, undefined1 * param_5, int param_6)	decompiled	140017f50-140018033	228	functions/140017f50_FUN_140017f50.c		23	0
+140018038	FUN_140018038	bool __cdecl FUN_140018038(byte * param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined4 * param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140018038-1400180cf	152	functions/140018038_FUN_140018038.c		13	0
+1400180d0	FUN_1400180d0	char __cdecl FUN_1400180d0(undefined8 param_1, longlong * param_2, undefined4 param_3, undefined4 param_4, int * param_5, int * param_6, undefined8 param_7, undefined4 * param_8, uint param_9, undefined8 param_10, uint param_11)	decompiled	1400180d0-1400182d3	516	functions/1400180d0_FUN_1400180d0.c		56	0
+1400182d8	FUN_1400182d8	undefined8 __cdecl FUN_1400182d8(undefined8 param_1, longlong * param_2, undefined4 param_3, undefined4 param_4, undefined4 * param_5, int param_6)	decompiled	1400182d8-1400183df	264	functions/1400182d8_FUN_1400182d8.c		33	0
+1400183e0	FUN_1400183e0	char __cdecl FUN_1400183e0(undefined8 param_1, undefined4 * param_2, longlong * param_3, undefined4 param_4, uint param_5)	decompiled	1400183e0-140018a4b	1644	functions/1400183e0_FUN_1400183e0.c		238	0
+140018a50	FUN_140018a50	char __cdecl FUN_140018a50(undefined8 param_1, longlong param_2, longlong * param_3, undefined4 param_4, uint param_5)	decompiled	140018a50-140019023	1492	functions/140018a50_FUN_140018a50.c		220	0
+140019028	FUN_140019028	uint __cdecl FUN_140019028(undefined8 param_1, longlong param_2, longlong * param_3, undefined4 param_4, int * param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	140019028-1400197d3	1964	functions/140019028_FUN_140019028.c		294	0
+1400197d8	FUN_1400197d8	uint __cdecl FUN_1400197d8(undefined8 param_1, longlong * param_2, longlong * param_3, undefined4 param_4, uint * param_5, ulonglong param_6, undefined8 param_7, undefined8 param_8)	decompiled	1400197d8-14001a4ef	3352	functions/1400197d8_FUN_1400197d8.c		507	0
+14001a4f0	FUN_14001a4f0	uint __cdecl FUN_14001a4f0(undefined8 param_1, longlong param_2, longlong * param_3, undefined4 param_4, char * param_5, ulonglong param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001a4f0-14001aff3	2820	functions/14001a4f0_FUN_14001a4f0.c		436	0
+14001aff8	FUN_14001aff8	undefined8 __cdecl FUN_14001aff8(undefined8 param_1, longlong * param_2, undefined4 param_3, undefined4 param_4, undefined4 * param_5, int param_6)	decompiled	14001aff8-14001b097	160	functions/14001aff8_FUN_14001aff8.c		22	0
+14001b098	FUN_14001b098	uint __cdecl FUN_14001b098(longlong * param_1, longlong * param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, int * param_6, longlong param_7, undefined4 * param_8)	decompiled	14001b098-14001b783	1772	functions/14001b098_FUN_14001b098.c		255	0
+14001b788	FUN_14001b788	undefined1 * __cdecl FUN_14001b788(undefined8 * param_1, ulonglong param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001b788-14001b7df	88	functions/14001b788_FUN_14001b788.c		12	0
+14001b7e0	FUN_14001b7e0	undefined1 * __cdecl FUN_14001b7e0(undefined8 * param_1, uint param_2, uint param_3, undefined8 param_4, undefined8 param_5, ulonglong param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001b7e0-14001b9c7	488	functions/14001b7e0_FUN_14001b7e0.c		85	0
+14001b9c8	FUN_14001b9c8	undefined1 * __cdecl FUN_14001b9c8(undefined8 * param_1, int param_2)	decompiled	14001b9c8-14001ba8f	200	functions/14001b9c8_FUN_14001b9c8.c		32	0
+14001ba90	FUN_14001ba90	undefined1 * __cdecl FUN_14001ba90(undefined8 * param_1, int param_2)	decompiled	14001ba90-14001bb1b	140	functions/14001ba90_FUN_14001ba90.c		20	0
+14001bb20	FUN_14001bb20	undefined1 * __cdecl FUN_14001bb20(undefined8 * param_1, longlong param_2, uint param_3, uint param_4)	decompiled	14001bb20-14001bc4b	300	functions/14001bb20_FUN_14001bb20.c		51	0
+14001bc50	FUN_14001bc50	undefined1 * __cdecl FUN_14001bc50(uint * param_1, undefined8 * param_2, longlong * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001bc50-14001c0bb	1132	functions/14001bc50_FUN_14001bc50.c		169	0
+14001c0c8	FUN_14001c0c8	undefined __cdecl FUN_14001c0c8(longlong param_1, undefined8 * param_2, longlong * param_3, ulonglong param_4, ulonglong param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001c0c8-14001c66b	1444	functions/14001c0c8_FUN_14001c0c8.c		236	0
+14001c670	FUN_14001c670	undefined1 * __cdecl FUN_14001c670(longlong param_1, undefined8 * param_2, longlong * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001c670-14001ca9f	1072	functions/14001c670_FUN_14001c670.c		161	0
+14001caa0	FUN_14001caa0	undefined1 * __cdecl FUN_14001caa0(longlong param_1, undefined8 * param_2, longlong * param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001caa0-14001cfaf	1296	functions/14001caa0_FUN_14001caa0.c		201	0
+14001cfb0	FUN_14001cfb0	undefined1 * __cdecl FUN_14001cfb0(longlong param_1, undefined8 * param_2, longlong * param_3, undefined8 param_4, undefined8 param_5, longlong param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001cfb0-14001d987	2520	functions/14001cfb0_FUN_14001cfb0.c		411	0
+14001d988	FUN_14001d988	bool __cdecl FUN_14001d988(uint * param_1, longlong * param_2, char * param_3, ulonglong param_4, ulonglong param_5, longlong param_6, undefined8 param_7, undefined8 param_8)	decompiled	14001d988-14001dd17	912	functions/14001d988_FUN_14001d988.c		147	0
+14001dd18	FUN_14001dd18	undefined8 __cdecl FUN_14001dd18(longlong * param_1, undefined8 * param_2)	decompiled	14001dd18-14001ddc3	172	functions/14001dd18_FUN_14001dd18.c		29	0
+14001ddc8	FUN_14001ddc8	undefined8 __cdecl FUN_14001ddc8(int * param_1, longlong * param_2)	decompiled	14001ddc8-140020023	8796	functions/14001ddc8_FUN_14001ddc8.c		1414	0
+1400200a0	FUN_1400200a0	bool __cdecl FUN_1400200a0(undefined8 param_1, longlong * param_2)	decompiled	1400200a0-14002011f	128	functions/1400200a0_FUN_1400200a0.c		15	0
+140020128	FUN_140020128	bool __cdecl FUN_140020128(uint param_1, uint param_2)	decompiled	140020128-140020173	76	functions/140020128_FUN_140020128.c		10	0
+140020178	FUN_140020178	uint __cdecl FUN_140020178(longlong param_1, undefined8 param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140020178-14002084b	1748	functions/140020178_FUN_140020178.c		170	0
+140020870	FUN_140020870	undefined __cdecl FUN_140020870(undefined4 * param_1, undefined4 * param_2)	decompiled	140020870-140020ca7	1080	functions/140020870_FUN_140020870.c		264	0
+140020ca8	FUN_140020ca8	undefined __cdecl FUN_140020ca8(undefined4 * param_1, undefined4 * param_2)	decompiled	140020ca8-1400210d7	1072	functions/140020ca8_FUN_140020ca8.c		262	0
+1400210d8	FUN_1400210d8	undefined __cdecl FUN_1400210d8(undefined4 * param_1, undefined4 * param_2)	decompiled	1400210d8-1400214f7	1056	functions/1400210d8_FUN_1400210d8.c		258	0
+1400214f8	FUN_1400214f8	undefined __cdecl FUN_1400214f8(undefined4 * param_1, undefined4 * param_2)	decompiled	1400214f8-140021923	1068	functions/1400214f8_FUN_1400214f8.c		261	0
+140021928	FUN_140021928	undefined __cdecl FUN_140021928(undefined4 * param_1, undefined4 * param_2)	decompiled	140021928-140021d47	1056	functions/140021928_FUN_140021928.c		257	0
+140021d48	FUN_140021d48	undefined __cdecl FUN_140021d48(undefined4 * param_1, undefined4 * param_2)	decompiled	140021d48-14002216b	1060	functions/140021d48_FUN_140021d48.c		259	0
+140022170	FUN_140022170	undefined __cdecl FUN_140022170(undefined4 * param_1, undefined4 * param_2)	decompiled	140022170-140022583	1044	functions/140022170_FUN_140022170.c		255	0
+140022588	FUN_140022588	undefined __cdecl FUN_140022588(undefined4 * param_1, undefined4 * param_2)	decompiled	140022588-1400229a3	1052	functions/140022588_FUN_140022588.c		256	0
+1400229a8	FUN_1400229a8	undefined __cdecl FUN_1400229a8(undefined4 * param_1, undefined4 * param_2)	decompiled	1400229a8-140022da3	1020	functions/1400229a8_FUN_1400229a8.c		248	0
+140022da8	FUN_140022da8	undefined __cdecl FUN_140022da8(undefined4 * param_1, undefined4 * param_2)	decompiled	140022da8-1400231a3	1020	functions/140022da8_FUN_140022da8.c		247	0
+1400231a8	FUN_1400231a8	undefined __cdecl FUN_1400231a8(undefined4 * param_1, undefined4 * param_2)	decompiled	1400231a8-140023593	1004	functions/1400231a8_FUN_1400231a8.c		244	0
+140023598	FUN_140023598	undefined __cdecl FUN_140023598(undefined4 * param_1, undefined4 * param_2)	decompiled	140023598-14002397b	996	functions/140023598_FUN_140023598.c		242	0
+140023980	FUN_140023980	undefined __cdecl FUN_140023980(int * param_1, int * param_2)	decompiled	140023980-140023d6f	1008	functions/140023980_FUN_140023980.c		244	0
+140023d70	FUN_140023d70	undefined __cdecl FUN_140023d70(undefined4 * param_1, undefined4 * param_2)	decompiled	140023d70-14002414b	988	functions/140023d70_FUN_140023d70.c		236	0
+140024150	FUN_140024150	undefined __cdecl FUN_140024150(undefined4 * param_1, undefined4 * param_2)	decompiled	140024150-140024513	964	functions/140024150_FUN_140024150.c		230	0
+140024518	FUN_140024518	undefined __cdecl FUN_140024518(undefined4 * param_1, undefined4 * param_2)	decompiled	140024518-1400248cb	948	functions/140024518_FUN_140024518.c		225	0
+1400248d0	FUN_1400248d0	undefined __cdecl FUN_1400248d0(undefined4 * param_1, undefined4 * param_2)	decompiled	1400248d0-140024c87	952	functions/1400248d0_FUN_1400248d0.c		229	0
+140024c88	FUN_140024c88	undefined __cdecl FUN_140024c88(undefined4 * param_1, undefined4 * param_2)	decompiled	140024c88-14002503f	952	functions/140024c88_FUN_140024c88.c		229	0
+140025040	FUN_140025040	undefined __cdecl FUN_140025040(undefined4 * param_1, undefined4 * param_2)	decompiled	140025040-1400253e7	936	functions/140025040_FUN_140025040.c		223	0
+1400253e8	FUN_1400253e8	undefined __cdecl FUN_1400253e8(undefined4 * param_1, undefined4 * param_2)	decompiled	1400253e8-14002577f	920	functions/1400253e8_FUN_1400253e8.c		217	0
+140025780	FUN_140025780	undefined __cdecl FUN_140025780(SIZE_T param_1)	decompiled	140025780-1400257bb	60	functions/140025780_FUN_140025780.c		3	0
+1400257c0	FUN_1400257c0	undefined __cdecl FUN_1400257c0(LPVOID param_1)	decompiled	1400257c0-1400257ff	64	functions/1400257c0_FUN_1400257c0.c		5	0
+140025800	thunk_FUN_140025780	undefined __cdecl thunk_FUN_140025780(SIZE_T param_1)	decompiled	140025800-140025803	4	functions/140025800_thunk_FUN_140025780.c		3	0
+140025808	thunk_FUN_1400257c0	undefined __cdecl thunk_FUN_1400257c0(LPVOID param_1)	decompiled	140025808-14002580b	4	functions/140025808_thunk_FUN_1400257c0.c		5	0
+140025810	FUN_140025810	undefined __cdecl FUN_140025810(LPSTR param_1, LPCSTR param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140025810-14002583f	48	functions/140025810_FUN_140025810.c		3	0
+140025840	FUN_140025840	int __cdecl FUN_140025840(byte * param_1, byte * param_2, undefined8 param_3, undefined8 param_4, undefined8 param_5, undefined8 param_6, undefined8 param_7, undefined8 param_8)	decompiled	140025840-140025be3	932	functions/140025840_FUN_140025840.c		167	0
+140025bf0	FUN_140025bf0	ulonglong __cdecl FUN_140025bf0(ulonglong param_1)	decompiled	140025bf0-140025c07	24	functions/140025bf0_FUN_140025bf0.c		5	0
+140025c08	FUN_140025c08	undefined8 __cdecl FUN_140025c08(int param_1)	decompiled	140025c08-140025c2b	36	functions/140025c08_FUN_140025c08.c		7	0
+140025c30	FUN_140025c30	undefined __cdecl FUN_140025c30(byte * param_1, undefined8 * param_2, uint param_3)	decompiled	140025c30-140025c37	8	functions/140025c30_FUN_140025c30.c		1	0
+140025c38	FUN_140025c38	undefined __cdecl FUN_140025c38(byte * param_1, undefined8 * param_2, uint param_3)	decompiled	140025c38-140025c3f	8	functions/140025c38_FUN_140025c38.c		1	0
+140025c40	FUN_140025c40	uint __cdecl FUN_140025c40(byte * param_1, byte * param_2)	decompiled	140025c40-140025c7b	60	functions/140025c40_FUN_140025c40.c		15	0
+140025c80	FUN_140025c80	longlong __cdecl FUN_140025c80(char * param_1)	decompiled	140025c80-140025c9b	28	functions/140025c80_FUN_140025c80.c		7	0
+140025ca0	FUN_140025ca0	uint __cdecl FUN_140025ca0(byte * param_1, undefined8 * param_2, uint param_3)	decompiled	140025ca0-140025ca7	8	functions/140025ca0_FUN_140025ca0.c		1	0
+140025ca8	FUN_140025ca8	uint __cdecl FUN_140025ca8(byte * param_1, undefined8 * param_2, uint param_3)	decompiled	140025ca8-140025caf	8	functions/140025ca8_FUN_140025ca8.c		1	0
+140025cb0	FUN_140025cb0	uint __cdecl FUN_140025cb0(byte * param_1, undefined8 * param_2, uint param_3, uint param_4)	decompiled	140025cb0-140025ec7	536	functions/140025cb0_FUN_140025cb0.c		97	0
+140025ec8	FUN_140025ec8	ulonglong __cdecl FUN_140025ec8(byte * param_1, undefined8 * param_2, uint param_3, uint param_4)	decompiled	140025ec8-1400260f3	556	functions/140025ec8_FUN_140025ec8.c		102	0
+1400260f8	FUN_1400260f8	uint __cdecl FUN_1400260f8(ushort * param_1, ushort * param_2)	decompiled	1400260f8-140026133	60	functions/1400260f8_FUN_1400260f8.c		15	0
+140026138	FUN_140026138	undefined __cdecl FUN_140026138(short * param_1, short * param_2)	decompiled	140026138-14002614b	20	functions/140026138_FUN_140026138.c		5	0
+140026150	FUN_140026150	int __cdecl FUN_140026150(byte * param_1, byte * param_2, longlong param_3)	decompiled	140026150-140026193	68	functions/140026150_FUN_140026150.c		15	0
+140026198	thunk_FUN_140001000	undefined __cdecl thunk_FUN_140001000(undefined8 * param_1, undefined8 * param_2, ulonglong param_3)	decompiled	140026198-14002619b	4	functions/140026198_thunk_FUN_140001000.c		154	0
+1400261a0	FUN_1400261a0	undefined1 * __cdecl FUN_1400261a0(undefined1 * param_1, undefined1 param_2, longlong param_3)	decompiled	1400261a0-1400261bb	28	functions/1400261a0_FUN_1400261a0.c		6	0
+1400261c0	FUN_1400261c0	undefined8 __cdecl FUN_1400261c0(undefined8 param_1)	decompiled	1400261c0-1400261fb	60	functions/1400261c0_FUN_1400261c0.c		8	0
+140026200	FUN_140026200	undefined __cdecl FUN_140026200(LPVOID param_1)	decompiled	140026200-14002623b	60	functions/140026200_FUN_140026200.c		3	0
+140026240	FUN_140026240	ulonglong __cdecl FUN_140026240(ulonglong param_1)	decompiled	140026240-140026257	24	functions/140026240_FUN_140026240.c		5	0
+140026258	FUN_140026258	undefined __cdecl FUN_140026258(void)	decompiled	140026258-14002625b	4	functions/140026258_FUN_140026258.c		4	0
+14002625c	FUN_14002625c	undefined __cdecl FUN_14002625c(void)	decompiled	14002625c-14002628f	52	functions/14002625c_FUN_14002625c.c		4	0
+140026290	FUN_140026290	undefined __cdecl FUN_140026290(void)	decompiled	140026290-140026293	4	functions/140026290_FUN_140026290.c		4	0
+140026294	FUN_140026294	undefined __cdecl FUN_140026294(void)	decompiled	140026294-1400262c7	52	functions/140026294_FUN_140026294.c		4	0
+1400262c8	FUN_1400262c8	undefined __cdecl FUN_1400262c8(void)	decompiled	1400262c8-1400262cb	4	functions/1400262c8_FUN_1400262c8.c		4	0
+1400262cc	FUN_1400262cc	undefined __cdecl FUN_1400262cc(void)	decompiled	1400262cc-1400262ff	52	functions/1400262cc_FUN_1400262cc.c		4	0
+140026300	FUN_140026300	undefined __cdecl FUN_140026300(void)	decompiled	140026300-140026303	4	functions/140026300_FUN_140026300.c		4	0
+140026304	FUN_140026304	undefined __cdecl FUN_140026304(void)	decompiled	140026304-140026337	52	functions/140026304_FUN_140026304.c		4	0
+140026338	FUN_140026338	undefined __cdecl FUN_140026338(void)	decompiled	140026338-14002633b	4	functions/140026338_FUN_140026338.c		4	0
+14002633c	FUN_14002633c	undefined __cdecl FUN_14002633c(void)	decompiled	14002633c-14002636f	52	functions/14002633c_FUN_14002633c.c		4	0
+140026370	FUN_140026370	undefined __cdecl FUN_140026370(void)	decompiled	140026370-140026373	4	functions/140026370_FUN_140026370.c		4	0
+140026374	FUN_140026374	undefined __cdecl FUN_140026374(void)	decompiled	140026374-1400263a7	52	functions/140026374_FUN_140026374.c		4	0

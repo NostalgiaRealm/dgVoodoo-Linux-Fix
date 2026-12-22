@@ -1,96 +1,96 @@
 address	length	type	value
-1005f81c	9	string	POSITION
-1005f828	9	string	TEXCOORD
-1005fbe0	22	string	an upload heap buffer
-1005fedc	6	string	COLOR
-1005ffb0	12	string	SV_POSITION
-1005ffbc	9	string	TEXCOORD
-1005ffc5	7	string	COLOR
-10060084	7	string	D3DImm
-1006008c	21	string	[dgVoodoo] WARNING: 
-100600a4	15	string	Ramp Emulation
-100600b4	21	string	Software Ramp Device
-100600cc	35	string	dgVoodoo Emulated Mono Ramp Device
-100600f0	14	string	RGB Emulation
-10060100	20	string	Software RGB Device
-10060114	29	string	dgVoodoo Emulated RGB Device
-10060134	13	string	Direct3D HAL
-10060144	13	string	dgVoodoo HAL
-10060154	37	string	dgVoodoo Hardware Accelerated Device
-1006017c	14	string	MMX Emulation
-1006018c	20	string	Software MMX Device
-100601a0	29	string	dgVoodoo Emulated MMX Device
-100601c0	17	string	Direct3D T&L HAL
-100601d4	17	string	dgVoodoo TnL HAL
-100601e8	55	string	dgVoodoo Hardware Accelerated Transform & Light Device
-10060a18	184	string	%s %s module type is native x86 so it is running through emulation. Consider using the ARM64 CHPE version instead for better performance and no additional JIT codegen cache overhead. 
-10060ad0	12	string	DGD3D11ROOT
-10060adc	10	string	D3D11.DLL
-10060ae8	18	string	D3D11CreateDevice
-10060afc	20	unicode	RT_CUSTOM
-10060b68	9	string	DXGI.DLL
-10060b74	19	string	CreateDXGIFactory1
-10060b88	10	string	winmm.dll
-10060b94	16	string	timeBeginPeriod
-10060ba4	14	string	timeEndPeriod
-10060c20	187	string	[dgVoodoo] D3D12 Core: FATAL ERROR: Failed to allocate %s. Probably being run out of 2GB address space, try to make the executable Large Address Aware so that the full 4GB is available. 
-10060cec	12	string	DGD3D12ROOT
-10060cf8	10	string	D3D12.DLL
-10060d04	18	string	D3D12CreateDevice
-10060d18	28	string	D3D12SerializeRootSignature
-10060e70	34	string	a resource descriptor ring buffer
-10060fe0	13	string	Kernel32.dll
-10060ff0	16	string	IsWow64Process2
-1006136c	11	TerminatedCString	D3DImm.dll
-10061377	16	TerminatedCString	GetD3DInterface
-10061387	14	TerminatedCString	GetD3DVersion
-100613c8	44	string	d:\Dev\Stuffs\Bin\Win32\Release\D3DImm.pdb
-10061460	8	string	.rdata
-10061470	8	string	.edata
-10061480	16	string	.rdata$voltmd
-1006153c	8	string	.data
-10061662	11	TerminatedCString	DebugBreak
-10061670	6	TerminatedCString	Sleep
-10061678	9	TerminatedCString	SetEvent
-10061684	24	TerminatedCString	TryEnterCriticalSection
-1006169e	21	TerminatedCString	EnterCriticalSection
-100616b6	21	TerminatedCString	LeaveCriticalSection
-100616ce	19	TerminatedCString	OutputDebugStringA
-100616e4	18	TerminatedCString	SetThreadPriority
-100616f8	26	TerminatedCString	InitializeCriticalSection
-10061714	19	TerminatedCString	GetCurrentThreadId
-1006172a	13	TerminatedCString	LoadLibraryA
-1006173a	26	TerminatedCString	QueryPerformanceFrequency
-10061756	15	TerminatedCString	GetProcAddress
-10061768	22	TerminatedCString	DeleteCriticalSection
-10061780	17	TerminatedCString	GetModuleHandleW
-10061794	12	TerminatedCString	FreeLibrary
-100617a2	24	TerminatedCString	QueryPerformanceCounter
-100617bc	20	TerminatedCString	WaitForSingleObject
-100617d2	13	TerminatedCString	CreateEventW
-100617e2	12	TerminatedCString	CloseHandle
-100617f0	18	TerminatedCString	GetCurrentProcess
-10061804	23	TerminatedCString	GetProcessAffinityMask
-1006181e	20	TerminatedCString	SignalObjectAndWait
-10061834	13	TerminatedCString	CreateThread
-10061844	11	TerminatedCString	ResetEvent
-10061852	14	TerminatedCString	FindResourceW
-10061862	15	TerminatedCString	SizeofResource
-10061874	13	TerminatedCString	LoadResource
-10061884	13	TerminatedCString	LockResource
-10061894	10	TerminatedCString	HeapAlloc
-100618a0	9	TerminatedCString	HeapFree
-100618ac	15	TerminatedCString	GetProcessHeap
-100618bc	13	TerminatedCString	KERNEL32.DLL
-100618cc	14	TerminatedCString	IntersectRect
-100618dc	13	TerminatedCString	PeekMessageA
-100618ec	13	TerminatedCString	SetRectEmpty
-100618fc	17	TerminatedCString	RegisterClassExA
-10061910	8	TerminatedCString	SetRect
-1006191a	16	TerminatedCString	GetClassInfoExA
-1006192c	17	TerminatedCString	UnregisterClassW
-10061940	11	TerminatedCString	wvsprintfA
-1006194c	11	TerminatedCString	USER32.dll
+1005f814	9	string	POSITION
+1005f820	9	string	TEXCOORD
+1005fbd8	22	string	an upload heap buffer
+1005fed4	6	string	COLOR
+1005ffa8	12	string	SV_POSITION
+1005ffb4	9	string	TEXCOORD
+1005ffbd	7	string	COLOR
+1006007c	7	string	D3DImm
+10060084	21	string	[dgVoodoo] WARNING: 
+1006009c	15	string	Ramp Emulation
+100600ac	21	string	Software Ramp Device
+100600c4	35	string	dgVoodoo Emulated Mono Ramp Device
+100600e8	14	string	RGB Emulation
+100600f8	20	string	Software RGB Device
+1006010c	29	string	dgVoodoo Emulated RGB Device
+1006012c	13	string	Direct3D HAL
+1006013c	13	string	dgVoodoo HAL
+1006014c	37	string	dgVoodoo Hardware Accelerated Device
+10060174	14	string	MMX Emulation
+10060184	20	string	Software MMX Device
+10060198	29	string	dgVoodoo Emulated MMX Device
+100601b8	17	string	Direct3D T&L HAL
+100601cc	17	string	dgVoodoo TnL HAL
+100601e0	55	string	dgVoodoo Hardware Accelerated Transform & Light Device
+10060a10	184	string	%s %s module type is native x86 so it is running through emulation. Consider using the ARM64 CHPE version instead for better performance and no additional JIT codegen cache overhead. 
+10060ac8	12	string	DGD3D11ROOT
+10060ad4	10	string	D3D11.DLL
+10060ae0	18	string	D3D11CreateDevice
+10060af4	20	unicode	RT_CUSTOM
+10060b60	9	string	DXGI.DLL
+10060b6c	19	string	CreateDXGIFactory1
+10060b80	10	string	winmm.dll
+10060b8c	16	string	timeBeginPeriod
+10060b9c	14	string	timeEndPeriod
+10060c18	187	string	[dgVoodoo] D3D12 Core: FATAL ERROR: Failed to allocate %s. Probably being run out of 2GB address space, try to make the executable Large Address Aware so that the full 4GB is available. 
+10060ce4	12	string	DGD3D12ROOT
+10060cf0	10	string	D3D12.DLL
+10060cfc	18	string	D3D12CreateDevice
+10060d10	28	string	D3D12SerializeRootSignature
+10060e68	34	string	a resource descriptor ring buffer
+10060fd8	13	string	Kernel32.dll
+10060fe8	16	string	IsWow64Process2
+1006135c	11	TerminatedCString	D3DImm.dll
+10061367	16	TerminatedCString	GetD3DInterface
+10061377	14	TerminatedCString	GetD3DVersion
+100613b8	44	string	d:\Dev\Stuffs\Bin\Win32\Release\D3DImm.pdb
+10061450	8	string	.rdata
+10061460	8	string	.edata
+10061470	16	string	.rdata$voltmd
+1006152c	8	string	.data
+10061652	11	TerminatedCString	DebugBreak
+10061660	6	TerminatedCString	Sleep
+10061668	9	TerminatedCString	SetEvent
+10061674	24	TerminatedCString	TryEnterCriticalSection
+1006168e	21	TerminatedCString	EnterCriticalSection
+100616a6	21	TerminatedCString	LeaveCriticalSection
+100616be	19	TerminatedCString	OutputDebugStringA
+100616d4	18	TerminatedCString	SetThreadPriority
+100616e8	26	TerminatedCString	InitializeCriticalSection
+10061704	19	TerminatedCString	GetCurrentThreadId
+1006171a	13	TerminatedCString	LoadLibraryA
+1006172a	26	TerminatedCString	QueryPerformanceFrequency
+10061746	15	TerminatedCString	GetProcAddress
+10061758	22	TerminatedCString	DeleteCriticalSection
+10061770	17	TerminatedCString	GetModuleHandleW
+10061784	12	TerminatedCString	FreeLibrary
+10061792	24	TerminatedCString	QueryPerformanceCounter
+100617ac	20	TerminatedCString	WaitForSingleObject
+100617c2	13	TerminatedCString	CreateEventW
+100617d2	12	TerminatedCString	CloseHandle
+100617e0	18	TerminatedCString	GetCurrentProcess
+100617f4	23	TerminatedCString	GetProcessAffinityMask
+1006180e	20	TerminatedCString	SignalObjectAndWait
+10061824	13	TerminatedCString	CreateThread
+10061834	11	TerminatedCString	ResetEvent
+10061842	14	TerminatedCString	FindResourceW
+10061852	15	TerminatedCString	SizeofResource
+10061864	13	TerminatedCString	LoadResource
+10061874	13	TerminatedCString	LockResource
+10061884	10	TerminatedCString	HeapAlloc
+10061890	9	TerminatedCString	HeapFree
+1006189c	15	TerminatedCString	GetProcessHeap
+100618ac	13	TerminatedCString	KERNEL32.DLL
+100618bc	14	TerminatedCString	IntersectRect
+100618cc	13	TerminatedCString	PeekMessageA
+100618dc	13	TerminatedCString	SetRectEmpty
+100618ec	17	TerminatedCString	RegisterClassExA
+10061900	8	TerminatedCString	SetRect
+1006190a	16	TerminatedCString	GetClassInfoExA
+1006191c	17	TerminatedCString	UnregisterClassW
+10061930	11	TerminatedCString	wvsprintfA
+1006193c	11	TerminatedCString	USER32.dll
 1006c764	10	string	SV_TARGET
 1006c76e	10	string	SV_DEPTH
 1006c778	12	string	SV_POSITION
@@ -102,7 +102,7 @@ address	length	type	value
 100c1d06	24	TerminatedUnicode	CompanyName
 100c1d20	10	TerminatedUnicode	Dégé
 100c1d32	32	TerminatedUnicode	FileDescription
-100c1d54	54	TerminatedUnicode	dgVoodoo 2.87.6 - Direct3D
+100c1d54	54	TerminatedUnicode	dgVoodoo 2.87.8 - Direct3D
 100c1d92	24	TerminatedUnicode	FileVersion
 100c1dac	22	TerminatedUnicode	4.7.1.3000
 100c1dca	26	TerminatedUnicode	InternalName
@@ -114,7 +114,7 @@ address	length	type	value
 100c1e96	24	TerminatedUnicode	ProductName
 100c1eb0	18	TerminatedUnicode	dgVoodoo
 100c1eca	30	TerminatedUnicode	ProductVersion
-100c1ee8	16	TerminatedUnicode	2.8.7.6
+100c1ee8	16	TerminatedUnicode	2.8.7.8
 100c1efe	24	TerminatedUnicode	VarFileInfo
 100c1f1e	24	TerminatedUnicode	Translation
 100c1f40	382	TerminatedCString	<?xml version='1.0' encoding='UTF-8' standalone='yes'?>  <assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>    <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">      <security>        <requestedPrivileges>          <requestedExecutionLevel level='asInvoker' uiAccess='false' />        </requestedPrivileges>      </security>    </trustInfo>  </assembly>  

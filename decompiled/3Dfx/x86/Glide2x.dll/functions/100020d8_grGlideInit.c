@@ -14,8 +14,8 @@ void grGlideInit(void)
   undefined *puVar1;
   
                     /* 0x20d8  45  _grGlideInit@0 */
-  puVar1 = FUN_100127a0();
-  FUN_10012966((int)puVar1);
+  puVar1 = FUN_10012dc2();
+  FUN_10012f81((int)puVar1);
   return;
 }
 

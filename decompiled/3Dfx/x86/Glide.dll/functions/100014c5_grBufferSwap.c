@@ -17,8 +17,8 @@ void grBufferSwap(int param_1)
   if (4 < param_1) {
     param_1 = 4;
   }
-  this = FUN_10012af0();
-  FUN_1001399d(this,param_1);
+  this = FUN_10013102();
+  FUN_10013f89(this,param_1);
   return;
 }
 

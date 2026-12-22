@@ -1,20 +1,24 @@
 /*
  * FUN_1003e225 at 1003e225
- * undefined __thiscall FUN_1003e225(void * this, int * param_1)
- * Address ranges: 1003e225-1003e286
+ * undefined8 __fastcall FUN_1003e225(int param_1)
+ * Address ranges: 1003e225-1003e24e
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_1003e225(void *this,int *param_1)
+undefined8 __fastcall FUN_1003e225(int param_1)
 
 {
-  CHAR local_518 [780];
-  WCHAR local_20c [260];
+  ulonglong uVar1;
+  int iVar2;
+  uint uVar3;
   
-  FUN_10061990(local_20c,this);
-  PathAppendW(local_20c,L"dgVoodooSettings.ini");
-  WideCharToMultiByte(0,0x200,local_20c,-1,local_518,0x30a,(LPCSTR)0x0,(LPBOOL)0x0);
-  (**(code **)(*param_1 + 0xc))(local_20c,1);
-  return;
+  iVar2 = 0;
+  uVar3 = 1;
+  for (; param_1 != 0; param_1 = param_1 + -1) {
+    uVar1 = (ulonglong)uVar3;
+    uVar3 = (uint)(uVar1 * 10);
+    iVar2 = iVar2 * 10 + (int)(uVar1 * 10 >> 0x20);
+  }
+  return CONCAT44(iVar2,uVar3);
 }
 

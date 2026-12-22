@@ -14,8 +14,8 @@ void grRenderBuffer(undefined4 param_1)
   undefined *this;
   
                     /* 0x14e4  58  _grRenderBuffer@4 */
-  this = FUN_100127a0();
-  FUN_10013644(this,param_1);
+  this = FUN_10012dc2();
+  FUN_10013c20(this,param_1);
   return;
 }
 

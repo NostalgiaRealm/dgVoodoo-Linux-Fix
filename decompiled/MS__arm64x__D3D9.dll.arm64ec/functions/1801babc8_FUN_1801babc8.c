@@ -1,27 +1,21 @@
 /*
  * FUN_1801babc8 at 1801babc8
  * undefined FUN_1801babc8(void)
- * Address ranges: 1801babc8-1801bac43
+ * Address ranges: 1801babc8-1801babfb
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ * Analysis note: Recovered candidate function at an already-decoded orphan instruction range referenced by aligned pointer(s) in non-executable PE data. Exact pointer locations are in inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences; instruction bytes unchanged.
  */
 
-bool FUN_1801babc8(longlong param_1,undefined8 param_2,undefined4 param_3,undefined4 param_4,
-                  undefined4 param_5)
+/* Recovered candidate function at an already-decoded orphan instruction range referenced by aligned
+   pointer(s) in non-executable PE data. Exact pointer locations are in
+   inventory/hybrid_orphan_pointer_evidence.json. Entry/body/types are static-analysis inferences;
+   instruction bytes unchanged. */
+
+void FUN_1801babc8(longlong param_1,longlong *param_2,longlong *param_3)
 
 {
-  bool bVar1;
-  char cVar2;
-  ulonglong uVar3;
-  
-  cVar2 = FUN_1802037f8(*(undefined8 *)(param_1 + 0x20));
-  if (cVar2 == '\0') {
-    param_4 = param_5;
-  }
-  uVar3 = FUN_180203860(*(undefined8 *)(param_1 + 0x20),param_2,param_4,param_3);
-  bVar1 = (uVar3 & 1) != 0;
-  if (bVar1) {
-    FUN_1801b92c0(param_1,param_3,param_2);
-  }
-  return bVar1;
+  *param_2 = (ulonglong)(uint)(*(int *)(param_1 + 0x2c) << 2) * 4 + 0x180226e10;
+  *param_3 = (ulonglong)(uint)(*(int *)(param_1 + 0x2c) << 2) * 4 + 0x180245d20;
+  return;
 }
 

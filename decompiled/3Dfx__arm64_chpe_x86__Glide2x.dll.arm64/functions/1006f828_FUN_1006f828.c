@@ -1,0 +1,82 @@
+/*
+ * FUN_1006f828 at 1006f828
+ * undefined FUN_1006f828(void)
+ * Address ranges: 1006f828-1006fad7
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void FUN_1006f828(undefined8 param_1,int param_2,int param_3,float *param_4,uint param_5,
+                 uint param_6)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int *piVar3;
+  int *piVar4;
+  int *piVar5;
+  int *piVar6;
+  int *piVar7;
+  int iVar8;
+  int iVar9;
+  float fVar10;
+  float fVar11;
+  float fVar12;
+  float fVar13;
+  
+  fVar11 = 0.0;
+  piVar1 = (int *)(param_3 + 0x28);
+  iVar8 = *(int *)(param_3 + 0x20);
+  iVar9 = *piVar1 - iVar8;
+  if (1 < iVar9) {
+    fVar11 = (float)((*(int *)(param_3 + 0x18) - *(int *)(param_3 + 0x10)) -
+                    *(uint *)(param_2 + 0x18)) / (float)(iVar9 + -1) -
+             (float)*(uint *)(param_2 + 0x18);
+  }
+  piVar2 = (int *)(param_3 + 0x2c);
+  piVar3 = (int *)(param_3 + 0x24);
+  piVar4 = (int *)(param_3 + 0x18);
+  piVar5 = (int *)(param_3 + 0x10);
+  if (*piVar2 - *piVar3 < 2) {
+    fVar10 = 0.0;
+  }
+  else {
+    fVar10 = (float)((*(int *)(param_3 + 0x1c) - *(int *)(param_3 + 0x14)) -
+                    *(uint *)(param_2 + 0x1c)) / (float)((*piVar2 - *piVar3) + -1) -
+             (float)*(uint *)(param_2 + 0x1c);
+  }
+  piVar6 = (int *)(param_3 + 0x1c);
+  piVar7 = (int *)(param_3 + 0x14);
+  *param_4 = (float)iVar8 + 0.495;
+  param_4[1] = (float)*piVar3 + 0.495;
+  param_4[4] = (float)*piVar1 + 0.495;
+  param_4[5] = (float)*piVar3 + 0.495;
+  param_4[8] = (float)*(int *)(param_3 + 0x20) + 0.495;
+  param_4[9] = (float)*piVar2 + 0.495;
+  param_4[0xc] = (float)*piVar1 + 0.495;
+  param_4[0xd] = (float)*piVar2 + 0.495;
+  if (param_5 == 0) {
+    param_4[2] = (float)*piVar5;
+    param_4[3] = (float)*piVar7;
+    param_4[6] = (float)*piVar4 + fVar11;
+    param_4[7] = (float)*piVar7;
+    param_4[10] = (float)*piVar5;
+    param_4[0xb] = (float)*piVar6 + fVar10;
+    param_4[0xe] = (float)*piVar4 + fVar11;
+    fVar12 = (float)*piVar6 + fVar10;
+  }
+  else {
+    fVar13 = (float)param_5;
+    fVar12 = (float)param_6;
+    param_4[2] = ((float)*piVar5 + 0.5) / fVar13;
+    param_4[3] = ((float)*piVar7 + 0.5) / fVar12;
+    param_4[6] = ((float)*piVar4 + fVar11 + 0.5) / fVar13;
+    param_4[7] = ((float)*piVar7 + 0.5) / fVar12;
+    param_4[10] = ((float)*piVar5 + 0.5) / fVar13;
+    param_4[0xb] = ((float)*piVar6 + fVar10 + 0.5) / fVar12;
+    param_4[0xe] = ((float)*piVar4 + fVar11 + 0.5) / fVar13;
+    fVar12 = ((float)*piVar6 + fVar10 + 0.5) / fVar12;
+  }
+  param_4[0xf] = fVar12;
+  return;
+}
+

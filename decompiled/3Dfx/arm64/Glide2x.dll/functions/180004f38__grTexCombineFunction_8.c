@@ -1,7 +1,7 @@
 /*
  * _grTexCombineFunction@8 at 180004f38
  * undefined __cdecl _grTexCombineFunction@8(void)
- * Address ranges: 180004f38-180004ff7
+ * Address ranges: 180004f38-180004ff3
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -19,7 +19,7 @@ void _grTexCombineFunction_8(void)
                        0x4f38  129  _guTexCombineFunction@8
                        0x4f38  243  grTexCombineFunction
                        0x4f38  286  guTexCombineFunction */
-  lVar1 = FUN_180016928();
+  lVar1 = FUN_180016848();
   switch(extraout_w1) {
   case 0:
     uVar2 = 0;
@@ -69,7 +69,7 @@ LAB_180004f78:
   }
   iVar4 = 0;
 LAB_180004fdc:
-  FUN_180018938(lVar1,extraout_w11,uVar2,uVar3,uVar2,uVar3,iVar4,iVar4);
+  FUN_180018890(lVar1,extraout_w11,uVar2,uVar3,uVar2,uVar3,iVar4,iVar4);
   return;
 }
 

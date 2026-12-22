@@ -12,7 +12,7 @@ void grSstQueryHardware(undefined4 *param_1)
 
 {
                     /* 0x15ad  76  _grSstQueryHardware@4 */
-  FUN_1000463b(param_1);
+  FUN_10004661(param_1);
   return;
 }
 

@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """Create a complete Wine/Proton-compatible copy of a dgVoodoo2 distribution.
 
-Verified against dgVoodoo2 v2.87.5 and v2.87.6 (the official release ZIPs).
-Python 3 standard library + a UPX executable (tested with UPX 5.3.0).
+Verified against dgVoodoo2 v2.87.5, v2.87.6 and v2.87.8 (the official release
+ZIPs). Python 3 standard library + a UPX executable (tested with UPX 5.3.0 and
+5.3.1).
 
 What it does
   * Never modifies the source directory; refuses an existing destination.
   * Restores the UPX identifiers that the distribution erases from its packed
-    x86/x64 DLLs. From v2.87.6 on the uncompressed-length field of the UPX pack
-    header is scrambled as well; the real value is recovered by decoding the
-    NRV2E stream and is cross-checked against the stored header checksum and
-    both stored Adler-32 values before UPX is asked to decompress the copy.
+    x86/x64 DLLs. v2.87.6 also scrambles the uncompressed-length field of the
+    UPX pack header; the real value is recovered by decoding the NRV2E stream
+    and is cross-checked against the stored header checksum and both stored
+    Adler-32 values. v2.87.8 replaces the whole pack header with unrelated
+    bytes; it is rebuilt from the stream (lengths, checksums) and from the
+    decompression stub (filter and its marker byte).
   * Finds every copy of the concealed "wine_get" export-name predicate by its
     two comparison constants and its exact instruction shape, and changes one
     instruction so that a match reports "false".
@@ -24,6 +27,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import struct
@@ -103,6 +107,40 @@ KNOWN = {
   'QuickGuide.url': 'eb8b3e0ea127dd8d406782eb5b511553f1b3f144321de9bb7153d3ca51a1d4e4',
   'dgVoodoo.conf': '45cc0eb8e6ed4f067aca1b2e4ac1268dfbd164bbbd06d264c53e8a60642c4dbf',
   'dgVoodooCpl.exe': 'db43fd68878de5a088897cc2dbabc4b2254cfc32bb29a3d2c2dc60e5512eb9a1',
+ },
+ '2.87.8': {
+  '3Dfx/arm64/Glide.dll': 'd0c228514f6df59b1152fd74187271277e54116c41321b96b5d36b43d44af20d',
+  '3Dfx/arm64/Glide2x.dll': 'd6df9b0d1cd23134064fea708247a0ed3e7df515dd584308aee3b493a4911372',
+  '3Dfx/arm64/Glide3x.dll': '8a71f1286530bfdaa14dcd93a5060080b214db69c76d017990b48c0206b7765b',
+  '3Dfx/arm64_chpe_x86/Glide.dll': '6b2af971ade04d078e3fd824839399979033bb20691415259cbd160baa067d3f',
+  '3Dfx/arm64_chpe_x86/Glide2x.dll': '087e319368727c055a1e4920e5ea68049592f81e50a7e9ea787cfb2ca9c0ab13',
+  '3Dfx/arm64_chpe_x86/Glide3x.dll': '80973c64d8904792e2caa637eb7000f28ad00e1b834f5b2cd568d15244f7bee7',
+  '3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll': 'f51dd022fc0267c1bcd24227e9b56fd8d59bb6af975a051a14953c7203f97c5d',
+  '3Dfx/x64/Glide.dll': '0a2e80c57925e85445b5da2b120529d80ce34a406546cf2287302b5308928c9e',
+  '3Dfx/x64/Glide2x.dll': 'c1482deb644c0b46833d668304dd41ecb26be86849562bea8da12e2dd29912f1',
+  '3Dfx/x64/Glide3x.dll': 'd7a3e1092aeb8c377dca88041d5338ed02d72b3916f9a3da342757dcabb54500',
+  '3Dfx/x86/Glide.dll': 'f8ecbda3c174d8d569544f3e58e8ff9a12f3f48e77fe21514f9175cab6261058',
+  '3Dfx/x86/Glide2x.dll': 'd34ad00b7290cf6fec8ee81a0fedd0ee761a223b922d0dbf973dd8f472dde9a6',
+  '3Dfx/x86/Glide3x.dll': '0062101f92b954acacad976efa7d302fcc908cd879ebae6aacfff83fd26b2970',
+  '3Dfx/x86/Napalm/Glide3x.dll': '3de4a41c9b058df1dc4d18692a19961e1e80546df3209ee5199db2c788878f01',
+  'Cpl/arm64/dgVoodooCpl.exe': '5f834dcce40898aa02bf8848ae5db3900ccee5af3ecc1a802c82cff5033e1467',
+  'Cpl/x64/ReadMe.txt': '478b0cc90b9fc0298f5be46fd3b8a453ed6441d8a237004c939dbf99adf7c58b',
+  'Doc/Readme.url': '9c0331928bf6ac7fd618cb0269e284a3e849f48c0c9bbe9f2e65df77fc272a60',
+  'Doc/ReadmeDirectX.url': '51b1fb228a90191604af094c0adab10eb95da75d79cdf09a93d01462f944062c',
+  'Doc/ReadmeGlide.url': 'c04479f57b9c3d2768fb1dfa55889457c0ffc6cc4b139a0942c0b0ab5d3245dc',
+  'MS/arm64_chpe_x86/D3D8.dll': 'a99860a806666bd2bdfe50ae9ead684c32c1b3adc718ae3c502e22f331b87b46',
+  'MS/arm64_chpe_x86/D3D9.dll': '357cecb9589c3ced4af648025495cc7a86afd06b30bf782a69cc8ae0598a1452',
+  'MS/arm64_chpe_x86/D3DImm.dll': 'fd4cf8cc0788c042d91ad01a64d3fba4b30de633a7566b29b577e45083d65d63',
+  'MS/arm64_chpe_x86/DDraw.dll': '37e4d37e9e48dd4ac3c91e39517ee86a83a0cdcd5a9004c2b138ca0c46341b70',
+  'MS/arm64x/D3D9.dll': '7965772ff63e3be145ccd7dab98e2b11f75ee75e89f795744590a75427521d23',
+  'MS/x64/D3D9.dll': '6ad141222a4c372e2a7e9add677253bbd5a1da276c1674af2056f9ad70b5cabc',
+  'MS/x86/D3D8.dll': 'b146e52ab045ce870174ca888a14c3e40b43cf3c7f3c4321737066b63db5ff93',
+  'MS/x86/D3D9.dll': '3e536f76b998388d5bdfc977b7fb7182bd8b8fa788baf52931986e18ea8402a8',
+  'MS/x86/D3DImm.dll': '930e9061f3a476b9a7b33ed80df44ae8a9a9a712d05a3e3e2f07a4b22e9c8b74',
+  'MS/x86/DDraw.dll': '3ca5e2ea7cbcb9565d9d6a4bb4030c83c06170052a9b4f3552274c5360024ab7',
+  'QuickGuide.url': 'eb8b3e0ea127dd8d406782eb5b511553f1b3f144321de9bb7153d3ca51a1d4e4',
+  'dgVoodoo.conf': '45cc0eb8e6ed4f067aca1b2e4ac1268dfbd164bbbd06d264c53e8a60642c4dbf',
+  'dgVoodooCpl.exe': '43073aa81f42631ed876cd0d6be21e64e2af186aa3980b634240ad535cccfdd3',
  },
 }
 
@@ -194,32 +232,72 @@ def is_erased_upx(data):
     ss = sections(data)
     return len(ss) >= 2 and all(bytes(data[s:s+8]) == b'\0'*8 for s in ss[:2])
 
+# The unfilter loop of the UPX decompression stub carries the filter's marker
+# byte ("cto") as an immediate.  (pattern, filter id) per PE machine type.
+STUB_FILTER = {
+    0x014c: (re.compile(rb'\x2c\xe8\x3c\x01\x77\xf7\x80\x3f(.)\x75\xf2', re.S), 0x26, 9),    # cmp byte [edi], cto
+    0x8664: (re.compile(rb'\x48\xc7\xc6.{4}\xb2(.)\x53\x57', re.S), 0x49, 36),                # mov dl, cto
+}
+
+def stub_filter(data, start, end, name):
+    """Read (filter id, cto, UPX format) from the decompression stub in data[start:end]."""
+    machine = struct.unpack_from('<H', data, pe_header(data)+4)[0]
+    if machine not in STUB_FILTER:
+        raise ValueError(f'No UPX stub knowledge for machine {machine:#x}: {name}')
+    pattern, filt, fmt = STUB_FILTER[machine]
+    hits = pattern.findall(bytes(data[start:end]))
+    if len(hits) != 1:
+        raise ValueError(f'Expected one unfilter loop in the UPX stub, found {len(hits)}: {name}')
+    return filt, hits[0][0], fmt
+
 def restore_upx(data, name):
-    """Return (restored bytes, record). `data` is an erased-UPX PE image."""
+    """Return (restored bytes, record). `data` is an erased-UPX PE image.
+
+    v2.87.5 erases the section names and the "UPX!" magic.
+    v2.87.6 additionally scrambles the uncompressed length (u_len).
+    v2.87.8 fills the whole 28-byte pack header with unrelated bytes.
+    Everything `upx -d` needs is rebuilt from the file itself: the lengths and
+    both Adler-32 values from the NRV2E stream, the filter and its marker byte
+    from the decompression stub.  The original file size field (u_file_size) is
+    not stored anywhere else; `upx -d` does not use it for PE files and it is
+    written as 0 when the header has to be rebuilt.
+    """
     data = bytearray(data); ss = sections(data); rec = {}
     for i in (0, 1):
         data[ss[i]:ss[i]+8] = f'UPX{i}'.encode().ljust(8, b'\0')
-    raw = struct.unpack_from('<I', data, ss[1]+20)[0]
+    raw, rawsize = struct.unpack_from('<I', data, ss[1]+20)[0], struct.unpack_from('<I', data, ss[1]+16)[0]
     if data[raw-32:raw-28] != b'\0'*4:
         raise ValueError(f'Unexpected UPX signature bytes: {name}')
     data[raw-32:raw-28] = b'UPX!'
     hdr = bytes(data[raw-28:raw])
     ver, fmt, method, level, u_adler, c_adler, u_len, c_len, u_size, filt, cto, mru, chk = \
         struct.unpack('<BBBBIIIIIBBBB', hdr)
-    rec.update(method=method, stored_u_len=hex(u_len), c_len=hex(c_len))
-    if sum(hdr[:-1]) % 251 != chk:
-        # v2.87.6+: the uncompressed length is scrambled. Recover it from the stream.
-        if method != 8:
-            raise ValueError(f'Scrambled UPX header with unsupported method {method}: {name}')
-        if zlib.adler32(bytes(data[raw:raw+c_len])) != c_adler:
-            raise ValueError(f'Compressed-data checksum mismatch: {name}')
-        out, used = nrv2e_le32(bytes(data), raw)
-        if used != c_len or zlib.adler32(out) != u_adler:
-            raise ValueError(f'Decoded stream disagrees with the UPX header: {name}')
+    if sum(hdr[:-1]) % 251 == chk:
+        rec.update(header='intact', method=method, u_len=hex(u_len), c_len=hex(c_len))
+        s_filt, s_cto, s_fmt = stub_filter(data, raw+c_len, raw+rawsize, name)
+        if (s_filt, s_cto, s_fmt) != (filt, cto, fmt):
+            raise ValueError(f'UPX stub disagrees with the pack header: {name}')
+        return bytes(data), rec
+    # The header does not pass its own checksum: decode the stream.
+    out, used = nrv2e_le32(bytes(data), raw)
+    s_filt, s_cto, s_fmt = stub_filter(data, raw+used, raw+rawsize, name)
+    stream_adler = zlib.adler32(bytes(data[raw:raw+used])); out_adler = zlib.adler32(out)
+    if (method, c_len, c_adler, u_adler, filt, cto, fmt) == (8, used, stream_adler, out_adler, s_filt, s_cto, s_fmt):
+        # v2.87.6: only u_len is scrambled; every other field confirms the decode.
         struct.pack_into('<I', data, raw-16, len(out))
         if sum(data[raw-28:raw-1]) % 251 != chk:
             raise ValueError(f'Recovered length disagrees with the header checksum: {name}')
-        rec.update(recovered_u_len=hex(len(out)), u_len_file_offset=hex(raw-16))
+        rec.update(header='u_len scrambled', method=method, stored_u_len=hex(u_len), c_len=hex(c_len),
+                   recovered_u_len=hex(len(out)), u_len_file_offset=hex(raw-16))
+        return bytes(data), rec
+    # v2.87.8: nothing in the header is usable; rebuild all of it.
+    new = bytearray(struct.pack('<BBBBIIIIIBBBB', 13, s_fmt, 8, 10, out_adler, stream_adler,
+                                len(out), used, 0, s_filt, s_cto, 0, 0))
+    new[-1] = sum(new[:-1]) % 251
+    data[raw-28:raw] = new
+    rec.update(header='rebuilt', stored_header=hdr.hex(), rebuilt_header=bytes(new).hex(),
+               header_file_offset=hex(raw-28), method=8, u_len=hex(len(out)), c_len=hex(used),
+               u_adler=f'{out_adler:08x}', c_adler=f'{stream_adler:08x}', filter=hex(s_filt), filter_cto=hex(s_cto))
     return bytes(data), rec
 
 # -------------------------------------------------------- predicate finding
@@ -234,8 +312,9 @@ def locate(data, name):
     patches = []; claimed = set()
     c2_hits = [h for h in find_all(data, C2) if is_code(data, h)]
     for h in c2_hits:
-        # --- x86 / x64 immediate compare: cmp ecx, 0x0f1bdb2c ; je short
-        if data[h-2:h] == b'\x81\xf9' and data[h+4] == 0x74 and C1 in data[h-40:h]:
+        # --- x86 / x64 immediate compare: cmp ecx|eax, 0x0f1bdb2c ; je short
+        #     (v2.87.8 x86 compares the second constant in eax: opcode 3D)
+        if (data[h-2:h] == b'\x81\xf9' or data[h-1] == 0x3d) and data[h+4] == 0x74 and C1 in data[h-40:h]:
             if data[data.rfind(C1, h-40, h)-2:data.rfind(C1, h-40, h)] != b'\x81\xf9':
                 raise ValueError(f'Unexpected first comparison: {name} @ {h:#x}')
             je = h+4; target = je+2+data[je+1]
@@ -286,7 +365,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('source', type=Path)
     ap.add_argument('destination', type=Path)
-    ap.add_argument('--upx', required=True, type=Path, help='UPX executable; tested with 5.3.0')
+    ap.add_argument('--upx', required=True, type=Path, help='UPX executable; tested with 5.3.0 and 5.3.1')
     ap.add_argument('--allow-unknown', action='store_true',
                     help='also process a distribution whose file hashes are not in the verified table')
     args = ap.parse_args()
@@ -297,7 +376,7 @@ def main():
     if any(p.is_symlink() for p in files.values()): raise SystemExit('Refusing symbolic links in the source')
     version, hashes = identify(files)
     if version is None and not args.allow_unknown:
-        raise SystemExit('Input differs from the verified v2.87.5/v2.87.6 release files '
+        raise SystemExit('Input differs from the verified v2.87.5/v2.87.6/v2.87.8 release files '
                          '(use --allow-unknown to try a different version)')
     dst.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='.dgvoodoo-fix-', dir=dst.parent) as tmp:

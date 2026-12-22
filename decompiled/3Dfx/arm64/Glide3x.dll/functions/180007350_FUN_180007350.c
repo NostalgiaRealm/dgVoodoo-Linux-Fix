@@ -1,7 +1,7 @@
 /*
  * FUN_180007350 at 180007350
  * undefined __cdecl FUN_180007350(longlong param_1, HWND param_2, undefined8 param_3, undefined8 param_4)
- * Address ranges: 180007350-18000771f
+ * Address ranges: 180007350-18000771b
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
@@ -104,7 +104,7 @@ LAB_180007478:
   uVar14 = *(undefined8 *)(param_1 + 0x100);
   puVar8 = (undefined8 *)(*(longlong *)(param_1 + 0x110) + (ulonglong)(uint)((int)uVar11 * 0x70));
   puVar6 = (undefined8 *)FUN_1800010b8();
-  uVar7 = thunk_FUN_1800010d8(puVar8,puVar6,0x70);
+  uVar7 = thunk_FUN_180001130(puVar8,puVar6,0x70);
   puVar8[0xc] = uVar14;
   puVar8[0xb] = FUN_180007a68;
   puVar8[0xd] = 0;
@@ -124,11 +124,11 @@ LAB_180007478:
     if (SUB168(auVar3 * ZEXT816(0x70),8) != 0) {
       SVar12 = 0xffffffffffffffff;
     }
-    puVar8 = (undefined8 *)thunk_FUN_1800637f0(SVar12);
+    puVar8 = (undefined8 *)thunk_FUN_1800631e0(SVar12);
     if (puVar8 == (undefined8 *)0x0) goto LAB_1800075c8;
-    thunk_FUN_1800010d8(puVar8,*(undefined8 **)(param_1 + 0x130),
+    thunk_FUN_180001130(puVar8,*(undefined8 **)(param_1 + 0x130),
                         (ulonglong)*(uint *)(param_1 + 0x13c) * 0x70);
-    thunk_FUN_180063830(*(LPVOID *)(param_1 + 0x130));
+    thunk_FUN_180063220(*(LPVOID *)(param_1 + 0x130));
     *(undefined8 **)(param_1 + 0x130) = puVar8;
     *(uint *)(param_1 + 0x13c) = uVar2;
   }
@@ -150,8 +150,8 @@ LAB_180007478:
   puVar8[0xc] = local_40;
   *(int *)(param_1 + 0x138) = *(int *)(param_1 + 0x138) + 1;
 LAB_1800075c8:
+  uVar11 = 0;
   if (*(uint *)(param_1 + 0x148) != 0) {
-    uVar11 = 0;
     do {
       puVar8 = (undefined8 *)(*(longlong *)(param_1 + 0x140) + uVar11 * 0x18);
       if ((HWND)*puVar8 == param_2) {
@@ -162,7 +162,7 @@ LAB_1800075c8:
             uVar14 = *(undefined8 *)(param_1 + 0xf8);
             puVar8 = (undefined8 *)(*(longlong *)(param_1 + 0x108) + (ulonglong)(uVar2 * 0x2c));
             puVar6 = (undefined8 *)FUN_18000102c();
-            uVar7 = thunk_FUN_1800010d8(puVar8,puVar6,0x2c);
+            uVar7 = thunk_FUN_180001130(puVar8,puVar6,0x2c);
             *(LONG_PTR *)((longlong)puVar8 + 0x1c) = LVar9;
             *(undefined8 *)((longlong)puVar8 + 0x24) = uVar14;
           }
@@ -171,7 +171,7 @@ LAB_1800075c8:
             uVar14 = *(undefined8 *)(param_1 + 0x100);
             puVar8 = (undefined8 *)(*(longlong *)(param_1 + 0x108) + (ulonglong)(uVar2 * 0x2c));
             puVar6 = (undefined8 *)FUN_18000102c();
-            uVar7 = thunk_FUN_1800010d8(puVar8,puVar6,0x2c);
+            uVar7 = thunk_FUN_180001130(puVar8,puVar6,0x2c);
             *(LONG_PTR *)((longlong)puVar8 + 0x1c) = LVar9;
             *(undefined8 *)((longlong)puVar8 + 0x24) = uVar14;
           }

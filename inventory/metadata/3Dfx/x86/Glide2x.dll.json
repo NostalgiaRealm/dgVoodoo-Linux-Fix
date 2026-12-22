@@ -1,7 +1,7 @@
 {
   "path": "3Dfx/x86/Glide2x.dll",
-  "source_sha256": "9704f6fbe40ff2a3756d876f320945ecaaf4626fb0004451c68d91213d1cafa1",
-  "prepared_sha256": "9704f6fbe40ff2a3756d876f320945ecaaf4626fb0004451c68d91213d1cafa1",
+  "source_sha256": "5f023fa0028c296243827cb305bbc6adcf81430704123be19980bafeb87359d1",
+  "prepared_sha256": "5f023fa0028c296243827cb305bbc6adcf81430704123be19980bafeb87359d1",
   "format": "PE32",
   "architecture": "x86",
   "machine": 332,
@@ -9,12 +9,12 @@
   "is_dll": true,
   "managed_cli": false,
   "image_base": 268435456,
-  "entry_point_rva": 325789,
-  "entry_point_va": 268761245,
+  "entry_point_rva": 327709,
+  "entry_point_va": 268763165,
   "size_of_image": 905216,
-  "pe_timestamp": 1793042373,
+  "pe_timestamp": 1797613349,
   "checksum_header": 0,
-  "checksum_calculated": 920309,
+  "checksum_calculated": 901964,
   "subsystem": 2,
   "characteristics": 8450,
   "dll_characteristics": 320,
@@ -24,30 +24,30 @@
       "name_hex": "2e74657874000000",
       "rva": 4096,
       "va": 268439552,
-      "virtual_size": 325680,
+      "virtual_size": 327554,
       "raw_offset": 1024,
-      "raw_size": 326144,
+      "raw_size": 327680,
       "characteristics": 1610612768,
       "readable": true,
       "writable": false,
       "executable": true,
-      "entropy": 6.481889,
-      "raw_sha256": "427f5a509e787485542c4d975d86bfaf792e4b5e2c990e78dfbbeb006401992f"
+      "entropy": 6.505427,
+      "raw_sha256": "95697a50b80c48626538423d160a257875f86d7cc1b156ea619ff73db7e603dc"
     },
     {
       "name": ".rdata",
       "name_hex": "2e72646174610000",
       "rva": 331776,
       "va": 268767232,
-      "virtual_size": 25286,
-      "raw_offset": 327168,
+      "virtual_size": 25270,
+      "raw_offset": 328704,
       "raw_size": 25600,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 5.135969,
-      "raw_sha256": "83333d53246e13f9006e5fcaa5a4dd4bd5a448b448535fbf806c2a4a40eb2feb"
+      "entropy": 5.13979,
+      "raw_sha256": "5be67f9cb1e957515586777b82972447d6398e45311ad2eba8c0e3ad57072a62"
     },
     {
       "name": ".data",
@@ -55,44 +55,44 @@
       "rva": 360448,
       "va": 268795904,
       "virtual_size": 6348,
-      "raw_offset": 352768,
+      "raw_offset": 354304,
       "raw_size": 6144,
       "characteristics": 3221225536,
       "readable": true,
       "writable": true,
       "executable": false,
-      "entropy": 2.176832,
-      "raw_sha256": "fff859e44b8ee4d235a7a4b6b0e67dfb7d0863fe53daae314bc9712f69ef5fea"
+      "entropy": 2.174233,
+      "raw_sha256": "f75e92ea3987eb04b0e09b1018436d3d29a799b61736a01dc4f8a8d83a91c0db"
     },
     {
       "name": ".rsrc",
       "name_hex": "2e72737263000000",
       "rva": 368640,
       "va": 268804096,
-      "virtual_size": 527520,
-      "raw_offset": 358912,
+      "virtual_size": 527600,
+      "raw_offset": 360448,
       "raw_size": 527872,
       "characteristics": 1073741888,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 3.236204,
-      "raw_sha256": "1c627179aa7191f82e370c071cabd7aed45264adf623217a533c588934ffda91"
+      "entropy": 3.236622,
+      "raw_sha256": "2efdb664f4db2c5cba58fb69a06eee7ed68863b1f70e9c66773e0f0932c87677"
     },
     {
       "name": ".reloc",
       "name_hex": "2e72656c6f630000",
       "rva": 897024,
       "va": 269332480,
-      "virtual_size": 6664,
-      "raw_offset": 886784,
+      "virtual_size": 6780,
+      "raw_offset": 888320,
       "raw_size": 7168,
       "characteristics": 1107296320,
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 6.372891,
-      "raw_sha256": "8f01daf1955d9f293691b01eaffb5299944452af7a245e2440d1365bd6f319de"
+      "entropy": 6.444102,
+      "raw_sha256": "7fe0b3b0e87fc4bee6f44b61b9e1cd2eee1bb36d93630cb4655eaa0770a884aa"
     }
   ],
   "imports": [
@@ -1321,15 +1321,15 @@
     {
       "name": "_grSstConfigPipeLine@12",
       "ordinal": 61,
-      "rva": 9689,
-      "va": 268445145,
+      "rva": 9685,
+      "va": 268445141,
       "forwarder": null
     },
     {
       "name": "_grSstConfigPipeline@12",
       "ordinal": 62,
-      "rva": 9689,
-      "va": 268445145,
+      "rva": 9685,
+      "va": 268445141,
       "forwarder": null
     },
     {
@@ -1342,8 +1342,8 @@
     {
       "name": "_grSstDetectResources@0",
       "ordinal": 64,
-      "rva": 9682,
-      "va": 268445138,
+      "rva": 9678,
+      "va": 268445134,
       "forwarder": null
     },
     {
@@ -1608,22 +1608,22 @@
     {
       "name": "_gu3dfGetInfo@8",
       "ordinal": 102,
-      "rva": 9613,
-      "va": 268445069,
+      "rva": 9609,
+      "va": 268445065,
       "forwarder": null
     },
     {
       "name": "_gu3dfLoad@8",
       "ordinal": 103,
-      "rva": 9664,
-      "va": 268445120,
+      "rva": 9660,
+      "va": 268445116,
       "forwarder": null
     },
     {
       "name": "_guAADrawTriangleWithClip@12",
       "ordinal": 104,
-      "rva": 9420,
-      "va": 268444876,
+      "rva": 9416,
+      "va": 268444872,
       "forwarder": null
     },
     {
@@ -1643,36 +1643,36 @@
     {
       "name": "_guDrawPolygonVertexListWithClip@8",
       "ordinal": 107,
-      "rva": 9520,
-      "va": 268444976,
+      "rva": 9516,
+      "va": 268444972,
       "forwarder": null
     },
     {
       "name": "_guDrawTriangleWithClip@12",
       "ordinal": 108,
-      "rva": 9469,
-      "va": 268444925,
+      "rva": 9465,
+      "va": 268444921,
       "forwarder": null
     },
     {
       "name": "_guEncodeRLE16@16",
       "ordinal": 109,
-      "rva": 9698,
-      "va": 268445154,
+      "rva": 9694,
+      "va": 268445150,
       "forwarder": null
     },
     {
       "name": "_guEndianSwapBytes@4",
       "ordinal": 110,
-      "rva": 9598,
-      "va": 268445054,
+      "rva": 9594,
+      "va": 268445050,
       "forwarder": null
     },
     {
       "name": "_guEndianSwapWords@4",
       "ordinal": 111,
-      "rva": 9585,
-      "va": 268445041,
+      "rva": 9581,
+      "va": 268445037,
       "forwarder": null
     },
     {
@@ -1720,15 +1720,15 @@
     {
       "name": "_guMPDrawTriangle@12",
       "ordinal": 118,
-      "rva": 9689,
-      "va": 268445145,
+      "rva": 9685,
+      "va": 268445141,
       "forwarder": null
     },
     {
       "name": "_guMPInit@0",
       "ordinal": 119,
-      "rva": 9686,
-      "va": 268445142,
+      "rva": 9682,
+      "va": 268445138,
       "forwarder": null
     },
     {
@@ -1755,15 +1755,15 @@
     {
       "name": "_guMovieStart@0",
       "ordinal": 123,
-      "rva": 9686,
-      "va": 268445142,
+      "rva": 9682,
+      "va": 268445138,
       "forwarder": null
     },
     {
       "name": "_guMovieStop@0",
       "ordinal": 124,
-      "rva": 9686,
-      "va": 268445142,
+      "rva": 9682,
+      "va": 268445138,
       "forwarder": null
     },
     {
@@ -1790,22 +1790,22 @@
     {
       "name": "_guTexCreateColorMipMap@0",
       "ordinal": 128,
-      "rva": 9703,
-      "va": 268445159,
+      "rva": 9699,
+      "va": 268445155,
       "forwarder": null
     },
     {
       "name": "_guTexDownloadMipMap@12",
       "ordinal": 129,
-      "rva": 9342,
-      "va": 268444798,
+      "rva": 9338,
+      "va": 268444794,
       "forwarder": null
     },
     {
       "name": "_guTexDownloadMipMapLevel@12",
       "ordinal": 130,
-      "rva": 9370,
-      "va": 268444826,
+      "rva": 9366,
+      "va": 268444822,
       "forwarder": null
     },
     {
@@ -1832,22 +1832,22 @@
     {
       "name": "_guTexMemReset@0",
       "ordinal": 134,
-      "rva": 9301,
-      "va": 268444757,
+      "rva": 9297,
+      "va": 268444753,
       "forwarder": null
     },
     {
       "name": "_guTexSource@4",
       "ordinal": 135,
-      "rva": 9398,
-      "va": 268444854,
+      "rva": 9394,
+      "va": 268444850,
       "forwarder": null
     },
     {
       "name": "_pciClose@0",
       "ordinal": 136,
-      "rva": 9686,
-      "va": 268445142,
+      "rva": 9682,
+      "va": 268445138,
       "forwarder": null
     },
     {
@@ -1860,15 +1860,15 @@
     {
       "name": "_pciFindCard@12",
       "ordinal": 138,
-      "rva": 9689,
-      "va": 268445145,
+      "rva": 9685,
+      "va": 268445141,
       "forwarder": null
     },
     {
       "name": "_pciFindCardMulti@16",
       "ordinal": 139,
-      "rva": 9692,
-      "va": 268445148,
+      "rva": 9688,
+      "va": 268445144,
       "forwarder": null
     },
     {
@@ -1881,43 +1881,43 @@
     {
       "name": "_pciFindFreeMTRRMatch@16",
       "ordinal": 141,
-      "rva": 9692,
-      "va": 268445148,
+      "rva": 9688,
+      "va": 268445144,
       "forwarder": null
     },
     {
       "name": "_pciFindMTRRMatch@16",
       "ordinal": 142,
-      "rva": 9692,
-      "va": 268445148,
+      "rva": 9688,
+      "va": 268445144,
       "forwarder": null
     },
     {
       "name": "_pciGetConfigData@20",
       "ordinal": 143,
-      "rva": 9695,
-      "va": 268445151,
+      "rva": 9691,
+      "va": 268445147,
       "forwarder": null
     },
     {
       "name": "_pciGetErrorCode@0",
       "ordinal": 144,
-      "rva": 9686,
-      "va": 268445142,
+      "rva": 9682,
+      "va": 268445138,
       "forwarder": null
     },
     {
       "name": "_pciGetErrorString@0",
       "ordinal": 145,
-      "rva": 9686,
-      "va": 268445142,
+      "rva": 9682,
+      "va": 268445138,
       "forwarder": null
     },
     {
       "name": "_pciMapCard@20",
       "ordinal": 146,
-      "rva": 9695,
-      "va": 268445151,
+      "rva": 9691,
+      "va": 268445147,
       "forwarder": null
     },
     {
@@ -1930,36 +1930,36 @@
     {
       "name": "_pciMapPhysicalToLinear@12",
       "ordinal": 148,
-      "rva": 9689,
-      "va": 268445145,
+      "rva": 9685,
+      "va": 268445141,
       "forwarder": null
     },
     {
       "name": "_pciOpen@0",
       "ordinal": 149,
-      "rva": 9686,
-      "va": 268445142,
+      "rva": 9682,
+      "va": 268445138,
       "forwarder": null
     },
     {
       "name": "_pciOpenEx@0",
       "ordinal": 150,
-      "rva": 9686,
-      "va": 268445142,
+      "rva": 9682,
+      "va": 268445138,
       "forwarder": null
     },
     {
       "name": "_pciSetConfigData@20",
       "ordinal": 151,
-      "rva": 9695,
-      "va": 268445151,
+      "rva": 9691,
+      "va": 268445147,
       "forwarder": null
     },
     {
       "name": "_pciSetMTRR@16",
       "ordinal": 152,
-      "rva": 9692,
-      "va": 268445148,
+      "rva": 9688,
+      "va": 268445144,
       "forwarder": null
     },
     {
@@ -2017,18 +2017,18 @@
   "data_directories": [
     {
       "name": "IMAGE_DIRECTORY_ENTRY_EXPORT",
-      "rva": 348736,
+      "rva": 348720,
       "size": 4844
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_IMPORT",
-      "rva": 354024,
+      "rva": 354008,
       "size": 120
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_RESOURCE",
       "rva": 368640,
-      "size": 527520
+      "size": 527600
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_EXCEPTION",
@@ -2043,11 +2043,11 @@
     {
       "name": "IMAGE_DIRECTORY_ENTRY_BASERELOC",
       "rva": 897024,
-      "size": 6664
+      "size": 6780
     },
     {
       "name": "IMAGE_DIRECTORY_ENTRY_DEBUG",
-      "rva": 348624,
+      "rva": 348608,
       "size": 112
     },
     {

@@ -1,0 +1,34 @@
+/*
+ * FUN_1001bf6a at 1001bf6a
+ * undefined __fastcall FUN_1001bf6a(int * param_1, uint * param_2, uint param_3, int param_4, int param_5, uint param_6)
+ * Address ranges: 1001bf6a-1001c001
+ * Origin: Ghidra decompiler; identifiers and types may be inferred.
+ */
+
+void __fastcall
+FUN_1001bf6a(int *param_1,uint *param_2,uint param_3,int param_4,int param_5,uint param_6)
+
+{
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar3 = *param_2 >> 10 & 1;
+  uVar2 = 0;
+  if (*(char *)((int)param_2 + uVar3 * 2 + 6) != '\0') {
+    uVar2 = 2;
+  }
+  uVar1 = param_6;
+  if (param_6 == 0) {
+    uVar1 = FUN_1001bc10((int)param_2,param_3,
+                         uVar2 | *(char *)((int)param_2 + uVar3 * 2 + 5) != '\0');
+  }
+  FUN_1001bc8e(param_1,param_2,uVar1,param_3,param_4);
+  FUN_1001bd55(param_1,param_2,param_5);
+  if ((param_6 != uVar1) &&
+     (((char)param_3 != (char)uVar1 || (((uVar1 ^ param_3) >> 8 & 0x3f) != 0)))) {
+    FUN_10056c1b((int)(param_2 + 3),uVar1);
+  }
+  return;
+}
+

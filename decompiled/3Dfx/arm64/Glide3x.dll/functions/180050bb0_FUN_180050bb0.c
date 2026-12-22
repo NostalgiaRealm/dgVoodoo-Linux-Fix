@@ -1,17 +1,17 @@
 /*
  * FUN_180050bb0 at 180050bb0
- * undefined __cdecl FUN_180050bb0(longlong param_1, undefined4 param_2, undefined8 param_3, undefined8 param_4)
- * Address ranges: 180050bb0-180050bb7
+ * undefined8 * __cdecl FUN_180050bb0(undefined8 * param_1, ulonglong param_2)
+ * Address ranges: 180050bb0-180050be7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_180050bb0(longlong param_1,undefined4 param_2,undefined8 param_3,undefined8 param_4)
+undefined8 * FUN_180050bb0(undefined8 *param_1,ulonglong param_2)
 
 {
-  FUN_18004e450(param_1);
-  FUN_18004e4f0(param_1);
-  (**(code **)(**(longlong **)(param_1 + 0x688) + 0x210))
-            (*(longlong **)(param_1 + 0x688),param_2,param_3,param_4);
-  return;
+  FUN_180053298(param_1);
+  if ((param_2 & 1) != 0) {
+    FUN_180063220(param_1);
+  }
+  return param_1;
 }
 

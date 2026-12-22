@@ -1,45 +1,19 @@
 /*
  * FUN_1000551e at 1000551e
- * bool __fastcall FUN_1000551e(int param_1)
- * Address ranges: 1000551e-100055aa
+ * undefined1 __fastcall FUN_1000551e(uint param_1)
+ * Address ranges: 1000551e-1000553a
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-bool __fastcall FUN_1000551e(int param_1)
+undefined1 __fastcall FUN_1000551e(uint param_1)
 
 {
-  undefined4 uVar1;
-  int iVar2;
-  int iVar3;
-  undefined4 *puVar4;
-  void *pvVar5;
-  bool bVar6;
-  
-  bVar6 = false;
-  if (*(int *)(param_1 + 0xc) == 0) {
-    uVar1 = FUN_100056c0(param_1);
-    if ((char)uVar1 != '\0') {
-      iVar2 = (**(code **)(**(int **)(param_1 + 0x18) + 0x24))();
-      if (iVar2 == 2) {
-        uVar1 = *(undefined4 *)(param_1 + 0x10);
-        iVar3 = FUN_1005594f(0xd704);
-        pvVar5 = (void *)(iVar3 + 0x13U & 0xfffffff0);
-        *(int *)((int)pvVar5 + -4) = iVar3;
-        puVar4 = FUN_10009819(pvVar5,uVar1);
-        *(undefined4 **)(param_1 + 0xc) = puVar4;
-      }
-      if ((*(int *)(param_1 + 0xc) == 0) && (iVar2 != 2)) {
-        uVar1 = *(undefined4 *)(param_1 + 0x10);
-        iVar2 = FUN_1005594f(0xd514);
-        pvVar5 = (void *)(iVar2 + 0x13U & 0xfffffff0);
-        *(int *)((int)pvVar5 + -4) = iVar2;
-        puVar4 = FUN_1000caa0(pvVar5,uVar1);
-        *(undefined4 **)(param_1 + 0xc) = puVar4;
-      }
-      FUN_100055ff(param_1);
-    }
-    bVar6 = *(int *)(param_1 + 0xc) == 0;
+  if (param_1 == 0xff) {
+    param_1 = 0x1b;
   }
-  return !bVar6;
+  else if (0x1b < param_1) {
+    return 0;
+  }
+  return (&DAT_10057810)[param_1];
 }
 

@@ -1,20 +1,36 @@
 /*
  * FUN_10014f49 at 10014f49
- * undefined __thiscall FUN_10014f49(void * this, int param_1, char param_2)
- * Address ranges: 10014f49-10014f7f
+ * undefined __thiscall FUN_10014f49(void * this, int param_1, uint param_2, uint param_3)
+ * Address ranges: 10014f49-10014fbd
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void __thiscall FUN_10014f49(void *this,int param_1,char param_2)
+void __thiscall FUN_10014f49(void *this,int param_1,uint param_2,uint param_3)
 
 {
-  int iVar1;
-  int iVar2;
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
   
-  iVar1 = *(int *)((int)this + 0xc);
-  iVar2 = param_1 * 0x41;
-  FUN_100144de(this,param_1,*(uint *)(iVar2 + 0x180 + iVar1),*(uint *)(iVar2 + 0x184 + iVar1),
-               *(uint *)(iVar2 + 0x188 + iVar1),*(uint *)(iVar2 + 0x18c + iVar1),param_2);
+  if (*(char *)((int)this + 0x3c) != '\0') {
+    piVar1 = (int *)((int)this + 0x38);
+    LOCK();
+    *piVar1 = *piVar1 + 1;
+    UNLOCK();
+    if (param_1 < *(int *)(*(int *)((int)this + 0x1c) + 0x797)) {
+      piVar2 = *(int **)((int)this + 0xc);
+      iVar3 = param_1 * 0x41;
+      if ((param_2 != *(byte *)(iVar3 + 0x151 + (int)piVar2)) ||
+         (param_3 != *(byte *)(iVar3 + 0x152 + (int)piVar2))) {
+        (**(code **)(*piVar2 + 0x130))(param_1,param_2,param_3);
+        *(char *)(iVar3 + 0x151 + *(int *)((int)this + 0xc)) = (char)param_2;
+        *(char *)(iVar3 + 0x152 + *(int *)((int)this + 0xc)) = (char)param_3;
+      }
+    }
+    LOCK();
+    *piVar1 = *piVar1 + -1;
+    UNLOCK();
+  }
   return;
 }
 

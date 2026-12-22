@@ -1,47 +1,27 @@
 /*
  * FUN_10059750 at 10059750
  * undefined FUN_10059750(void)
- * Address ranges: 10059750-100597d3
+ * Address ranges: 10059750-100597f7
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-int FUN_10059750(int param_1,uint *param_2)
+undefined4 FUN_10059750(undefined8 param_1,undefined4 param_2,int param_3)
 
 {
-  ulonglong *puVar1;
-  uint uVar2;
-  uint uVar3;
-  uint uVar4;
-  uint uVar5;
-  ulonglong uVar6;
-  uint uVar7;
-  uint uVar8;
+  int iVar1;
+  undefined4 uVar2;
+  code *extraout_w11;
   
-  uVar2 = *(uint *)(param_1 + 8);
-  if (uVar2 != 0) {
-    uVar3 = *param_2;
-    uVar8 = 0;
-    uVar7 = uVar2;
-    do {
-      uVar5 = uVar7 + uVar8 >> 1;
-      uVar6 = *(ulonglong *)(*(int *)(param_1 + 4) + uVar5 * 0x10);
-      uVar4 = uVar5;
-      if (uVar6 <= uVar3) {
-        if (uVar3 <= uVar6) break;
-        uVar8 = uVar5 + 1;
-        uVar5 = uVar8;
-        uVar4 = uVar7;
-      }
-      uVar7 = uVar4;
-    } while (uVar7 != uVar8);
-    if (uVar5 != uVar2) {
-      puVar1 = (ulonglong *)(*(int *)(param_1 + 4) + uVar5 * 0x10);
-      if (*puVar1 == (ulonglong)uVar3) {
-        return (int)puVar1 + 0xc;
-      }
-      return 0;
-    }
+  iVar1 = (*(code *)PTR_FUN_100a9078)(DAT_100acc4c);
+  if (iVar1 == 0) {
+    FUN_1004f240(0);
   }
-  return 0;
+  uVar2 = 0x80070057;
+  if (param_3 != 0) {
+    uVar2 = (*__hybrid_WowA64DispatchIndirectCallCfgFunctionPointer)();
+    uVar2 = (*extraout_w11)(uVar2,param_2,param_3);
+  }
+  (*(code *)PTR_FUN_100a9044)(DAT_100acc4c);
+  return uVar2;
 }
 

@@ -1,20 +1,20 @@
 [
   {
-    "va": "0x10097000",
-    "name": "range_start_10097000",
+    "va": "0x1009f000",
+    "name": "range_start_1009f000",
     "sources": [
       "code_map_range_start"
     ]
   },
   {
-    "va": "0x10097220",
-    "name": "FUN_10097220",
+    "va": "0x1009f220",
+    "name": "FUN_1009f220",
     "sources": [
       "guard_cf_function_table"
     ]
   },
   {
-    "va": "0x10099000",
+    "va": "0x100a1000",
     "name": "GetD3DInterface",
     "sources": [
       "export_ordinal_1",
@@ -23,7 +23,7 @@
     ]
   },
   {
-    "va": "0x10099010",
+    "va": "0x100a1010",
     "name": "GetD3DVersion",
     "sources": [
       "export_ordinal_2",

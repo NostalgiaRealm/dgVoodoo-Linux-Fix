@@ -1,27 +1,49 @@
 /*
  * FUN_100876f4 at 100876f4
  * undefined FUN_100876f4(void)
- * Address ranges: 100876f4-1008773f
+ * Address ranges: 100876f4-10087753
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_100876f4(undefined4 param_1)
+void FUN_100876f4(void)
 
 {
+  uint uVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  uint uVar10;
   int in_w5;
   uint *unaff_w28;
   undefined4 unaff_000040e4;
   ulonglong unaff_x29;
   
-  *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 0x10) = unaff_x29 | (ulonglong)*unaff_w28 << 0x20;
-  *(ulonglong *)(((uint)unaff_w28 & 0xfffffff0) - 8) = CONCAT44(unaff_000040e4,unaff_w28);
+  uVar1 = (uint)unaff_w28 & 0xfffffff0;
+  *(ulonglong *)(uVar1 - 0x10) = unaff_x29 | (ulonglong)*unaff_w28 << 0x20;
+  *(ulonglong *)(uVar1 - 8) = CONCAT44(unaff_000040e4,unaff_w28);
   if (-1 < in_w5) {
-    param_1 = (*DAT_10093020)();
+    (*DAT_1009c020)();
   }
-  FUN_1005fd60(param_1,unaff_w28[1]);
-                    /* WARNING: Could not recover jumptable at 0x1008772c. Too many branches */
+  uVar2 = unaff_w28[1];
+  uVar7 = unaff_w28[2];
+  uVar3 = unaff_w28[3];
+  uVar8 = unaff_w28[4];
+  uVar4 = unaff_w28[5];
+  uVar9 = unaff_w28[6];
+  uVar5 = unaff_w28[7];
+  uVar10 = unaff_w28[8];
+  uVar6 = unaff_w28[9];
+  *(uint *)(uVar1 - 0x18) = unaff_w28[10];
+  *(uint *)(uVar1 - 0x20) = uVar6;
+  _grTexDownloadMipMapLevelPartial_40_native(uVar2,uVar7,uVar3,uVar8,uVar4,uVar9,uVar5,uVar10);
+                    /* WARNING: Could not recover jumptable at 0x10087740. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*__hybrid_WowA64DispatchRetFunctionPointer)(8);
+  (*__hybrid_WowA64DispatchRetFunctionPointer)(0x2c);
   return;
 }
 

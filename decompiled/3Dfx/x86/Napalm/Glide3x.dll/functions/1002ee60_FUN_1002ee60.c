@@ -1,31 +1,17 @@
 /*
  * FUN_1002ee60 at 1002ee60
- * undefined4 __thiscall FUN_1002ee60(void * this, DWORD param_1, LPVOID param_2, DWORD * param_3)
- * Address ranges: 1002ee60-1002eebf
+ * undefined __fastcall FUN_1002ee60(undefined4 * param_1)
+ * Address ranges: 1002ee60-1002ee7a
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-undefined4 __thiscall FUN_1002ee60(void *this,DWORD param_1,LPVOID param_2,DWORD *param_3)
+void __fastcall FUN_1002ee60(undefined4 *param_1)
 
 {
-  HANDLE hFile;
-  BOOL BVar1;
-  DWORD local_8;
-  
-  hFile = *(HANDLE *)((int)this + 4);
-  local_8 = 0;
-  if ((hFile != (HANDLE)0x0) && (hFile != (HANDLE)0xffffffff)) {
-    BVar1 = ReadFile(hFile,param_2,param_1,&local_8,(LPOVERLAPPED)0x0);
-    if (BVar1 == 1) {
-      if (param_3 != (DWORD *)0x0) {
-        *param_3 = local_8;
-        return 0;
-      }
-      if (local_8 == param_1) {
-        return 0;
-      }
-    }
+  *param_1 = &PTR_FUN_1005976c;
+  if (((HANDLE)param_1[1] != (HANDLE)0x0) && (*(char *)(param_1 + 2) != '\0')) {
+    CloseHandle((HANDLE)param_1[1]);
   }
-  return 1;
+  return;
 }
 

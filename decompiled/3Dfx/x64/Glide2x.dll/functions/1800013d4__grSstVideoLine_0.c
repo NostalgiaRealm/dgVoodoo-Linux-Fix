@@ -12,7 +12,7 @@ void _grSstVideoLine_0(void)
   
                     /* 0x13d4  80  _grSstVideoLine@0
                        0x13d4  237  grSstVideoLine */
-  puVar1 = FUN_180015084();
+  puVar1 = FUN_180014a10();
   if (puVar1[100] != '\0') {
     LOCK();
     *(int *)(puVar1 + 0x60) = *(int *)(puVar1 + 0x60) + 1;

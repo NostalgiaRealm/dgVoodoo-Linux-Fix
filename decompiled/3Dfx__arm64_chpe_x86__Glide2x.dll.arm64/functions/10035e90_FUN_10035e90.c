@@ -1,85 +1,51 @@
 /*
  * FUN_10035e90 at 10035e90
  * undefined FUN_10035e90(void)
- * Address ranges: 10035e90-1003607b
+ * Address ranges: 10035e90-10036043
  * Origin: Ghidra decompiler; identifiers and types may be inferred.
  */
 
-void FUN_10035e90(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6,
-                 int param_7,int param_8)
+void FUN_10035e90(int param_1,char param_2,byte param_3)
 
 {
-  int *piVar1;
-  undefined4 *puVar2;
-  undefined4 *puVar3;
-  char cVar4;
-  int iVar5;
-  char cVar6;
-  bool bVar7;
-  bool bVar8;
-  undefined4 *puVar9;
+  byte *pbVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined8 uVar5;
+  int extraout_w9;
+  int iVar6;
+  int iVar7;
   
-  FUN_10032cd8(param_1 + 0x3440);
-  iVar5 = *(int *)(param_1 + 0x3188);
-  puVar2 = (undefined4 *)(iVar5 + 0x11c0);
-  FUN_10054f78(puVar2);
-  cVar4 = *(char *)(iVar5 + 0x1328);
-  bVar8 = true;
-  if (cVar4 == '\0') {
-LAB_10035fe0:
-    if (cVar4 != '\0') goto LAB_10036038;
-  }
-  else {
-    puVar9 = (undefined4 *)FUN_10054e28(puVar2,0x20);
-    if (puVar9 != (undefined4 *)0x0) {
-      piVar1 = (int *)(iVar5 + 0x1200);
-      do {
-        cVar6 = '\x01';
-        bVar7 = (bool)ExclusiveMonitorPass(ZEXT48(piVar1),0x10);
-        if (bVar7) {
-          *piVar1 = *piVar1 + 1;
-          cVar6 = ExclusiveMonitorsStatus();
+  uVar5 = FUN_1002fc30(param_1,*(undefined4 *)(*(int *)(param_1 + 0x138) + 0x2964));
+  iVar4 = FUN_1002fc30(uVar5,*(undefined4 *)(extraout_w9 + 0x2968));
+  iVar6 = 0;
+  iVar7 = 0;
+  do {
+    if ((param_2 != '\0' || iVar6 == (int)uVar5) || iVar6 == iVar4) {
+      iVar3 = iVar7 + param_1;
+      pbVar1 = (byte *)(iVar3 + 0x1c2);
+      if ((*pbVar1 & 1) != 0) {
+        iVar2 = iVar3 + 0x140;
+        if ((*(int *)(iVar3 + 0x1a4) == 0) && (*(int *)(iVar3 + 0x1a8) == 0)) {
+          FUN_10034b58(param_1,iVar2,1,0);
+          *pbVar1 = *pbVar1 & 0xfe;
         }
-      } while (cVar6 != '\0');
-      DataMemoryBarrier(2,3);
-      puVar9[1] = 0x20;
-      puVar9[2] = param_1;
-      puVar9[3] = param_2;
-      puVar9[4] = param_3;
-      puVar9[5] = param_4;
-      puVar9[6] = param_5;
-      puVar9[7] = param_6;
-      puVar9[8] = param_7;
-      puVar9[9] = param_8;
-      puVar3 = (undefined4 *)((int)puVar9 + 0x2bU & 0xfffffffc);
-      *puVar3 = 0;
-      *puVar9 = FUN_10036080;
-      puVar2[*(int *)(iVar5 + 0x1324) * 5 + 0x2a] = puVar3;
-      if (*(char *)(iVar5 + 0x1329) != '\0') {
-        *puVar2 = 0;
-        (*(code *)PTR_FUN_1009d0c4)(*(undefined4 *)(iVar5 + 0x1260));
-        bVar8 = false;
+        else {
+          FUN_1002f9d0(param_1,iVar6,1,0,0,*(undefined4 *)(iVar3 + 0x160),
+                       *(undefined4 *)(iVar3 + 0x164),0);
+          FUN_10034b58(param_1,iVar2,1,0);
+          FUN_1002f770(param_1,iVar6,*(undefined4 *)(iVar3 + 0x19c),*(undefined4 *)(iVar3 + 0x1a0),
+                       *(undefined1 *)(iVar3 + 0x1bd),*(undefined1 *)(iVar3 + 0x1c1),0,0,
+                       *(undefined1 *)(iVar3 + 0x1bf));
+          FUN_100393f0(iVar2,*(undefined4 *)(iVar3 + 0x164));
+        }
       }
-      goto LAB_10035fe0;
+      *pbVar1 = *pbVar1 | param_3;
     }
-    *puVar2 = 0;
-    (*(code *)PTR_FUN_1009d0dc)(100);
-    FUN_10054f78(puVar2);
-  }
-  piVar1 = *(int **)(iVar5 + 0x1310);
-  *piVar1 = param_1;
-  piVar1[1] = param_2;
-  piVar1[2] = param_3;
-  piVar1[3] = param_4;
-  piVar1[4] = param_5;
-  piVar1[5] = param_6;
-  piVar1[6] = param_7;
-  piVar1[7] = param_8;
-  FUN_10036080(piVar1);
-LAB_10036038:
-  if (bVar8) {
-    *puVar2 = 0;
-  }
+    iVar6 = iVar6 + 1;
+    iVar7 = iVar7 + 0x120;
+  } while (iVar6 < 3);
   return;
 }
 
