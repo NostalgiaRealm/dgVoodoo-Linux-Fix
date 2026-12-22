@@ -112,6 +112,14 @@ def main():
                   'The import table describes static imports only. Calls through `LoadLibrary*`/`GetProcAddress`, module/export walkers or object method tables need additional tracing. Absence from this list is not evidence that a rendering backend is unused.', '',
                   link('Resource payloads and metadata', ROOT / 'resources' / rel / 'manifest.json', parent) + ' and ' + link('byte-offset string index', ROOT / 'resources' / rel / 'raw-strings.tsv', parent) + ' provide further search anchors.', '']
         p = patches.get(rel)
+        if p and p.get('concealed_routine_patches'):
+            lines += ['## Supplied second Wine-fix locations (data)', '',
+                      'New in 2.87.8: a second Wine check whose routine is stored as two data blocks that give code only when combined with XOR. The supplied fix changes the text that routine searches for, inside the first block. These are data bytes, so they appear in no function; ' + link('the concrete code notes', ROOT / 'notes/CODE_MAP.md', parent) + ' describe the code that uses the blocks.', '',
+                      '| First block RVA | Second block RVA | Changed bytes RVA | Stored bytes before | Stored bytes now |', '|---|---|---|---|---|']
+            for patch in p['concealed_routine_patches']:
+                start = int(patch['routine_rva'], 16)
+                lines.append(f"| `{start:#x}` | `{start + 0x140:#x}` | `{patch['rva']}` | `{patch['before']}` | `{patch['after']}` |")
+            lines.append('')
         if p and p.get('patches'):
             lines += ['## Supplied Wine-fix locations', '',
                       'These changes were already present in the input. This run decompiles that fixed code; it does not apply another behavioral patch. The patch manifest supplies the patched instruction locations, and the current verification checks the expected patched bytes.', '',

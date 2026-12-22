@@ -1,7 +1,7 @@
 [
   {
     "source_relative_path": "MS/arm64_chpe_x86/D3D8.dll",
-    "source_sha256": "34f9d2974df6ef1a40804365a8fc5da507495fd2aa7065cd5ffcfc2effb4db48",
+    "source_sha256": "b9a0a53a09f10055cba871ae46416b8580bb520ce46a45af5e1d925071083ad0",
     "function_va": "0x100cfd80",
     "indirect_branch_va": "0x100d0764",
     "table_va": "0x100d1388",

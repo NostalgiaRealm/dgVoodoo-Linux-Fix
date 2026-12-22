@@ -1,6 +1,6 @@
 {
   "binary": "MS/arm64_chpe_x86/D3D9.dll",
-  "sha256": "940fd61a5ca37fbb56c5ae3ee64be8e2f6f0c849dedf082b6bd2ec1ef0e73b68",
+  "sha256": "11f87afa67583697ee5bb55ffc775c77b80bf25be025b772ad6b8d2b11adf7e6",
   "resources": [
     {
       "type": "RT_CUSTOM",

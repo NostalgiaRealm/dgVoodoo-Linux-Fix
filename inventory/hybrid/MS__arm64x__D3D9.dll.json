@@ -1,6 +1,6 @@
 {
   "source_relative_path": "MS/arm64x/D3D9.dll",
-  "source_sha256": "3036c4e9a6008539052386920a09030f25b7fff879588046f3f20decc18e096e",
+  "source_sha256": "9f036f65f93d5cc32afd9b4cea647f9bc3bb24449b4c6df6fefd15ab9cd61815",
   "kind": "arm64x",
   "machine": "0xaa64",
   "image_base": "0x180000000",

@@ -1,7 +1,7 @@
 {
   "path": "MS/x86/DDraw.dll",
-  "source_sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
-  "prepared_sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
+  "source_sha256": "f25739397a5ae9cd0d9dd4ff5186b18b6907120a56d0bf642ef387ed977ecaeb",
+  "prepared_sha256": "f25739397a5ae9cd0d9dd4ff5186b18b6907120a56d0bf642ef387ed977ecaeb",
   "format": "PE32",
   "architecture": "x86",
   "machine": 332,
@@ -14,7 +14,7 @@
   "size_of_image": 933888,
   "pe_timestamp": 1797613365,
   "checksum_header": 0,
-  "checksum_calculated": 914701,
+  "checksum_calculated": 928159,
   "subsystem": 2,
   "characteristics": 8450,
   "dll_characteristics": 320,
@@ -46,8 +46,8 @@
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 5.327926,
-      "raw_sha256": "d5fcb0f853db6dd2348f24b92d143fe9d41e1c8185b7df88ff6133287fc3c749"
+      "entropy": 5.32843,
+      "raw_sha256": "94b74c77d6591ff4989bc8e489606e20f4d297684498641d0ef8cb1c8a761edd"
     },
     {
       "name": ".data",

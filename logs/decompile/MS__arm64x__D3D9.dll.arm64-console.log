@@ -5,13 +5,13 @@ INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dg
 INFO  Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS__arm64x__D3D9.dll.arm64-ghidra.log (LoggingInitialization)  
 INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
 INFO  Searching for classes... (ClassSearcher)  
-INFO  Class search complete (777 ms) (ClassSearcher)  
+INFO  Class search complete (862 ms) (ClassSearcher)  
 INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
 INFO  Initializing Random Number Generator... (SecureRandomFactory)  
 INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
 INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
-INFO  Headless startup complete (1636 ms) (AnalyzeHeadless)  
-INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  Headless startup complete (2591 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 211 extension points (114 false positives) (ClassSearcher)  
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
 WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
@@ -43,16 +43,66 @@ INFO  HEADLESS Script Paths:
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
 INFO  Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64x__D3D9.dll.arm64/analysis (HeadlessAnalyzer)  
 INFO  Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64x__D3D9.dll.arm64/analysis (HeadlessProject)  
-INFO  REPORT: Processing project file: /MS__arm64x__D3D9.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64x__D3D9.dll.arm64/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x180000000") (ProgramLoader)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: AARCH64:LE:64:v8A:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  /MS__arm64x__D3D9.dll.arm64.mapped.bin: file deleted (rick) (LocalFileSystem)  
+INFO  Deleted local file MS__arm64x__D3D9.dll.arm64.mapped.bin (GhidraFileData)  
+WARN  REPORT: Removed conflicting program file from project: /MS__arm64x__D3D9.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.labels.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/PrepareHybrid.java (HeadlessAnalyzer)  
+INFO  PrepareHybrid.java> HYBRID SEEDED 1788 functions within 1046180 architecture code bytes (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+WARN  Decompiling 180066ad0: Unable to read bytes at ram:580068390 (DecompileCallback)  
+WARN  Decompiling 1800129e0: Unable to read bytes at ram:580013a6c (DecompileCallback)  
+WARN  Decompiling 18000bed8: Unable to read bytes at ram:58000d060 (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib_64 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    AARCH64 ELF PLT Thunks                     0.000 secs
+    ASCII Strings                              0.417 secs
+    Apply Data Archives                        0.369 secs
+    Basic Constant Reference Analyzer          4.744 secs
+    Call Convention ID                         0.009 secs
+    Call-Fixup Installer                       0.017 secs
+    Create Address Tables                      0.276 secs
+    Create Address Tables - One Time           0.250 secs
+    Create Function                            0.081 secs
+    Data Reference                             0.044 secs
+    Decompiler Switch Analysis                13.093 secs
+    Disassemble Entry Points                   0.016 secs
+    Embedded Media                             0.050 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.010 secs
+    Function Start Pre Search                  0.025 secs
+    Function Start Search                      0.169 secs
+    Function Start Search After Code           0.171 secs
+    Function Start Search After Data           0.012 secs
+    Non-Returning Functions - Discovered       0.248 secs
+    Reference                                  0.245 secs
+    Shared Return Calls                        0.185 secs
+    Stack                                      4.473 secs
+    Subroutine References                      0.116 secs
+    Subroutine References - One Time           0.014 secs
+-----------------------------------------------------
+     Total Time   25 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.functions.tsv'  (HeadlessAnalyzer)  
 INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ReconcileHybridSeeds.java (HeadlessAnalyzer)  
 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin.seed-repairs.tsv (GhidraScript)  
-INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 0 candidate functions from documented data pointers (GhidraScript)  
+INFO  ReconcileHybridSeeds.java> HYBRID POINTER RECOVERY created 146 candidate functions from documented data pointers (GhidraScript)  
 INFO  ReconcileHybridSeeds.java> HYBRID CODE REFERENCE RECOVERY created 0 candidate functions from documented adrp+add references (GhidraScript)  
 INFO  REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.ranges.tsv'  (HeadlessAnalyzer)  
 INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/TrimHybrid.java (HeadlessAnalyzer)  
 WARN  AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread (AutoAnalysisManager)  
-INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges (GhidraScript)  
+INFO  TrimHybrid.java> HYBRID TRIM removed 76 functions and 712 instruction bytes outside architecture ranges (GhidraScript)  
 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 1 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin.boundary-overrides.tsv (GhidraScript)  
 INFO  REPORT: Execute script: RecoverFunctions.java  (HeadlessAnalyzer)  
 INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RecoverFunctions.java (HeadlessAnalyzer)  
@@ -84,4 +134,8 @@ INFO  ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0 (Ghid
 INFO  ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0 (GhidraScript)  
 INFO  ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0 (GhidraScript)  
 INFO  ExportAll.java> EXPORT COMPLETE: functions=2130 decompiled=2130 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64x__D3D9.dll.arm64 (GhidraScript)  
-INFO  REPORT: Save succeeded for processed file: /MS__arm64x__D3D9.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64x__D3D9.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  /MS__arm64x__D3D9.dll.arm64.mapped.bin: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /MS__arm64x__D3D9.dll.arm64.mapped.bin (analysis:/MS__arm64x__D3D9.dll.arm64.mapped.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

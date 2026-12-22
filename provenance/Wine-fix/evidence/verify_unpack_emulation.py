@@ -37,7 +37,7 @@ def unpacked_image(rec):
     """The `upx -d` result for this file, before the Wine fix."""
     if rec['patches']:
         data = bytearray((fixed_dir/rec['path']).read_bytes())
-        for p in rec['patches']:
+        for p in rec['patches'] + rec.get('concealed_routine_patches', []):
             off = int(p['file_offset'], 16); data[off:off+len(p['before'])//2] = bytes.fromhex(p['before'])
     else:   # stays packed in the fixed tree: unpack a copy the same way the patcher does
         restored, _ = patcher.restore_upx((orig_dir/rec['path']).read_bytes(), rec['path'])

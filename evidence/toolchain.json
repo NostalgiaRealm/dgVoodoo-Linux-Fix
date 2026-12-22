@@ -17,6 +17,9 @@
   ],
   "wine_fix_validation": {
     "wine": "wine-11.23 (Staging)",
-    "probe_compiler": "zig cc 0.17.1 (targets x86-windows-gnu and x86_64-windows-gnu); the probe executables built for the 2.87.6 validation were reused unchanged"
+    "probe_compiler": "zig cc 0.17.1 (targets x86-windows-gnu and x86_64-windows-gnu); the probe executables built for the 2.87.6 validation were reused unchanged",
+    "dxvk": "DXVK 2.6.2 (d3d11.dll and dxgi.dll next to the test program)",
+    "texture_probe_compiler": "i686-w64-mingw32-gcc (GCC) 12-win32 / x86_64-w64-mingw32-gcc (GCC) 12-win32",
+    "revision": "r2: textured drawing probes and two game tests added on 22 December 2026"
   }
 }

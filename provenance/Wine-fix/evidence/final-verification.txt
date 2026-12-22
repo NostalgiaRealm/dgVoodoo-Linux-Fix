@@ -1,11 +1,20 @@
 PASS: all 32 source file hashes match the recorded official 2.87.8 release files.
 PASS: all 32 source files are present in the fixed tree.
 PASS: 10 unaffected files are byte-identical to the originals: Cpl/arm64/dgVoodooCpl.exe, Cpl/x64/ReadMe.txt, Doc/Readme.url, Doc/ReadmeDirectX.url, Doc/ReadmeGlide.url, MS/arm64_chpe_x86/D3DImm.dll, MS/x86/D3DImm.dll, QuickGuide.url, dgVoodoo.conf, dgVoodooCpl.exe
-PASS: 22 DLLs patched, 23 predicate instructions, 23 changed bytes relative to the unpacked originals; reverting them reproduces the unpacked/original hashes.
-INFO: 12 packed files; 12 had a completely overwritten UPX pack header that was rebuilt from the stream and the stub; packed and unchanged: MS/x86/D3DImm.dll
+PASS: 22 DLLs patched: 23 predicate instructions and 9 concealed-routine strings, 53 changed bytes relative to the unpacked originals; reverting them reproduces the unpacked/original hashes.
 PASS: independent second run of the patcher reproduces every file of the fixed tree byte for byte.
+PASS: against the previously released fixed package: 24 files identical, 8 differ in 30 bytes: MS/arm64_chpe_x86/D3D8.dll (4), MS/arm64_chpe_x86/D3D9.dll (4), MS/arm64_chpe_x86/DDraw.dll (4), MS/arm64x/D3D9.dll (4), MS/x64/D3D9.dll (2), MS/x86/D3D8.dll (4), MS/x86/D3D9.dll (4), MS/x86/DDraw.dll (4)
+PASS: texture probe D3D8: the DLL used is byte-identical to MS/x86/D3D8.dll of this tree.
+PASS: texture probe D3D9 x86: the DLL used is byte-identical to MS/x86/D3D9.dll of this tree.
+PASS: texture probe D3D9 x64: the DLL used is byte-identical to MS/x64/D3D9.dll of this tree.
+PASS: game test Roller Coaster World 3D (d3d8.dll): the DLL used is byte-identical to MS/x86/D3D8.dll of this tree.
+PASS: game test Roller Coaster World (ddraw.dll): the DLL used is byte-identical to MS/x86/DDraw.dll of this tree.
+PASS: game test Roller Coaster World (d3dimm.dll): the DLL used is byte-identical to MS/x86/D3DImm.dll of this tree.
+INFO: 12 packed files; 12 had a completely overwritten UPX pack header that was rebuilt from the stream and the stub; packed and unchanged: MS/x86/D3DImm.dll
 PASS: for all 12 packed DLLs the original decompression stub, run in an emulator, produces the same code and data sections and resolves the same imports as the upx -d output (see unpack-emulation.json).
-PASS: the DLLs used for the Wine runtime probes are byte-identical to the delivered/original files.
 PASS: 3,220 emulated predicate executions over 23 predicate copies (see emulation-results.json).
-PASS: 11 of 11 fixed x86/x64 DLLs render under Wine 11.23; 11 of 11 originals stop at device/context creation (see runtime-probes.json).
-PASS: the same patcher reproduces all 32 distribution files of the earlier dgVoodoo2_87_5_FIXED and dgVoodoo2_87_6_FIXED releases byte for byte.
+PASS: start-up probes (clear, present, one pixel read back): 11 of 11 fixed x86/x64 DLLs pass under Wine 11.23; 11 of 11 originals stop at device/context creation (see runtime-probes.json).
+PASS: textured drawing probes with DXVK 2.6.2 (see texture-probes.json): fixed MS/x86/D3D8.dll, MS/x86/D3D9.dll and MS/x64/D3D9.dll each show 5 of 5 textures correctly; the previously released fixed package shows 0 of 5 for all three; the originals stop at device creation.
+INFO: the same probes with Wine's own Direct3D 11 instead of DXVK: MS/x64/D3D9.dll 5 of 5 textures, MS/x86/D3D8.dll and MS/x86/D3D9.dll 0 of 5 (black textures).
+PASS: the same patcher reproduces all 32 distribution files of the earlier dgVoodoo2_87_5_FIXED and dgVoodoo2_87_6_FIXED releases byte for byte and finds no concealed routine in them.
+NOT DONE: the 9 concealed-routine copies were located by signature and checked against dgVoodoo's own checksum over the routine; they were not run in an emulator. The 5 copies in the ARM64 folders were not exercised at run time.

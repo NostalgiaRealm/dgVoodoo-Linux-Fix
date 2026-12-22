@@ -6,8 +6,8 @@ DirectDraw API front door. Useful roots are `DirectDrawCreate`, `DirectDrawCreat
 
 - Machine/format: CHPE x86/ARM64 hybrid, PE32.
 - Preferred image base: `0x10000000`; entry RVA: `0x9ef40`.
-- Supplied SHA-256: `eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04`.
-- Prepared SHA-256: `eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04`.
+- Supplied SHA-256: `d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7`.
+- Prepared SHA-256: `d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7`.
 - Packing result: not packed with UPX (UPX test).
 - [Full PE metadata](../../../../inventory/metadata/MS/arm64_chpe_x86/DDraw.dll.json).
 
@@ -35,6 +35,14 @@ Imported modules: `SHLWAPI.dll`, `KERNEL32.dll`, `USER32.dll`, `GDI32.dll`, `SHE
 The import table describes static imports only. Calls through `LoadLibrary*`/`GetProcAddress`, module/export walkers or object method tables need additional tracing. Absence from this list is not evidence that a rendering backend is unused.
 
 [Resource payloads and metadata](../../../../resources/MS/arm64_chpe_x86/DDraw.dll/manifest.json) and [byte-offset string index](../../../../resources/MS/arm64_chpe_x86/DDraw.dll/raw-strings.tsv) provide further search anchors.
+
+## Supplied second Wine-fix locations (data)
+
+New in 2.87.8: a second Wine check whose routine is stored as two data blocks that give code only when combined with XOR. The supplied fix changes the text that routine searches for, inside the first block. These are data bytes, so they appear in no function; [the concrete code notes](../../../CODE_MAP.md) describe the code that uses the blocks.
+
+| First block RVA | Second block RVA | Changed bytes RVA | Stored bytes before | Stored bytes now |
+|---|---|---|---|---|
+| `0xc1fe0` | `0xc2120` | `0xc2019` | `19c7006a10c80064` | `39c7006a5059d564` |
 
 ## Supplied Wine-fix locations
 

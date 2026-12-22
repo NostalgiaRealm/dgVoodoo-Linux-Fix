@@ -177,7 +177,7 @@ def repair_erased_upx(data):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--source',type=Path,default=Path(__file__).resolve().parents[2]/'dgVoodoo2_87_8_FIXED')
+    parser.add_argument('--source',type=Path,default=Path(__file__).resolve().parents[2]/'dgVoodoo2_87_8_FIXED_r2')
     parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1])
     parser.add_argument('--upx',default=shutil.which('upx'))
     args=parser.parse_args(); source=args.source.resolve(); output=args.output.resolve()

@@ -1,7 +1,7 @@
 {
   "path": "MS/x86/D3D9.dll",
-  "source_sha256": "6e24800b7834e05e729e781a551147fd9d1aca66155f786dc6c9f540d4403e35",
-  "prepared_sha256": "6e24800b7834e05e729e781a551147fd9d1aca66155f786dc6c9f540d4403e35",
+  "source_sha256": "24f66aea2f92f6522a341a2a4730f1bcac0dfd37c5ca776d61e75aae2603a1eb",
+  "prepared_sha256": "24f66aea2f92f6522a341a2a4730f1bcac0dfd37c5ca776d61e75aae2603a1eb",
   "format": "PE32",
   "architecture": "x86",
   "machine": 332,
@@ -14,7 +14,7 @@
   "size_of_image": 1687552,
   "pe_timestamp": 1797613381,
   "checksum_header": 0,
-  "checksum_calculated": 1692892,
+  "checksum_calculated": 1706350,
   "subsystem": 2,
   "characteristics": 8450,
   "dll_characteristics": 320,
@@ -46,8 +46,8 @@
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 4.927047,
-      "raw_sha256": "2c44fe678083c500a723323a9219eba2c73b5095da7566a04fa3746ca035f870"
+      "entropy": 4.927391,
+      "raw_sha256": "9b7f29ebc3f168a5d9701b6fa45ec7feb3df6b0c5c66a6073f4b26f51afa4609"
     },
     {
       "name": ".data",

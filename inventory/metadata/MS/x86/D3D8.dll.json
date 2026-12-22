@@ -1,7 +1,7 @@
 {
   "path": "MS/x86/D3D8.dll",
-  "source_sha256": "831cb34d5a1d2ea651c86f0070eb72b855cb880e7aa15fccfc480fa7dfeab96e",
-  "prepared_sha256": "831cb34d5a1d2ea651c86f0070eb72b855cb880e7aa15fccfc480fa7dfeab96e",
+  "source_sha256": "51a3cdb828ca0ed880d6a40680cf25287fcaadf5c5e94cb16a4a18f4a8518f74",
+  "prepared_sha256": "51a3cdb828ca0ed880d6a40680cf25287fcaadf5c5e94cb16a4a18f4a8518f74",
   "format": "PE32",
   "architecture": "x86",
   "machine": 332,
@@ -14,7 +14,7 @@
   "size_of_image": 1536000,
   "pe_timestamp": 1797613377,
   "checksum_header": 0,
-  "checksum_calculated": 1521760,
+  "checksum_calculated": 1535218,
   "subsystem": 2,
   "characteristics": 8450,
   "dll_characteristics": 320,
@@ -46,8 +46,8 @@
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 4.952538,
-      "raw_sha256": "be1bca233d6b9de680c05c116ab73d1389ad0ddd4a337e08ff2b98db5bb8102b"
+      "entropy": 4.952903,
+      "raw_sha256": "82213ebd0f462fda7904812342673f50bbca23d1091e471dd0d8e339ab6cd654"
     },
     {
       "name": ".data",

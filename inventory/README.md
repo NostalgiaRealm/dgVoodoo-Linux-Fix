@@ -1,6 +1,6 @@
 # PE inventory and preparation
 
-Scanned **46 files** recursively by MZ signature and PE parsing: **26 PE images**, **20 companion files**. All original input hashes were rechecked after preparation: **True**.
+Scanned **51 files** recursively by MZ signature and PE parsing: **26 PE images**, **25 companion files**. All original input hashes were rechecked after preparation: **True**.
 
 Tool versions: `upx 5.3.1` and `pefile 2024.8.26`.
 
@@ -38,8 +38,8 @@ The `binaries/original` copies preserve the supplied FIXED input bytes. `binarie
 ## Reproduce
 
 ```sh
-python3 scripts/prepare_binaries.py --source /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED --output /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled --upx /home/rick/.local/share/reverse-engineering/container-host-bin/upx
-(cd /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED && sha256sum --check /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/source-sha256.txt)
+python3 scripts/prepare_binaries.py --source /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2 --output /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled --upx /home/rick/.local/share/reverse-engineering/container-host-bin/upx
+(cd /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2 && sha256sum --check /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/source-sha256.txt)
 sha256sum --check inventory/analysis-sha256.txt
 ```
 

@@ -1,0 +1,169 @@
+{
+  "results": [
+    {
+      "dll": "MS/x86/D3D8.dll",
+      "kind": "fixed",
+      "probe": "texprobe_d3d8.exe",
+      "dxvk": true,
+      "passed": true,
+      "textures_ok": 5,
+      "launcher_exit": 0,
+      "seconds": 9.2,
+      "log": "d3d8.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\fixed\\MS_x86_D3D8.dll\\d3d8.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed X8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed R5G6B5 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [default-pool dynamic A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [system-memory A8R8G8B8 + UpdateTexture]: ff00ff ffff00 (expect ff00ff ffff00) ok\nPASS: 297 frames, geometry read-back matches\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x86/D3D8.dll",
+      "kind": "previously released fixed package",
+      "probe": "texprobe_d3d8.exe",
+      "dxvk": true,
+      "passed": false,
+      "textures_ok": 0,
+      "launcher_exit": 0,
+      "seconds": 9.2,
+      "log": "d3d8.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\previously_released_fixed_package\\MS_x86_D3D8.dll\\d3d8.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed X8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed R5G6B5 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [default-pool dynamic A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [system-memory A8R8G8B8 + UpdateTexture]: 000000 000000 (expect ff00ff ffff00) WRONG\nFAIL: 298 frames, geometry read-back does not match\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x86/D3D8.dll",
+      "kind": "fixed, Wine D3D11 instead of DXVK",
+      "probe": "texprobe_d3d8.exe",
+      "dxvk": false,
+      "passed": false,
+      "textures_ok": 0,
+      "launcher_exit": 0,
+      "seconds": 9.3,
+      "log": "d3d8.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\fixed_Wine_D3D11_instead_of_DXVK\\MS_x86_D3D8.dll\\d3d8.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed X8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed R5G6B5 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [default-pool dynamic A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [system-memory A8R8G8B8 + UpdateTexture]: 000000 000000 (expect ff00ff ffff00) WRONG\nFAIL: 290 frames, geometry read-back does not match\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x86/D3D8.dll",
+      "kind": "original",
+      "probe": "texprobe_d3d8.exe",
+      "dxvk": true,
+      "passed": false,
+      "textures_ok": 0,
+      "launcher_exit": "timeout",
+      "seconds": 90.1,
+      "log": "d3d8.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\original\\MS_x86_D3D8.dll\\d3d8.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\n"
+    },
+    {
+      "dll": "MS/x86/D3D8.dll",
+      "kind": "reference: Wine d3d8/d3d9, no dgVoodoo",
+      "probe": "texprobe_d3d8.exe",
+      "dxvk": false,
+      "passed": true,
+      "textures_ok": 5,
+      "launcher_exit": 0,
+      "seconds": 12.0,
+      "log": "d3d8.dll = C:\\windows\\system32\\d3d8.dll\nGetAdapterIdentifier = 00000000\nAdapter: aticfx32.dll / AMD Radeon RX 6700 XT\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed X8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed R5G6B5 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [default-pool dynamic A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [system-memory A8R8G8B8 + UpdateTexture]: ff00ff ffff00 (expect ff00ff ffff00) ok\nPASS: 265 frames, geometry read-back matches\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x86/D3D9.dll",
+      "kind": "fixed",
+      "probe": "texprobe_d3d9_x86.exe",
+      "dxvk": true,
+      "passed": true,
+      "textures_ok": 5,
+      "launcher_exit": 0,
+      "seconds": 9.4,
+      "log": "d3d9.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\fixed\\MS_x86_D3D9.dll\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed X8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed R5G6B5 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [default-pool dynamic A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [system-memory A8R8G8B8 + UpdateTexture]: ff00ff ffff00 (expect ff00ff ffff00) ok\nPASS: 297 frames, geometry read-back matches\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x86/D3D9.dll",
+      "kind": "previously released fixed package",
+      "probe": "texprobe_d3d9_x86.exe",
+      "dxvk": true,
+      "passed": false,
+      "textures_ok": 0,
+      "launcher_exit": 0,
+      "seconds": 9.2,
+      "log": "d3d9.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\previously_released_fixed_package\\MS_x86_D3D9.dll\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed X8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed R5G6B5 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [default-pool dynamic A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [system-memory A8R8G8B8 + UpdateTexture]: 000000 000000 (expect ff00ff ffff00) WRONG\nFAIL: 296 frames, geometry read-back does not match\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x86/D3D9.dll",
+      "kind": "fixed, Wine D3D11 instead of DXVK",
+      "probe": "texprobe_d3d9_x86.exe",
+      "dxvk": false,
+      "passed": false,
+      "textures_ok": 0,
+      "launcher_exit": 0,
+      "seconds": 9.4,
+      "log": "d3d9.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\fixed_Wine_D3D11_instead_of_DXVK\\MS_x86_D3D9.dll\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed X8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed R5G6B5 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [default-pool dynamic A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [system-memory A8R8G8B8 + UpdateTexture]: 000000 000000 (expect ff00ff ffff00) WRONG\nFAIL: 270 frames, geometry read-back does not match\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x86/D3D9.dll",
+      "kind": "original",
+      "probe": "texprobe_d3d9_x86.exe",
+      "dxvk": true,
+      "passed": false,
+      "textures_ok": 0,
+      "launcher_exit": "timeout",
+      "seconds": 90.1,
+      "log": "d3d9.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\original\\MS_x86_D3D9.dll\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\n"
+    },
+    {
+      "dll": "MS/x86/D3D9.dll",
+      "kind": "reference: Wine d3d8/d3d9, no dgVoodoo",
+      "probe": "texprobe_d3d9_x86.exe",
+      "dxvk": false,
+      "passed": true,
+      "textures_ok": 5,
+      "launcher_exit": 0,
+      "seconds": 9.4,
+      "log": "d3d9.dll = C:\\windows\\system32\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: aticfx32.dll / AMD Radeon RX 6700 XT\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed X8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed R5G6B5 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [default-pool dynamic A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [system-memory A8R8G8B8 + UpdateTexture]: ff00ff ffff00 (expect ff00ff ffff00) ok\nPASS: 287 frames, geometry read-back matches\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x64/D3D9.dll",
+      "kind": "fixed",
+      "probe": "texprobe_d3d9_x64.exe",
+      "dxvk": true,
+      "passed": true,
+      "textures_ok": 5,
+      "launcher_exit": 0,
+      "seconds": 9.2,
+      "log": "d3d9.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\fixed\\MS_x64_D3D9.dll\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed X8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed R5G6B5 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [default-pool dynamic A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [system-memory A8R8G8B8 + UpdateTexture]: ff00ff ffff00 (expect ff00ff ffff00) ok\nPASS: 298 frames, geometry read-back matches\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x64/D3D9.dll",
+      "kind": "previously released fixed package",
+      "probe": "texprobe_d3d9_x64.exe",
+      "dxvk": true,
+      "passed": false,
+      "textures_ok": 0,
+      "launcher_exit": 0,
+      "seconds": 9.2,
+      "log": "d3d9.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\previously_released_fixed_package\\MS_x64_D3D9.dll\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed X8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [managed R5G6B5 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [default-pool dynamic A8R8G8B8 LockRect]: 000000 000000 (expect ff00ff ffff00) WRONG\nTexture [system-memory A8R8G8B8 + UpdateTexture]: 000000 000000 (expect ff00ff ffff00) WRONG\nFAIL: 298 frames, geometry read-back does not match\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x64/D3D9.dll",
+      "kind": "fixed, Wine D3D11 instead of DXVK",
+      "probe": "texprobe_d3d9_x64.exe",
+      "dxvk": false,
+      "passed": true,
+      "textures_ok": 5,
+      "launcher_exit": 0,
+      "seconds": 9.4,
+      "log": "d3d9.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\fixed_Wine_D3D11_instead_of_DXVK\\MS_x64_D3D9.dll\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed X8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed R5G6B5 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [default-pool dynamic A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [system-memory A8R8G8B8 + UpdateTexture]: ff00ff ffff00 (expect ff00ff ffff00) ok\nPASS: 298 frames, geometry read-back matches\nDevice Release -> 0, Direct3D Release -> 1\n"
+    },
+    {
+      "dll": "MS/x64/D3D9.dll",
+      "kind": "original",
+      "probe": "texprobe_d3d9_x64.exe",
+      "dxvk": true,
+      "passed": false,
+      "textures_ok": 0,
+      "launcher_exit": "timeout",
+      "seconds": 90.1,
+      "log": "d3d9.dll = Z:\\home\\rick\\.cache\\claude-tmp\\claude-1000\\s\\289911956251\\scratchpad\\gametest878\\tp-work\\original\\MS_x64_D3D9.dll\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: dgvdumd.dll / AMD Radeon RX 6700 XT (dgVoodoo DX API Layer)\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\n"
+    },
+    {
+      "dll": "MS/x64/D3D9.dll",
+      "kind": "reference: Wine d3d8/d3d9, no dgVoodoo",
+      "probe": "texprobe_d3d9_x64.exe",
+      "dxvk": false,
+      "passed": true,
+      "textures_ok": 5,
+      "launcher_exit": 0,
+      "seconds": 9.3,
+      "log": "d3d9.dll = C:\\windows\\system32\\d3d9.dll\nGetAdapterIdentifier = 00000000\nAdapter: aticfx64.dll / AMD Radeon RX 6700 XT\nGetAdapterDisplayMode = 00000000\nDisplay mode 800x600 format 22\nCreateDevice = 00000000\nCreateTexture [managed A8R8G8B8 LockRect] = 00000000\nCreateTexture [managed X8R8G8B8 LockRect] = 00000000\nCreateTexture [managed R5G6B5 LockRect] = 00000000\nCreateTexture [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nCreateTexture [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nUpdateTexture = 00000000\nCreateVertexBuffer = 00000000\nVB Lock = 00000000\nDrawPrimitiveUP triangle = 00000000\nDrawPrimitiveUP textured fan [managed A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed X8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [managed R5G6B5 LockRect] = 00000000\nDrawPrimitiveUP textured fan [default-pool dynamic A8R8G8B8 LockRect] = 00000000\nDrawPrimitiveUP textured fan [system-memory A8R8G8B8 + UpdateTexture] = 00000000\nDrawPrimitive transformed quad = 00000000\nGetBackBuffer = 00000000\nLockRect = 00000000\nBack buffer: background 204080 (expect 204080)\nBack buffer: triangle centre 505858 (expect a red/green/blue mix, not 204080)\nBack buffer: transformed quad ffffff (expect ffffff)\nTexture [managed A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed X8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [managed R5G6B5 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [default-pool dynamic A8R8G8B8 LockRect]: ff00ff ffff00 (expect ff00ff ffff00) ok\nTexture [system-memory A8R8G8B8 + UpdateTexture]: ff00ff ffff00 (expect ff00ff ffff00) ok\nPASS: 296 frames, geometry read-back matches\nDevice Release -> 0, Direct3D Release -> 1\n"
+    }
+  ]
+}

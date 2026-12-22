@@ -1,6 +1,6 @@
 {
   "binary": "MS/arm64_chpe_x86/DDraw.dll",
-  "sha256": "eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04",
+  "sha256": "d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7",
   "resources": [
     {
       "type": "RT_CUSTOM",

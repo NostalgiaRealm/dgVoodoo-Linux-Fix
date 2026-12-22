@@ -1,7 +1,7 @@
 {
   "status": "passed",
-  "checked_source_root": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED",
-  "source_files": 46,
+  "checked_source_root": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2",
+  "source_files": 51,
   "source_pe_files": 26,
   "expected_views": 36,
   "verified_views": 36,
@@ -11,6 +11,7 @@
   "instructions_byte_verified": 4278178,
   "hybrid_decompiler_origins_verified": 1344586,
   "supplied_patch_sites_verified": 23,
+  "supplied_concealed_routine_sites_verified": 9,
   "resources_verified": 3714,
   "views": [
     {

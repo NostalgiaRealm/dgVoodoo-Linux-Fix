@@ -30,3 +30,35 @@
 2026-12-22 16:07:51 INFO  ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0  
 2026-12-22 16:07:52 INFO  ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0  
 2026-12-22 16:07:52 INFO  ExportAll.java> EXPORT COMPLETE: functions=3064 decompiled=3064 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS/x86/D3D9.dll  
+2026-12-22 18:10:42 INFO  RecoverFunctions.java> RECOVERED 0 explicit entry/direct-call functions  
+2026-12-22 18:10:44 INFO  ExportAll.java> Exported 100 functions; decompiled=100, fallback=0  
+2026-12-22 18:10:46 INFO  ExportAll.java> Exported 200 functions; decompiled=200, fallback=0  
+2026-12-22 18:10:47 INFO  ExportAll.java> Exported 300 functions; decompiled=300, fallback=0  
+2026-12-22 18:10:47 INFO  ExportAll.java> Exported 400 functions; decompiled=400, fallback=0  
+2026-12-22 18:10:53 INFO  ExportAll.java> Exported 500 functions; decompiled=500, fallback=0  
+2026-12-22 18:10:54 INFO  ExportAll.java> Exported 600 functions; decompiled=600, fallback=0  
+2026-12-22 18:10:55 INFO  ExportAll.java> Exported 700 functions; decompiled=700, fallback=0  
+2026-12-22 18:10:56 INFO  ExportAll.java> Exported 800 functions; decompiled=800, fallback=0  
+2026-12-22 18:10:57 INFO  ExportAll.java> Exported 900 functions; decompiled=900, fallback=0  
+2026-12-22 18:10:58 INFO  ExportAll.java> Exported 1000 functions; decompiled=1000, fallback=0  
+2026-12-22 18:11:00 INFO  ExportAll.java> Exported 1100 functions; decompiled=1100, fallback=0  
+2026-12-22 18:11:01 INFO  ExportAll.java> Exported 1200 functions; decompiled=1200, fallback=0  
+2026-12-22 18:11:04 INFO  ExportAll.java> Exported 1300 functions; decompiled=1300, fallback=0  
+2026-12-22 18:11:04 INFO  ExportAll.java> Exported 1400 functions; decompiled=1400, fallback=0  
+2026-12-22 18:11:05 INFO  ExportAll.java> Exported 1500 functions; decompiled=1500, fallback=0  
+2026-12-22 18:11:06 INFO  ExportAll.java> Exported 1600 functions; decompiled=1600, fallback=0  
+2026-12-22 18:11:07 INFO  ExportAll.java> Exported 1700 functions; decompiled=1700, fallback=0  
+2026-12-22 18:11:07 INFO  ExportAll.java> Exported 1800 functions; decompiled=1800, fallback=0  
+2026-12-22 18:11:08 INFO  ExportAll.java> Exported 1900 functions; decompiled=1900, fallback=0  
+2026-12-22 18:11:09 INFO  ExportAll.java> Exported 2000 functions; decompiled=2000, fallback=0  
+2026-12-22 18:11:09 INFO  ExportAll.java> Exported 2100 functions; decompiled=2100, fallback=0  
+2026-12-22 18:11:11 INFO  ExportAll.java> Exported 2200 functions; decompiled=2200, fallback=0  
+2026-12-22 18:11:12 INFO  ExportAll.java> Exported 2300 functions; decompiled=2300, fallback=0  
+2026-12-22 18:11:13 INFO  ExportAll.java> Exported 2400 functions; decompiled=2400, fallback=0  
+2026-12-22 18:11:13 INFO  ExportAll.java> Exported 2500 functions; decompiled=2500, fallback=0  
+2026-12-22 18:11:14 INFO  ExportAll.java> Exported 2600 functions; decompiled=2600, fallback=0  
+2026-12-22 18:11:14 INFO  ExportAll.java> Exported 2700 functions; decompiled=2700, fallback=0  
+2026-12-22 18:11:15 INFO  ExportAll.java> Exported 2800 functions; decompiled=2800, fallback=0  
+2026-12-22 18:11:15 INFO  ExportAll.java> Exported 2900 functions; decompiled=2900, fallback=0  
+2026-12-22 18:11:16 INFO  ExportAll.java> Exported 3000 functions; decompiled=3000, fallback=0  
+2026-12-22 18:11:16 INFO  ExportAll.java> EXPORT COMPLETE: functions=3064 decompiled=3064 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS/x86/D3D9.dll  

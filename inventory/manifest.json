@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "generated_utc": "2026-12-22T15:04:10.078378+00:00",
-  "source_root": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED",
+  "generated_utc": "2026-12-22T17:09:47.783505+00:00",
+  "source_root": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2",
   "output_root": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled",
   "pefile_version": "2024.8.26",
   "upx_executable": "/home/rick/.local/share/reverse-engineering/container-host-bin/upx",
   "upx_version": "upx 5.3.1",
   "source_unchanged_verified": true,
-  "scanned_file_count": 46,
+  "scanned_file_count": 51,
   "pe_count": 26,
-  "non_pe_count": 20,
+  "non_pe_count": 25,
   "unpacked_count": 1,
   "files": [
     {
       "path": "3Dfx/arm64/Glide.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/arm64/Glide.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/arm64/Glide.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/arm64/Glide.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/arm64/Glide.dll",
       "prepared_path": "binaries/unpacked/3Dfx/arm64/Glide.dll",
@@ -44,7 +44,7 @@
     },
     {
       "path": "3Dfx/arm64/Glide2x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/arm64/Glide2x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/arm64/Glide2x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/arm64/Glide2x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/arm64/Glide2x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/arm64/Glide2x.dll",
@@ -74,7 +74,7 @@
     },
     {
       "path": "3Dfx/arm64/Glide3x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/arm64/Glide3x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/arm64/Glide3x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/arm64/Glide3x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/arm64/Glide3x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/arm64/Glide3x.dll",
@@ -104,7 +104,7 @@
     },
     {
       "path": "3Dfx/arm64_chpe_x86/Glide.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/arm64_chpe_x86/Glide.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/arm64_chpe_x86/Glide.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/arm64_chpe_x86/Glide.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/arm64_chpe_x86/Glide.dll",
       "prepared_path": "binaries/unpacked/3Dfx/arm64_chpe_x86/Glide.dll",
@@ -134,7 +134,7 @@
     },
     {
       "path": "3Dfx/arm64_chpe_x86/Glide2x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/arm64_chpe_x86/Glide2x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/arm64_chpe_x86/Glide2x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/arm64_chpe_x86/Glide2x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/arm64_chpe_x86/Glide2x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/arm64_chpe_x86/Glide2x.dll",
@@ -164,7 +164,7 @@
     },
     {
       "path": "3Dfx/arm64_chpe_x86/Glide3x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/arm64_chpe_x86/Glide3x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/arm64_chpe_x86/Glide3x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/arm64_chpe_x86/Glide3x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/arm64_chpe_x86/Glide3x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/arm64_chpe_x86/Glide3x.dll",
@@ -194,7 +194,7 @@
     },
     {
       "path": "3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/arm64_chpe_x86/Napalm/Glide3x.dll",
@@ -224,7 +224,7 @@
     },
     {
       "path": "3Dfx/x64/Glide.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/x64/Glide.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/x64/Glide.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/x64/Glide.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/x64/Glide.dll",
       "prepared_path": "binaries/unpacked/3Dfx/x64/Glide.dll",
@@ -254,7 +254,7 @@
     },
     {
       "path": "3Dfx/x64/Glide2x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/x64/Glide2x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/x64/Glide2x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/x64/Glide2x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/x64/Glide2x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/x64/Glide2x.dll",
@@ -284,7 +284,7 @@
     },
     {
       "path": "3Dfx/x64/Glide3x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/x64/Glide3x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/x64/Glide3x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/x64/Glide3x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/x64/Glide3x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/x64/Glide3x.dll",
@@ -314,7 +314,7 @@
     },
     {
       "path": "3Dfx/x86/Glide.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/x86/Glide.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/x86/Glide.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/x86/Glide.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/x86/Glide.dll",
       "prepared_path": "binaries/unpacked/3Dfx/x86/Glide.dll",
@@ -344,7 +344,7 @@
     },
     {
       "path": "3Dfx/x86/Glide2x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/x86/Glide2x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/x86/Glide2x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/x86/Glide2x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/x86/Glide2x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/x86/Glide2x.dll",
@@ -374,7 +374,7 @@
     },
     {
       "path": "3Dfx/x86/Glide3x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/x86/Glide3x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/x86/Glide3x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/x86/Glide3x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/x86/Glide3x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/x86/Glide3x.dll",
@@ -404,7 +404,7 @@
     },
     {
       "path": "3Dfx/x86/Napalm/Glide3x.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/3Dfx/x86/Napalm/Glide3x.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/3Dfx/x86/Napalm/Glide3x.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/3Dfx/x86/Napalm/Glide3x.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/3Dfx/x86/Napalm/Glide3x.dll",
       "prepared_path": "binaries/unpacked/3Dfx/x86/Napalm/Glide3x.dll",
@@ -434,7 +434,7 @@
     },
     {
       "path": "Cpl/arm64/dgVoodooCpl.exe",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/Cpl/arm64/dgVoodooCpl.exe",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/Cpl/arm64/dgVoodooCpl.exe",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/Cpl/arm64/dgVoodooCpl.exe",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/Cpl/arm64/dgVoodooCpl.exe",
       "prepared_path": "binaries/unpacked/Cpl/arm64/dgVoodooCpl.exe",
@@ -464,11 +464,11 @@
     },
     {
       "path": "MS/arm64_chpe_x86/D3D8.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/arm64_chpe_x86/D3D8.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/arm64_chpe_x86/D3D8.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/arm64_chpe_x86/D3D8.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/arm64_chpe_x86/D3D8.dll",
       "prepared_path": "binaries/unpacked/MS/arm64_chpe_x86/D3D8.dll",
-      "source_sha256": "34f9d2974df6ef1a40804365a8fc5da507495fd2aa7065cd5ffcfc2effb4db48",
+      "source_sha256": "b9a0a53a09f10055cba871ae46416b8580bb520ce46a45af5e1d925071083ad0",
       "source_size": 2143232,
       "packing": {
         "original_test": {
@@ -483,7 +483,7 @@
         },
         "status": "not packed with UPX (UPX test)"
       },
-      "prepared_sha256": "34f9d2974df6ef1a40804365a8fc5da507495fd2aa7065cd5ffcfc2effb4db48",
+      "prepared_sha256": "b9a0a53a09f10055cba871ae46416b8580bb520ce46a45af5e1d925071083ad0",
       "prepared_size": 2143232,
       "architecture": "CHPE x86/ARM64 hybrid",
       "machine": 332,
@@ -494,11 +494,11 @@
     },
     {
       "path": "MS/arm64_chpe_x86/D3D9.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/arm64_chpe_x86/D3D9.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/arm64_chpe_x86/D3D9.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/arm64_chpe_x86/D3D9.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/arm64_chpe_x86/D3D9.dll",
       "prepared_path": "binaries/unpacked/MS/arm64_chpe_x86/D3D9.dll",
-      "source_sha256": "940fd61a5ca37fbb56c5ae3ee64be8e2f6f0c849dedf082b6bd2ec1ef0e73b68",
+      "source_sha256": "11f87afa67583697ee5bb55ffc775c77b80bf25be025b772ad6b8d2b11adf7e6",
       "source_size": 2402304,
       "packing": {
         "original_test": {
@@ -513,7 +513,7 @@
         },
         "status": "not packed with UPX (UPX test)"
       },
-      "prepared_sha256": "940fd61a5ca37fbb56c5ae3ee64be8e2f6f0c849dedf082b6bd2ec1ef0e73b68",
+      "prepared_sha256": "11f87afa67583697ee5bb55ffc775c77b80bf25be025b772ad6b8d2b11adf7e6",
       "prepared_size": 2402304,
       "architecture": "CHPE x86/ARM64 hybrid",
       "machine": 332,
@@ -524,7 +524,7 @@
     },
     {
       "path": "MS/arm64_chpe_x86/D3DImm.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/arm64_chpe_x86/D3DImm.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/arm64_chpe_x86/D3DImm.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/arm64_chpe_x86/D3DImm.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/arm64_chpe_x86/D3DImm.dll",
       "prepared_path": "binaries/unpacked/MS/arm64_chpe_x86/D3DImm.dll",
@@ -554,11 +554,11 @@
     },
     {
       "path": "MS/arm64_chpe_x86/DDraw.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/arm64_chpe_x86/DDraw.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/arm64_chpe_x86/DDraw.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/arm64_chpe_x86/DDraw.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/arm64_chpe_x86/DDraw.dll",
       "prepared_path": "binaries/unpacked/MS/arm64_chpe_x86/DDraw.dll",
-      "source_sha256": "eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04",
+      "source_sha256": "d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7",
       "source_size": 1297408,
       "packing": {
         "original_test": {
@@ -573,7 +573,7 @@
         },
         "status": "not packed with UPX (UPX test)"
       },
-      "prepared_sha256": "eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04",
+      "prepared_sha256": "d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7",
       "prepared_size": 1297408,
       "architecture": "CHPE x86/ARM64 hybrid",
       "machine": 332,
@@ -584,11 +584,11 @@
     },
     {
       "path": "MS/arm64x/D3D9.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/arm64x/D3D9.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/arm64x/D3D9.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/arm64x/D3D9.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/arm64x/D3D9.dll",
       "prepared_path": "binaries/unpacked/MS/arm64x/D3D9.dll",
-      "source_sha256": "3036c4e9a6008539052386920a09030f25b7fff879588046f3f20decc18e096e",
+      "source_sha256": "9f036f65f93d5cc32afd9b4cea647f9bc3bb24449b4c6df6fefd15ab9cd61815",
       "source_size": 3138048,
       "packing": {
         "original_test": {
@@ -603,7 +603,7 @@
         },
         "status": "not packed with UPX (UPX test)"
       },
-      "prepared_sha256": "3036c4e9a6008539052386920a09030f25b7fff879588046f3f20decc18e096e",
+      "prepared_sha256": "9f036f65f93d5cc32afd9b4cea647f9bc3bb24449b4c6df6fefd15ab9cd61815",
       "prepared_size": 3138048,
       "architecture": "ARM64X hybrid",
       "machine": 43620,
@@ -614,11 +614,11 @@
     },
     {
       "path": "MS/x64/D3D9.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/x64/D3D9.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/x64/D3D9.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/x64/D3D9.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x64/D3D9.dll",
       "prepared_path": "binaries/unpacked/MS/x64/D3D9.dll",
-      "source_sha256": "eef688e909f1d2457ec7207ed005a7868f24153f0e7accf1a491011036467e8e",
+      "source_sha256": "7f0af9cb93bcfb87269a0fe2a55f45f806fec84dfed00d936da37e6a07d8e82b",
       "source_size": 1863680,
       "packing": {
         "original_test": {
@@ -633,7 +633,7 @@
         },
         "status": "not packed with UPX (UPX test)"
       },
-      "prepared_sha256": "eef688e909f1d2457ec7207ed005a7868f24153f0e7accf1a491011036467e8e",
+      "prepared_sha256": "7f0af9cb93bcfb87269a0fe2a55f45f806fec84dfed00d936da37e6a07d8e82b",
       "prepared_size": 1863680,
       "architecture": "x64",
       "machine": 34404,
@@ -644,11 +644,11 @@
     },
     {
       "path": "MS/x86/D3D8.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/x86/D3D8.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/x86/D3D8.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/x86/D3D8.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D8.dll",
       "prepared_path": "binaries/unpacked/MS/x86/D3D8.dll",
-      "source_sha256": "831cb34d5a1d2ea651c86f0070eb72b855cb880e7aa15fccfc480fa7dfeab96e",
+      "source_sha256": "51a3cdb828ca0ed880d6a40680cf25287fcaadf5c5e94cb16a4a18f4a8518f74",
       "source_size": 1498624,
       "packing": {
         "original_test": {
@@ -663,7 +663,7 @@
         },
         "status": "not packed with UPX (UPX test)"
       },
-      "prepared_sha256": "831cb34d5a1d2ea651c86f0070eb72b855cb880e7aa15fccfc480fa7dfeab96e",
+      "prepared_sha256": "51a3cdb828ca0ed880d6a40680cf25287fcaadf5c5e94cb16a4a18f4a8518f74",
       "prepared_size": 1498624,
       "architecture": "x86",
       "machine": 332,
@@ -674,11 +674,11 @@
     },
     {
       "path": "MS/x86/D3D9.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/x86/D3D9.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/x86/D3D9.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/x86/D3D9.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D9.dll",
       "prepared_path": "binaries/unpacked/MS/x86/D3D9.dll",
-      "source_sha256": "6e24800b7834e05e729e781a551147fd9d1aca66155f786dc6c9f540d4403e35",
+      "source_sha256": "24f66aea2f92f6522a341a2a4730f1bcac0dfd37c5ca776d61e75aae2603a1eb",
       "source_size": 1652224,
       "packing": {
         "original_test": {
@@ -693,7 +693,7 @@
         },
         "status": "not packed with UPX (UPX test)"
       },
-      "prepared_sha256": "6e24800b7834e05e729e781a551147fd9d1aca66155f786dc6c9f540d4403e35",
+      "prepared_sha256": "24f66aea2f92f6522a341a2a4730f1bcac0dfd37c5ca776d61e75aae2603a1eb",
       "prepared_size": 1652224,
       "architecture": "x86",
       "machine": 332,
@@ -704,7 +704,7 @@
     },
     {
       "path": "MS/x86/D3DImm.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/x86/D3DImm.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/x86/D3DImm.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/x86/D3DImm.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3DImm.dll",
       "prepared_path": "binaries/unpacked/MS/x86/D3DImm.dll",
@@ -769,17 +769,17 @@
           "argv": [
             "/home/rick/.local/share/reverse-engineering/container-host-bin/upx",
             "-t",
-            "/tmp/prepare-pe-188vdys4/D3DImm.dll"
+            "/tmp/prepare-pe-0wyiqxb6/D3DImm.dll"
           ],
           "exit_code": 0,
-          "output": "                       Ultimate Packer for eXecutables\n                          Copyright (C) 1996 - 2026\nUPX 5.3.1       Markus Oberhumer, Laszlo Molnar & John Reiser   Nov 26th 2026\n\ntesting /tmp/prepare-pe-188vdys4/D3DImm.dll [OK]\n\nTested 1 file.\n",
+          "output": "                       Ultimate Packer for eXecutables\n                          Copyright (C) 1996 - 2026\nUPX 5.3.1       Markus Oberhumer, Laszlo Molnar & John Reiser   Nov 26th 2026\n\ntesting /tmp/prepare-pe-0wyiqxb6/D3DImm.dll [OK]\n\nTested 1 file.\n",
           "log": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/upx-logs/MS/x86/D3DImm.dll/restored-test.txt"
         },
         "unpack": {
           "argv": [
             "/home/rick/.local/share/reverse-engineering/container-host-bin/upx",
             "-d",
-            "/tmp/prepare-pe-188vdys4/D3DImm.dll"
+            "/tmp/prepare-pe-0wyiqxb6/D3DImm.dll"
           ],
           "exit_code": 0,
           "output": "                       Ultimate Packer for eXecutables\n                          Copyright (C) 1996 - 2026\nUPX 5.3.1       Markus Oberhumer, Laszlo Molnar & John Reiser   Nov 26th 2026\n\n        File size         Ratio      Format      Name\n   --------------------   ------   -----------   -----------\n    797184 <-    209408   26.27%    win32/pe     D3DImm.dll\n\nUnpacked 1 file.\n",
@@ -798,11 +798,11 @@
     },
     {
       "path": "MS/x86/DDraw.dll",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/MS/x86/DDraw.dll",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/MS/x86/DDraw.dll",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/MS/x86/DDraw.dll",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/DDraw.dll",
       "prepared_path": "binaries/unpacked/MS/x86/DDraw.dll",
-      "source_sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
+      "source_sha256": "f25739397a5ae9cd0d9dd4ff5186b18b6907120a56d0bf642ef387ed977ecaeb",
       "source_size": 908288,
       "packing": {
         "original_test": {
@@ -817,7 +817,7 @@
         },
         "status": "not packed with UPX (UPX test)"
       },
-      "prepared_sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
+      "prepared_sha256": "f25739397a5ae9cd0d9dd4ff5186b18b6907120a56d0bf642ef387ed977ecaeb",
       "prepared_size": 908288,
       "architecture": "x86",
       "machine": 332,
@@ -828,7 +828,7 @@
     },
     {
       "path": "dgVoodooCpl.exe",
-      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED/dgVoodooCpl.exe",
+      "source_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_FIXED_r2/dgVoodooCpl.exe",
       "original_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/original/dgVoodooCpl.exe",
       "analysis_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/dgVoodooCpl.exe",
       "prepared_path": "binaries/unpacked/dgVoodooCpl.exe",

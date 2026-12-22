@@ -135,14 +135,14 @@
   {
     "path": "MS/arm64_chpe_x86/D3D8.dll",
     "size": 2143232,
-    "sha256": "34f9d2974df6ef1a40804365a8fc5da507495fd2aa7065cd5ffcfc2effb4db48",
+    "sha256": "b9a0a53a09f10055cba871ae46416b8580bb520ce46a45af5e1d925071083ad0",
     "has_mz_magic": true,
     "classification": "PE"
   },
   {
     "path": "MS/arm64_chpe_x86/D3D9.dll",
     "size": 2402304,
-    "sha256": "940fd61a5ca37fbb56c5ae3ee64be8e2f6f0c849dedf082b6bd2ec1ef0e73b68",
+    "sha256": "11f87afa67583697ee5bb55ffc775c77b80bf25be025b772ad6b8d2b11adf7e6",
     "has_mz_magic": true,
     "classification": "PE"
   },
@@ -156,35 +156,35 @@
   {
     "path": "MS/arm64_chpe_x86/DDraw.dll",
     "size": 1297408,
-    "sha256": "eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04",
+    "sha256": "d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7",
     "has_mz_magic": true,
     "classification": "PE"
   },
   {
     "path": "MS/arm64x/D3D9.dll",
     "size": 3138048,
-    "sha256": "3036c4e9a6008539052386920a09030f25b7fff879588046f3f20decc18e096e",
+    "sha256": "9f036f65f93d5cc32afd9b4cea647f9bc3bb24449b4c6df6fefd15ab9cd61815",
     "has_mz_magic": true,
     "classification": "PE"
   },
   {
     "path": "MS/x64/D3D9.dll",
     "size": 1863680,
-    "sha256": "eef688e909f1d2457ec7207ed005a7868f24153f0e7accf1a491011036467e8e",
+    "sha256": "7f0af9cb93bcfb87269a0fe2a55f45f806fec84dfed00d936da37e6a07d8e82b",
     "has_mz_magic": true,
     "classification": "PE"
   },
   {
     "path": "MS/x86/D3D8.dll",
     "size": 1498624,
-    "sha256": "831cb34d5a1d2ea651c86f0070eb72b855cb880e7aa15fccfc480fa7dfeab96e",
+    "sha256": "51a3cdb828ca0ed880d6a40680cf25287fcaadf5c5e94cb16a4a18f4a8518f74",
     "has_mz_magic": true,
     "classification": "PE"
   },
   {
     "path": "MS/x86/D3D9.dll",
     "size": 1652224,
-    "sha256": "6e24800b7834e05e729e781a551147fd9d1aca66155f786dc6c9f540d4403e35",
+    "sha256": "24f66aea2f92f6522a341a2a4730f1bcac0dfd37c5ca776d61e75aae2603a1eb",
     "has_mz_magic": true,
     "classification": "PE"
   },
@@ -198,7 +198,7 @@
   {
     "path": "MS/x86/DDraw.dll",
     "size": 908288,
-    "sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
+    "sha256": "f25739397a5ae9cd0d9dd4ff5186b18b6907120a56d0bf642ef387ed977ecaeb",
     "has_mz_magic": true,
     "classification": "PE"
   },
@@ -211,15 +211,15 @@
   },
   {
     "path": "Wine-fix/README.md",
-    "size": 10893,
-    "sha256": "bf983b908040493ab2207845c6870aa73d4626d0e94a117343f45ce09d72b55a",
+    "size": 18930,
+    "sha256": "7ae738b231a8beb8d7e5da19cbfbab005382eff141db6181cb6895ea6edc37b0",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },
   {
     "path": "Wine-fix/SHA256SUMS",
-    "size": 4127,
-    "sha256": "318902b624ba5ec133eae850e8886237b2d23bc94600fc4d2ae1957c6512d3f9",
+    "size": 4641,
+    "sha256": "fcb5711e071f992c331316b9de35c199813afd1a568e0fc257348c32b6c51b35",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },
@@ -239,8 +239,8 @@
   },
   {
     "path": "Wine-fix/evidence/final-verification.txt",
-    "size": 1503,
-    "sha256": "d7afdcb17052d63498f66839b89b61485ebf55db663539d3d94a7adea9b9bbeb",
+    "size": 3117,
+    "sha256": "87aecec445bdfd1891f4765f4b5d4a896d7b5dee11797ecfd2facdb9136572ee",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },
@@ -248,6 +248,13 @@
     "path": "Wine-fix/evidence/probe.c",
     "size": 9816,
     "sha256": "95e4c797f78abeb4469fbc7a8a272a95275614514d1b91157cd3042a02453e73",
+    "has_mz_magic": false,
+    "classification": "non-PE companion"
+  },
+  {
+    "path": "Wine-fix/evidence/run_texture_probes.py",
+    "size": 3359,
+    "sha256": "b52687a7d1ae2613740f487eadc7d730bcd28d0fd47f8fd998ed2d8d50ae7bd7",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },
@@ -260,8 +267,29 @@
   },
   {
     "path": "Wine-fix/evidence/runtime-probes.json",
-    "size": 27469,
-    "sha256": "2b8b9e8d2fb3d71eee7edc15f3e7fcc5922352173e31d00f673452bb4e3ff4b3",
+    "size": 27796,
+    "sha256": "ad67cd079239f001220fced752848c28bca1dd79f92985825f03a6d0730c0d7f",
+    "has_mz_magic": false,
+    "classification": "non-PE companion"
+  },
+  {
+    "path": "Wine-fix/evidence/texprobe_d3d8.c",
+    "size": 11388,
+    "sha256": "9e0e93d259aa8d61a591683bce76fa57a75e807a5d1333f938fd87d750e0445c",
+    "has_mz_magic": false,
+    "classification": "non-PE companion"
+  },
+  {
+    "path": "Wine-fix/evidence/texprobe_d3d9.c",
+    "size": 11389,
+    "sha256": "53b2009f70604c49452abe79f516244a11054ed751d3a4947c97d01e85d184a4",
+    "has_mz_magic": false,
+    "classification": "non-PE companion"
+  },
+  {
+    "path": "Wine-fix/evidence/texture-probes.json",
+    "size": 27436,
+    "sha256": "54239580f9ccbb3cb5d1b640c54ce1efd76bce814700228d44088844484a388d",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },
@@ -273,30 +301,37 @@
     "classification": "non-PE companion"
   },
   {
+    "path": "Wine-fix/evidence/verify_integrity.py",
+    "size": 3523,
+    "sha256": "fcd5ce4e048f27328642c931fa76c100628db31e4514b18ffd838a87b46a8ce6",
+    "has_mz_magic": false,
+    "classification": "non-PE companion"
+  },
+  {
     "path": "Wine-fix/evidence/verify_predicates.py",
-    "size": 6231,
-    "sha256": "71b26004757fb010065cf807c5c488678afb457e9de3d4e1596d991278b3f258",
+    "size": 6510,
+    "sha256": "a0ca28c577639b16fdf70dc908ae13f663bc2a1d54d22788f6091e12d9ebf8fd",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },
   {
     "path": "Wine-fix/evidence/verify_unpack_emulation.py",
-    "size": 9282,
-    "sha256": "e30c18d824aa9875dc9ce52859bf822d9755e4e501e1522bcc42f7804d898b11",
+    "size": 9325,
+    "sha256": "3006b4a6d4f67829ca8c173ef26c45f0d2b5e5a38a0259cc26d7c75821cd1aeb",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },
   {
     "path": "Wine-fix/patch-manifest.json",
-    "size": 20175,
-    "sha256": "184e2d7ad2619ce010f590edccaee55128d09b0b7e07a94063583c9eed00ecb5",
+    "size": 25484,
+    "sha256": "53c9d16b1c13231eaa12577490c2cea22171e2b41489622115fd41a7845f0e25",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },
   {
     "path": "Wine-fix/patch_dgvoodoo.py",
-    "size": 25829,
-    "sha256": "cc1ec49b34d401881f61c5ebf335db21af3dd76c00ce7b7deb3b13e870c8ee10",
+    "size": 32452,
+    "sha256": "f3016da0cc0674c7d85e8b21dcbaf87bfdb845114b212217b9814b8ac1afb985",
     "has_mz_magic": false,
     "classification": "non-PE companion"
   },

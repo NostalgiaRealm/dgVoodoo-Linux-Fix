@@ -1,6 +1,6 @@
 {
   "binary": "MS/x64/D3D9.dll",
-  "sha256": "eef688e909f1d2457ec7207ed005a7868f24153f0e7accf1a491011036467e8e",
+  "sha256": "7f0af9cb93bcfb87269a0fe2a55f45f806fec84dfed00d936da37e6a07d8e82b",
   "resources": [
     {
       "type": "RT_CUSTOM",

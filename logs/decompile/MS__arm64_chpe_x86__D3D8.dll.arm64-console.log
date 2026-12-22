@@ -5,13 +5,13 @@ INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dg
 INFO  Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS__arm64_chpe_x86__D3D8.dll.arm64-ghidra.log (LoggingInitialization)  
 INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
 INFO  Searching for classes... (ClassSearcher)  
-INFO  Class search complete (827 ms) (ClassSearcher)  
+INFO  Class search complete (729 ms) (ClassSearcher)  
 INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
 INFO  Initializing Random Number Generator... (SecureRandomFactory)  
 INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
 INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
-INFO  Headless startup complete (1722 ms) (AnalyzeHeadless)  
-INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  Headless startup complete (2276 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 211 extension points (114 false positives) (ClassSearcher)  
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
 WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
@@ -43,7 +43,62 @@ INFO  HEADLESS Script Paths:
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
 INFO  Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis (HeadlessAnalyzer)  
 INFO  Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis (HeadlessProject)  
-INFO  REPORT: Processing project file: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS__arm64_chpe_x86__D3D8.dll.arm64/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  Successfully applied "-loader-baseAddr" to "Base Address" (old: "null", new: "0x10000000") (ProgramLoader)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: AARCH64:LE:32:ilp32:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin: file deleted (rick) (LocalFileSystem)  
+INFO  Deleted local file MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (GhidraFileData)  
+WARN  REPORT: Removed conflicting program file from project: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: PrepareHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv' '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.labels.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/PrepareHybrid.java (HeadlessAnalyzer)  
+INFO  PrepareHybrid.java> HYBRID SEEDED 3786 functions within 1314452 architecture code bytes (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+WARN  Decompiling 100cfd80: Unable to read bytes at ram:102d0840 (DecompileCallback)  
+WARN  Decompiling 100cfd80, pcode error at 10150828: Unable to resolve constructor at 10150828 (DecompileCallback)  
+WARN  Decompiling 1001faf0: Unable to read bytes at ram:60020960 (DecompileCallback)  
+WARN  Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc (DecompileCallback)  
+WARN  Decompiling 10078c38: Unable to read bytes at ram:b4090b6c (DecompileCallback)  
+WARN  Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20 (DecompileCallback)  
+WARN  Decompiling 10078c38: Unable to read bytes at ram:b4090b6c (DecompileCallback)  
+WARN  Decompiling 10078c38, pcode error at 5407ab20: Could not follow disassembly flow into non-existing memory at 5407ab20 (DecompileCallback)  
+WARN  Decompiling 10078c38: Unable to read bytes at ram:b4090b6c (DecompileCallback)  
+WARN  Decompiling 1001faf0: Unable to read bytes at ram:60020960 (DecompileCallback)  
+WARN  Decompiling 1001faf0, pcode error at f50658bc: Could not follow disassembly flow into non-existing memory at f50658bc (DecompileCallback)  
+WARN  Decompiling 1001faf0: Unable to read bytes at ram:60020960 (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    AARCH64 ELF PLT Thunks                     0.000 secs
+    ASCII Strings                              0.297 secs
+    Apply Data Archives                        0.298 secs
+    Basic Constant Reference Analyzer          3.995 secs
+    Call Convention ID                         0.017 secs
+    Call-Fixup Installer                       0.009 secs
+    Create Address Tables                      0.132 secs
+    Create Address Tables - One Time           0.098 secs
+    Create Function                            0.020 secs
+    Data Reference                             0.011 secs
+    Decompiler Switch Analysis                 7.404 secs
+    Demangler GNU                              0.017 secs
+    Disassemble Entry Points                   0.024 secs
+    Embedded Media                             0.037 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.009 secs
+    Non-Returning Functions - Discovered       0.111 secs
+    Reference                                  0.172 secs
+    Shared Return Calls                        0.134 secs
+    Stack                                      4.748 secs
+    Subroutine References                      0.080 secs
+-----------------------------------------------------
+     Total Time   17 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (HeadlessAnalyzer)  
 INFO  REPORT: Execute script: ReconcileHybridSeeds.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.functions.tsv'  (HeadlessAnalyzer)  
 INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/ReconcileHybridSeeds.java (HeadlessAnalyzer)  
 INFO  ReconcileHybridSeeds.java> HYBRID SEED RECONCILIATION repaired 0 entries; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.seed-repairs.tsv (GhidraScript)  
@@ -52,21 +107,13 @@ INFO  ReconcileHybridSeeds.java> HYBRID CODE REFERENCE RECOVERY created 0 candid
 INFO  REPORT: Execute script: TrimHybrid.java '/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.ranges.tsv'  (HeadlessAnalyzer)  
 INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/TrimHybrid.java (HeadlessAnalyzer)  
 WARN  AutoAnalysisManager.setIgnoreChanges had no affect since it was not invoked within the analysis thread (AutoAnalysisManager)  
-INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 0 instruction bytes outside architecture ranges (GhidraScript)  
+INFO  TrimHybrid.java> HYBRID TRIM removed 0 functions and 4 instruction bytes outside architecture ranges (GhidraScript)  
 INFO  TrimHybrid.java> HYBRID BOUNDARIES applied 0 analysis-only tail-call overrides; evidence=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/inventory/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin.boundary-overrides.tsv (GhidraScript)  
 INFO  REPORT: Execute script: RepairSwitchTable.java '100cfd80' '100d0764' '100d1388' '8' '4' '100d0820'  (HeadlessAnalyzer)  
 INFO  SCRIPT: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/scripts/RepairSwitchTable.java (HeadlessAnalyzer)  
 INFO  RepairSwitchTable.java> SWITCH REPAIR success=true  (GhidraScript)  
 INFO  RepairSwitchTable.java> 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-/* Inspection switch repair: indirect branch 100d0764 uses signed 32-bit word displacements from
-   table 100d1388, multiplied by four and added to base 100d0820. Explicit destinations from
-   unchanged bytes: 0 -> 100d0768 (signed 32-bit word -46), 1 -> 100d0794 (signed 32-bit word -35),
-   2 -> 100d07c0 (signed 32-bit word -24), 3 -> 100d07f0 (signed 32-bit word -12), 4 -> 100d0820
-   (signed 32-bit word 0), 5 -> 100d0848 (signed 32-bit word 10), 6 -> 100d0874 (signed 32-bit word
-   21), 7 -> 100d089c (signed 32-bit word 31). This analysis-only jump-table override limits the
-   table to the 8 entries the preceding bounds check allows; without it Ghidra read further words as
-   destinations outside the function; types remain inferred. */
 
 undefined4
 FUN_100cfd80(undefined8 param_1,undefined8 param_2,undefined4 param_3,int param_4,ulonglong param_5)
@@ -1231,4 +1278,8 @@ INFO  ExportAll.java> Exported 3700 functions; decompiled=3700, fallback=0 (Ghid
 INFO  ExportAll.java> Exported 3800 functions; decompiled=3800, fallback=0 (GhidraScript)  
 INFO  ExportAll.java> Exported 3900 functions; decompiled=3900, fallback=0 (GhidraScript)  
 INFO  ExportAll.java> EXPORT COMPLETE: functions=3911 decompiled=3911 fallback=0 output=/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/decompiled/MS__arm64_chpe_x86__D3D8.dll.arm64 (GhidraScript)  
-INFO  REPORT: Save succeeded for processed file: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/hybrid/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (HeadlessAnalyzer)  
+INFO  /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin (analysis:/MS__arm64_chpe_x86__D3D8.dll.arm64.mapped.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

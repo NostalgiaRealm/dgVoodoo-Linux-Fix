@@ -1,21 +1,21 @@
 # dgVoodoo Linux Fix
 
-**dgVoodoo2 that works on Linux again.** The current release is **dgVoodoo2 2.87.8**, fixed to run under Wine and Proton, together with a complete decompilation of those fixed binaries. This project was previously called *DG_Decompile*.
+**dgVoodoo2 that works on Linux again.** The current release is **dgVoodoo2 2.87.8**, fixed to run under Wine and Proton (revision 2 of 22 December 2026), together with a complete decompilation of those fixed binaries. This project was previously called *DG_Decompile*.
 
 ## Why?
 Background: dgVoodoo versions from about 2.8 on were deliberately blocked by its creator DEGE to NOT function on Wine. This AI-created fix removes that block, making it possible to run dgVoodoo on Wine again. Additionally, the fixed version is decompiled with AI and the result is the source code that is available in this repository, so anyone can improve on it, whether that's with AI or not. The 2.87.5 fix and decompilation were made with GPT-6 Astra with REA (Reverse Engineer Anything) loaded; the 2.87.6 and 2.87.8 fixes and decompilations were made with Claude in the same way. The rest of this README file and the other files have been fully written by AI unfortunately. If I will find the time to further improve on this, I sure will. I am also absolutely accepting pull requests/comments from everyone.
 
 ## Downloads
 
-- **[dgVoodoo2 2.87.8 fixed for Linux](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8/dgVoodoo2_87_8_FIXED.zip)**: the complete 2.87.8 distribution with the Wine block removed. This is the file to get if you just want to play.
-- [Complete inspection package](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8/dgVoodoo2_87_8_inspection.tar.gz): recovered code, notes, assembly, resources, exact input binaries, unpacked analysis inputs and all 36 saved Ghidra projects.
-- [Release checksums and verification records](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/tag/v2.87.8).
+- **[dgVoodoo2 2.87.8 fixed for Linux, revision 2](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8-r2/dgVoodoo2_87_8_FIXED_r2.zip)**: the complete 2.87.8 distribution with both Wine checks removed. This is the file to get if you just want to play. It replaces `dgVoodoo2_87_8_FIXED.zip` of release `v2.87.8`, which draws black textures.
+- [Complete inspection package](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8-r2/dgVoodoo2_87_8_r2_inspection.tar.gz): recovered code, notes, assembly, resources, exact input binaries, unpacked analysis inputs and all 36 saved Ghidra projects.
+- [Release checksums and verification records](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/tag/v2.87.8-r2).
 - Earlier versions: [dgVoodoo2 2.87.6](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/tag/v2.87.6) and [dgVoodoo2 2.87.5](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/tag/v2.87.5), each fixed and decompiled; their files are in the Git history at the tags `v2.87.6` and `v2.87.5`.
 - [Changelog](CHANGELOG.md).
 
 ## Using it on Linux
 
-1. Download and extract `dgVoodoo2_87_8_FIXED.zip`.
+1. Download and extract `dgVoodoo2_87_8_FIXED_r2.zip`.
 2. Copy the DLLs your game needs next to the game's executable, as in dgVoodoo's own instructions: `MS/x86` for 32-bit DirectDraw, Direct3D 8 and Direct3D 9 games, `MS/x64` for 64-bit Direct3D 9, `3Dfx/x86` or `3Dfx/x64` for Glide. Copy `dgVoodoo.conf` too if you want to change settings (`dgVoodooCpl.exe` edits it).
 3. Tell Wine to prefer those DLLs:
 
@@ -23,19 +23,23 @@ Background: dgVoodoo versions from about 2.8 on were deliberately blocked by its
 WINEDLLOVERRIDES="ddraw,d3dimm,d3d8,d3d9=n,b" wine game.exe
 ```
 
-For Steam/Proton, put `WINEDLLOVERRIDES="ddraw,d3dimm,d3d8,d3d9=n,b" %command%` in the game's launch options. In Lutris or Bottles, add the same DLL overrides. For Glide games use `glide,glide2x,glide3x=n,b`. dgVoodoo draws through Direct3D 11/12, which Wine provides itself or through DXVK / VKD3D-Proton.
+For Steam/Proton, put `WINEDLLOVERRIDES="ddraw,d3dimm,d3d8,d3d9=n,b" %command%` in the game's launch options. In Lutris or Bottles, add the same DLL overrides. For Glide games use `glide,glide2x,glide3x=n,b`. dgVoodoo draws through Direct3D 11/12. **Use DXVK for that** (Proton does by default; Lutris and Bottles have a switch; with plain Wine put DXVK's `d3d11.dll` and `dxgi.dll` next to the game and add `d3d11,dxgi=n`): with Wine's own Direct3D 11 the 32-bit DLLs drew black textures in the tests.
 
 ## What the fix changes
 
-dgVoodoo2 looks for export names containing `wine_get` in `NTDLL.DLL`. Real Windows has none; Wine does, and dgVoodoo then refuses to work: in the tests for this release every original 2.87.8 DLL ended the process as soon as a device or Glide context was created. The fix changes **one instruction byte per copy of that check** (23 copies in 22 DLLs) so that the check always answers "not Wine". Nothing else is altered, and nothing in Wine or the system is touched. The x86/x64 DLLs are delivered unpacked, because the originals are UPX-packed with deliberately damaged headers: 2.87.6 scrambled one length field, and 2.87.8 overwrites the whole UPX header. The patcher rebuilds it from the file itself, and the unpacked code was checked against what the original DLLs unpack to in an emulator.
+dgVoodoo2 looks for export names containing `wine_get` in `NTDLL.DLL`. Real Windows has none; Wine does, and dgVoodoo then refuses to work: in the tests for this release every original 2.87.8 DLL ended the process as soon as a device or Glide context was created. The fix changes **one instruction byte per copy of that check** (23 copies in 22 DLLs) so that the check always answers "not Wine". 
+
+2.87.8 added a **second check** to the DirectDraw, Direct3D 8 and Direct3D 9 DLLs. It looks for the same export names from a small routine that is hidden in data, and under Wine it makes dgVoodoo build its texture shaders with one instruction missing, so every texture is black. The fix changes the text that routine searches for (9 copies in 8 DLLs, 2 to 4 data bytes each). The first 2.87.8 release missed this check.
+
+Nothing else is altered, and nothing in Wine or the system is touched. The x86/x64 DLLs are delivered unpacked, because the originals are UPX-packed with deliberately damaged headers: 2.87.6 scrambled one length field, and 2.87.8 overwrites the whole UPX header. The patcher rebuilds it from the file itself, and the unpacked code was checked against what the original DLLs unpack to in an emulator.
 
 [The Wine-fix report](provenance/Wine-fix/README.md) has the details, the patch locations, the reproducible patcher (`patch_dgvoodoo.py`, which also reproduces the 2.87.5 and 2.87.6 fixes byte for byte) and the test evidence.
 
-**Tested:** all 11 fixed x86/x64 DLLs (DirectDraw, Direct3D 8, Direct3D 9, Glide, Glide 2.x, Glide 3.x, Napalm Glide 3.x) rendered 120 frames each in small test programs under Wine 11.23 on Fedora Linux, where all 11 originals failed. All 23 check copies, including the ARM ones, were verified by running their machine code in an emulator before and after the change. **Not tested:** complete games with 2.87.8, ARM hardware, native Windows. If a game misbehaves, please open an issue.
+**Tested** on Fedora Linux with Wine 11.23 and DXVK 2.6.2: two games, *Roller Coaster World 3D* (Direct3D 8) and *Roller Coaster World* (DirectDraw / Direct3D 7), show their menus and a ride with textures. Test programs that draw textured quads read back the right colours for Direct3D 8, Direct3D 9 x86 and Direct3D 9 x64. All 11 fixed x86/x64 DLLs (DirectDraw, Direct3D 8, Direct3D 9, Glide, Glide 2.x, Glide 3.x, Napalm Glide 3.x) create their device and clear the screen, where all 11 originals fail. All 23 copies of the first check, including the ARM ones, were verified by running their machine code in an emulator before and after the change. **Not tested:** a Direct3D 9 game, Glide with textures, the ARM builds, native Windows. In the Direct3D 8 game the picture sometimes stood still for a few seconds with dgVoodoo (also with 2.87.6). If a game misbehaves, please open an issue.
 
 ## Inspection edition (decompilation)
 
-All **24 DLLs and 2 executables** in the fixed `dgVoodoo2_87_8_FIXED` distribution were processed. The output contains **54,336 C-like function exports across 36 architecture views**, with readable notes, assembly, indexes, resources and saved Ghidra projects. Every indexed function produced C-like pseudocode.
+All **24 DLLs and 2 executables** in the fixed `dgVoodoo2_87_8_FIXED_r2` distribution were processed. The output contains **54,336 C-like function exports across 36 architecture views**, with readable notes, assembly, indexes, resources and saved Ghidra projects. Every indexed function produced C-like pseudocode.
 
 **Start with [the binary index](INDEX.md)** to choose a DLL or executable. Read [the concrete code notes](notes/CODE_MAP.md) for guided examples, [the control-panel notes](notes/CONTROL_PANEL.md) for configuration and dialog handling, and [Reading the code](notes/READING_THE_CODE.md) for address and type conventions.
 
@@ -52,7 +56,7 @@ The C files are recovered pseudocode with inferred types and generated internal 
 | `analysis-projects/` | In the complete inspection download: one saved Ghidra project per view; open its `analysis.gpr` with Ghidra 12.1.4 |
 | [notes/](notes/) | Per-binary export maps, readable examples, hybrid handling, control-panel decoding and unpacking details |
 | [inventory/manifest.json](inventory/manifest.json) | Input identities, packing results, transformation hashes and per-binary PE metadata |
-| `binaries/original/` | In the complete inspection download: byte-identical copy of all 46 files of the fixed distribution |
+| `binaries/original/` | In the complete inspection download: byte-identical copy of all 51 files of the fixed distribution |
 | `binaries/unpacked/` | In the complete inspection download: all 26 analysis-ready PE files, retaining the original relative paths |
 | `binaries/hybrid/` | In the complete inspection download: derived architecture views; these mapped images are analysis inputs, not replacement DLLs |
 | `resources/` | 3,714 PE resource payloads, their locations/hashes, string tables and raw strings |
@@ -71,11 +75,11 @@ Eight CHPE DLLs contain both x86 and ARM64 code. The ARM64X D3D9 DLL has ARM64, 
 
 [The final verification report](evidence/delivery-verification.json) passed for all **26 binaries / 36 views**. It checked:
 
-- All 46 input file hashes and their complete retained copies.
+- All 51 input file hashes and their complete retained copies.
 - Every function index and its individual/combined C output.
 - **4,278,178 exported instruction records** against the actual analysis-input bytes.
 - **1,344,586 hybrid decompiler instruction origins** against the selected processor ranges.
-- Saved projects, resource contents and all 23 Wine-fix instruction sites.
+- Saved projects, resource contents and all Wine-fix sites: 23 patched instructions and 9 patched data locations.
 - The [independent hybrid audit](inventory/hybrid_export_audit.json), including metadata seeds, cross-architecture bridges and applicable fixups.
 
 These checks validate the static inspection artifacts. They do not establish complete source recovery, correct inferred types, every indirect target, or runtime rendering behavior. The decompilation steps did not run any target DLL or executable; the separate Wine tests of the fix are described in the Wine-fix report.
@@ -86,7 +90,7 @@ See [Reproducing this edition](notes/REPRODUCING.md) for the exact toolchain and
 
 The Git repository contains the browsable code, notes, resources, scripts, inventories and evidence. Binary inputs and saved Ghidra databases are distributed as release assets. Download and extract the complete inspection package to use the saved projects or run the full delivery verifier without first recreating those inputs. `scripts/package_original_inputs.py` reproduces and verifies the fixed-distribution ZIP.
 
-The companion file `dgVoodoo2_87_8_inspection.tar.gz` contains this edition. Its `.sha256` and `.verify.json` sidecars identify the archive and record a full member-by-member content-hash check. Inside the archive, `DELIVERY_SHA256SUMS` covers the delivered files. Check those sums before rerunning scripts that regenerate reports.
+The companion file `dgVoodoo2_87_8_r2_inspection.tar.gz` contains this edition. Its `.sha256` and `.verify.json` sidecars identify the archive and record a full member-by-member content-hash check. Inside the archive, `DELIVERY_SHA256SUMS` covers the delivered files. Check those sums before rerunning scripts that regenerate reports.
 
 ## Credits
 

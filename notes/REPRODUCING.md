@@ -2,7 +2,7 @@
 
 The saved `.c` and `.tsv` files can be read with any text editor. The saved Ghidra projects under `analysis-projects/` allow interactive analysis. A matching Ghidra installation is needed to open or regenerate them; it is not needed to read the exported text.
 
-For the complete working tree, download [the inspection release archive](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8/dgVoodoo2_87_8_inspection.tar.gz). Git contains the exported code, notes, resources and evidence; binary inputs and saved analysis projects are included in the release archive. The separate [fixed-distribution ZIP](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8/dgVoodoo2_87_8_FIXED.zip) contains the exact fixed distribution that was analysed. To recreate that distribution from the official dgVoodoo2 2.87.8 ZIP, run `provenance/Wine-fix/patch_dgvoodoo.py` as described in [the Wine-fix report](../provenance/Wine-fix/README.md).
+For the complete working tree, download [the inspection release archive](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8-r2/dgVoodoo2_87_8_r2_inspection.tar.gz). Git contains the exported code, notes, resources and evidence; binary inputs and saved analysis projects are included in the release archive. The separate [fixed-distribution ZIP](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8/dgVoodoo2_87_8_FIXED.zip) contains the exact fixed distribution that was analysed. To recreate that distribution from the official dgVoodoo2 2.87.8 ZIP, run `provenance/Wine-fix/patch_dgvoodoo.py` as described in [the Wine-fix report](../provenance/Wine-fix/README.md).
 
 ## Toolchain
 
@@ -43,6 +43,17 @@ Check each script's `--help` if changing paths. The Python scripts other than `d
 
 The source layout is retained in ordinary output paths. Hybrid output IDs flatten that path and add an architecture suffix; their job records map them back to the exact input. The generic AArch64 ILP32 analysis used for CHPE preserves 32-bit pointer width, but does not recover a complete Windows hybrid ABI type model. `logs/first-pass/` keeps the driver log and job records of the first pass, in which two functions failed; the current `decompiled/` exports, `logs/decompile/` and the final verification reports identify the delivered result of the final pass.
 
+## Revision 2
+
+Revision 2 of the fixed 2.87.8 distribution (`dgVoodoo2_87_8_FIXED_r2`) differs from the first one in 30 data bytes in 8 DLLs. The workspace was updated in place instead of being rebuilt from nothing:
+
+- `binaries/` was regenerated from the new input with `prepare_binaries.py` and `hybrid_metadata.py`; the resources and control-panel steps were run again.
+- The driver skips a view whose input, scripts and auxiliary files are unchanged, so the same command sequence re-imported and re-analysed only the 13 views of the 8 changed DLLs (x86 D3D8, D3D9, DDraw; x64 D3D9; both views of the three CHPE DLLs; the three views of the ARM64X D3D9). The other 23 views and their saved projects are those of the first 2.87.8 run.
+- The recorded repair for the CHPE D3D8 function `0x100cfd80` is tied to the hash of its input, which changed. Its record was removed, the function failed again in the same way in the first pass of this revision (`logs/first-pass-r2/`), and `plan_decompiler_repairs.py` derived the same eight table entries again.
+- `logs/first-pass/` still holds the first pass of the original 2.87.8 run. `logs/decompile-driver.log` contains all runs in order.
+
+No function was added or lost and no instruction changed; the changed bytes lie in `.rdata`.
+
 ## Function discovery and correction
 
 Ghidra performs its default PE analysis for the ordinary images. Hybrid import explicitly maps the full image at its preferred base, seeds functions from metadata/exports and restricts executable ranges to the selected architecture. `RecoverFunctions.java` adds functions only at supported direct-call/export targets; remaining instruction fragments are retained in assembly and coverage reports.
@@ -61,7 +72,7 @@ Function export first allows 45 seconds, then retries a failed decompilation wit
 
 ## Verification and sharing
 
-`verify_delivery.py` checks the full source-file set and hashes, prepared and projected inputs, function/file counts, every exported instruction's bytes, architecture placement, saved projects, resource hashes and the 23 Wine-fix sites. It records exact results in `evidence/delivery-verification.json`. The independent hybrid audit also checks all metadata seeds and full function-body ranges against the appropriate architecture view.
+`verify_delivery.py` checks the full source-file set and hashes, prepared and projected inputs, function/file counts, every exported instruction's bytes, architecture placement, saved projects, resource hashes and the Wine-fix sites (23 patched instructions and 9 patched data locations). It records exact results in `evidence/delivery-verification.json`. The independent hybrid audit also checks all metadata seeds and full function-body ranges against the appropriate architecture view.
 
 For an unpacked shared bundle whose original external input directory is unavailable, the verification script falls back to the complete retained input copy. To request that check explicitly:
 
@@ -70,6 +81,6 @@ sha256sum --check DELIVERY_SHA256SUMS
 python3 scripts/verify_delivery.py --source binaries/original
 ```
 
-The retained input copy contains all 46 files of the fixed distribution, including non-executable documentation. A fresh verification writes a new report, so its timestamp/path-dependent bytes can differ from the original checksum manifest; check the delivery checksums before rerunning generators. Machine-local absolute paths in historical logs are evidence of this run. Relative document links and exported code remain usable after moving the directory.
+The retained input copy contains all 51 files of the fixed distribution, including non-executable documentation. A fresh verification writes a new report, so its timestamp/path-dependent bytes can differ from the original checksum manifest; check the delivery checksums before rerunning generators. Machine-local absolute paths in historical logs are evidence of this run. Relative document links and exported code remain usable after moving the directory.
 
 These are static consistency and coverage checks. They do not prove that the decompiler recovered every possible function, correct type, indirect target or source-level construct, and they are not rendering tests.

@@ -3,9 +3,9 @@
   "source_path": "MS/x86/DDraw.dll",
   "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/DDraw.dll",
   "kind": "pe",
-  "input_sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
+  "input_sha256": "f25739397a5ae9cd0d9dd4ff5186b18b6907120a56d0bf642ef387ed977ecaeb",
   "state": "complete",
-  "started_utc": "2026-12-22T15:05:02Z",
+  "started_utc": "2026-12-22T17:09:59Z",
   "command": [
     "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/tools/ghidra_12.1.4_PUBLIC/support/analyzeHeadless",
     "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_DDraw.dll",
@@ -40,8 +40,8 @@
   },
   "reused_analyzed_project": false,
   "exit_code": 0,
-  "finished_utc": "2026-12-22T15:05:50Z",
-  "elapsed_seconds": 48.09,
+  "finished_utc": "2026-12-22T17:10:41Z",
+  "elapsed_seconds": 42.06,
   "summary": {
     "program": "DDraw.dll",
     "language": "x86:LE:32:default",

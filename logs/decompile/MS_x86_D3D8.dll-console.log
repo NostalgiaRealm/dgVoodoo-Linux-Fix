@@ -5,12 +5,12 @@ INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo_Linux_Fix/dg
 INFO  Using log file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/logs/decompile/MS_x86_D3D8.dll-ghidra.log (LoggingInitialization)  
 INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
 INFO  Searching for classes... (ClassSearcher)  
-INFO  Class search complete (811 ms) (ClassSearcher)  
+INFO  Class search complete (795 ms) (ClassSearcher)  
 INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
 INFO  Initializing Random Number Generator... (SecureRandomFactory)  
 INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
 INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
-INFO  Headless startup complete (1666 ms) (AnalyzeHeadless)  
+INFO  Headless startup complete (1851 ms) (AnalyzeHeadless)  
 INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
 WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
@@ -41,8 +41,8 @@ INFO  HEADLESS Script Paths:
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
     /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
 INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
-INFO  Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D8.dll/analysis (HeadlessAnalyzer)  
-INFO  Creating project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D8.dll/analysis (DefaultProject)  
+INFO  Opening existing project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D8.dll/analysis (HeadlessAnalyzer)  
+INFO  Opening project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D8.dll/analysis (HeadlessProject)  
 INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
 INFO       project: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D8.dll/analysis (HeadlessAnalyzer)  
 INFO  IMPORTING: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D8.dll (HeadlessAnalyzer)  
@@ -50,7 +50,7 @@ INFO  Using Loader: Portable Executable (PE) (ProgramLoader)
 INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
 INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
 INFO  Additional info:
-Loading file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D8.dll?MD5=0abc4eb583958f2791972fbf0ecc0f11...
+Loading file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D8.dll?MD5=cdf79fb76484c13fcd95928288ece7f0...
 ------------------------------------------------
 
 Searching 7 paths for library GDI32.DLL...
@@ -88,6 +88,9 @@ Linking the External Programs of 'D3D8.dll' to imported libraries...
 
  (ProgramLoader)  
 INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  /D3D8.dll: file deleted (rick) (LocalFileSystem)  
+INFO  Deleted local file D3D8.dll (GhidraFileData)  
+WARN  REPORT: Removed conflicting program file from project: /D3D8.dll (HeadlessAnalyzer)  
 INFO  ANALYZING all memory and code: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D8.dll (HeadlessAnalyzer)  
 WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
 WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
@@ -95,43 +98,43 @@ INFO  Skipping PDB processing: missing PDB information in program metadata (PdbU
 INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
 INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
 INFO  -----------------------------------------------------
-    ASCII Strings                              0.558 secs
-    Apply Data Archives                        0.400 secs
-    Call Convention ID                         0.011 secs
-    Call-Fixup Installer                       0.036 secs
-    Create Address Tables                      0.095 secs
-    Create Address Tables - One Time           0.192 secs
-    Create Function                            0.652 secs
-    Data Reference                             0.132 secs
-    Decompiler Parameter ID                    7.164 secs
-    Decompiler Switch Analysis                 6.031 secs
-    Demangler Microsoft                        0.033 secs
-    Disassemble                                2.227 secs
-    Disassemble Entry Points                   0.677 secs
-    Embedded Media                             0.022 secs
+    ASCII Strings                              0.492 secs
+    Apply Data Archives                        0.447 secs
+    Call Convention ID                         0.012 secs
+    Call-Fixup Installer                       0.028 secs
+    Create Address Tables                      0.093 secs
+    Create Address Tables - One Time           0.092 secs
+    Create Function                            0.619 secs
+    Data Reference                             0.159 secs
+    Decompiler Parameter ID                    8.421 secs
+    Decompiler Switch Analysis                 6.609 secs
+    Demangler Microsoft                        0.039 secs
+    Disassemble                                2.219 secs
+    Disassemble Entry Points                   0.623 secs
+    Embedded Media                             0.044 secs
     External Entry References                  0.000 secs
-    Function ID                                1.077 secs
-    Function Start Pre Search                  0.019 secs
-    Function Start Search                      0.106 secs
-    Function Start Search After Code           0.033 secs
-    Function Start Search After Data           0.041 secs
-    Non-Returning Functions - Discovered       0.241 secs
+    Function ID                                1.215 secs
+    Function Start Pre Search                  0.017 secs
+    Function Start Search                      0.088 secs
+    Function Start Search After Code           0.042 secs
+    Function Start Search After Data           0.054 secs
+    Non-Returning Functions - Discovered       0.244 secs
     Non-Returning Functions - Known            0.002 secs
-    PDB Universal                              0.002 secs
-    Reference                                  0.244 secs
-    Scalar Operand References                  1.300 secs
-    Shared Return Calls                        0.193 secs
-    Stack                                      4.829 secs
-    Subroutine References                      0.116 secs
-    Subroutine References - One Time           0.012 secs
-    Windows x86 PE Exception Handling          0.006 secs
-    Windows x86 PE RTTI Analyzer               0.009 secs
-    Windows x86 Thread Environment Block (TEB) Analyzer     0.017 secs
-    WindowsResourceReference                   0.449 secs
-    X86 Function Callee Purge                  0.385 secs
-    x86 Constant Reference Analyzer            3.316 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.187 secs
+    Scalar Operand References                  1.123 secs
+    Shared Return Calls                        0.186 secs
+    Stack                                      5.214 secs
+    Subroutine References                      0.118 secs
+    Subroutine References - One Time           0.009 secs
+    Windows x86 PE Exception Handling          0.005 secs
+    Windows x86 PE RTTI Analyzer               0.008 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.014 secs
+    WindowsResourceReference                   0.552 secs
+    X86 Function Callee Purge                  0.360 secs
+    x86 Constant Reference Analyzer            3.676 secs
 -----------------------------------------------------
-     Total Time   30 secs
+     Total Time   33 secs
 -----------------------------------------------------
  (AutoAnalysisManager)  
 INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D8.dll (HeadlessAnalyzer)  

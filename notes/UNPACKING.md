@@ -1,8 +1,8 @@
 # Packing and decompression record
 
-This analysis starts from the supplied **dgVoodoo2_87_8_FIXED** tree, which already contains the Wine-related changes described by its `Wine-fix` files. It is not an analysis of an untouched upstream download. No file in the supplied tree was modified.
+This analysis starts from the supplied **dgVoodoo2_87_8_FIXED_r2** tree (revision 2 of the fixed 2.87.8 distribution), which already contains the Wine-related changes described by its `Wine-fix` files. It is not an analysis of an untouched upstream download. No file in the supplied tree was modified.
 
-The recursive scan examined **46 files by magic and PE structure**, not just by filename extension. It found **24 DLLs and 2 executables**. Exactly **one** remained UPX-packed: `MS/x86/D3DImm.dll`. All other PE inputs returned `NotPackedException` from UPX and were copied byte-for-byte to the analysis-input tree. Both control-panel executables were already unpacked.
+The recursive scan examined **51 files by magic and PE structure**, not just by filename extension. It found **24 DLLs and 2 executables**. Exactly **one** remained UPX-packed: `MS/x86/D3DImm.dll`. All other PE inputs returned `NotPackedException` from UPX and were copied byte-for-byte to the analysis-input tree. Both control-panel executables were already unpacked.
 
 ## What was changed
 
@@ -57,7 +57,7 @@ From the root of this analysis directory:
 
 ```sh
 python3 scripts/prepare_binaries.py \
-  --source /path/to/dgVoodoo2_87_8_FIXED \
+  --source /path/to/dgVoodoo2_87_8_FIXED_r2 \
   --output "$PWD" \
   --upx /usr/bin/upx
 sha256sum --check inventory/analysis-sha256.txt

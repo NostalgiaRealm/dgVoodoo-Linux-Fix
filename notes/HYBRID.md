@@ -140,7 +140,7 @@ alongside the C instead of assigning meaning to an inferred temporary name.
 
 ```sh
 python scripts/hybrid_metadata.py \
-  --source /path/to/dgVoodoo2_87_8_FIXED \
+  --source /path/to/dgVoodoo2_87_8_FIXED_r2 \
   --output "$PWD"
 ```
 

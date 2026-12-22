@@ -37,6 +37,9 @@ for rec in manifest['files']:
     for p in rec['patches']:
         off = int(p['file_offset'], 16); assert original[off:off+len(p['after'])//2] == bytes.fromhex(p['after'])
         original[off:off+len(p['before'])//2] = bytes.fromhex(p['before'])
+    for p in rec.get('concealed_routine_patches', []):      # the second fix (v2.87.8) changes data bytes, not the predicate
+        off = int(p['file_offset'], 16); assert original[off:off+8] == bytes.fromhex(p['after'])
+        original[off:off+8] = bytes.fromhex(p['before'])
     want = rec.get('unpacked_sha256', rec['source_sha256'])
     assert hashlib.sha256(original).hexdigest() == want, ('revert hash', rec['path'])
     pe = pefile.PE(data=bytes(original), fast_load=True); base = pe.OPTIONAL_HEADER.ImageBase

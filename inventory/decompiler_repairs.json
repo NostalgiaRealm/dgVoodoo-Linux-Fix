@@ -12,13 +12,13 @@
       {
         "function": "100cfd80",
         "original_error": " Rejected C: 2 decompiler instruction origins outside selected architecture; see pcode_origins.tsv.",
-        "input_sha256": "89b225b9da9e72fe83fe934530f2d45464a11db1dd5e7cecf805fb35c38ba9b6",
+        "input_sha256": "a0cb6854bdcc6d25181b887cecefbf2ee7a84428853f72410b1edad47307a229",
         "kind": "word_switch",
         "switch": {
           "source_relative_path": "MS/arm64_chpe_x86/D3D8.dll",
-          "source_sha256": "34f9d2974df6ef1a40804365a8fc5da507495fd2aa7065cd5ffcfc2effb4db48",
+          "source_sha256": "b9a0a53a09f10055cba871ae46416b8580bb520ce46a45af5e1d925071083ad0",
           "view": "MS__arm64_chpe_x86__D3D8.dll.arm64",
-          "mapped_input_sha256": "89b225b9da9e72fe83fe934530f2d45464a11db1dd5e7cecf805fb35c38ba9b6",
+          "mapped_input_sha256": "a0cb6854bdcc6d25181b887cecefbf2ee7a84428853f72410b1edad47307a229",
           "function_va": "0x100cfd80",
           "indirect_branch_va": "0x100d0764",
           "table_va": "0x100d1388",

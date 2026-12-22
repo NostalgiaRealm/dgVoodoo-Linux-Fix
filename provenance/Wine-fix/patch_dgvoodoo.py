@@ -17,8 +17,20 @@ What it does
   * Finds every copy of the concealed "wine_get" export-name predicate by its
     two comparison constants and its exact instruction shape, and changes one
     instruction so that a match reports "false".
-  * Files without the predicate (D3DImm, control panels, documents) are copied
-    byte for byte; a packed file without the predicate stays packed.
+  * v2.87.8 adds a second, concealed check to its DirectX DLLs: a small
+    machine-code routine is stored as two byte blocks that only give code
+    when XOR-ed together (the DLL combines them at start-up with SetDIBits and
+    BitBlt into an executable file mapping). The routine walks the loaded
+    module list, finds NTDLL.DLL and searches its export names for
+    "WINE_GET"; if it finds one, a function pointer keeps pointing at a
+    do-nothing stub, a counter stays below 3 and every texture-conversion
+    pixel shader is generated without its float-to-integer instruction, so
+    all textures come out black. The tool finds each copy by XOR-ing the file
+    with itself, and replaces the eight bytes "WINE_GET" in the first block
+    by eight bytes that cannot occur in an upper-cased export name and that
+    leave dgVoodoo's own checksum over the routine unchanged.
+  * Files without either check (D3DImm, control panels, documents) are copied
+    byte for byte; a packed file without them stays packed.
 
 Usage
   python3 patch_dgvoodoo.py SOURCE_DIR NEW_DEST_DIR --upx /usr/bin/upx
@@ -354,6 +366,77 @@ def locate(data, name):
         p['rva'] = off2rva(data, p['offset']); p['signature_rva'] = off2rva(data, p['signature_offset'])
     return patches
 
+# ------------------------------------------------- concealed routine (v2.87.8)
+HIDDEN_DISTANCE = 0x140                      # the two XOR halves are 0x140 bytes each, back to back
+HIDDEN_MARK = 'NTDLL.DLL'.encode('utf-16le') + b'WINE_GET'
+# Two builds of the routine exist. "string" is the offset of the module name inside
+# the routine, "dwords" the number of 32-bit words dgVoodoo sums, "checksum" the sum
+# it expects (x86: FUN_10076f84 in MS/x86/D3D8.dll compares with 0xc047658c over 0x3f
+# words; x64: 0x1800a8cb3 in MS/x64/D3D9.dll compares with 0xa6c7d718 over 0x48 words).
+HIDDEN_VARIANTS = {
+    'x86': dict(prologue=bytes.fromhex('53565755e8000000005d'), string=0x27, dwords=0x3f, checksum=0xc047658c),
+    'x64': dict(prologue=bytes.fromhex('56575152e800000000415a'), string=0x30, dwords=0x48, checksum=0xa6c7d718),
+}
+
+def hidden_weight(i):
+    return (-0x7fbfdff0 - 0x5bd643d2*i) & 0xffffffff
+
+def hidden_checksum(code, dwords):
+    return sum(struct.unpack_from('<I', code, 4*i)[0]*hidden_weight(i) for i in range(dwords)) & 0xffffffff
+
+def hidden_replacement(code, variant):
+    """Eight bytes for "WINE_GET" that can never match and keep the checksum.
+
+    The routine upper-cases every export-name character before comparing, so a
+    lower-case first byte ('w') rules out a match at any position. That changes
+    one 32-bit word of the checksummed range; the change is cancelled in the
+    one aligned word that lies completely inside the eight bytes."""
+    v = HIDDEN_VARIANTS[variant]; pos = v['string'] + 18
+    new = bytearray(code); new[pos] = ord('w')
+    fix = (pos + 3) & ~3                                   # aligned word fully inside the string
+    assert pos <= fix and fix + 4 <= pos + 8 and pos//4 != fix//4 and (fix+4)//4 <= v['dwords']
+    delta = (struct.unpack_from('<I', new, pos & ~3)[0] - struct.unpack_from('<I', code, pos & ~3)[0]) & 0xffffffff
+    need = (-delta*hidden_weight((pos & ~3)//4)) & 0xffffffff      # required change of weighted sum
+    k = hidden_weight(fix//4); t = (k & -k).bit_length() - 1        # k = odd * 2**t
+    if need % (1 << t):
+        raise ValueError('Checksum of the concealed routine cannot be balanced')
+    mod = 1 << (32 - t)
+    d = ((need >> t) * pow(k >> t, -1, mod)) % mod
+    struct.pack_into('<I', new, fix, (struct.unpack_from('<I', code, fix)[0] + d) & 0xffffffff)
+    if hidden_checksum(new, v['dwords']) != v['checksum'] or not 0x61 <= new[pos] <= 0x7a:
+        raise ValueError('Replacement for the concealed routine failed its own check')
+    if [i for i in range(len(code)) if code[i] != new[i] and not pos <= i < pos+8]:
+        raise ValueError('Replacement touches bytes outside the search string')
+    return bytes(new[pos:pos+8])
+
+def locate_hidden(data, name):
+    """Find every XOR-split copy of the concealed routine in an unpacked PE image."""
+    n = len(data) - HIDDEN_DISTANCE
+    if n <= 0:
+        return []
+    mixed = (int.from_bytes(data[:n], 'little') ^ int.from_bytes(data[HIDDEN_DISTANCE:], 'little')).to_bytes(n, 'little')
+    out = []
+    for hit in find_all(mixed, HIDDEN_MARK):
+        for variant, v in HIDDEN_VARIANTS.items():
+            start = hit - v['string']
+            code = mixed[start:start+HIDDEN_DISTANCE]
+            if code.startswith(v['prologue']):
+                break
+        else:
+            raise ValueError(f'Concealed routine of an unknown build: {name} @ {hit:#x}')
+        if hidden_checksum(code, v['dwords']) != v['checksum']:
+            raise ValueError(f'Concealed routine with an unexpected checksum: {name} @ {start:#x}')
+        if is_code(data, start) or is_code(data, start+HIDDEN_DISTANCE):
+            raise ValueError(f'Concealed routine inside a code section: {name} @ {start:#x}')
+        pos = v['string'] + 18; new = hidden_replacement(code, variant); off = start + pos
+        after = bytes(data[off+i] ^ code[pos+i] ^ new[i] for i in range(8))
+        out.append(dict(form=f'{variant} concealed routine: search string replaced', offset=off, rva=off2rva(data, off),
+                        before=bytes(data[off:off+8]).hex(), after=after.hex(),
+                        routine_offset=start, routine_rva=off2rva(data, start),
+                        decoded_before=code[pos:pos+8].hex(), decoded_after=new.hex(),
+                        checksum=f"{v['checksum']:08x}", checksum_dwords=v['dwords']))
+    return out
+
 def identify(files):
     hashes = {n: sha(p.read_bytes()) for n, p in files.items()}
     for version, table in KNOWN.items():
@@ -382,7 +465,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix='.dgvoodoo-fix-', dir=dst.parent) as tmp:
         stage = Path(tmp)/'fixed'
         shutil.copytree(src, stage)
-        records = []; total = 0
+        records = []; total = 0; total_hidden = 0
         for name in files:
             if not name.lower().endswith(('.dll', '.exe')):
                 continue
@@ -399,8 +482,9 @@ def main():
             else:
                 data = bytearray(original); rec.update(packed=False)
             patches = locate(bytes(data), name)
-            if not patches:
-                rec.update(status='unchanged: no Wine-export predicate', fixed_sha256=sha(original), patches=[])
+            hidden = locate_hidden(bytes(data), name)
+            if not patches and not hidden:
+                rec.update(status='unchanged: no Wine check', fixed_sha256=sha(original), patches=[], concealed_routine_patches=[])
                 records.append(rec); continue
             changes = []
             for patch in patches:
@@ -411,23 +495,38 @@ def main():
                 changes.append(dict(form=patch['form'], rva=hex(patch['rva']), file_offset=hex(pos),
                                     before=patch['before'], after=patch['after'],
                                     signature_rva=hex(patch['signature_rva'])))
-            p.write_bytes(data); total += len(changes)
-            rec.update(status='patched', fixed_sha256=sha(data), patches=changes)
+            hidden_changes = []
+            for patch in hidden:
+                before = bytes.fromhex(patch['before']); after = bytes.fromhex(patch['after']); pos = patch['offset']
+                if data[pos:pos+8] != before:
+                    raise ValueError(f'Wrong concealed-routine bytes: {name}')
+                data[pos:pos+8] = after
+                hidden_changes.append(dict(form=patch['form'], rva=hex(patch['rva']), file_offset=hex(pos),
+                                           before=patch['before'], after=patch['after'],
+                                           routine_rva=hex(patch['routine_rva']), routine_file_offset=hex(patch['routine_offset']),
+                                           decoded_before=patch['decoded_before'], decoded_after=patch['decoded_after'],
+                                           checksum=patch['checksum'], checksum_dwords=patch['checksum_dwords']))
+            if locate_hidden(bytes(data), name):
+                raise ValueError(f'Concealed routine still present after patching: {name}')
+            p.write_bytes(data); total += len(changes); total_hidden += len(hidden_changes)
+            rec.update(status='patched', fixed_sha256=sha(data), patches=changes, concealed_routine_patches=hidden_changes)
             records.append(rec)
-            print(f'Patched {name}: {len(changes)} predicate(s)')
+            print(f'Patched {name}: {len(changes)} predicate(s), {len(hidden_changes)} concealed routine(s)')
         for name, p in files.items():     # protect against concurrent changes
             if sha(p.read_bytes()) != hashes[name]: raise SystemExit(f'Source changed during build: {name}')
         info = stage/'Wine-fix'; info.mkdir()
         upx_version = subprocess.run([str(upx), '--version'], stdout=subprocess.PIPE, text=True).stdout.splitlines()[0]
         (info/'patch-manifest.json').write_text(json.dumps(dict(
             dgvoodoo_version=version or 'unknown (not in verified table)', upx=upx_version,
-            patched_files=sum(r['status'] == 'patched' for r in records), predicates=total, files=records), indent=2)+'\n')
+            patched_files=sum(r['status'] == 'patched' for r in records), predicates=total,
+            concealed_routines=total_hidden, files=records), indent=2)+'\n')
         (info/'source-sha256.json').write_text(json.dumps(hashes, indent=2)+'\n')
         shutil.copy2(Path(__file__).resolve(), info/Path(__file__).name)
         if dst.exists(): raise SystemExit(f'Destination appeared during build: {dst}')
         os.rename(stage, dst)
     print(f'Created {dst}: dgVoodoo2 {version or "unknown version"}, {len(files)} original files, '
-          f'{sum(r["status"] == "patched" for r in records)} patched files, {total} predicates')
+          f'{sum(r["status"] == "patched" for r in records)} patched files, {total} predicates, '
+          f'{total_hidden} concealed routines')
 
 if __name__ == '__main__':
     main()

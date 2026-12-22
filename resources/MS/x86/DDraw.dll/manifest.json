@@ -1,6 +1,6 @@
 {
   "binary": "MS/x86/DDraw.dll",
-  "sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
+  "sha256": "f25739397a5ae9cd0d9dd4ff5186b18b6907120a56d0bf642ef387ed977ecaeb",
   "resources": [
     {
       "type": "RT_CUSTOM",

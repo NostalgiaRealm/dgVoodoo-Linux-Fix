@@ -204,7 +204,7 @@ def main():
             path = ROOT / name
             if not path.is_file() or digest(path) != expected_hash:
                 errors.append({'stale_hybrid_audit': result['id'], 'path': name})
-    patch_count = 0
+    patch_count = 0; concealed_count = 0
     for row in load(ROOT / 'provenance/Wine-fix/patch-manifest.json')['files']:
         pe = pefile.PE(str(local(by_source[row['path']]['analysis_path'])))
         for patch in row.get('patches', []):
@@ -212,6 +212,11 @@ def main():
             if pe.get_data(int(patch['rva'], 16), len(expected)) != expected:
                 errors.append({'changed_supplied_wine_patch': row['path'], 'rva': patch['rva']})
             patch_count += 1
+        for patch in row.get('concealed_routine_patches', []):   # second check (2.87.8): data bytes
+            expected = bytes.fromhex(patch['after'])
+            if pe.get_data(int(patch['rva'], 16), len(expected)) != expected:
+                errors.append({'changed_supplied_wine_patch': row['path'], 'rva': patch['rva']})
+            concealed_count += 1
     resource_count = 0
     resource_index = load(ROOT / 'resources/index.json')
     resource_names = [row['binary'] for row in resource_index]
@@ -238,7 +243,7 @@ def main():
               'assembly_fallback': sum(x['fallback'] for x in results),
               'instructions_byte_verified': sum(x['instructions_verified'] for x in results),
               'hybrid_decompiler_origins_verified': sum(x['hybrid_decompiler_origins_verified'] for x in results),
-              'supplied_patch_sites_verified': patch_count, 'resources_verified': resource_count,
+              'supplied_patch_sites_verified': patch_count, 'supplied_concealed_routine_sites_verified': concealed_count, 'resources_verified': resource_count,
               'views': results, 'errors': errors,
               'limits': ['Static output integrity and analysis coverage checks; no target execution.',
                          'Function discovery and inferred C semantics are not proved complete or correct.',

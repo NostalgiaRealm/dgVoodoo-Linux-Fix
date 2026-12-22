@@ -41,8 +41,8 @@ address	name	type	source	external
 10024770	DAT_10024770	Label	DEFAULT	false
 10024940	DAT_10024940	Label	DEFAULT	false
 10024a10	DAT_10024a10	Label	DEFAULT	false
-10025250	D3DPERF_QueryRepeatFrame_native	Label	IMPORTED	false
 10025250	D3DPERF_GetStatus_native	Label	IMPORTED	false
+10025250	D3DPERF_QueryRepeatFrame_native	Label	IMPORTED	false
 10025260	DAT_10025260	Label	DEFAULT	false
 10025270	DAT_10025270	Label	DEFAULT	false
 10025280	DAT_10025280	Label	DEFAULT	false
@@ -195,8 +195,8 @@ address	name	type	source	external
 100701c0	DAT_100701c0	Label	DEFAULT	false
 100703b0	DAT_100703b0	Label	DEFAULT	false
 10070540	DAT_10070540	Label	DEFAULT	false
-100709b0	D3DPERF_SetRegion_native	Label	IMPORTED	false
 100709b0	D3DPERF_SetMarker_native	Label	IMPORTED	false
+100709b0	D3DPERF_SetRegion_native	Label	IMPORTED	false
 100709c0	DAT_100709c0	Label	DEFAULT	false
 10070a90	DAT_10070a90	Label	DEFAULT	false
 10070e10	DAT_10070e10	Label	DEFAULT	false

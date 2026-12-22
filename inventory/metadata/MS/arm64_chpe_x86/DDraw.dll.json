@@ -1,7 +1,7 @@
 {
   "path": "MS/arm64_chpe_x86/DDraw.dll",
-  "source_sha256": "eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04",
-  "prepared_sha256": "eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04",
+  "source_sha256": "d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7",
+  "prepared_sha256": "d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7",
   "format": "PE32",
   "architecture": "CHPE x86/ARM64 hybrid",
   "machine": 332,
@@ -14,7 +14,7 @@
   "size_of_image": 1347584,
   "pe_timestamp": 1797613233,
   "checksum_header": 0,
-  "checksum_calculated": 1329520,
+  "checksum_calculated": 1342978,
   "subsystem": 2,
   "characteristics": 8482,
   "dll_characteristics": 16736,
@@ -106,8 +106,8 @@
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 5.186926,
-      "raw_sha256": "b47e1fa553bd394a7eb6303bb571ccdd34dd927a3d6e1ad8da3fed583d90bab3"
+      "entropy": 5.187252,
+      "raw_sha256": "feb9ba13b5706a5a2f2a50fa948945aea1f3e85a2fabdc46d63d34bea57fbf05"
     },
     {
       "name": ".data",

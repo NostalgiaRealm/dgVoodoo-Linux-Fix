@@ -106,14 +106,14 @@
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D8.dll",
-    "sha256": "34f9d2974df6ef1a40804365a8fc5da507495fd2aa7065cd5ffcfc2effb4db48",
+    "sha256": "b9a0a53a09f10055cba871ae46416b8580bb520ce46a45af5e1d925071083ad0",
     "resource_count": 174,
     "string_count": 0,
     "manifest": "MS/arm64_chpe_x86/D3D8.dll/manifest.json"
   },
   {
     "binary": "MS/arm64_chpe_x86/D3D9.dll",
-    "sha256": "940fd61a5ca37fbb56c5ae3ee64be8e2f6f0c849dedf082b6bd2ec1ef0e73b68",
+    "sha256": "11f87afa67583697ee5bb55ffc775c77b80bf25be025b772ad6b8d2b11adf7e6",
     "resource_count": 174,
     "string_count": 0,
     "manifest": "MS/arm64_chpe_x86/D3D9.dll/manifest.json"
@@ -127,35 +127,35 @@
   },
   {
     "binary": "MS/arm64_chpe_x86/DDraw.dll",
-    "sha256": "eeacd3ad5c7e34e6467a79f7edeee7d28c8bf43b591ef754a18dc74364a49c04",
+    "sha256": "d33e7c8a9258ef830a56ba90d95da3e4888170f9596f7d20a72879ff444d23d7",
     "resource_count": 144,
     "string_count": 0,
     "manifest": "MS/arm64_chpe_x86/DDraw.dll/manifest.json"
   },
   {
     "binary": "MS/arm64x/D3D9.dll",
-    "sha256": "3036c4e9a6008539052386920a09030f25b7fff879588046f3f20decc18e096e",
+    "sha256": "9f036f65f93d5cc32afd9b4cea647f9bc3bb24449b4c6df6fefd15ab9cd61815",
     "resource_count": 174,
     "string_count": 0,
     "manifest": "MS/arm64x/D3D9.dll/manifest.json"
   },
   {
     "binary": "MS/x64/D3D9.dll",
-    "sha256": "eef688e909f1d2457ec7207ed005a7868f24153f0e7accf1a491011036467e8e",
+    "sha256": "7f0af9cb93bcfb87269a0fe2a55f45f806fec84dfed00d936da37e6a07d8e82b",
     "resource_count": 174,
     "string_count": 0,
     "manifest": "MS/x64/D3D9.dll/manifest.json"
   },
   {
     "binary": "MS/x86/D3D8.dll",
-    "sha256": "831cb34d5a1d2ea651c86f0070eb72b855cb880e7aa15fccfc480fa7dfeab96e",
+    "sha256": "51a3cdb828ca0ed880d6a40680cf25287fcaadf5c5e94cb16a4a18f4a8518f74",
     "resource_count": 174,
     "string_count": 0,
     "manifest": "MS/x86/D3D8.dll/manifest.json"
   },
   {
     "binary": "MS/x86/D3D9.dll",
-    "sha256": "6e24800b7834e05e729e781a551147fd9d1aca66155f786dc6c9f540d4403e35",
+    "sha256": "24f66aea2f92f6522a341a2a4730f1bcac0dfd37c5ca776d61e75aae2603a1eb",
     "resource_count": 174,
     "string_count": 0,
     "manifest": "MS/x86/D3D9.dll/manifest.json"
@@ -169,7 +169,7 @@
   },
   {
     "binary": "MS/x86/DDraw.dll",
-    "sha256": "b3cb4635d76f74e140c54204aa9c25297db3e9ef777376ca90f85613d222538f",
+    "sha256": "f25739397a5ae9cd0d9dd4ff5186b18b6907120a56d0bf642ef387ed977ecaeb",
     "resource_count": 144,
     "string_count": 0,
     "manifest": "MS/x86/DDraw.dll/manifest.json"

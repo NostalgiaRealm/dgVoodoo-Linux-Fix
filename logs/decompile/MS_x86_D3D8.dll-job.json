@@ -3,9 +3,9 @@
   "source_path": "MS/x86/D3D8.dll",
   "input_path": "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/binaries/unpacked/MS/x86/D3D8.dll",
   "kind": "pe",
-  "input_sha256": "831cb34d5a1d2ea651c86f0070eb72b855cb880e7aa15fccfc480fa7dfeab96e",
+  "input_sha256": "51a3cdb828ca0ed880d6a40680cf25287fcaadf5c5e94cb16a4a18f4a8518f74",
   "state": "complete",
-  "started_utc": "2026-12-22T15:06:28Z",
+  "started_utc": "2026-12-22T17:09:59Z",
   "command": [
     "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/tools/ghidra_12.1.4_PUBLIC/support/analyzeHeadless",
     "/home/rick/Documents/dgVoodoo_Linux_Fix/dgVoodoo2_87_8_Decompiled/analysis-projects/MS_x86_D3D8.dll",
@@ -40,8 +40,8 @@
   },
   "reused_analyzed_project": false,
   "exit_code": 0,
-  "finished_utc": "2026-12-22T15:07:33Z",
-  "elapsed_seconds": 65.13,
+  "finished_utc": "2026-12-22T17:11:03Z",
+  "elapsed_seconds": 64.01,
   "summary": {
     "program": "D3D8.dll",
     "language": "x86:LE:32:default",

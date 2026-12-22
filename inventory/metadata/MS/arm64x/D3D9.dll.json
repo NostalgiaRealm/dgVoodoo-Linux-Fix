@@ -1,7 +1,7 @@
 {
   "path": "MS/arm64x/D3D9.dll",
-  "source_sha256": "3036c4e9a6008539052386920a09030f25b7fff879588046f3f20decc18e096e",
-  "prepared_sha256": "3036c4e9a6008539052386920a09030f25b7fff879588046f3f20decc18e096e",
+  "source_sha256": "9f036f65f93d5cc32afd9b4cea647f9bc3bb24449b4c6df6fefd15ab9cd61815",
+  "prepared_sha256": "9f036f65f93d5cc32afd9b4cea647f9bc3bb24449b4c6df6fefd15ab9cd61815",
   "format": "PE32+",
   "architecture": "ARM64X hybrid",
   "machine": 43620,
@@ -14,7 +14,7 @@
   "size_of_image": 3211264,
   "pe_timestamp": 1797613550,
   "checksum_header": 0,
-  "checksum_calculated": 3142616,
+  "checksum_calculated": 3159576,
   "subsystem": 2,
   "characteristics": 8226,
   "dll_characteristics": 352,
@@ -61,8 +61,8 @@
       "readable": true,
       "writable": false,
       "executable": false,
-      "entropy": 4.779141,
-      "raw_sha256": "48d2f7a154b932b4b489f538e381b44af2e28244584c844e7d14d23fac6173ee"
+      "entropy": 4.77923,
+      "raw_sha256": "673cbb9800ac281cc56592e459c2eae72df5f398a4afbbc77206cb58bcf2dd70"
     },
     {
       "name": ".data",
