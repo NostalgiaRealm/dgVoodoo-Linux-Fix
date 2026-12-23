@@ -2,6 +2,15 @@
 
 Each release fixes one upstream dgVoodoo2 version for Linux (Wine/Proton) and publishes the decompilation of those fixed binaries. `main` always holds the latest version; older versions are at their tags.
 
+## Why DXVK is needed, and a correction (23 December 2026, documentation only)
+
+No new downloads: the release files of v2.87.8-r2 are unchanged.
+
+- Cause found for the black textures with Wine's own Direct3D 11. dgVoodoo's DirectDraw / Direct3D part binds its textures as texture-array views with one layer, but the pixel shaders it draws game geometry with declare a plain 2D texture. Wine's Direct3D 11 on its default OpenGL renderer then lets the shader read an empty placeholder texture. DXVK and Wine's Vulkan renderer handle the combination. It is not an effect of dgVoodoo's Wine checks, and a small Direct3D 11 test program without dgVoodoo shows the same. dgVoodoo's Glide part uses plain 2D views. Details: [COMPATIBILITY.md](COMPATIBILITY.md#dxvk-is-needed-for-directdraw-and-direct3d-games).
+- Wine's own Direct3D 11 on its Vulkan renderer (`renderer` = `vulkan` under `HKCU\Software\Wine\Direct3D`) passes the textured test programs for Direct3D 8 and Direct3D 9. No game was played that way.
+- **Correction:** the release said that with Wine's own Direct3D 11 the 32-bit DLLs draw black textures, and the Wine-fix report lists the 64-bit Direct3D 9 DLL as correct there (5 of 5). That 64-bit run was in fact on DXVK 2.7.1: Fedora's `wine-dxvk` package replaces Wine's 64-bit built-in Direct3D DLLs. On Wine's own Direct3D 11 (OpenGL renderer; Wine 11.11 and 11.23 builds without DXVK) the 64-bit DLL draws black textures too, 0 of 5. In the same report, the 64-bit "Wine without dgVoodoo" reference and the four 64-bit start-up probes "with Wine's own Direct3D 11" ran on DXVK 2.7.1 as well.
+- Not affected: the results with DXVK 2.6.2 next to the program (all three textured test programs, 5 of 5), the 32-bit results and the game tests, which were all 32-bit.
+
 ## Game tests of v2.87.8-r2 (23 December 2026, documentation only)
 
 No new downloads: the release files of v2.87.8-r2 are unchanged. The documentation inside them is as it was on 22 December.
@@ -26,7 +35,7 @@ Upstream: dgVoodoo2 2.87.8 of 18 December 2026. **Replaces v2.87.8, whose fixed 
 - Found by playing two games with the v2.87.8 DLLs. With revision 2, on Wine 11.23 with DXVK 2.6.2:
   - *Roller Coaster World 3D* (Direct3D 8) and *Roller Coaster World* (DirectDraw / Direct3D 7): menus and a ride render with textures. *(Corrected on 23 December, see above: in Roller Coaster World the landscape of the ride is black.)*
   - New textured drawing probes for Direct3D 8, Direct3D 9 x86 and Direct3D 9 x64: 5 of 5 textures correct (0 of 5 with v2.87.8).
-- Use DXVK for the Direct3D 11 side: with Wine's own Direct3D 11 the 32-bit DLLs draw black textures in these tests, with the earlier versions too.
+- Use DXVK for the Direct3D 11 side: with Wine's own Direct3D 11 the 32-bit DLLs draw black textures in these tests, with the earlier versions too. *(Corrected on 23 December, see above: the 64-bit DLL does too. Its test had run on DXVK.)*
 - The v2.87.8 notes said the fixed DLLs "render". The probes behind that only cleared the screen and read one pixel back; the wording is corrected.
 - Not tested at the time of the release: a Direct3D 9 game, a Glide game or textured Glide program, the ARM64 builds (games were tested on 23 December, see above). In the Direct3D 8 game the picture sometimes stands still for a few seconds with dgVoodoo (also with 2.87.6); not investigated.
 - Decompilation regenerated for the 8 changed DLLs (13 of the 36 views). Function counts are unchanged. `notes/CODE_MAP.md` has a new section on the second check.

@@ -35,6 +35,16 @@ Of the 37 paths, 26 are like the reference with the stock config, 3 are like the
 
 With Wine's own Direct3D 11 behind dgVoodoo, every 3D DirectDraw / Direct3D game that was tried was black, blank or missing its 3D scene. Only 2D DirectDraw drew. dgVoodoo's **Glide** is different: it renders on Wine's own Direct3D 11 (Monsterjagd, The Fifth Element, Rayman 2 played into the first level, and the menus of Laura and Alex).
 
+**Why** (looked into on 23 December 2026): dgVoodoo's DirectDraw / Direct3D part hands its textures to Direct3D 11 as texture-array views with one layer, while the pixel shaders it draws game geometry with declare a plain 2D texture. Wine's Direct3D 11 on its default OpenGL renderer does not bring the two together. The shader then reads an empty placeholder texture, so every texture is black. Wine logs no error. DXVK gives the shader a view of the kind it declares, so it works.
+
+- It is not an effect of dgVoodoo's Wine checks. It is the same for the 32-bit and the 64-bit DLLs, in both WoW64 modes, on Wine 11.11 and 11.23, and on three OpenGL drivers (radeonsi, llvmpipe, Zink).
+- A small Direct3D 11 test program without dgVoodoo shows the same thing: a shader that declares `Texture2D` with a `TEXTURE2DARRAY` view bound (or the reverse) reads only zeros on Wine's OpenGL renderer, and the right texels on DXVK and on Wine's Vulkan renderer. With matching kinds all three are correct.
+- For developers: Wine binds the view on `GL_TEXTURE_2D_ARRAY`, the generated GLSL uses a `sampler2D`, and the `GL_TEXTURE_2D` binding of that texture unit holds Wine's dummy texture.
+- In a start-up trace of dgVoodoo's Glide 2.x DLL every texture view was plain 2D, and so was every texture that a pixel shader declares. That fits Glide not being affected.
+- **Without DXVK:** Wine's own Direct3D 11 passes the textured test programs for Direct3D 8 and Direct3D 9 when it is switched to its Vulkan renderer: `wine reg add 'HKCU\Software\Wine\Direct3D' /v renderer /d vulkan /f`. That was tried on Mesa's radv driver only, and no game was played that way.
+- That the black 3D scenes of the games have this cause is concluded from the test programs and from a trace of dgVoodoo's Direct3D 9 DLL. No game was traced.
+- Some distributions put DXVK in place of Wine's built-in Direct3D DLLs. Fedora's `wine-dxvk` package does that for the 64-bit ones, so a 64-bit game uses DXVK there without any extra files.
+
 ### Glide 3x: hang at the switch to full screen (Laura's Happy Adventures, Alex Builds His Farm)
 
 Both games of this engine render correctly, but they hang without a picture when the desktop is larger than the game's 640x480 mode. It happens in a Wine virtual desktop and, tried with Laura, without one.
