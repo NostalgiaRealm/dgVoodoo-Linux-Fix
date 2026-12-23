@@ -1,0 +1,22 @@
+device created, feature level b000
+1 dgVoodoo's sequence (typeless, RT, array view, fill draw) converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+2 as 1, source read back before the conversion             converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong; source read-back: first ffff00ff,    0 wrong  -> ok
+3 as 1, without the fill draw                              converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+4 as 1, ClearRenderTargetView instead of the fill draw     converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+5 as 1, plain 2D view instead of array view                converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+6 as 1, R32_UINT texture instead of typeless               converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+7 as 1, view created after the upload                      converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+8 as 3, texels passed to CreateTexture2D                   converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+9 typeless, array view, no render target use               converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+10 R32_UINT, 2D view, no render target use                 converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+11 R32_UINT, array view, no render target use              converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+12 typeless, 2D view, no render target use                 converted: first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+13 as 1, fill draw after the upload (constant expected)    converted: first ff996633 (expect ff996633),    0 of 4096 wrong  -> ok
+-- declared texture kind against bound view kind --
+14 as 1, but the shader declares Texture2D<uint>           converted: first 00000000 (expect ffff00ff), 4096 of 4096 wrong  -> WRONG
+15 as 5 (2D view), but the shader declares Texture2DArray  converted: first 00000000 (expect ffff00ff), 4096 of 4096 wrong  -> WRONG
+16 Sample: shader Texture2D,      view 2D                  sampled:   first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+17 Sample: shader Texture2DArray, view array               sampled:   first ffff00ff (expect ffff00ff),    0 of 4096 wrong  -> ok
+18 Sample: shader Texture2D,      view array (dgVoodoo)    sampled:   first 00000000 (expect ffff00ff), 4096 of 4096 wrong  -> WRONG
+19 Sample: shader Texture2DArray, view 2D                  sampled:   first 00000000 (expect ffff00ff), 4096 of 4096 wrong  -> WRONG
+FAIL: 4 of 19 cases wrong
