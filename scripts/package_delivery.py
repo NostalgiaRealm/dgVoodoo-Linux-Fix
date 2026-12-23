@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = 'dgVoodoo2_87_8_r2_inspection.tar.gz'
-INCLUDE = ['.gitignore', '.gitattributes', 'README.md', 'CHANGELOG.md', 'INDEX.md', 'notes', 'scripts', 'provenance', 'evidence',
+INCLUDE = ['.gitignore', '.gitattributes', 'README.md', 'CHANGELOG.md', 'COMPATIBILITY.md', 'INDEX.md', 'notes', 'scripts', 'provenance', 'evidence',
            'inventory', 'resources', 'binaries', 'decompiled', 'analysis-projects', 'logs']
 
 

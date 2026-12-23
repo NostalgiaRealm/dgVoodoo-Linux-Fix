@@ -11,6 +11,7 @@ Background: dgVoodoo versions from about 2.8 on were deliberately blocked by its
 - [Complete inspection package](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/download/v2.87.8-r2/dgVoodoo2_87_8_r2_inspection.tar.gz): recovered code, notes, assembly, resources, exact input binaries, unpacked analysis inputs and all 36 saved Ghidra projects.
 - [Release checksums and verification records](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/tag/v2.87.8-r2).
 - Earlier versions: [dgVoodoo2 2.87.6](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/tag/v2.87.6) and [dgVoodoo2 2.87.5](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/tag/v2.87.5), each fixed and decompiled; their files are in the Git history at the tags `v2.87.6` and `v2.87.5`.
+- [Game tests and known issues](COMPATIBILITY.md).
 - [Changelog](CHANGELOG.md).
 
 ## Using it on Linux
@@ -23,7 +24,35 @@ Background: dgVoodoo versions from about 2.8 on were deliberately blocked by its
 WINEDLLOVERRIDES="ddraw,d3dimm,d3d8,d3d9=n,b" wine game.exe
 ```
 
-For Steam/Proton, put `WINEDLLOVERRIDES="ddraw,d3dimm,d3d8,d3d9=n,b" %command%` in the game's launch options. In Lutris or Bottles, add the same DLL overrides. For Glide games use `glide,glide2x,glide3x=n,b`. dgVoodoo draws through Direct3D 11/12. **Use DXVK for that** (Proton does by default; Lutris and Bottles have a switch; with plain Wine put DXVK's `d3d11.dll` and `dxgi.dll` next to the game and add `d3d11,dxgi=n`): with Wine's own Direct3D 11 the 32-bit DLLs drew black textures in the tests.
+For Steam/Proton, put `WINEDLLOVERRIDES="ddraw,d3dimm,d3d8,d3d9=n,b" %command%` in the game's launch options. In Lutris or Bottles, add the same DLL overrides. For Glide games use `glide,glide2x,glide3x=n,b`. dgVoodoo draws through Direct3D 11/12. **Use DXVK for that** (Proton does by default; Lutris and Bottles have a switch; with plain Wine put DXVK's `d3d11.dll` and `dxgi.dll` next to the game and add `d3d11,dxgi=n`): with Wine's own Direct3D 11 every 3D DirectDraw / Direct3D game in the tests (all 32-bit) was black, blank or missing its 3D scene. Only dgVoodoo's Glide rendered on it.
+
+## Games tested and known issues
+
+28 games, from Glide 2.x and DirectDraw up to Direct3D 9, were played with the fixed 2.87.8 r2 DLLs on 22 and 23 December 2026 and compared with Wine's own DirectDraw / Direct3D. Each was played for a few minutes (menus plus one level, race or ride) on Fedora Linux with Wine 11.23 and DXVK 2.6.2; four Steam games ran through Proton Experimental. **None shows the black textures of the withdrawn first 2.87.8 release.** [COMPATIBILITY.md](COMPATIBILITY.md) has the result per game, the details and the limits of the tests.
+
+| API | Game paths | Result |
+|---|---|---|
+| Glide 2.x | 3 | 2 like the reference. Rayman 2 is black with the stock config and correct with `OnboardRAM = 12`. |
+| Glide 3x | 2 | Both render correctly but hang at the switch to full screen. |
+| DirectDraw without Direct3D | 5 | All like the reference. |
+| Direct3D 5 | 4 | 3 like the reference. A2 Racer 4 needs `VRAM = 128` or lower. |
+| Direct3D 6 | 7 | 5 like the reference. KAO the Kangaroo freezes at one menu entry unless the frame rate is limited. The Fifth Element demo is cut off above 640x480. |
+| Direct3D 7 | 7 | 4 like the reference. Roller Coaster World 1 and 2 have a black landscape. One game rejects dgVoodoo's devices. |
+| Direct3D 8 | 1 | Like the reference. One more game from the release test renders with textures but sometimes stands still. |
+| Direct3D 9, 32-bit | 8 | 6 like the reference. Rayman Origins needs Microsoft's shader DLLs. Madagascar 2 shows extra shadows with a dark block. |
+
+Known issues, with the settings that get around them (all keys are in `dgVoodoo.conf`):
+
+- **Glide 3x games can hang at the switch to full screen** (*Laura's Happy Adventures*, *Alex Builds His Farm*): set `FullScreenMode = false` in `[General]`, or use a 640x480 desktop.
+- ***Rayman 2* with Glide** is black with the stock config: set `OnboardRAM = 12` in `[Glide]`. Its Direct3D renderer works as it is.
+- ***A2 Racer 4*** does not load a race with the stock `VRAM = 256`: set `VRAM = 128` or lower in `[DirectX]`.
+- ***KAO the Kangaroo*** freezes at "Continue" in the main menu: set `FPSLimit = 60` in `[GeneralExt]`.
+- ***Rayman Origins*** is drawn badly wrong with Wine's built-in `d3dx9_43.dll` and `d3dcompiler_43.dll`: use Microsoft's two DLLs as native ones.
+- ***Roller Coaster World* 1 and 2** have a black landscape, because the games put colour textures into a bump-map format that dgVoodoo offers. No setting gets around it.
+- ***Die verrückte Monsterjagd*** shows a black screen with its Direct3D 7 driver. Its Direct3D 6 and Glide drivers work.
+- ***Madagascar: Escape 2 Africa*** shows extra shadows with a dark block on one surface.
+
+Four of these faults were also checked on the fixed 2.87.5 and 2.87.6 builds and are the same there, so they do not come from the 2.87.8 fix. The others were not compared across versions, and there is no comparison with dgVoodoo on Windows. If a game misbehaves, please [open an issue](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/issues).
 
 ## What the fix changes
 
@@ -33,9 +62,9 @@ dgVoodoo2 looks for export names containing `wine_get` in `NTDLL.DLL`. Real Wind
 
 Nothing else is altered, and nothing in Wine or the system is touched. The x86/x64 DLLs are delivered unpacked, because the originals are UPX-packed with deliberately damaged headers: 2.87.6 scrambled one length field, and 2.87.8 overwrites the whole UPX header. The patcher rebuilds it from the file itself, and the unpacked code was checked against what the original DLLs unpack to in an emulator.
 
-[The Wine-fix report](provenance/Wine-fix/README.md) has the details, the patch locations, the reproducible patcher (`patch_dgvoodoo.py`, which also reproduces the 2.87.5 and 2.87.6 fixes byte for byte) and the test evidence.
+[The Wine-fix report](provenance/Wine-fix/README.md) has the details, the patch locations, the reproducible patcher (`patch_dgvoodoo.py`, which also reproduces the 2.87.5 and 2.87.6 fixes byte for byte) and the test evidence. The report is kept as it was released on 22 December. Its statement that a ride of *Roller Coaster World* renders with textures was too positive: the landscape of the ride is black, see [the game tests](COMPATIBILITY.md#roller-coaster-world-1-and-2-direct3d-7-black-landscape).
 
-**Tested** on Fedora Linux with Wine 11.23 and DXVK 2.6.2: two games, *Roller Coaster World 3D* (Direct3D 8) and *Roller Coaster World* (DirectDraw / Direct3D 7), show their menus and a ride with textures. Test programs that draw textured quads read back the right colours for Direct3D 8, Direct3D 9 x86 and Direct3D 9 x64. All 11 fixed x86/x64 DLLs (DirectDraw, Direct3D 8, Direct3D 9, Glide, Glide 2.x, Glide 3.x, Napalm Glide 3.x) create their device and clear the screen, where all 11 originals fail. All 23 copies of the first check, including the ARM ones, were verified by running their machine code in an emulator before and after the change. **Not tested:** a Direct3D 9 game, Glide with textures, the ARM builds, native Windows. In the Direct3D 8 game the picture sometimes stood still for a few seconds with dgVoodoo (also with 2.87.6). If a game misbehaves, please open an issue.
+**How the fix itself was checked**, on Fedora Linux with Wine 11.23 and DXVK 2.6.2: test programs that draw textured quads read back the right colours for Direct3D 8, Direct3D 9 x86 and Direct3D 9 x64. All 11 fixed x86/x64 DLLs (DirectDraw, Direct3D 8, Direct3D 9, Glide, Glide 2.x, Glide 3.x, Napalm Glide 3.x) create their device and clear the screen, where all 11 originals fail. All 23 copies of the first check, including the ARM ones, were verified by running their machine code in an emulator before and after the change. The games are listed [above](#games-tested-and-known-issues). **Not tested:** a 64-bit Direct3D 9 game (that path has only the test program), the ARM builds, native Windows.
 
 ## Inspection edition (decompilation)
 
