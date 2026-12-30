@@ -1,0 +1,238 @@
+{
+  "dgvoodoo_version": "2.83.2",
+  "executions": 1820,
+  "predicate_copies": 13,
+  "inlined_copies_not_emulated": [
+    "3Dfx/x64/Glide.dll",
+    "3Dfx/x64/Glide2x.dll",
+    "3Dfx/x64/Glide3x.dll"
+  ],
+  "results": [
+    {
+      "path": "3Dfx/arm64/Glide.dll",
+      "predicate_rva": "0x2c650",
+      "patch_rva": "0x2c6b4",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/arm64/Glide.dll",
+      "predicate_rva": "0x2c650",
+      "patch_rva": "0x2c6b4",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/arm64/Glide2x.dll",
+      "predicate_rva": "0x2c2c8",
+      "patch_rva": "0x2c32c",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/arm64/Glide2x.dll",
+      "predicate_rva": "0x2c2c8",
+      "patch_rva": "0x2c32c",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/arm64/Glide3x.dll",
+      "predicate_rva": "0x2c340",
+      "patch_rva": "0x2c3a4",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/arm64/Glide3x.dll",
+      "predicate_rva": "0x2c340",
+      "patch_rva": "0x2c3a4",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x64/Glide.dll",
+      "patch_rva": "0x2e4f0",
+      "emulated": false,
+      "reason": "inlined into its caller"
+    },
+    {
+      "path": "3Dfx/x64/Glide2x.dll",
+      "patch_rva": "0x2e060",
+      "emulated": false,
+      "reason": "inlined into its caller"
+    },
+    {
+      "path": "3Dfx/x64/Glide3x.dll",
+      "patch_rva": "0x2dad4",
+      "emulated": false,
+      "reason": "inlined into its caller"
+    },
+    {
+      "path": "3Dfx/x86/Glide.dll",
+      "predicate_rva": "0x2784f",
+      "patch_rva": "0x27887",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Glide.dll",
+      "predicate_rva": "0x2784f",
+      "patch_rva": "0x27887",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Glide2x.dll",
+      "predicate_rva": "0x274c2",
+      "patch_rva": "0x274fa",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Glide2x.dll",
+      "predicate_rva": "0x274c2",
+      "patch_rva": "0x274fa",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Glide3x.dll",
+      "predicate_rva": "0x2717e",
+      "patch_rva": "0x271b6",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Glide3x.dll",
+      "predicate_rva": "0x2717e",
+      "patch_rva": "0x271b6",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Napalm/Glide3x.dll",
+      "predicate_rva": "0x273a9",
+      "patch_rva": "0x273e1",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "3Dfx/x86/Napalm/Glide3x.dll",
+      "predicate_rva": "0x273a9",
+      "patch_rva": "0x273e1",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/arm64x/D3D9.dll",
+      "predicate_rva": "0xdbdc8",
+      "patch_rva": "0xdbe2c",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/arm64x/D3D9.dll",
+      "predicate_rva": "0xdbdc8",
+      "patch_rva": "0xdbe2c",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/arm64x/D3D9.dll",
+      "predicate_rva": "0x1d33c8",
+      "patch_rva": "0x1d3434",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/arm64x/D3D9.dll",
+      "predicate_rva": "0x1d33c8",
+      "patch_rva": "0x1d3434",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/x64/D3D9.dll",
+      "predicate_rva": "0xf53ec",
+      "patch_rva": "0xf5422",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/x64/D3D9.dll",
+      "predicate_rva": "0xf53ec",
+      "patch_rva": "0xf5422",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/D3D8.dll",
+      "predicate_rva": "0xa48a1",
+      "patch_rva": "0xa48d9",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/D3D8.dll",
+      "predicate_rva": "0xa48a1",
+      "patch_rva": "0xa48d9",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/D3D9.dll",
+      "predicate_rva": "0xc813a",
+      "patch_rva": "0xc8172",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/D3D9.dll",
+      "predicate_rva": "0xc813a",
+      "patch_rva": "0xc8172",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/DDraw.dll",
+      "predicate_rva": "0x5951f",
+      "patch_rva": "0x59557",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "MS/x86/DDraw.dll",
+      "predicate_rva": "0x5951f",
+      "patch_rva": "0x59557",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    }
+  ]
+}

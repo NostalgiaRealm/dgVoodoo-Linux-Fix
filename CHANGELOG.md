@@ -2,6 +2,20 @@
 
 Each release fixes one upstream dgVoodoo2 version for Linux (Wine/Proton) and publishes the decompilation of those fixed binaries. `main` always holds the latest version; older versions are at their tags.
 
+## Patcher for 2.82 to 2.87.8 (31 December 2026)
+
+No new fixed downloads: the files of v2.87.8-r2 are unchanged and stay the ones to use. This release is the patcher by itself, for people who want another dgVoodoo2 version ([issue 1](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/issues/1)).
+
+- New folder [patcher/](patcher/README.md) with the current `patch_dgvoodoo.py`. It fixes dgVoodoo2 2.83.2, 2.86.5 and 2.87.4, and the debug-layer ZIPs of 2.87.4 to 2.87.8, next to 2.87.5, 2.87.6 and 2.87.8. The earlier tool stopped on these with "Constant without a recognised predicate" or "Unexpected first comparison", because the older versions write the check with other registers and endings, and some DLLs have it built into another function.
+- The Wine check starts with 2.82: 2.78 to 2.81.3 have none (5 versions looked at), 2.83.2 has it. 2.82 itself could not be obtained; one DLL of 2.82.5 from a third-party pack has the check. Thanks to the-burrito-triangle for pointing out the version.
+- **Fault found in the earlier tool:** three 64-bit Glide DLLs of 2.87.4 are packed without the erased UPX identifiers and were left unfixed without a warning. No release of this project was affected (2.87.4 was never released here).
+- `--repack` packs the fixed DLLs again with UPX (`-1 --lzma` by default, within about 2 % of the original sizes). `--unpack` also unpacks the DLLs that need no fix, so the tool unpacks any version from 2.78 on, including the re-uploaded 2.81.3 whose Direct3D 8 DLL stopped the earlier tool.
+- `.exe` files are no longer opened; no version has a check in them.
+- Checked on Wine 11.23 with DXVK 2.6.2: for 2.83.2, 2.86.5 and 2.87.4 all 11 fixed x86/x64 DLLs start and clear the screen where all 11 originals fail, and the textured test programs for Direct3D 8 and Direct3D 9 read back 5 of 5 textures. The debug-layer builds pass the textured programs too. Repacked DLLs of 2.83.2 and 2.87.8 pass both. Every copy of the check was run in an emulator before and after the change, except three built-in copies in 2.83.2.
+- For 2.87.5, 2.87.6 and 2.87.8 the tool's output is byte for byte what was released.
+- Not done: the versions between the ones named (their downloads were withdrawn and no copy with the official hash was found; `--allow-unknown` tries them), games on the older versions, the ARM64 builds.
+- The Wine-fix report and the tool in `provenance/Wine-fix/` stay as released on 22 December. README: the block starts with 2.82, not "about 2.8".
+
 ## Why DXVK is needed, and a correction (23 December 2026, documentation only)
 
 No new downloads: the release files of v2.87.8-r2 are unchanged.

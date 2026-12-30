@@ -1,0 +1,64 @@
+# The patcher
+
+`patch_dgvoodoo.py` makes a copy of a dgVoodoo2 distribution that works under Wine and Proton. It is one file and needs Python 3 and a [UPX](https://upx.github.io/) executable (tested with UPX 5.3.0 and 5.3.1). Use it when you want a dgVoodoo2 version other than the one in the [latest release](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/releases/latest).
+
+```bash
+python3 patch_dgvoodoo.py dgVoodoo2_86_5 dgVoodoo2_86_5_FIXED --upx /usr/bin/upx
+```
+
+The first folder is the unpacked official ZIP and is never changed. The second folder must not exist yet; it receives the complete distribution with the fixed DLLs and a `Wine-fix` folder that records every changed byte.
+
+| Option | What it does |
+|---|---|
+| `--repack` | Packs the fixed DLLs again with UPX, so they are about as small as the originals. The default UPX options are `-1 --lzma`, which come within about 2 % of the original sizes. Other options: `--repack="--best"`. |
+| `--unpack` | Also unpacks the packed DLLs that need no fix. With a version that has no Wine check (2.81.3 and older) the tool then works as a plain unpacker. |
+| `--allow-unknown` | Accepts a source folder that is not one of the verified ZIPs below, for example another version, or a folder with extra files in it. |
+
+Without `--repack` the fixed DLLs are written unpacked, as in the releases of this project. Only `.dll` files are looked at; every other file is copied as it is.
+
+## Versions
+
+dgVoodoo2 refuses to work under Wine from version 2.82 on. 2.81.3 is the last version without the check.
+
+| dgVoodoo2 | Wine check | Fixed copies | Checked how |
+|---|---|---|---|
+| 2.78, 2.78.1, 2.78.2, 2.79.3, 2.81.3 (both uploads) | none | nothing to fix | A, U |
+| 2.83.2 | first check | 16 in 15 DLLs | A, E (13 of 16), S, T |
+| 2.86.5 | first check | 23 in 22 DLLs | A, E, S, T |
+| 2.87.4 | first check | 23 in 22 DLLs | A, E, S, T |
+| 2.87.5, 2.87.6 | first check | 23 in 22 DLLs | A, E, R |
+| 2.87.8 | first and second check | 23 and 9 in 22 DLLs | A, E, R |
+| 2.87.4, 2.87.5, 2.87.6, 2.87.8 debug-layer ZIPs (`_dbg`) | as the normal ZIP | as the normal ZIP | A, E, T, and S for 2.87.4 and 2.87.8 |
+
+- **A**: the ZIP is the official one. Its SHA-256 equals the one the [Scoop games bucket](https://github.com/ScoopInstaller/Games/commits/master/bucket/dgvoodoo2.json) recorded for the author's download at the time, or it is an asset of the author's GitHub release.
+- **U**: `--unpack` unpacks all 12 packed DLLs. For 2.81.3 the 11 x86/x64 DLLs were also started on Wine, as shipped and unpacked: all work, so this version needs no fix.
+- **E**: every copy of the check was run in a CPU emulator before and after the change: the original answers "Wine" for Wine's export names, the fixed one never does. Three copies in 2.83.2 (64-bit Glide) are built into a larger function and were not emulated; they are covered by S.
+- **S**: on Wine, each of the 11 x86/x64 DLLs creates its device or Glide context and clears the screen once fixed, and fails as shipped.
+- **T**: on Wine with DXVK, test programs that draw textured quads read back the right colours through the fixed Direct3D 8 and Direct3D 9 DLLs (x86 and x64), 5 of 5 textures.
+- **R**: the output is byte for byte the fixed package this project released for that version, which was tested as its release describes.
+
+S and T were run on Fedora Linux with Wine 11.23 (Staging) and DXVK 2.6.2 on an AMD card; the result files are in [results/](results/), one per version and kind of check, with the test programs' own logs. No game was played with the versions marked S and T, and the ARM64 DLLs were not run at all.
+
+The versions in between (2.82 to 2.83.1, 2.84 to 2.86.4, 2.87 to 2.87.3) are not in the table because their downloads were withdrawn and no copy with a matching official hash was found. The tool does not go by addresses: it finds the check by its two constants and the instructions around them, and it stops with an error when it finds the constants in a shape it does not know. So `--allow-unknown` is worth a try on those versions. If you have such a ZIP, an [issue](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/issues) with the result is welcome.
+
+`--repack` was checked on 2.83.2 and 2.87.8: all 11 repacked DLLs unpack again to exactly the unpacked fixed files, pass S, and the Direct3D ones pass T.
+
+## What changed against the copy in the 2.87.8 r2 release
+
+- Works on 2.82 to 2.87.4. Those versions compare the two halves of the check in other registers, end the check differently, and in some DLLs have it built into its caller. Where the ending is not one of the two known from 2.87.5 and later, the tool now changes the jump that reports a match so that it continues with the next position, which is what a mismatch does.
+- Three 64-bit Glide DLLs of 2.87.4 are packed with UPX in the normal way, without the erased identifiers. The earlier tool took them for unpacked files and left them unfixed without a warning.
+- One DLL of the re-uploaded 2.81.3 has erased section names but an intact UPX signature; the earlier tool stopped there.
+- `.exe` files are no longer opened. No version has a check in them.
+- New options `--repack` and `--unpack`.
+- The table of known versions holds one fingerprint per ZIP instead of one hash per file.
+- For 2.87.5, 2.87.6 and 2.87.8 the output is unchanged, byte for byte.
+
+## Checking it yourself
+
+```bash
+python3 tests/test_versions.py patch_dgvoodoo.py FOLDER_WITH_OFFICIAL_ZIPS /usr/bin/upx
+```
+
+runs the tool on every official ZIP it knows in that folder, with and without the two options, and compares the numbers of fixed copies. `tests/verify_predicates.py FIXED_FOLDER OUTPUT_FOLDER` is the emulator check (needs the Python packages `pefile`, `capstone` and `unicorn`). The programs behind S and T and their runners are in [provenance/Wine-fix/evidence](../provenance/Wine-fix/evidence/); they are unchanged.
+
+How the two checks work and how they were found is in [the Wine-fix report](../provenance/Wine-fix/README.md) of the 2.87.8 r2 release. That folder also holds the tool as it was released then.
