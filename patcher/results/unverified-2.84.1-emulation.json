@@ -1,7 +1,7 @@
 {
   "dgvoodoo_version": "unknown (not in verified table)",
-  "executions": 140,
-  "predicate_copies": 1,
+  "executions": 420,
+  "predicate_copies": 3,
   "inlined_copies_not_emulated": [],
   "results": [
     {
@@ -16,6 +16,38 @@
       "path": "D3D8.dll",
       "predicate_rva": "0xa3959",
       "patch_rva": "0xa3991",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "D3D9.dll",
+      "predicate_rva": "0xc4c9d",
+      "patch_rva": "0xc4cd5",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "D3D9.dll",
+      "predicate_rva": "0xc4c9d",
+      "patch_rva": "0xc4cd5",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "DDraw.dll",
+      "predicate_rva": "0x59505",
+      "patch_rva": "0x5953d",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "DDraw.dll",
+      "predicate_rva": "0x59505",
+      "patch_rva": "0x5953d",
       "patched": true,
       "cases": 70,
       "passed": true

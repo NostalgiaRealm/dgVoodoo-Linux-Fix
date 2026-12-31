@@ -1,0 +1,78 @@
+{
+  "dgvoodoo_version": "unknown (not in verified table)",
+  "executions": 420,
+  "predicate_copies": 3,
+  "inlined_copies_not_emulated": [
+    "Glide.dll",
+    "Glide2x.dll",
+    "Glide3x.dll"
+  ],
+  "results": [
+    {
+      "path": "D3D8.dll",
+      "predicate_rva": "0xa38f2",
+      "patch_rva": "0xa392a",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "D3D8.dll",
+      "predicate_rva": "0xa38f2",
+      "patch_rva": "0xa392a",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "D3D9.dll",
+      "predicate_rva": "0xf33b4",
+      "patch_rva": "0xf33ea",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "D3D9.dll",
+      "predicate_rva": "0xf33b4",
+      "patch_rva": "0xf33ea",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "DDraw.dll",
+      "predicate_rva": "0x594ec",
+      "patch_rva": "0x59524",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "DDraw.dll",
+      "predicate_rva": "0x594ec",
+      "patch_rva": "0x59524",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "Glide.dll",
+      "patch_rva": "0x2e770",
+      "emulated": false,
+      "reason": "inlined into its caller"
+    },
+    {
+      "path": "Glide2x.dll",
+      "patch_rva": "0x2e2e0",
+      "emulated": false,
+      "reason": "inlined into its caller"
+    },
+    {
+      "path": "Glide3x.dll",
+      "patch_rva": "0x2dd5c",
+      "emulated": false,
+      "reason": "inlined into its caller"
+    }
+  ]
+}

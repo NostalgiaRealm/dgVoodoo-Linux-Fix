@@ -46,20 +46,28 @@ S and T were run on Fedora Linux with Wine 11.23 (Staging) and DXVK 2.6.2 on an 
 
 ### Versions without an official ZIP to compare with
 
-No complete ZIP was found for 2.82.3, 2.82.5, 2.83.1, 2.84, 2.84.1, 2.85, 2.86.4, 2.87 and 2.87.3. For six of them single DLLs turned up in other people's repositories. **It is not known whether these are the original files**: official hashes exist per ZIP only, so a single DLL cannot be compared with anything. The version is a guess from the build date inside the file. They are most likely plain copies, and the tool treats them like any other file, but they were only unpacked, fixed and run in the emulator (E), never started on Wine.
+No complete ZIP was found for 2.82.3, 2.82.5, 2.83.1, 2.84, 2.84.1, 2.85, 2.86.4, 2.87 and 2.87.3. For every one of them single DLLs turned up, in other people's game-fix repositories on GitHub and inside game packs on archive.org. **It is not known whether these are the original files**: official hashes exist per ZIP only, so a single DLL cannot be compared with anything. The version is a guess from the build date inside the file, which for each regular build is the day that version came out. They are most likely plain copies: five of the builds were found in two unrelated places with the same hash.
 
-| Probably | Build date | Files (SHA-256, first 16 digits) | Found in | Result |
+What was done with them: the tool unpacked and fixed each one with `--allow-unknown`, without any change to the tool, and every copy of the check was run in the emulator before and after the change (E). They were **not started on Wine**, because a file of unknown origin is not run here.
+
+| Probably | Build date | Files (x86 unless noted; SHA-256, first 16 digits) | Found in | Result |
 |---|---|---|---|---|
-| 2.82.3 | 2024-01-31 | `d3d9.dll` x86 `984fcfeef78d1ce3` | DrakoOrSum/ORRH-ng-But-More-Hats | 1 copy fixed, E |
-| 2.82.5 | 2024-04-16 | `DDraw.dll` x86 `59b3fa0d808dd3e7`, `D3DImm.dll` x86 `360119f148e18fda` | thekovic/dgVoodoo2-redistributable; the same two files in gh215/Infernal-Upscaled | 1 copy fixed (DDraw), E |
-| 2.83.1 | 2024-09-14 | `D3D8.dll` x86 `e475908db0769beb` | Wyrmnax/FullFFXI | 1 copy fixed, E |
-| 2.84.1 | 2024-12-31 | `D3D8.dll` x86 `7bd9d3afe75d7b3d` | ChrisTitusTech/ashita-ffxi | 1 copy fixed, E |
-| 2.86.4, a special build for one game | 2025-12-29 | `x86/D3D8.dll`, `D3D9.dll`, `DDraw.dll`, `D3DImm.dll` (`dgVoodoo2_86_4_fnv_d3d12_fix.zip`, `94c59f15a5621f65`) | masterotaku/dgVoodoo-binaries | 3 copies fixed, E |
-| 2.87.3 | 2026-06-23 | `D3D8.dll` `2fe0314195d0caf2`, `D3D9.dll` `c13e3c0969d2c70a`, `DDraw.dll` `d977bddd66be64b2`, `D3DImm.dll` `8339438c62366241` (x86) | rexxars/codename-eagle-patch; the first two also in PL77239/SBOL-STOCK | 3 copies fixed, E |
+| 2.82.3 | 2024-01-31 | `d3d9.dll` `984fcfeef78d1ce3` | GitHub, DrakoOrSum/ORRH-ng-But-More-Hats | 1 copy fixed, E |
+| 2.82.5 | 2024-04-16 | `DDraw.dll` `59b3fa0d808dd3e7`, `D3DImm.dll` `360119f148e18fda` | GitHub, thekovic/dgVoodoo2-redistributable; the same two files in gh215/Infernal-Upscaled | 1 copy fixed, E |
+| 2.83.1 | 2024-09-14 | `D3D8.dll` `e475908db0769beb` | GitHub, Wyrmnax/FullFFXI | 1 copy fixed, E |
+| 2.84 | 2024-12-22 | `D3D8.dll` `c1f703490cc03253`, `DDraw.dll` `4c935c14edb28c4a`, `D3DImm.dll` `2949bca78143a1e7`; x64: `D3D9.dll` `aeb3d569b74feef1`, `Glide.dll` `ca4ab1d4cd59657d`, `Glide2x.dll` `302d01b75788f7c9`, `Glide3x.dll` `125d5058c99c494e` | a game pack on archive.org | 6 copies fixed, E (3 of 6: the three in 64-bit Glide are built into a larger function) |
+| 2.84.1 | 2024-12-31 | `D3D8.dll` `7bd9d3afe75d7b3d`, `D3D9.dll` `39d1f506787c855a`, `DDraw.dll` `9d85a1d13fb4caa2`, `D3DImm.dll` `78af3bd036f62241` | a game pack on archive.org; the same `D3D8.dll` on GitHub in ChrisTitusTech/ashita-ffxi | 3 copies fixed, E |
+| 2.85 | 2025-03-11 | `D3D8.dll` `0514047145b55835`, `D3D9.dll` `ea45bdac935b1d1d`, `DDraw.dll` `0400d0011a82e3a9`, `D3DImm.dll` `c45d46642247aceb` | a game pack on archive.org; the same `D3D8.dll` in a second pack | 3 copies fixed, E |
+| 2.86.4 | 2025-12-07 | `d3d8.dll` `95e987547b4f3928`, `ddraw.dll` `7e62dc3304c1dad0`, `D3DImm.dll` `71349858c28e3dd8` | two game packs on archive.org; the same `ddraw.dll` in a third | 2 copies fixed, E |
+| 2.86.4, a special build for one game | 2025-12-29 | `x86/D3D8.dll`, `D3D9.dll`, `DDraw.dll`, `D3DImm.dll` (`dgVoodoo2_86_4_fnv_d3d12_fix.zip`, `94c59f15a5621f65`) | GitHub, masterotaku/dgVoodoo-binaries | 3 copies fixed, E |
+| 2.87 | 2026-03-29 | `DDraw.dll` `541bd386ce550928`, `Glide.dll` `0d82495b60050d9c`, `Glide2x.dll` `2f6d4c9316981e3c`, `Glide3x.dll` `6f791c03fdb025fd` | a game pack on archive.org | 4 copies fixed, E |
+| 2.87.3 | 2026-06-23 | `D3D8.dll` `2fe0314195d0caf2`, `D3D9.dll` `c13e3c0969d2c70a`, `DDraw.dll` `d977bddd66be64b2`, `D3DImm.dll` `8339438c62366241` | GitHub, rexxars/codename-eagle-patch; the first two also in PL77239/SBOL-STOCK | 3 copies fixed, E |
 
-`D3DImm.dll` has no check in any version, also not in the official ZIPs.
+That is 27 copies of the check in 27 DLLs, all fixed. `D3DImm.dll` has no check in any version, also not in the official ZIPs. From the archive.org packs only these DLLs were fetched, nothing else.
 
-Nothing at all was found of 2.84, 2.85 and 2.87, and nothing of the regular 2.86.4. The versions on both sides of each of them are fixed by the same rule, and the tool does not go by addresses: it finds the check by its two constants and the instructions around them, and it stops with an error when it finds the constants in a shape it does not know. So `--allow-unknown` is the way to use it on those versions, on another upload of a listed version, and on a game folder that already has dgVoodoo DLLs in it. If you have one of the missing ZIPs, an [issue](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/issues) with the result is welcome.
+With this, every release from 2.82 to 2.87.8 has been through the tool at least in part: 17 as complete official ZIPs, the 9 above as single DLLs. In all of them the check has one of the shapes the tool already knew. Not covered for the 9: the DLLs that were not found (for most of them the 64-bit and ARM64 ones), the later uploads of 2.84 and 2.86.4, and a run on Wine.
+
+The tool does not go by addresses: it finds the check by its two constants and the instructions around them, and it stops with an error when it finds the constants in a shape it does not know. So `--allow-unknown` is the way to use it on these versions, on another upload of a listed version, and on a game folder that already has dgVoodoo DLLs in it. If you have one of the missing ZIPs, an [issue](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/issues) with the result is welcome.
 
 `--repack` was checked on 2.83.2 and 2.87.8: all 11 repacked DLLs unpack again to exactly the unpacked fixed files, pass S, and the Direct3D ones pass T.
 

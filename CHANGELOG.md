@@ -2,6 +2,13 @@
 
 Each release fixes one upstream dgVoodoo2 version for Linux (Wine/Proton) and publishes the decompilation of those fixed binaries. `main` always holds the latest version; older versions are at their tags.
 
+## Patcher tried on 2.84, 2.85, 2.86.4 and 2.87 (31 December 2026, notes only)
+
+- DLLs of the four versions that were still missing were found inside game packs on archive.org, by their build dates: 2.84 (7 DLLs, 32-bit and 64-bit), 2.85 (4), 2.86.4 (3) and 2.87 (4), plus three more DLLs of 2.84.1. Only these DLLs were fetched.
+- The patcher fixes all of them as it is, with `--allow-unknown`: 18 copies of the check in 18 DLLs, and the emulator check passes on each (three 64-bit Glide copies of 2.84 are built into a larger function and cannot be emulated; that shape passed on Wine in the official 2.82 to 2.86.3).
+- As with the other single DLLs, it is not known whether these are the original files, and they were not started on Wine. Their hashes are in [patcher/README.md](patcher/README.md).
+- Every release from 2.82 to 2.87.8 has now been through the patcher at least in part: 17 as complete official ZIPs, 9 as single DLLs. The patcher itself and its release files are unchanged.
+
 ## Patcher: 16 more official versions (31 December 2026, second patcher release)
 
 - Official ZIPs of 2.8, 2.8.1, 2.8.2, 2.81.1, 2.81.2, 2.82, 2.82.1, 2.82.2, 2.82.4, 2.83, 2.86, 2.86.1, 2.86.2, 2.86.3, 2.87.1 and 2.87.2 were found in [masterotaku/dgVoodoo-binaries](https://github.com/masterotaku/dgVoodoo-binaries). Each has the SHA-256 that the Scoop games bucket recorded for the author's download, so they are the original files. All are now in the patcher's table and in its test.
