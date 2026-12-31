@@ -1,0 +1,24 @@
+{
+  "dgvoodoo_version": "unknown (not in verified table)",
+  "executions": 140,
+  "predicate_copies": 1,
+  "inlined_copies_not_emulated": [],
+  "results": [
+    {
+      "path": "D3D8.dll",
+      "predicate_rva": "0xa3959",
+      "patch_rva": "0xa3991",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "D3D8.dll",
+      "predicate_rva": "0xa3959",
+      "patch_rva": "0xa3991",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    }
+  ]
+}

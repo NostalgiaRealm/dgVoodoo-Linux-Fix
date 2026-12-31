@@ -2,6 +2,15 @@
 
 Each release fixes one upstream dgVoodoo2 version for Linux (Wine/Proton) and publishes the decompilation of those fixed binaries. `main` always holds the latest version; older versions are at their tags.
 
+## Patcher: 16 more official versions (31 December 2026, second patcher release)
+
+- Official ZIPs of 2.8, 2.8.1, 2.8.2, 2.81.1, 2.81.2, 2.82, 2.82.1, 2.82.2, 2.82.4, 2.83, 2.86, 2.86.1, 2.86.2, 2.86.3, 2.87.1 and 2.87.2 were found in [masterotaku/dgVoodoo-binaries](https://github.com/masterotaku/dgVoodoo-binaries). Each has the SHA-256 that the Scoop games bucket recorded for the author's download, so they are the original files. All are now in the patcher's table and in its test.
+- The patcher needed no change for them: the 11 versions with the check (2.82 to 2.87.2) were fixed by the rules of the first patcher release. On Wine 11.23 all 11 fixed x86/x64 DLLs of each of these versions start and clear the screen, and all 11 originals fail. The textured test programs pass on 2.82, 2.86 and 2.87.2.
+- **The check starts exactly at 2.82**: 2.81.2 and 2.81.3 have none, 2.82 has it.
+- For 2.82.3, 2.82.5, 2.83.1, 2.84.1, 2.87.3 and a special build of 2.86.4 only single DLLs were found, in other people's repositories. It is not known whether these are the original files, because official hashes exist per ZIP only. The patcher fixes all of them (10 copies in 10 DLLs) and the emulator check passes; they were not started on Wine. Their hashes and origins are in [patcher/README.md](patcher/README.md).
+- Still not found in any form: 2.84, 2.85, 2.87 and the regular 2.86.4.
+- The only changes to `patch_dgvoodoo.py` itself are the longer table of known versions and a clear message when the source folder is empty or does not exist.
+
 ## Patcher for 2.82 to 2.87.8 (31 December 2026)
 
 No new fixed downloads: the files of v2.87.8-r2 are unchanged and stay the ones to use. This release is the patcher by itself, for people who want another dgVoodoo2 version ([issue 1](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/issues/1)).

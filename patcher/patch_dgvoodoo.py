@@ -3,11 +3,12 @@
 
 Every dgVoodoo2 version from 2.82 on refuses to work under Wine; 2.81.3 is the
 last one without the check. Verified against the official release ZIPs of
-v2.83.2, v2.86.5, v2.87.4, v2.87.5, v2.87.6 and v2.87.8 and the debug-layer
-ZIPs of v2.87.4 - v2.87.8. The versions in between could not be obtained any
-more (their downloads were withdrawn); the check is found by its shape, not by
-its address, so try them with --allow-unknown. Python 3 standard library + a
-UPX executable (tested with UPX 5.3.0 and 5.3.1).
+v2.82, v2.82.1, v2.82.2, v2.82.4, v2.83, v2.83.2, v2.86 - v2.86.3, v2.86.5,
+v2.87.1, v2.87.2, v2.87.4, v2.87.5, v2.87.6 and v2.87.8 and the debug-layer
+ZIPs of v2.87.4 - v2.87.8. The check is found by its shape, not by its
+address, so any other version, another upload of a listed version or a game
+folder with dgVoodoo DLLs in it can be tried with --allow-unknown. Python 3
+standard library + a UPX executable (tested with UPX 5.3.0 and 5.3.1).
 
 What it does
   * Never modifies the source directory; refuses an existing destination.
@@ -66,8 +67,19 @@ C2 = bytes.fromhex('2cdb1b0f')   # second constant: 0x0f1bdb2c
 # SHA-256 of the lines "<sha256 of file>  <relative path>\n", sorted by path.
 # "dbg" is the debug-layer ZIP of that version.
 KNOWN = {
+ '55137aab918277c65090fe2802da28592d5b0c931cd3438dc001c2e3e70a2bcf': '2.82',       # upload of 2023-11-22
+ 'df174b253f0bbf332ba1fd93955f13f44745a80137512bf666dd04a629c51f10': '2.82.1',
+ '4039c03607014e645028e37485b84009f6259aa166aaf36b1df2cf4be85cd085': '2.82.2',     # upload of 2024-01-26
+ 'c300f4f97ca8cb431896b6a2d7acf6016c595c67acbe34aa6e0eac981884190b': '2.82.4',
+ '6c7b6813326f090325d1918b8c0b8905b5df128b357bdf4e35571a68e3637271': '2.83',       # upload of 2024-08-09
  '5206c2e68d5733c2a835086f5fd6e255957343a4db0981ce0cfffc160952f324': '2.83.2',
+ '3b48fb8793de5c10282593b7d6fafba67f619d126dfcfca2c9ce2ecce693bab1': '2.86',
+ '79f1e7ff5517af8a475cac0ce2e725d3a688cb2a439ba3fc61c7be5023b2f9bf': '2.86.1',
+ '5a745ee464820fffdf8de4135a99e6a4dab7fb2a8e7b12afa8d973b0c5fa7d39': '2.86.2',     # upload of 2025-07-10
+ '67ead5dd59452ce256e8d3012160bf23770fcae1a837aa48a39132283374927a': '2.86.3',
  'fb92320f214707b8bc994dc120bae54105b9f05bf7705c460b9450b5b0fc0b21': '2.86.5',
+ 'e32d2a87858c99899829c650c12f6ea873939099a9ed52913c65178672d45202': '2.87.1',     # upload of 2026-05-15
+ 'bb9882beb8b4a451d7188876f301cb91fac6ec8be5d88e0d65a76d3a619d3c45': '2.87.2',
  '4d432a0cb2a1fb9879a14cf705f051beaf673660f0c8e73f6ae872a7685f5726': '2.87.4',
  '5689d86e48fc24b3a565be724d5c40d863678c396656376c3aae0e7ef040ebae': '2.87.4 dbg',
  'c86f70eb81a053b02e7f880af15964eecaa54c6de505f3a269ed94273d33847a': '2.87.5',
@@ -81,6 +93,11 @@ KNOWN = {
  'ab284e846fbb506b3426c3a805bea76ffd448cc5322d029f92a42be84ab3c5aa': '2.78.1',
  '16dd3e21f352226df1dcb06d304e915c60ca0c5efbbdb72f62c62f350f161d22': '2.78.2',
  '3f23bcdae125e460a493214c1bdd80c0475a96eb24d8463fa49dc06def0a651a': '2.79.3',
+ 'd1cd7714fa83af4ca056f7737af3e238cbb1120262cba0186d8b4c0b1905eb3a': '2.8',
+ '6ee454e17b67db188159ec4ffe2826ca84b2f51c8f325608e53df59c2bafd60b': '2.8.1',
+ 'a1adb8bf1abdf69b0a40e6ef3e229ec06a810b73a2a1d3da36c0403c49896bd7': '2.8.2',
+ 'bb88291aa11345a349df1425b9cb7c316c4e6bb218a86b66ab12761f58bb6c2d': '2.81.1',
+ 'f5c293577101a3d5cea69c0ec2f36cb3d9de6307d83c3779f9abba045fe65854': '2.81.2',
  'a65859e6b1d15c2f0636c05630016d3eb3793ce54a25b1934fb820eca001671f': '2.81.3',
  '35c77314bf4176d51da055c0910d8921e653679e71ed7ab6132c7fd545209ac3': '2.81.3',     # re-upload of 2023-09-07
 }
@@ -403,6 +420,7 @@ def main():
     if dst.exists(): raise SystemExit(f'Refusing existing destination: {dst}')
     if src == dst or src in dst.parents: raise SystemExit('Destination must be outside the source directory')
     files = {p.relative_to(src).as_posix(): p for p in sorted(src.rglob('*')) if p.is_file()}
+    if not files: raise SystemExit(f'No files found in {src}')
     if any(p.is_symlink() for p in files.values()): raise SystemExit('Refusing symbolic links in the source')
     if args.unpack and args.repack: raise SystemExit('--unpack and --repack exclude each other')
     version, hashes, fingerprint = identify(files)

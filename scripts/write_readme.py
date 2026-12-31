@@ -27,7 +27,7 @@ Background: dgVoodoo versions from 2.82 on were deliberately blocked by its crea
 - [Complete inspection package]({REPO}/releases/download/{TAG}/dgVoodoo2_87_8_r2_inspection.tar.gz): recovered code, notes, assembly, resources, exact input binaries, unpacked analysis inputs and all 36 saved Ghidra projects.
 - [Release checksums and verification records]({REPO}/releases/tag/{TAG}).
 - Earlier versions: [dgVoodoo2 2.87.6]({REPO}/releases/tag/v2.87.6) and [dgVoodoo2 2.87.5]({REPO}/releases/tag/v2.87.5), each fixed and decompiled; their files are in the Git history at the tags `v2.87.6` and `v2.87.5`.
-- Need another dgVoodoo2 version? [The patcher](patcher/README.md) fixes an official ZIP of 2.82 or later yourself. It was checked on 2.83.2, 2.86.5 and 2.87.4 to 2.87.8, can pack the fixed DLLs again, and can simply unpack a version.
+- Need another dgVoodoo2 version? [The patcher](patcher/README.md) fixes an official ZIP of 2.82 or later yourself. It was checked on 17 versions from 2.82 to 2.87.8 ([list](patcher/README.md#versions)), can pack the fixed DLLs again, and can simply unpack a version.
 - [Game tests and known issues](COMPATIBILITY.md).
 - [Changelog](CHANGELOG.md).
 

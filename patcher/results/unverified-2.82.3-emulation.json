@@ -1,0 +1,24 @@
+{
+  "dgvoodoo_version": "unknown (not in verified table)",
+  "executions": 140,
+  "predicate_copies": 1,
+  "inlined_copies_not_emulated": [],
+  "results": [
+    {
+      "path": "d3d9.dll",
+      "predicate_rva": "0xc298b",
+      "patch_rva": "0xc29c3",
+      "patched": false,
+      "cases": 70,
+      "passed": true
+    },
+    {
+      "path": "d3d9.dll",
+      "predicate_rva": "0xc298b",
+      "patch_rva": "0xc29c3",
+      "patched": true,
+      "cases": 70,
+      "passed": true
+    }
+  ]
+}

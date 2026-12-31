@@ -22,30 +22,50 @@ dgVoodoo2 refuses to work under Wine from version 2.82 on. 2.81.3 is the last ve
 
 | dgVoodoo2 | Wine check | Fixed copies | Checked how |
 |---|---|---|---|
-| 2.78, 2.78.1, 2.78.2, 2.79.3, 2.81.3 (both uploads) | none | nothing to fix | A, U |
-| 2.83.2 | first check | 16 in 15 DLLs | A, E (13 of 16), S, T |
+| 2.78, 2.78.1, 2.78.2, 2.79.3, 2.8, 2.8.1, 2.8.2, 2.81.1, 2.81.2, 2.81.3 (both uploads) | none | nothing to fix | A, U |
+| 2.82, 2.83.2 | first check | 16 in 15 DLLs | A, E (13 of 16), S, T |
+| 2.82.1, 2.82.2, 2.82.4, 2.83 | first check | 16 in 15 DLLs | A, E (13 of 16), S |
+| 2.86 | first check | 23 in 22 DLLs | A, E (20 of 23), S, T |
+| 2.86.1, 2.86.2, 2.86.3 | first check | 23 in 22 DLLs | A, E (20 of 23), S |
 | 2.86.5 | first check | 23 in 22 DLLs | A, E, S, T |
+| 2.87.1 | first check | 23 in 22 DLLs | A, E, S |
+| 2.87.2 | first check | 23 in 22 DLLs | A, E, S, T |
 | 2.87.4 | first check | 23 in 22 DLLs | A, E, S, T |
 | 2.87.5, 2.87.6 | first check | 23 in 22 DLLs | A, E, R |
 | 2.87.8 | first and second check | 23 and 9 in 22 DLLs | A, E, R |
 | 2.87.4, 2.87.5, 2.87.6, 2.87.8 debug-layer ZIPs (`_dbg`) | as the normal ZIP | as the normal ZIP | A, E, T, and S for 2.87.4 and 2.87.8 |
 
-- **A**: the ZIP is the official one. Its SHA-256 equals the one the [Scoop games bucket](https://github.com/ScoopInstaller/Games/commits/master/bucket/dgvoodoo2.json) recorded for the author's download at the time, or it is an asset of the author's GitHub release.
+- **A**: the ZIP is the official one. Its SHA-256 equals the one the [Scoop games bucket](https://github.com/ScoopInstaller/Games/commits/master/bucket/dgvoodoo2.json) recorded for the author's download at the time, or it is an asset of the author's GitHub release. The author withdrew the downloads of everything before 2.87.4, so most of these ZIPs come from archives kept by others, mainly [masterotaku/dgVoodoo-binaries](https://github.com/masterotaku/dgVoodoo-binaries); the hash is what shows they are the original files. Where a version was uploaded more than once, the table means the last upload.
 - **U**: `--unpack` unpacks all 12 packed DLLs. For 2.81.3 the 11 x86/x64 DLLs were also started on Wine, as shipped and unpacked: all work, so this version needs no fix.
-- **E**: every copy of the check was run in a CPU emulator before and after the change: the original answers "Wine" for Wine's export names, the fixed one never does. Three copies in 2.83.2 (64-bit Glide) are built into a larger function and were not emulated; they are covered by S.
+- **E**: every copy of the check was run in a CPU emulator before and after the change: the original answers "Wine" for Wine's export names, the fixed one never does. In 2.82 to 2.86.3 three copies (64-bit Glide) are built into a larger function and were not emulated; they are covered by S.
 - **S**: on Wine, each of the 11 x86/x64 DLLs creates its device or Glide context and clears the screen once fixed, and fails as shipped.
 - **T**: on Wine with DXVK, test programs that draw textured quads read back the right colours through the fixed Direct3D 8 and Direct3D 9 DLLs (x86 and x64), 5 of 5 textures.
 - **R**: the output is byte for byte the fixed package this project released for that version, which was tested as its release describes.
 
-S and T were run on Fedora Linux with Wine 11.23 (Staging) and DXVK 2.6.2 on an AMD card; the result files are in [results/](results/), one per version and kind of check, with the test programs' own logs. No game was played with the versions marked S and T, and the ARM64 DLLs were not run at all.
+S and T were run on Fedora Linux with Wine 11.23 (Staging) and DXVK 2.6.2 on an AMD card; the result files are in [results/](results/), one per version and kind of check, with the test programs' own logs. No game was played with the versions marked S and T, and the ARM64 DLLs were not run at all. T was run on a selection of the versions; it mainly matters from 2.87.8 on, which has the second check.
 
-The versions in between (2.82 to 2.83.1, 2.84 to 2.86.4, 2.87 to 2.87.3) are not in the table because their downloads were withdrawn and no copy with a matching official hash was found. The tool does not go by addresses: it finds the check by its two constants and the instructions around them, and it stops with an error when it finds the constants in a shape it does not know. So `--allow-unknown` is worth a try on those versions. If you have such a ZIP, an [issue](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/issues) with the result is welcome.
+### Versions without an official ZIP to compare with
+
+No complete ZIP was found for 2.82.3, 2.82.5, 2.83.1, 2.84, 2.84.1, 2.85, 2.86.4, 2.87 and 2.87.3. For six of them single DLLs turned up in other people's repositories. **It is not known whether these are the original files**: official hashes exist per ZIP only, so a single DLL cannot be compared with anything. The version is a guess from the build date inside the file. They are most likely plain copies, and the tool treats them like any other file, but they were only unpacked, fixed and run in the emulator (E), never started on Wine.
+
+| Probably | Build date | Files (SHA-256, first 16 digits) | Found in | Result |
+|---|---|---|---|---|
+| 2.82.3 | 2024-01-31 | `d3d9.dll` x86 `984fcfeef78d1ce3` | DrakoOrSum/ORRH-ng-But-More-Hats | 1 copy fixed, E |
+| 2.82.5 | 2024-04-16 | `DDraw.dll` x86 `59b3fa0d808dd3e7`, `D3DImm.dll` x86 `360119f148e18fda` | thekovic/dgVoodoo2-redistributable; the same two files in gh215/Infernal-Upscaled | 1 copy fixed (DDraw), E |
+| 2.83.1 | 2024-09-14 | `D3D8.dll` x86 `e475908db0769beb` | Wyrmnax/FullFFXI | 1 copy fixed, E |
+| 2.84.1 | 2024-12-31 | `D3D8.dll` x86 `7bd9d3afe75d7b3d` | ChrisTitusTech/ashita-ffxi | 1 copy fixed, E |
+| 2.86.4, a special build for one game | 2025-12-29 | `x86/D3D8.dll`, `D3D9.dll`, `DDraw.dll`, `D3DImm.dll` (`dgVoodoo2_86_4_fnv_d3d12_fix.zip`, `94c59f15a5621f65`) | masterotaku/dgVoodoo-binaries | 3 copies fixed, E |
+| 2.87.3 | 2026-06-23 | `D3D8.dll` `2fe0314195d0caf2`, `D3D9.dll` `c13e3c0969d2c70a`, `DDraw.dll` `d977bddd66be64b2`, `D3DImm.dll` `8339438c62366241` (x86) | rexxars/codename-eagle-patch; the first two also in PL77239/SBOL-STOCK | 3 copies fixed, E |
+
+`D3DImm.dll` has no check in any version, also not in the official ZIPs.
+
+Nothing at all was found of 2.84, 2.85 and 2.87, and nothing of the regular 2.86.4. The versions on both sides of each of them are fixed by the same rule, and the tool does not go by addresses: it finds the check by its two constants and the instructions around them, and it stops with an error when it finds the constants in a shape it does not know. So `--allow-unknown` is the way to use it on those versions, on another upload of a listed version, and on a game folder that already has dgVoodoo DLLs in it. If you have one of the missing ZIPs, an [issue](https://github.com/NostalgiaRealm/dgVoodoo-Linux-Fix/issues) with the result is welcome.
 
 `--repack` was checked on 2.83.2 and 2.87.8: all 11 repacked DLLs unpack again to exactly the unpacked fixed files, pass S, and the Direct3D ones pass T.
 
 ## What changed against the copy in the 2.87.8 r2 release
 
-- Works on 2.82 to 2.87.4. Those versions compare the two halves of the check in other registers, end the check differently, and in some DLLs have it built into its caller. Where the ending is not one of the two known from 2.87.5 and later, the tool now changes the jump that reports a match so that it continues with the next position, which is what a mismatch does.
+- Works on 2.82 to 2.87.4: 14 more versions with the check are in its table. Those versions compare the two halves of the check in other registers, end the check differently, and in some DLLs have it built into its caller. Where the ending is not one of the two known from 2.87.5 and later, the tool now changes the jump that reports a match so that it continues with the next position, which is what a mismatch does.
 - Three 64-bit Glide DLLs of 2.87.4 are packed with UPX in the normal way, without the erased identifiers. The earlier tool took them for unpacked files and left them unfixed without a warning.
 - One DLL of the re-uploaded 2.81.3 has erased section names but an intact UPX signature; the earlier tool stopped there.
 - `.exe` files are no longer opened. No version has a check in them.
